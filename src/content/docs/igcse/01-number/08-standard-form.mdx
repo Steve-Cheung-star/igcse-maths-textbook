@@ -3,6 +3,9 @@ title: 1.8 Standard Form
 description: Master writing and calculating with very large and very small numbers using standard form (scientific notation) for IGCSE 0607.
 ---
 
+Practice <a href="https://standard-form.pages.dev/" target="_blank" rel="noopener noreferrer">Standard Form</a> here.
+
+
 <section className="lesson-chunk">
 Scientists and mathematicians use standard form (sometimes called scientific notation) to write ridiculously large or microscopic numbers efficiently. Instead of writing $300,000,000$ metres per second for the speed of light, we can write it much more neatly as $3 \times 10^8$. 
 </section>
@@ -112,6 +115,9 @@ In Paper 2 (Non-Calculator), you will be expected to multiply and divide numbers
 **Step 1:** Group the front numbers together and group the powers of 10 together.
 **Step 2:** Multiply (or divide) the front numbers.
 **Step 3:** Use the index laws on the powers of 10 (add the powers for multiplication, subtract them for division).
+</section>
+
+<section className="lesson-chunk">
 
 #### Example: Multiply $(3 \times 10^4)$ by $(2 \times 10^5)$
 
@@ -140,8 +146,8 @@ Correct Answer: **$2 \times 10^8$**
 </section>
 
 <section className="lesson-chunk">
-### Adding and Subtracting
-The safest and most reliable method for adding and subtracting standard form in a non-calculator paper is to **convert them to ordinary numbers first**, do the sum, and convert the answer back.
+### Adding and Subtracting: The Basic Approach
+For small powers of ten, the safest method is to **convert them to ordinary numbers first**, do the sum, and convert the answer back.
 
 #### Example: $(4.5 \times 10^3) + (2 \times 10^2)$
 
@@ -151,6 +157,64 @@ The safest and most reliable method for adding and subtracting standard form in 
 1. Convert to ordinary numbers: $4500 + 200$
 2. Add the numbers together: $4700$
 3. Convert the result back to standard form: $4.7 \times 10^3$
+</Steps>
+</details>
+</section>
+
+<section className="lesson-chunk">
+### Adding and Subtracting: The Advanced Approach (Factoring)
+What if the powers are too large to convert to ordinary numbers without a calculator, or if they involve algebraic variables (like $10^k$)?
+
+**The Method:** Rewrite the terms so they share the *same power of 10* (usually the smaller power). Then, factor out that power of 10.
+
+#### Example: Subtract $(3.2 \times 10^{18}) - (5 \times 10^{17})$
+
+<details className="styled-details">
+<summary>View Solution</summary>
+<Steps>
+1. Identify the smaller power: $10^{17}$.
+2. Rewrite the larger power to match the smaller one: $3.2 \times 10^{18} = 3.2 \times 10^1 \times 10^{17} = 32 \times 10^{17}$
+3. Substitute back into the expression: $(32 \times 10^{17}) - (5 \times 10^{17})$
+4. Factor out $10^{17}$: $(32 - 5) \times 10^{17} = 27 \times 10^{17}$
+5. Adjust into standard form: $27$ is greater than 10, so make it smaller (2.7) and add 1 to the power: $2.7 \times 10^{18}$
+</Steps>
+</details>
+</section>
+
+<section className="lesson-chunk">
+### Exponentiating Standard Form (Powers and Roots)
+When a number in standard form is raised to a power, apply the power to **both** the front number and the base-10 term using the index law $(ab)^n = a^n b^n$.
+
+* **Positive Integer Powers:** $(2 \times 10^5)^3 = 2^3 \times (10^5)^3 = 8 \times 10^{15}$
+* **Negative Powers:** $(5 \times 10^4)^{-2} = 5^{-2} \times (10^4)^{-2} = \frac{1}{25} \times 10^{-8} = 0.04 \times 10^{-8}$. Then adjust: move decimal 2 places right, subtract 2 from power $\rightarrow 4 \times 10^{-10}$.
+* **Fractional Powers (Roots):** A fractional index like $\frac{1}{2}$ is a square root ($\sqrt{x}$), and $\frac{1}{3}$ is a cube root ($\sqrt[3]{x}$).
+
+#### Example: Evaluate $\sqrt{9 \times 10^{14}}$
+
+<details className="styled-details">
+<summary>View Solution</summary>
+<Steps>
+1. Rewrite using a fractional index: $(9 \times 10^{14})^{\frac{1}{2}}$
+2. Apply the power to both parts: $9^{\frac{1}{2}} \times (10^{14})^{\frac{1}{2}}$
+3. Evaluate the numbers: $\sqrt{9} \times 10^{14 \times \frac{1}{2}}$
+4. Final Answer: $3 \times 10^7$
+</Steps>
+</details>
+</section>
+
+<section className="lesson-chunk">
+### Working with Variables
+You may encounter standard form expressions involving variables as coefficients or powers. The rules remain exactly the same! 
+
+#### Example: Multiply $(a \times 10^{n}) \times (4 \times 10^{n+2})$
+
+<details className="styled-details">
+<summary>View Solution</summary>
+<Steps>
+1. Group coefficients and powers of 10: $(a \times 4) \times (10^n \times 10^{n+2})$
+2. Multiply the front numbers: $4a$
+3. Add the powers (Index Laws): $n + (n + 2) = 2n + 2$
+4. Combine: $4a \times 10^{2n+2}$
 </Steps>
 </details>
 </section>
@@ -188,7 +252,7 @@ The safest and most reliable method for adding and subtracting standard form in 
 </Tabs>
 
 <Tabs>
-  <TabItem label="📝 Question 3: Multiplication with Adjustment (Extended)">
+  <TabItem label="📝 Question 3: Multiplication with Adjustment">
     Calculate the following. Give your final answers in standard form.
     * **a)** $(6 \times 10^5) \times (3 \times 10^2)$
     * **b)** $(5 \times 10^4) \times (4 \times 10^3)$
@@ -202,7 +266,7 @@ The safest and most reliable method for adding and subtracting standard form in 
 </Tabs>
 
 <Tabs>
-  <TabItem label="📝 Question 4: Division (Extended)">
+  <TabItem label="📝 Question 4: Division">
     Calculate the following. Give your final answers in standard form.
     * **a)** $(8 \times 10^6) \div (2 \times 10^{-2})$
     * **b)** $(9 \times 10^5) \div (3 \times 10^8)$
@@ -212,6 +276,44 @@ The safest and most reliable method for adding and subtracting standard form in 
     * **a)** $8 \div 2 = 4$. Subtract powers: $6 - (-2) = 8$. Answer: $\mathbf{4 \times 10^8}$
     * **b)** $9 \div 3 = 3$. Subtract powers: $5 - 8 = -3$. Answer: $\mathbf{3 \times 10^{-3}}$
     * **c)** $4 \div 8 = 0.5$. Subtract powers: $-4 - (-2) = -2$. We get $0.5 \times 10^{-2}$. Adjust by making 0.5 bigger (5) and power smaller: $\mathbf{5 \times 10^{-3}}$
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 5: Advanced Addition and Subtraction">
+    Without converting to ordinary numbers, calculate the following and leave in standard form:
+    * **a)** $(4.1 \times 10^{22}) + (3 \times 10^{21})$
+    * **b)** $(7 \times 10^{-15}) - (8 \times 10^{-16})$
+  </TabItem>
+  <TabItem label="✅ Solution 5">
+    * **a)** Rewrite to smaller power ($10^{21}$): $(41 \times 10^{21}) + (3 \times 10^{21}) = 44 \times 10^{21}$. Adjust to standard form: $\mathbf{4.4 \times 10^{22}}$
+    * **b)** Rewrite to smaller power ($10^{-16}$ is smaller than $10^{-15}$): $(70 \times 10^{-16}) - (8 \times 10^{-16}) = 62 \times 10^{-16}$. Adjust: $\mathbf{6.2 \times 10^{-15}}$
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 6: Exponentiation and Radicals">
+    Calculate the following. Give your final answers in standard form.
+    * **a)** $(3 \times 10^6)^3$
+    * **b)** $(1.6 \times 10^{13})^{\frac{1}{4}}$ (Hint: $\sqrt[4]{16} = 2$)
+    * **c)** $\sqrt{3.6 \times 10^{11}}$
+  </TabItem>
+  <TabItem label="✅ Solution 6">
+    * **a)** $3^3 \times (10^6)^3 = 27 \times 10^{18}$. Adjust: $\mathbf{2.7 \times 10^{19}}$
+    * **b)** To easily take the 4th root, adjust the standard form so the power is a multiple of 4: $1.6 \times 10^{13} = 16 \times 10^{12}$. Now apply the power: $16^{\frac{1}{4}} \times (10^{12})^{\frac{1}{4}} = \mathbf{2 \times 10^3}$
+    * **c)** Adjust the power to be an even number (a multiple of 2): $3.6 \times 10^{11} = 36 \times 10^{10}$. Now square root both parts: $\sqrt{36} \times \sqrt{10^{10}} = \mathbf{6 \times 10^5}$
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 7: Variables in Standard Form">
+    Simplify the following expressions, leaving your answer in the form $A \times 10^n$. Assume $1 \le x < 10$.
+    * **a)** $(x \times 10^k) \times (3 \times 10^p)$
+    * **b)** $(4 \times 10^{m+1}) + (2 \times 10^m)$
+  </TabItem>
+  <TabItem label="✅ Solution 7">
+    * **a)** Group terms: $(x \times 3) \times (10^k \times 10^p)$. Add powers: $\mathbf{3x \times 10^{k+p}}$
+    * **b)** Rewrite to the smaller power ($10^m$): $(40 \times 10^m) + (2 \times 10^m) = 42 \times 10^m$. Adjust to standard form: $\mathbf{4.2 \times 10^{m+1}}$
   </TabItem>
 </Tabs>
 
