@@ -104,7 +104,6 @@ import ResumeBanner from '../../components/ResumeBanner.astro';
   @media (prefers-reduced-motion: reduce) {
     #hero-mark .hero-mark-inner { animation: none; }
   }
-  html[data-hero-paused] #hero-mark .hero-mark-inner { animation-play-state: paused; }
 `}</style>
 
 <div id="hero-bg">
@@ -116,13 +115,6 @@ import ResumeBanner from '../../components/ResumeBanner.astro';
     </g>
   </svg>
 </div>
-
-<script>
-  // Pause the decorative animation whenever the tab is not visible.
-  document.addEventListener('visibilitychange', () => {
-    document.documentElement.toggleAttribute('data-hero-paused', document.hidden);
-  });
-</script>
 
 <div style={{ background: 'var(--sl-color-gray-6)', border: '1px solid var(--sl-color-hairline)', borderRadius: '2rem', padding: '2rem', marginBottom: '3rem' }}>
   <ResumeBanner />
