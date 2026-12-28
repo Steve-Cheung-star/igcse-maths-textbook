@@ -3,7 +3,7 @@ title: Cambridge IGCSE™ International Maths
 description: Master the 0607 Syllabus with standard-setting curational content by Steve Cheung.
 template: splash
 hero:
-  tagline: Interactive lessons and AI practice curated by Steve Cheung.
+  tagline: Interactive lessons and past-paper practice curated by Steve Cheung.
   image:
     html: <div class="hero-math-icon">0607</div>
   actions:
@@ -81,26 +81,27 @@ import ResumeBanner from '../../components/ResumeBanner.astro';
       linear-gradient(90deg, rgba(59, 130, 240, 0.15) 1.5px, transparent 1.5px);
   }
 
-  /* 5. SVG ANIMATION */
+  /* 5. STATIC DECORATIVE MARK (no animation — the 50s cycle + nested
+     dash-draw animations repainted the whole viewport on every frame) */
   #hero-bg::after {
     content: "";
     position: absolute;
     inset: 0;
-    opacity: 0.22;
+    opacity: 0.15;
+    background-image: var(--svg-functions);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    animation: syllabusCycle 50s infinite ease-in-out;
   }
 
   html[data-theme="light"] #hero-bg::after {
-    opacity: 0.12;
+    opacity: 0.08;
   }
 `}</style>
 
 <div id="hero-bg"></div>
 
-<div style={{ background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(255,255,255,0.1)', backdropFilter: 'blur(12px)', borderRadius: '2rem', padding: '2rem', marginBottom: '3rem' }}>
+<div style={{ background: 'var(--sl-color-gray-6)', border: '1px solid var(--sl-color-hairline)', borderRadius: '2rem', padding: '2rem', marginBottom: '3rem' }}>
   <ResumeBanner />
 </div>
 
@@ -110,49 +111,32 @@ import ResumeBanner from '../../components/ResumeBanner.astro';
     <Card title="Curational Excellence" icon="approve-check">
         Authoritative content specifically developed for the **Cambridge IGCSE 0607** curriculum by Steve Cheung.
     </Card>
-    <Card title="Infinite AI Practice" icon="rocket">
-        Utilise our bespoke prompt engine to generate unique, standard-setting practice problems directly from AI.
+    <Card title="Past-Paper Practice" icon="rocket">
+        Every lesson ends with a random-question widget drawing real 0607 past-paper questions — with the mark scheme on reveal.
     </Card>
-    <Card title="Instant Rendering" icon="laptop">
-        Seamlessly auto-paste results to instantly render complex LaTeX expressions, statistics tables, and inline SVG geometry.
+    <Card title="Worked Examples" icon="laptop">
+        Worked examples and graded practice in every lesson, built around the syllabus skills for **Paper 2**, **Paper 4**, and the **Paper 6** Investigation.
     </Card>
-    <Card title="Syllabus Mastery" icon="document">
-        Comprehensive coverage of the complex requirements for **Paper 2**, **Paper 4**, and the **Paper 6** Investigation.
+    <Card title="Flashcards" icon="document">
+        A 501-card flashcard deck covering the whole syllabus — flip, rate, and review due cards.
     </Card>
 </CardGrid>
 
 ---
 
-## ⚡ The Zero-Friction AI Workflow
+## How this site works
 
-Generating your own standard-setting IGCSE questions is now a literal two-click process. Skip the manual typing and let our engine handle the heavy lifting.
-
-<div className="not-content">
-  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))', gap: '1.5rem', marginTop: '2rem' }}>
-    
-    <div style={{ background: 'rgba(255,255,255,0.03)', backdropFilter: 'blur(12px)', padding: '1.5rem', borderRadius: '12px', border: '1px solid rgba(255,255,255,0.1)', boxShadow: 'var(--sl-shadow-sm)' }}>
-      <h3 style={{ marginTop: 0, display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-        <span style={{ background: 'var(--sl-color-accent)', color: 'var(--sl-color-black)', width: '24px', height: '24px', display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: '50%', fontSize: '0.9rem', fontWeight: 'bold' }}>1</span> Copy & Go
-      </h3>
-      <p style={{ fontSize: '0.9rem', color: 'var(--sl-color-gray-3)', lineHeight: 1.6 }}>Click the <strong>📋 Copy & Go →</strong> button on any lesson. This grabs a hyper-optimised prompt tailored to your topic and instantly opens Gemini in a new tab.</p>
-    </div>
-
-    <div style={{ background: 'rgba(255,255,255,0.03)', backdropFilter: 'blur(12px)', padding: '1.5rem', borderRadius: '12px', border: '1px solid rgba(255,255,255,0.1)', boxShadow: 'var(--sl-shadow-sm)' }}>
-      <h3 style={{ marginTop: 0, display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-        <span style={{ background: 'var(--sl-color-accent)', color: 'var(--sl-color-black)', width: '24px', height: '24px', display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: '50%', fontSize: '0.9rem', fontWeight: 'bold' }}>2</span> Generate
-      </h3>
-      <p style={{ fontSize: '0.9rem', color: 'var(--sl-color-gray-3)', lineHeight: 1.6 }}>Paste the prompt into the AI and hit Enter. Let it draft your unique maths problem, complete with standard LaTeX formulae and SVG diagrams.</p>
-    </div>
-
-    <div style={{ background: 'rgba(255,255,255,0.03)', backdropFilter: 'blur(12px)', padding: '1.5rem', borderRadius: '12px', border: '1px solid rgba(255,255,255,0.1)', boxShadow: 'var(--sl-shadow-sm)' }}>
-      <h3 style={{ marginTop: 0, display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-        <span style={{ background: 'var(--sl-color-accent)', color: 'var(--sl-color-black)', width: '24px', height: '24px', display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: '50%', fontSize: '0.9rem', fontWeight: 'bold' }}>3</span> Auto-Paste
-      </h3>
-      <p style={{ fontSize: '0.9rem', color: 'var(--sl-color-gray-3)', lineHeight: 1.6 }}>Copy the AI's response, return to your lesson, and click <strong>📥 Auto-Paste Result</strong>. The formatting renders instantly. Want another? Just loop it!</p>
-    </div>
-    
-  </div>
-</div>
+<CardGrid stagger>
+    <Card title="1. Learn" icon="pencil">
+        Read the lesson, then rework every worked example with the solution hidden.
+    </Card>
+    <Card title="2. Practise" icon="rocket">
+        Do the graded practice questions in the page — then draw a random real past-paper question from the widget at the bottom of every lesson.
+    </Card>
+    <Card title="3. Drill" icon="document">
+        Flip through the 501-card flashcard deck and review only the cards that are due.
+    </Card>
+</CardGrid>
 
 ---
 
