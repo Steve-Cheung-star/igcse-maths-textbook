@@ -81,25 +81,48 @@ import ResumeBanner from '../../components/ResumeBanner.astro';
       linear-gradient(90deg, rgba(59, 130, 240, 0.15) 1.5px, transparent 1.5px);
   }
 
-  /* 5. STATIC DECORATIVE MARK (no animation — the 50s cycle + nested
-     dash-draw animations repainted the whole viewport on every frame) */
-  #hero-bg::after {
-    content: "";
+  /* 5. CHEAP ANIMATION: one inline SVG, transform + opacity only.
+     Transform/opacity run on the compositor — no repaints, no background
+     swaps, no nested SVG animations. Paused when the tab is hidden or
+     the user prefers reduced motion. */
+  #hero-mark {
     position: absolute;
     inset: 0;
+    width: 100%;
+    height: 100%;
     opacity: 0.15;
-    background-image: var(--svg-functions);
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
   }
-
-  html[data-theme="light"] #hero-bg::after {
-    opacity: 0.08;
+  html[data-theme="light"] #hero-mark { opacity: 0.08; }
+  #hero-mark .hero-mark-inner {
+    animation: heroFloat 16s ease-in-out infinite alternate;
+    will-change: transform;
   }
+  @keyframes heroFloat {
+    from { transform: translateY(-14px) rotate(-0.4deg); }
+    to   { transform: translateY(14px) rotate(0.4deg); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    #hero-mark .hero-mark-inner { animation: none; }
+  }
+  html[data-hero-paused] #hero-mark .hero-mark-inner { animation-play-state: paused; }
 `}</style>
 
-<div id="hero-bg"></div>
+<div id="hero-bg">
+  <svg id="hero-mark" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g class="hero-mark-inner" fill="none" stroke-linecap="round">
+      <path d="M0 500 h1000 M500 0 v1000" stroke="#3b82f6" stroke-width="10" />
+      <path d="M150 150 Q 500 1150 850 150" stroke="#ec4899" stroke-width="16" />
+      <path d="M0 500 Q 125 150 250 500 T 500 500 T 750 500 T 1000 500" stroke="#22d3ee" stroke-width="10" opacity="0.6" />
+    </g>
+  </svg>
+</div>
+
+<script>
+  // Pause the decorative animation whenever the tab is not visible.
+  document.addEventListener('visibilitychange', () => {
+    document.documentElement.toggleAttribute('data-hero-paused', document.hidden);
+  });
+</script>
 
 <div style={{ background: 'var(--sl-color-gray-6)', border: '1px solid var(--sl-color-hairline)', borderRadius: '2rem', padding: '2rem', marginBottom: '3rem' }}>
   <ResumeBanner />
