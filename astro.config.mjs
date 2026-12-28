@@ -109,7 +109,6 @@ export default defineConfig({
             { label: 'Course Outline', link: '/igcse/course-outline' },
             { label: 'Exam Practice', link: '/igcse/exam-practice' },
             { label: 'IGCSE Flashcards', link: '/revision/igcse' },
-            { label: '0. Prior Knowledge', autogenerate: { directory: '/igcse/00-prior-knowledge' } },
             { label: '1. Number', autogenerate: { directory: '/igcse/01-number' } },
             { label: '2. Algebra', autogenerate: { directory: '/igcse/02-algebra' } },
             { label: '3. Functions', autogenerate: { directory: '/igcse/03-functions' } },

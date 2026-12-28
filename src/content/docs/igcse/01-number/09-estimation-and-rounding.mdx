@@ -1,9 +1,16 @@
 ---
-title: 1.9 Estimation
-description: Master the rules of rounding to decimal places and significant figures, and learn how to estimate complex calculations for IGCSE 0607.
+title: 1.9 Estimation and Rounding
+description: Rounding to place values, decimal places and significant figures, and estimating complex calculations — IGCSE 0607, E1.9.
 ---
 
 import QuizWidget from '../../../../components/QuizWidget.astro';
+import RoundingQuiz from '../../../../components/RoundingQuiz.jsx';
+
+<div className="not-content" style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
+  <div style={{ width: '100%', maxWidth: '600px' }}>
+    <RoundingQuiz client:load />
+  </div>
+</div>
 
 <section className="lesson-chunk">
 Estimation is the "common sense" check of mathematics. In a high-pressure exam, it is easy to type a number into your calculator incorrectly and get an answer that is 10 times too large. Estimation gives you the "ballpark" figure so you can spot those mistakes instantly.
@@ -20,8 +27,6 @@ To round correctly, you must know the name of the "target" column. Think of the 
 * **Whole Numbers (Red Side):** These end in **-s** (Tens, Hundreds, Thousands, Millions).
 * **Decimal Parts (Blue Side):** These end in **-ths** (Tenths, Hundredths, Thousandths).
 
-
-
 <svg viewBox="0 0 650 200" xmlns="http://www.w3.org/2000/svg">
     <rect width="100%" height="100%" fill="transparent" rx="15"/>
     <defs>
@@ -30,20 +35,20 @@ To round correctly, you must know the name of the "target" column. Think of the 
     </defs>
 
     <line x1="325" y1="30" x2="325" y2="170" stroke="#adb5bd" stroke-width="3" stroke-dasharray="6,6"/>
-    
+
     <rect x="300" y="95" width="50" height="30" fill="#f8f9fa" />
     <rect x="285" y="130" width="80" height="40" fill="#f8f9fa" />
-    
+
     <circle cx="325" cy="110" r="7" fill="#111" />
     <text x="325" y="145" font-family="sans-serif" font-size="14" font-weight="bold" fill="#333" text-anchor="middle">DECIMAL</text>
     <text x="325" y="160" font-family="sans-serif" font-size="14" font-weight="bold" fill="#333" text-anchor="middle">POINT</text>
 
     <text x="160" y="50" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ae2012" text-anchor="middle">← GETTING 10x LARGER</text>
     <path d="M 270 65 L 50 65" fill="none" stroke="#ae2012" stroke-width="3" marker-end="url(#arrow-red)"/>
-    
+
     <text x="270" y="100" font-family="sans-serif" font-size="18" font-weight="bold" fill="#ae2012" text-anchor="middle">Tens</text>
     <text x="270" y="120" font-family="monospace" font-size="16" fill="#ae2012" text-anchor="middle">10</text>
-    
+
     <text x="180" y="100" font-family="sans-serif" font-size="18" font-weight="bold" fill="#ae2012" text-anchor="middle">Hundreds</text>
     <text x="180" y="120" font-family="monospace" font-size="16" fill="#ae2012" text-anchor="middle">100</text>
 
@@ -55,7 +60,7 @@ To round correctly, you must know the name of the "target" column. Think of the 
 
     <text x="380" y="100" font-family="sans-serif" font-size="18" font-weight="bold" fill="#0077b6" text-anchor="middle">Tenths</text>
     <text x="380" y="120" font-family="monospace" font-size="16" fill="#0077b6" text-anchor="middle">0.1</text>
-    
+
     <text x="480" y="100" font-family="sans-serif" font-size="18" font-weight="bold" fill="#0077b6" text-anchor="middle">Hundredths</text>
     <text x="480" y="120" font-family="monospace" font-size="16" fill="#0077b6" text-anchor="middle">0.01</text>
 
@@ -69,7 +74,7 @@ To round correctly, you must know the name of the "target" column. Think of the 
 <section className="lesson-chunk">
 ## 2. Rounding: The "Next Door" Rule
 
-Rounding is the process of making a number "simpler" while keeping its value close to the original. 
+Rounding is the process of making a number "simpler" while keeping its value close to the original.
 
 <Steps>
 1. **Find your target:** Underline the digit in the column you are rounding to.
@@ -81,7 +86,7 @@ Rounding is the process of making a number "simpler" while keeping its value clo
 
 <svg viewBox="0 0 600 120" xmlns="http://www.w3.org/2000/svg">
     <rect width="100%" height="100%" fill="transparent" rx="10"/>
-    
+
     <rect x="20" y="10" width="270" height="100" rx="10" fill="#eaf4f4" stroke="#0a9396" stroke-width="3"/>
     <text x="155" y="45" font-family="sans-serif" font-size="28" font-weight="bold" fill="#0a9396" text-anchor="middle" letter-spacing="8">0 1 2 3 4</text>
     <rect x="95" y="65" width="120" height="30" rx="15" fill="#0a9396"/>
@@ -114,8 +119,6 @@ If a question asks for **hundredths** (2 d.p.) and your answer is 4.5, you **mus
 ## 3. Significant Figures (s.f.)
 
 Significant figures (s.f.) are used to show the precision of a measurement. Unlike decimal places, they don't care where the decimal point is—they care about the **digits themselves**.
-
-[Image illustrating significant figures in a number]
 
 <svg viewBox="0 0 650 200" xmlns="http://www.w3.org/2000/svg">
     <rect width="100%" height="100%" fill="transparent" rx="15"/>
@@ -166,7 +169,7 @@ Significant figures (s.f.) are used to show the precision of a measurement. Unli
 In the IGCSE, "Estimate" is code for: **Round everything to 1 significant figure first.**
 
 <SteveTip title="The 1 s.f. Method Mark">
-If you calculate $\dfrac{19.2}{4.1}$ on your calculator (4.68...) and then round it to 5, you get **0 marks**. 
+If you calculate $\dfrac{19.2}{4.1}$ on your calculator (4.68...) and then round it to 5, you get **0 marks**.
 You **must** show the rounded values first: $\dfrac{20}{4} = 5$. The examiner is testing your ability to simplify the problem, not your ability to use a calculator.
 </SteveTip>
 </section>
@@ -177,6 +180,179 @@ You **must** show the rounded values first: $\dfrac{20}{4} = 5$. The examiner is
 * **Division by Decimals:** * Dividing by 0.5 is the same as **doubling** ($\times 2$).
   * Dividing by 0.2 is the same as **multiplying by 5**.
   * Dividing by 0.1 is the same as **multiplying by 10**.
+</section>
+
+---
+
+<section className="lesson-chunk">
+## 5. Worked Examples: Rounding in Context
+
+### Large Numbers
+
+When dealing with populations, distances in space, or national budgets, we often round to the nearest million or thousand. The rule remains identical, but any digits to the right of your target place value turn into **placeholding zeroes**.
+
+<div className="table-wrapper">
+
+| Original Number | Nearest 10 | Nearest 1 000 | Nearest 1 000 000 |
+| :--- | :--- | :--- | :--- |
+| **8 529 481** | 8 529 480 | 8 529 000 | 9 000 000 |
+| **3 499 502** | 3 499 500 | 3 500 000 | 3 000 000 |
+| **12 050 962**| 12 050 960| 12 051 000| 12 000 000|
+
+</div>
+
+**Worked Example 1: Rounding Place Values**
+* **a)** Round **6 839 521** to the nearest million.
+* **b)** Round **14 962** to the nearest thousand.
+* **c)** Round **1 095 400** to the nearest ten thousand.
+
+<details className="styled-details">
+<summary>View step-by-step solutions</summary>
+* **a) 7 000 000:** The millions digit is 6. The decider digit is 8. Since 8 is 5 or more, round up the 6 to a 7. Replace the rest with zeroes.
+* **b) 15 000:** The thousands digit is 4. The decider digit is 9. Round up the 4 to a 5. Replace the rest with zeroes.
+* **c) 1 100 000:** The ten thousands digit is 9. The decider digit is 5. Round up the 9, which cascades and turns the 0 into a 1. Replace the rest with zeroes.
+</details>
+
+<Aside type="tip" title="The Cascade Effect (Rounding 9s)">
+If your target digit is a 9 and you need to round up, the 9 becomes a 0 and you must carry the 1 to the next column to the left.
+For example, rounding `3 982` to the nearest hundred: the `8` tells you to round up the `9`. The `9` becomes a `0`, and the `3` becomes a `4`, giving **4 000**.
+</Aside>
+
+**Worked Example 2: Rounding to Decimal Places**
+* **a)** Round **8 542.361** to 1 d.p.
+* **b)** Round **0.004 29** to 2 d.p.
+* **c)** Round **14.996** to 2 d.p.
+
+<details className="styled-details">
+<summary>View step-by-step solutions</summary>
+* **a) 8 542.4:** The target digit is 3 (8 542.**3**61). The decider is 6, so we round up. The 3 becomes a 4.
+* **b) 0.00:** The target digit is the second 0 (0.0**0**4 29). The decider is 4, which is less than 5, so we round down.
+* **c) 15.00:** The target digit is the second 9 (14.9**9**6). The decider is 6, so we round up. This cascades to make 15.00.
+</details>
+
+<SteveTip title="Keep Your Zeroes!">
+If you are asked to round to 2 d.p., your final answer **must** have exactly two numbers after the decimal point—even if the last number is a zero!
+As seen in Example 2c, the answer is **15.00**. Do not write 15. You need those zeroes to prove you measured to the required level of accuracy.
+</SteveTip>
+
+**Worked Example 3: Rounding to Significant Figures**
+* **a)** Round **0.000 820 6** to 2 s.f.
+* **b)** Round **1 050 321** to 3 s.f.
+* **c)** Round **0.049 98** to 3 s.f.
+
+<details className="styled-details">
+<summary>View step-by-step solutions</summary>
+* **a) 0.000 82:** Ignore the leading zeroes. The first significant digit is 8. The target digit (2nd s.f.) is 2. The decider is 0, so round down.
+* **b) 1 050 000:** The first digit is 1. The target digit (3rd s.f.) is 5. The decider is 0, so we do not round up. Replace the rest of the integer with placeholder zeroes.
+* **c) 0.050 0:** The first significant digit is 4. The target digit (3rd s.f.) is the second 9. The decider is 8, so round up. This cascades, making the 4 a 5. *(Keep the trailing zero to show exactly 3 s.f. precision).*
+</details>
+
+<SteveTip title="The Placeholder Trap">
+When rounding large whole numbers to significant figures, **do not accidentally shrink the number**.
+If you round `5 320 000` to 1 significant figure, the answer is **5 000 000**, NOT 5. You must replace the dropped digits before the decimal point with zeroes to hold the place value!
+</SteveTip>
+</section>
+
+---
+
+<section className="lesson-chunk">
+## 6. Worked Examples: Estimation
+
+Estimation is not about guessing; it is a strict mathematical process used to find an approximate answer. The golden rule examiners look for: **round every single number in the calculation to 1 significant figure (1 s.f.) *before* you do any maths.** If you calculate the exact answer on your calculator and then round it at the end, you will score zero marks!
+
+<svg viewBox="0 0 600 150" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 0 L 10 5 L 0 10 z" fill="#0077b6" />
+        </marker>
+        <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 0 L 10 5 L 0 10 z" fill="#2a9d8f" />
+        </marker>
+    </defs>
+
+    <rect x="20" y="40" width="140" height="70" rx="10" fill="#f8f9fa" stroke="#333" stroke-width="2"/>
+    <text x="90" y="80" font-family="monospace" font-size="20" font-weight="bold" text-anchor="middle" fill="#333">3.92 × 21.4</text>
+    <text x="90" y="30" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#555">Original</text>
+
+    <path d="M 170 75 L 230 75" fill="none" stroke="#0077b6" stroke-width="3" marker-end="url(#arrow-blue)" />
+    <text x="200" y="65" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#0077b6">Round to</text>
+    <text x="200" y="95" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#0077b6">1 s.f.</text>
+
+    <rect x="250" y="40" width="120" height="70" rx="10" fill="#e9ecef" stroke="#0077b6" stroke-width="2"/>
+    <text x="310" y="80" font-family="monospace" font-size="24" font-weight="bold" text-anchor="middle" fill="#0077b6">4 × 20</text>
+
+    <path d="M 380 75 L 440 75" fill="none" stroke="#2a9d8f" stroke-width="3" marker-end="url(#arrow-green)" />
+    <text x="410" y="65" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#2a9d8f">Calculate</text>
+
+    <rect x="460" y="40" width="120" height="70" rx="10" fill="#d8f3dc" stroke="#2a9d8f" stroke-width="2"/>
+    <text x="520" y="80" font-family="monospace" font-size="28" font-weight="bold" text-anchor="middle" fill="#2a9d8f">80</text>
+    <text x="520" y="30" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#555">Estimate</text>
+</svg>
+
+When dealing with fractions in estimation, treat the numerator (top) and denominator (bottom) as if they are inside invisible brackets. Simplify the top and bottom separately before dividing.
+
+**Worked Example 4: The Four Operations**
+By rounding each number to 1 significant figure, estimate the value of:
+* **a)** $412.5 \div 18.9$
+* **b)** $\dfrac{31.4 + 18.92}{4.81}$
+* **c)** $\dfrac{8 920}{0.48}$
+
+<details className="styled-details">
+<summary>View step-by-step solutions</summary>
+* **a) Estimate $412.5 \div 18.9$**
+  * Round $412.5$ to 1 s.f. $\rightarrow 400$
+  * Round $18.9$ to 1 s.f. $\rightarrow 20$
+  * Calculate: $400 \div 20 = \mathbf{20}$
+
+* **b) Estimate $\dfrac{31.4 + 18.92}{4.81}$**
+  * Round top numbers to 1 s.f.: $30 + 20 = 50$
+  * Round bottom number to 1 s.f.: $5$
+  * Calculate: $50 \div 5 = \mathbf{10}$
+
+* **c) Estimate $\dfrac{8 920}{0.48}$**
+  * Round top to 1 s.f.: $9 000$
+  * Round bottom to 1 s.f.: $0.5$
+  * Calculate: $9 000 \div 0.5 = \mathbf{18 000}$ *(Remember: dividing by 0.5 is exactly the same as multiplying by 2!)*
+</details>
+
+<SteveTip title="The Decimal Division Trap">
+Examiners love to include a denominator like `0.48` or `0.52`. When you round these to `0.5`, you will have to divide by a decimal. Do not panic! Dividing by a half (`0.5`) simply doubles your number.
+For example, $40 \div 0.5 = 80$.
+</SteveTip>
+
+**Worked Example 5: Squares, Cubes, and Roots**
+
+When an expression includes indices (powers) or roots, standard BIDMAS/BEDMAS rules apply. You still round the numbers to 1 s.f. first, and then apply the power or root.
+
+### The Square Root Exception
+While the strict rule is to round numbers to 1 s.f., square roots and cube roots in estimation questions are carefully chosen by examiners. Sometimes, rounding to 1 s.f. gives you a number that is impossible to square root in your head (e.g., $\sqrt{61.4} \rightarrow \sqrt{60}$).
+
+In these cases, you round the number inside the root to the **nearest square number** or **nearest cube number** instead.
+
+Estimate the value of:
+* **a)** $(8.24 + 2.91)^2$
+* **b)** $3.9^3 \times \sqrt{98.5}$
+* **c)** $\dfrac{\sqrt{38.9}}{0.21}$
+
+<details className="styled-details">
+<summary>View step-by-step solutions</summary>
+* **a) Estimate $(8.24 + 2.91)^2$**
+  * Round numbers inside the bracket to 1 s.f.: $(8 + 3)^2$
+  * Simplify the bracket: $11^2$
+  * Calculate the square: $\mathbf{121}$
+
+* **b) Estimate $3.9^3 \times \sqrt{98.5}$**
+  * Round $3.9$ to 1 s.f.: $4^3$
+  * Round $98.5$ to the nearest easy square: $\sqrt{100}$
+  * Simplify both parts: $64 \times 10$
+  * Calculate: $\mathbf{640}$
+
+* **c) Estimate $\dfrac{\sqrt{38.9}}{0.21}$**
+  * Round $38.9$ to the nearest square number: $\sqrt{36}$ (which is 6)
+  * Round $0.21$ to 1 s.f.: $0.2$
+  * Calculate: $6 \div 0.2$. *(Hint: multiply top and bottom by 10 to get $60 \div 2$)*
+  * Answer: $\mathbf{30}$
+</details>
 </section>
 
 ---
@@ -258,13 +434,9 @@ You **must** show the rounded values first: $\dfrac{20}{4} = 5$. The examiner is
   </TabItem>
   <TabItem label="✅ Solution 5">
     * **a)** $41.3 \rightarrow 40$, $9.79 \rightarrow 10$, $0.765 \rightarrow 0.8$.  
-
        Calculation: $\dfrac{40}{10 \times 0.8} = \dfrac{40}{8} = \mathbf{5}$  
-
     * **b)** $8.12 \rightarrow 8$, $3.92 \rightarrow 4$, $0.18 \rightarrow 0.2$.  
-
        Calculation: $\dfrac{8 \times 4}{0.2} = \dfrac{32}{0.2} = \mathbf{160}$  
-
     * **c)** $102.3 \rightarrow 100$, $5.1 \rightarrow 5$, $4.8 \rightarrow 5$.  
     
        Calculation: $\dfrac{100}{5 \times 5} = \dfrac{100}{25} = \mathbf{4}$
@@ -292,9 +464,7 @@ You **must** show the rounded values first: $\dfrac{20}{4} = 5$. The examiner is
   <TabItem label="📝 Question 7: The Division Trap">
     Estimate the value of:
     * **a)** $$\dfrac{19.8 \times 3.04}{0.485}$$  
-
     * **b)** $$\dfrac{4.2 \times 9.8}{0.11}$$  
-
     * **c)** $$\dfrac{7.9}{0.19 \times 0.52}$$
   </TabItem>
   <TabItem label="✅ Solution 7">
@@ -307,5 +477,90 @@ You **must** show the rounded values first: $\dfrac{20}{4} = 5$. The examiner is
   </TabItem>
 </Tabs>
 
+### Part D: Large Numbers & Mixed Accuracy
+
+<Tabs>
+  <TabItem label="📝 Question 8: Large Numbers">
+    Round the population of a country, **48 932 105**, to the nearest:
+    * **a)** million
+    * **b)** hundred thousand
+    * **c)** thousand
+  </TabItem>
+  <TabItem label="✅ Solution 8">
+    * **a)** **49 000 000** (Millions digit is 8, decider is 9, round up. Cascade the 8 to 9)
+    * **b)** **48 900 000** (Hundred thousands digit is 9, decider is 3, round down)
+    * **c)** **48 932 000** (Thousands digit is 2, decider is 1, round down)
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 9: Mixed Accuracy Challenge">
+    Take the number **3 995.483** and round it to:
+    * **a)** The nearest thousand
+    * **b)** 1 decimal place
+    * **c)** 2 significant figures
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    * **a)** **4 000** (The thousands digit is 3. Next digit is 9, so round up)
+    * **b)** **3 995.5** (The 1st d.p. is 4. Next digit is 8, so round up)
+    * **c)** **4 000** (The 2nd s.f. is the first 9. Next digit is 9, so round up. The cascade changes the 3 to a 4. Replace the rest before the decimal with zeroes)
+  </TabItem>
+</Tabs>
+
+### Part E: Estimation Drills
+
+<Tabs>
+  <TabItem label="📝 Question 10: Basic Operations">
+    By rounding each number to 1 significant figure, estimate the value of:
+    * **a)** $5.93 \times 7.12$
+    * **b)** $814 \div 19.6$
+    * **c)** $18.4 \times 321$
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    * **a)** $6 \times 7 = \mathbf{42}$
+    * **b)** $800 \div 20 = \mathbf{40}$
+    * **c)** $20 \times 300 = \mathbf{6 000}$
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 11: Fractions and Decimals">
+    By rounding each number to 1 significant figure, estimate the value of:
+    * **a)** $\dfrac{41.3 \times 19.8}{3.92}$
+    * **b)** $\dfrac{68.5 - 11.2}{0.48}$
+    * **c)** $\dfrac{9 125}{3.14 \times 2.89}$
+  </TabItem>
+  <TabItem label="✅ Solution 11">
+    * **a)** $\dfrac{40 \times 20}{4} = \dfrac{800}{4} = \mathbf{200}$
+    * **b)** $\dfrac{70 - 10}{0.5} = \dfrac{60}{0.5} = \mathbf{120}$
+    * **c)** $\dfrac{9 000}{3 \times 3} = \dfrac{9 000}{9} = \mathbf{1 000}$
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 12: Powers and Roots">
+    Estimate the value of the following expressions:
+    * **a)** $4.9^2 \times 3.1^3$
+    * **b)** $\sqrt{82.4} \times \sqrt{26.1}$
+    * **c)** $\dfrac{\sqrt[3]{124}}{0.19}$
+  </TabItem>
+  <TabItem label="✅ Solution 12">
+    * **a)** $5^2 \times 3^3 = 25 \times 27$. *(For estimation, $25 \times 30$ or $30 \times 30$ is acceptable for a final step, yielding roughly $\mathbf{750}$ to $\mathbf{900}$. An exact $25 \times 27 = 675$ is also fine).*
+    * **b)** $\sqrt{81} \times \sqrt{25} = 9 \times 5 = \mathbf{45}$
+    * **c)** $\dfrac{\sqrt[3]{125}}{0.2} = \dfrac{5}{0.2} = \mathbf{25}$ *(Since $5 \div 0.2 = 50 \div 2$)*
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 13: The Mixed Challenge">
+    By rounding each number to 1 significant figure (or suitable squares/cubes), estimate the value of:
+    $$ \dfrac{(18.2 + 21.5)^2}{\sqrt{15.8} \times 0.51} $$
+  </TabItem>
+  <TabItem label="✅ Solution 13">
+    * Round the bracket terms: $(20 + 20)^2 = 40^2 = 1 600$
+    * Round the denominator: $\sqrt{16} \times 0.5 = 4 \times 0.5 = 2$
+    * Put it all together: $\dfrac{1 600}{2} = \mathbf{800}$
+  </TabItem>
+</Tabs>
 
 <QuizWidget code="E1.9" />
