@@ -3,6 +3,8 @@ title: 8.3 Magnitude of a Vector
 description: Understand modulus notation and calculate the magnitude (length) of a vector using Pythagoras' theorem for IGCSE 0607.
 ---
 
+import QuizWidget from '../../../../components/QuizWidget.astro';
+
 <section className="lesson-chunk">
 Even though you may have seen a preview of this in the previous section, it is crucial to formally define how we measure the "size" of a vector. A vector has both direction and magnitude. The **magnitude** is simply its physical length.
 </section>
@@ -87,6 +89,48 @@ $(-3)^2$ is $+9$, not $-9$. A vector's length can never be negative. If your cal
 
 ---
 
+## Worked Examples
+
+<details className="styled-details">
+<summary>Worked Example 1: Scalar multiple and magnitude</summary>
+
+Given $\mathbf{p} = \begin{pmatrix} 12 \\ -5 \end{pmatrix}$, find $2\mathbf{p}$ and $|\mathbf{p}|$.
+
+*Source: 2019 11 TZ1 Paper 2, Q9 [3 marks].*
+
+First, multiply each component of $\mathbf{p}$ by $2$:
+
+$$
+2\mathbf{p} = 2\begin{pmatrix} 12 \\ -5 \end{pmatrix} = \begin{pmatrix} 24 \\ -10 \end{pmatrix}
+$$
+
+Then use the magnitude formula, squaring each component:
+
+$$
+|\mathbf{p}| = \sqrt{12^2 + (-5)^2} = \sqrt{144 + 25} = \sqrt{169} = 13
+$$
+
+</details>
+
+<details className="styled-details">
+<summary>Worked Example 2: Magnitude in simplest surd form</summary>
+
+Find the magnitude of $\begin{pmatrix} 9 \\ -3 \end{pmatrix}$ in simplest surd form.
+
+*Source: 2024 06 TZ1 Paper 2, Q7 [2 marks].*
+
+Substitute the components into the magnitude formula and simplify:
+
+$$
+\sqrt{9^2 + (-3)^2} = \sqrt{81 + 9} = \sqrt{90} = \sqrt{9 \times 10} = 3\sqrt{10}
+$$
+
+The answer is $3\sqrt{10}$.
+
+</details>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -122,7 +166,6 @@ $(-3)^2$ is $+9$, not $-9$. A vector's length can never be negative. If your cal
   </TabItem>
 </Tabs>
 
-<SmartAIGenerator topic="Calculating the magnitude of column vectors with negative components" />
 
 <Tabs>
   <TabItem label="📝 Question 2: Magnitude from Coordinates">
@@ -156,7 +199,6 @@ $(-3)^2$ is $+9$, not $-9$. A vector's length can never be negative. If your cal
   </TabItem>
 </Tabs>
 
-<SmartAIGenerator topic="Finding displacement vectors between coordinates and calculating their magnitudes" />
 
 <Tabs>
   <TabItem label="📝 Question 3: Scalar Multiples & Magnitude">
@@ -198,7 +240,6 @@ $(-3)^2$ is $+9$, not $-9$. A vector's length can never be negative. If your cal
   </TabItem>
 </Tabs>
 
-<SmartAIGenerator topic="Combining scalar multiplication with magnitude calculations" />
 
 <Tabs>
   <TabItem label="📝 Question 4: Missing Component (Structured)">
@@ -233,7 +274,6 @@ $(-3)^2$ is $+9$, not $-9$. A vector's length can never be negative. If your cal
   </TabItem>
 </Tabs>
 
-<SmartAIGenerator topic="Solving for an unknown component when given the magnitude of a vector" />
 
 <Tabs>
   <TabItem label="📝 Question 5: Vector Addition and Magnitude">
@@ -270,7 +310,6 @@ $(-3)^2$ is $+9$, not $-9$. A vector's length can never be negative. If your cal
   </TabItem>
 </Tabs>
 
-<SmartAIGenerator topic="Calculating the magnitude of resultant vectors after addition" />
 
 <Tabs>
   <TabItem label="📝 Question 6: Problem Solving with Distance">
@@ -321,7 +360,6 @@ $(-3)^2$ is $+9$, not $-9$. A vector's length can never be negative. If your cal
   </TabItem>
 </Tabs>
 
-<SmartAIGenerator topic="Using distance between coordinate points to solve for missing variables" />
 
 <Tabs>
   <TabItem label="📝 Question 7: Applying Pythagoras (Word Problem)">
@@ -358,4 +396,5 @@ $(-3)^2$ is $+9$, not $-9$. A vector's length can never be negative. If your cal
   </TabItem>
 </Tabs>
 
-<SmartAIGenerator topic="Applying vector magnitude to real-world context and displacement problems" />
+
+<QuizWidget code="E8.3" />

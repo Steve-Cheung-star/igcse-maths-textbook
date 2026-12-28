@@ -3,6 +3,8 @@ title: 5.6 Circle Theorems
 description: Master the geometrical properties of circles, including tangents, chords, cyclic quadrilaterals, and the alternate segment theorem for IGCSE 0607.
 ---
 
+import QuizWidget from '../../../../components/QuizWidget.astro';
+
 <section className="lesson-chunk">
 Circle theorems are a set of geometrical rules that allow you to find missing angles in circles. In the IGCSE Extended exam, you will frequently be asked to calculate unknown angles in complex, multi-layered diagrams and—crucially—state the mathematical reasons for your answers. 
 
@@ -280,6 +282,44 @@ To identify this in an exam:
   </svg>
 </div>
 </section>
+
+---
+
+## Worked Examples
+
+### Example 1: Angle at the centre is twice the angle at the circumference
+
+<details className="styled-details">
+<summary>Show worked solution</summary>
+
+An angle at the circumference subtends a chord and the angle at the centre subtends the same chord. The angle at the circumference is $35^\circ$. Find the angle at the centre.
+
+Use the theorem: the angle at the centre is twice the angle at the circumference when both angles subtend the same chord.
+
+$$
+2 \times 35^\circ = 70^\circ
+$$
+
+The angle at the centre is $70^\circ$.
+
+</details>
+
+### Example 2: Angles in the same segment are equal
+
+<details className="styled-details">
+<summary>Show worked solution</summary>
+
+Angle $ABC = 48^\circ$ and angle $ADC$ subtends the same chord $AC$. Find angle $ADC$.
+
+Use the theorem: angles in the same segment are equal. Both angles are at the circumference and subtend the same chord $AC$.
+
+$$
+\angle ADC = \angle ABC = 48^\circ
+$$
+
+Angle $ADC$ is $48^\circ$.
+
+</details>
 
 ---
 
@@ -1138,4 +1178,5 @@ To identify this in an exam:
   </TabItem>
 </Tabs>
 
-<SmartAIGenerator topic="Solving complex multi-step circle geometry problems involving combined theorems" />
+
+<QuizWidget code="E5.6" />

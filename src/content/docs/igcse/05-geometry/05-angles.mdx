@@ -3,6 +3,8 @@ title: 5.5 Angles
 description: Master angle properties at a point, on straight lines, within parallel lines, triangles, quadrilaterals, and polygons for IGCSE 0607.
 ---
 
+import QuizWidget from '../../../../components/QuizWidget.astro';
+
 <section className="lesson-chunk">
 Angles are the foundation of geometric reasoning. To succeed in IGCSE Maths, you must be able to confidently calculate unknown angles and provide rigorous mathematical reasons for your answers using the correct terminology.
 </section>
@@ -215,6 +217,44 @@ Because regular polygons share the total angle sum equally among all their verti
   Many students try to find the interior angle of a regular polygon by using $\dfrac{(n-2) \times 180}{n}$. While correct, this is prone to algebraic errors. It is almost always faster to find the exterior angle first $\left(\dfrac{360}{n}\right)$ and then subtract it from **180°**!
 </Aside>
 </section>
+
+## Worked Examples
+
+<details className="styled-details">
+<summary>Worked Example 1: Number of sides from an interior angle</summary>
+
+The interior angle of a regular polygon is $140^\circ$. Find the number of sides of this polygon.
+
+*Source: 2023 06 TZ1 Paper 2, Q7 [3 marks].*
+
+**Solution**
+
+The interior angle and the exterior angle at a vertex sum to $180^\circ$.
+
+$$ \text{Exterior angle} = 180^\circ - 140^\circ = 40^\circ $$
+
+The exterior angles of any polygon sum to $360^\circ$, so for $n$ sides:
+
+$$ n = \frac{360^\circ}{40^\circ} = 9 $$
+
+**Answer: 9 sides (a nonagon).**
+
+</details>
+
+<details className="styled-details">
+<summary>Worked Example 2: Interior angle of a regular hexagon</summary>
+
+Find the size of one interior angle of a regular hexagon.
+
+**Solution**
+
+A hexagon has $n = 6$ sides. The sum of the interior angles is $(n - 2) \times 180^\circ$, shared equally among the $n$ angles:
+
+$$ \text{Interior angle} = \frac{(6 - 2) \times 180^\circ}{6} = \frac{720^\circ}{6} = 120^\circ $$
+
+**Answer: $120^\circ$.**
+
+</details>
 
 ---
 
@@ -466,4 +506,5 @@ Because regular polygons share the total angle sum equally among all their verti
   </TabItem>
 </Tabs>
 
-<SmartAIGenerator topic="Calculating unknown angles using parallel lines, triangles, and polygon properties" />
+
+<QuizWidget code="E5.5" />

@@ -3,6 +3,8 @@ title: 1.14 Time
 description: Master time calculations, convert between 12-hour and 24-hour clocks, read timetables, and solve time zone differences involving flight speeds.
 ---
 
+import QuizWidget from '../../../../components/QuizWidget.astro';
+
 <section className="lesson-chunk">
 Time is one of the few areas in maths that doesn't operate on a base-$10$ or base-$100$ system, which makes it a frequent trap for students. You need to be confident converting between units, jumping across time zones, and reading real-world timetables.
 </section>
@@ -173,7 +175,6 @@ From midnight to `02 30` (Wed) is $2.5$ hours.
   </TabItem>
 </Tabs>
 
-<AIGenerator topic="Converting between 12-hour and 24-hour clock formats" difficulty="IGCSE Core" client:load />
 
 <Tabs>
   <TabItem label="📝 Question 2: Timetables">
@@ -190,7 +191,6 @@ From midnight to `02 30` (Wed) is $2.5$ hours.
   </TabItem>
 </Tabs>
 
-<AIGenerator topic="Calculating arrival times and journey durations using the 24-hour clock" difficulty="IGCSE Core" client:load />
 
 <Tabs>
   <TabItem label="📝 Question 3: Time Zones">
@@ -308,4 +308,5 @@ From midnight to `02 30` (Wed) is $2.5$ hours.
   </TabItem>
 </Tabs>
 
-<AIGenerator topic="Flight times crossing midnight and international date lines with fractional time zones and speed calculations" difficulty="IGCSE Extended" client:load />
+
+<QuizWidget code="E1.14" />

@@ -3,6 +3,8 @@ title: 0.1 Rounding
 description: Master rounding numbers to specific place values, decimal places (d.p.), and significant figures (s.f.) for IGCSE maths.
 ---
 
+import QuizWidget from '../../../../components/QuizWidget.astro';
+
 import RoundingQuiz from '../../../../components/RoundingQuiz.jsx';
 
 <div className="not-content" style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
@@ -237,3 +239,5 @@ If you round `5 320 000` to 1 significant figure, the answer is **5 000 000**, N
     * **c)** **4 000** (The 2nd s.f. is the first 9. Next digit is 9, so round up. The cascade changes the 3 to a 4. Replace the rest before the decimal with zeroes)
   </TabItem>
 </Tabs>
+
+<QuizWidget code="E1.9" />

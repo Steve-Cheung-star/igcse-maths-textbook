@@ -3,6 +3,8 @@ title: 3.1 Graphs of Functions
 description: Recognise and analyse linear, quadratic, cubic, reciprocal, exponential, and trigonometric graphs for IGCSE 0607.
 ---
 
+import QuizWidget from '../../../../components/QuizWidget.astro';
+
 <section className="lesson-chunk">
 # 3.1 Graphs of Functions
 
@@ -287,6 +289,58 @@ Exam questions frequently provide a graph and its general equation with missing 
 </Aside>
 </section>
 
+## Worked Examples
+
+<details className="styled-details">
+<summary>Worked Example 1: Finding $b$ and $c$ from the solutions of $f(x) = 0$</summary>
+
+Given $f(x) = x^2 + bx + c$. The solutions to $f(x) = 0$ are $x = -2$ and $x = 5$. Find the value of $b$ and the value of $c$.
+
+*Source: 2024 11 TZ3 Paper 2, Q7 [2 marks].*
+
+**Solution**
+
+For a quadratic of the form $x^2 + bx + c$, the sum of the two roots is $-b$ and the product of the two roots is $c$.
+
+$$
+-2 + 5 = 3 = -b
+$$
+
+$$
+-2 \times 5 = -10 = c
+$$
+
+**Answer: $b = -3$ and $c = -10$.**
+
+</details>
+
+<details className="styled-details">
+<summary>Worked Example 2: Sketching $y = x^2 - 4x + 3$</summary>
+
+Describe the graph of $y = x^2 - 4x + 3$. Find the $x$-intercepts and the vertex, and state the shape and direction of the curve.
+
+**Solution**
+
+The $x$-intercepts occur where $y = 0$:
+
+$$
+x^2 - 4x + 3 = 0
+$$
+
+$$
+(x - 1)(x - 3) = 0
+$$
+
+So the curve crosses the $x$-axis at $x = 1$ and $x = 3$.
+
+The $x$-coordinate of the vertex is halfway between the two roots, so $x = 2$. Substituting $x = 2$ into the equation gives $y = -1$. The vertex is therefore $(2, -1)$.
+
+The coefficient of $x^2$ is $1$, which is positive, so the graph is a U-shaped parabola opening upwards, with its lowest point at the vertex.
+
+**Answer: $x$-intercepts at $x = 1$ and $x = 3$; vertex at $(2, -1)$; U-shaped parabola opening upwards.**
+
+</details>
+
 ---
 
 ## 3. Practice Questions
@@ -347,7 +401,6 @@ Exam questions frequently provide a graph and its general equation with missing 
     </Steps>
   </TabItem>
 </Tabs>
-<SmartAIGenerator topic="Finding equations of linear functions from graphical features" />
 
 <Tabs>
   <TabItem label="📝 Question 2 (Quadratic Functions)">
@@ -405,7 +458,6 @@ Exam questions frequently provide a graph and its general equation with missing 
     </Steps>
   </TabItem>
 </Tabs>
-<SmartAIGenerator topic="Extracting constants and roots from quadratic function models" />
 
 <Tabs>
   <TabItem label="📝 Question 3 (Cubic Functions)">
@@ -462,7 +514,6 @@ Exam questions frequently provide a graph and its general equation with missing 
     </Steps>
   </TabItem>
 </Tabs>
-<SmartAIGenerator topic="Solving for unknown coefficients in cubic graphs using given coordinates" />
 
 <Tabs>
   <TabItem label="📝 Question 4 (Reciprocal Functions)">
@@ -524,7 +575,6 @@ Exam questions frequently provide a graph and its general equation with missing 
     </Steps>
   </TabItem>
 </Tabs>
-<SmartAIGenerator topic="Evaluating reciprocal functions and identifying asymptotes" />
 
 <Tabs>
   <TabItem label="📝 Question 5 (Exponential Functions)">
@@ -581,7 +631,6 @@ Exam questions frequently provide a graph and its general equation with missing 
     </Steps>
   </TabItem>
 </Tabs>
-<SmartAIGenerator topic="Solving parameters for exponential growth and decay models" />
 
 <Tabs>
   <TabItem label="📝 Question 6 (Trigonometric Functions)">
@@ -638,4 +687,5 @@ Exam questions frequently provide a graph and its general equation with missing 
     </Steps>
   </TabItem>
 </Tabs>
-<SmartAIGenerator topic="Extracting amplitude, period, and asymptotes from trigonometric graphs" />
+
+<QuizWidget code="E3.1" />

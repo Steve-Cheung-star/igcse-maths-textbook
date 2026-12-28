@@ -3,6 +3,8 @@ title: 5.1 Geometrical terms
 description: A comprehensive visual guide to essential geometrical terms, polygons, circles, and 3D solids for IGCSE 0607.
 ---
 
+import QuizWidget from '../../../../components/QuizWidget.astro';
+
 <section className="lesson-chunk">
 Geometry has its own specific vocabulary. Understanding these terms is the foundation for solving complex spatial problems, proving theorems, and calculating areas and volumes.
 </section>
@@ -578,6 +580,52 @@ A **frustum** is the portion of a cone or pyramid that remains after its top (ap
 
 ---
 
+## Worked Examples
+
+**Worked Example 1: Identifying a quadrilateral from symmetry**
+
+A quadrilateral has all sides equal and exactly two lines of symmetry. Write down the mathematical name of this quadrilateral.
+
+*Source: 2021 06 TZ3 Paper 2, Q4 [1 mark].*
+
+<details className="styled-details">
+<summary>View solution</summary>
+
+* All sides equal suggests the quadrilateral could be a square or a rhombus.
+* A square has $4$ lines of symmetry, so this quadrilateral is not a square.
+* A kite has $1$ line of symmetry, so this quadrilateral is not a kite.
+* The number of lines of symmetry is given by
+
+$$
+\text{Number of lines of symmetry} = 2
+$$
+
+* A rhombus has all sides equal and exactly two lines of symmetry.
+* **Answer:** Rhombus.
+</details>
+
+**Worked Example 2: Classifying a trapezium**
+
+Classify and justify: a 4-sided figure with one pair of parallel sides and rotational symmetry of order $1$. State its symmetry properties.
+
+<details className="styled-details">
+<summary>View solution</summary>
+
+* The figure has $4$ sides, so it is a quadrilateral.
+* It has exactly one pair of parallel sides, as shown by
+
+$$
+\text{Number of pairs of parallel sides} = 1
+$$
+
+* A quadrilateral with exactly one pair of parallel sides is a trapezium (US: trapezoid). It is not a parallelogram, because a parallelogram has two pairs of parallel sides.
+* Rotational symmetry of order $1$ means the figure maps onto itself only after a full turn, so it has no rotational symmetry other than the full turn.
+* A general trapezium of this type has $0$ lines of symmetry.
+* **Answer:** Trapezium (US: trapezoid), with no lines of symmetry and rotational symmetry of order $1$.
+</details>
+
+---
+
 ## Practice Problems
 
 <Tabs>
@@ -788,3 +836,5 @@ A **frustum** is the portion of a cone or pyramid that remains after its top (ap
     </Steps>
   </TabItem>
 </Tabs>
+
+<QuizWidget code="E5.1" />
