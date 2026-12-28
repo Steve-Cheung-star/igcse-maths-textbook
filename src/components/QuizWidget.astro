@@ -18,7 +18,7 @@ const base = 'https://igcse-maths-quiz.pages.dev';
   </div>
   <div class="qw-actions">
     <button type="button" class="qw-btn qw-primary" data-qw-draw disabled>Draw a question</button>
-    <button type="button" class="qw-btn qw-ghost" data-qw-ms hidden>Reveal mark scheme</button>
+    <button type="button" class="qw-btn qw-ghost" data-qw-ms disabled>Reveal mark scheme</button>
     <a class="qw-link" href={base} target="_blank" rel="noopener noreferrer">Open full quiz site ↗</a>
   </div>
   <p class="qw-foot">Questions are drawn at random from the IGCSE Maths Quiz bank (0607, from original papers). Mark schemes shown on reveal.</p>
@@ -40,11 +40,11 @@ const base = 'https://igcse-maths-quiz.pages.dev';
   .qw-qimg, .qw-msimg { width: 100%; height: auto; border-radius: 0.5rem; display: block; margin-top: 0.5rem; background: #fff; }
   .qw-caption { font-size: 0.9rem; color: var(--sl-color-gray-2); margin: 0.25rem 0 0; }
   .qw-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-top: 1rem; }
-  .qw-btn { font: inherit; cursor: pointer; border-radius: 0.5rem; padding: 0.55rem 1rem; font-weight: 600; border: 1px solid transparent; }
+  .qw-btn { font: inherit; cursor: pointer; border-radius: 0.5rem; padding: 0.55rem 1rem; font-weight: 600; border: 1px solid transparent; display: inline-flex; align-items: center; min-height: 2.5rem; }
   .qw-btn:disabled { opacity: 0.45; cursor: default; }
   .qw-primary { background: var(--sl-color-accent-high); color: var(--sl-color-accent-ink, #fff); }
   .qw-ghost { background: var(--sl-color-gray-5); color: var(--sl-color-text); }
-  .qw-link { margin-left: auto; font-size: 0.9rem; }
+  .qw-link { margin-left: auto; align-self: center; font-size: 0.9rem; }
   .qw-foot { font-size: 0.8rem; color: var(--sl-color-gray-2); margin: 0.75rem 0 0; }
 </style>
 
@@ -91,12 +91,12 @@ const base = 'https://igcse-maths-quiz.pages.dev';
       do { idx = Math.floor(Math.random() * pool.length); } while (pool.length > 1 && idx === lastIdx);
       lastIdx = idx;
       current = pool[idx];
-      msBtn.hidden = true;
+      msBtn.disabled = true;
       const tier = current.t ? ` · ${esc(current.t)}` : '';
       bodyEl.innerHTML = `
         <p class="qw-caption"><strong>${esc(current.p)} · Q${current.n}</strong> [${current.m} marks]${tier}</p>
         <img class="qw-qimg" src="${BASE}/assets/${encodeURIComponent(current.q[0])}" alt="Past-paper question ${current.n}, ${esc(current.p)}" loading="lazy" />`;
-      if (Array.isArray(current.ms) && current.ms.length) msBtn.hidden = false;
+      if (Array.isArray(current.ms) && current.ms.length) msBtn.disabled = false;
       bodyEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     }
 
@@ -112,7 +112,7 @@ const base = 'https://igcse-maths-quiz.pages.dev';
       img.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     }
 
-    drawBtn.addEventListener('click', () => { draw(); msBtn.disabled = false; });
+    drawBtn.addEventListener('click', () => { draw(); });
     msBtn.addEventListener('click', reveal);
     load();
   }
