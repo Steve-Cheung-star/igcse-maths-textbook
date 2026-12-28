@@ -182,14 +182,13 @@ export default function FlashcardEngine({ course }) {
       const hasBeenSeen = !!cardData;
 
       if (isCramMode) {
-        return isGlobalReview ? hasBeenSeen : true;
+        return true;
       }
 
-      if (isGlobalReview) {
-        return hasBeenSeen && (!cardData.nextReview || cardData.nextReview <= now);
-      } else {
-        return !hasBeenSeen || !cardData.nextReview || cardData.nextReview <= now;
-      }
+      // "All" is a full deck: new cards and due reviews both show.
+      // (Previously "All" only kept previously-seen due cards, so a fresh
+      // user with empty progress saw an empty deck.)
+      return !hasBeenSeen || !cardData.nextReview || cardData.nextReview <= now;
     });
 
     for (let i = filtered.length - 1; i > 0; i--) {
@@ -328,7 +327,7 @@ export default function FlashcardEngine({ course }) {
 
             {isGlobalReview ? (
               <p style={{ fontSize: '0.85rem', opacity: 0.7, marginBottom: '2rem', padding: '0 1rem' }}>
-                <i>"All" only shows cards you have previously unlocked. To learn new cards, click "Deck" and select specific topics!</i>
+                <i>All cards in this deck are reviewed. Select specific topics in “Deck” to drill a chapter, or use Cram Mode to re-run the full deck.</i>
               </p>
             ) : (
               <p style={{ fontSize: '0.8rem', opacity: 0.5, marginBottom: '2rem' }}>Check back tomorrow.</p>

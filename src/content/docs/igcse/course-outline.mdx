@@ -947,13 +947,30 @@ function initializeChecklists() {
 
   function teleportTrackToSidebar() {
     const track = document.getElementById('sidebar-track-container');
-    const toc = document.querySelector('starlight-toc');
-    
-    if (track && toc && toc.parentElement && !toc.parentElement.contains(track)) {
-      track.style.display = 'block'; 
-      toc.parentElement.appendChild(track); 
-    } else if (track && !toc) {
-      track.style.display = 'block';
+    if (!track) return;
+    // Right sidebar (TOC) is disabled site-wide, so pin the Syllabus Express
+    // as a fixed right rail on wide screens; it stays inline below the page
+    // title on narrow screens.
+    track.style.display = 'block';
+    track.style.marginTop = '0';
+    track.style.position = 'fixed';
+    track.style.top = '5.5rem';
+    track.style.right = '1rem';
+    track.style.width = '264px';
+    track.style.maxHeight = 'calc(100vh - 6.5rem)';
+    track.style.overflowY = 'auto';
+    track.style.zIndex = '40';
+    track.style.padding = '1rem';
+    track.style.border = '1px solid var(--sl-color-hairline)';
+    track.style.borderRadius = '0.75rem';
+    track.style.background = 'var(--sl-color-bg)';
+    track.style.boxShadow = '0 8px 24px rgba(0,0,0,0.12)';
+    if (window.innerWidth < 1280) {
+      track.style.position = 'static';
+      track.style.width = 'auto';
+      track.style.maxHeight = 'none';
+      track.style.overflowY = 'visible';
+      track.style.boxShadow = 'none';
     }
   }
 

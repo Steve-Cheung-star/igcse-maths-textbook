@@ -32,6 +32,7 @@ export default defineConfig({
     react(),
     starlight({
       title: 'IGCSE IB Maths',
+      tableOfContents: false,
       logo: {
         light: './src/assets/logo-light.svg',
         dark: './src/assets/logo-dark.svg',
