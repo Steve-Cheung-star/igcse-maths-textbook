@@ -37,6 +37,45 @@ Once you have the code, you can predict the future.
 
 ---
 
+## Worked Examples
+
+### Worked Example 1: Finding the $n^{th}$ term
+
+Find the $n^{th}$ term of the sequence $7, 11, 15, 19, \dots$
+
+<details className="styled-details">
+<summary>View the calculation steps</summary>
+<Steps>
+1. Find the common difference: $11 - 7 = 4$, so $d = 4$ and the formula starts $4n$.
+2. Find the zero term by stepping back one difference from the first term: $7 - 4 = 3$.
+3. Combine them: $4n + 3$.
+4. **Answer:** $4n + 3$.
+</Steps>
+</details>
+
+### Worked Example 2: Using the $n^{th}$ term
+
+The $n^{th}$ term of a sequence is $5n - 2$. Find the 20th term.
+
+<details className="styled-details">
+<summary>View the calculation steps</summary>
+<Steps>
+1. Substitute $n = 20$: $5(20) - 2$.
+2. Multiply: $100 - 2$.
+3. **Answer:** $98$.
+</Steps>
+</details>
+
+<Aside type="tip" title="Always Test with $n = 1$">
+Once you have a formula, check that $n = 1$ gives the first term and $n = 2$ gives the second. It catches most sign errors immediately.
+</Aside>
+
+<SteveTip title="The Zero Term Is One Step Back">
+The constant $c$ is not the first term — it is the term that would come just before the first one. Step back by the common difference once from the first term to find it.
+</SteveTip>
+
+---
+
 ## 4. Practice & Homework (20 Minutes)
 
 ### Q1: Identify the Rule
@@ -85,5 +124,45 @@ Once you have the code, you can predict the future.
     2. $3n = 21$
     3. $n = 7$
     **Answer:** Yes, it is the 7th term because $n$ is a whole number.
+  </TabItem>
+</Tabs>
+
+### Q4: Finding a Formula, Then a Term
+<Tabs>
+  <TabItem label="📝 Question">
+    a) Find the $n^{th}$ term of the sequence $2, 9, 16, 23, \dots$
+
+    b) Use your formula to find the 15th term.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. a) Common difference: $9 - 2 = 7$, so start with $7n$. Zero term: $2 - 7 = -5$. Formula: $7n - 5$.
+2. b) Substitute $n = 15$: $7(15) - 5 = 105 - 5$.
+3. **Answers:** a) $7n - 5$, b) $100$.
+</Steps>
+</details>
+  </TabItem>
+</Tabs>
+
+### Q5: Is It in the Sequence?
+<Tabs>
+  <TabItem label="📝 Question">
+    The $n^{th}$ term of a sequence is $6n - 4$.
+
+    a) Find the 15th term.
+
+    b) Is 56 a term of this sequence? Explain your answer.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. a) Substitute $n = 15$: $6(15) - 4 = 90 - 4 = 86$.
+2. b) Set $6n - 4 = 56$ and solve: $6n = 60$, so $n = 10$.
+3. **Answers:** a) $86$, b) Yes — 56 is the 10th term, since $n = 10$ is a whole number.
+</Steps>
+</details>
   </TabItem>
 </Tabs>

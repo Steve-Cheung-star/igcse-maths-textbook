@@ -41,6 +41,45 @@ We use coordinates to track how a point $(x, y)$ changes after a transformation:
 
 ---
 
+## Worked Examples
+
+### Example 1: Reflecting a Point in the $x$-Axis
+
+Reflect the point $(2, 3)$ in the $x$-axis.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Reflecting in the $x$-axis leaves the $x$-coordinate unchanged and changes the sign of the $y$-coordinate.
+2. The rule is $(x, y) \rightarrow (x, -y)$.
+3. Apply it to $(2, 3)$ to get $(2, -3)$.
+</Steps>
+</details>
+
+### Example 2: Translating a Point by a Vector
+
+Translate the point $(1, 2)$ by $\begin{pmatrix} 3 \\ -1 \end{pmatrix}$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. The top number of the vector is the change in $x$, and the bottom number is the change in $y$.
+2. Add $3$ to the $x$-coordinate: $1 + 3 = 4$.
+3. Add $-1$ to the $y$-coordinate: $2 + (-1) = 1$.
+4. The image is $(4, 1)$.
+</Steps>
+</details>
+
+<Aside type="tip" title="Keep the Rule Handy">
+Reflection in the $x$-axis: $(x, y) \rightarrow (x, -y)$. Reflection in the $y$-axis: $(x, y) \rightarrow (-x, y)$.
+</Aside>
+
+<SteveTip title="Only Change What the Rule Changes">
+In a reflection, one coordinate stays put and the other changes sign. Changing both is a $180^\circ$ rotation about the origin, not a reflection.
+</SteveTip>
+
+---
+
 ## 4. Practice & Homework (20 Minutes)
 
 ### Q1: Identifying Movements
@@ -76,5 +115,33 @@ We use coordinates to track how a point $(x, y)$ changes after a transformation:
   </TabItem>
   <TabItem label="✅ Solution">
     A full turn is $360^\circ$, so a half-turn is **$180^\circ$**.
+  </TabItem>
+</Tabs>
+
+### Q4: Reflecting in the $y$-Axis
+<Tabs>
+  <TabItem label="📝 Question">
+    Reflect the point $(-4, 5)$ in the $y$-axis. Give the coordinates of its image.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. Reflecting in the $y$-axis leaves the $y$-coordinate unchanged and changes the sign of the $x$-coordinate.
+    2. The rule is $(x, y) \rightarrow (-x, y)$.
+    3. Apply it to $(-4, 5)$ to get $(4, 5)$.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+### Q5: Translating by a Vector
+<Tabs>
+  <TabItem label="📝 Question">
+    Translate the point $(3, -2)$ by $\begin{pmatrix} -2 \\ 4 \end{pmatrix}$. Give the coordinates of its image.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. Add $-2$ to the $x$-coordinate: $3 + (-2) = 1$.
+    2. Add $4$ to the $y$-coordinate: $-2 + 4 = 2$.
+    3. The image is $(1, 2)$.
+    </Steps>
   </TabItem>
 </Tabs>
