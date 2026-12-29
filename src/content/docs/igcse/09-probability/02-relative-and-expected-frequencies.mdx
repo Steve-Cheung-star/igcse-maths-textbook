@@ -173,6 +173,44 @@ Mathematically, an expected frequency does **NOT** need to be rounded to a whole
 </SteveTip>
 </section>
 
+<section className="lesson-chunk">
+### Worked Examples
+
+**Example 1:** At a railway station, the probability that any train departs on time is $\frac{7}{8}$. The number of trains in one day is 72. Work out the expected number of trains that depart on time. **[2019 11 TZ1 Paper 2 Q4, 1 mark]**
+
+<details className="styled-details">
+<summary>View the solution for the trains example</summary>
+
+<Steps>
+1. Identify the probability: $P(\text{on time}) = \frac{7}{8}$.
+2. Identify the total number of trials: $72$ trains.
+3. Multiply the probability by the total: $\frac{7}{8} \times 72 = 7 \times 9$.
+</Steps>
+
+**Answer: $63$ trains**
+
+</details>
+
+**Example 2:** A fair die is rolled 60 times. Work out the expected number of times an even number is rolled.
+
+<details className="styled-details">
+<summary>View the solution for the fair die example</summary>
+
+<Steps>
+1. The even numbers on a fair die are 2, 4 and 6, so $P(\text{even}) = \frac{3}{6} = \frac{1}{2}$.
+2. Multiply the probability by the total number of rolls: $\frac{1}{2} \times 60 = 30$.
+3. As a check, the expected number of odd numbers is also $\frac{1}{2} \times 60 = 30$, and $30 + 30 = 60$.
+</Steps>
+
+**Answer: $30$ times**
+
+</details>
+
+<Aside type="caution" title="Expected Does Not Mean Guaranteed">
+An expected frequency is a prediction based on probability. The actual number in a single experiment can differ from the expected number, especially when there are only a few trials. The prediction becomes more reliable over many trials.
+</Aside>
+</section>
+
 ---
 
 ## Practice Questions
@@ -419,5 +457,136 @@ Mathematically, an expected frequency does **NOT** need to be rounded to a whole
   </TabItem>
 </Tabs>
 
+
+<Tabs>
+  <TabItem label="📝 Question 8: Expected Frequencies (Core)">
+    a) The probability that it rains on any given day is $0.3$. Work out the expected number of rainy days in 30 days.
+
+    b) A fair coin is tossed 240 times. Work out the expected number of Heads and the expected number of Tails.
+
+    c) The probability that a component is faulty is $0.04$. A batch of 2500 components is produced. Work out the expected number of faulty components and the expected number of working components.
+  </TabItem>
+  <TabItem label="✅ Solution 8">
+    **a)**
+
+    <Steps>
+    1. Expected frequency = probability $\times$ total number of trials.
+    2. Expected rainy days = $0.3 \times 30 = 9$.
+    </Steps>
+
+    **b)**
+
+    <Steps>
+    1. For a fair coin, $P(\text{Heads}) = P(\text{Tails}) = \frac{1}{2}$.
+    2. Expected Heads = $\frac{1}{2} \times 240 = 120$.
+    3. Expected Tails = $\frac{1}{2} \times 240 = 120$.
+    </Steps>
+
+    **c)**
+
+    <Steps>
+    1. Expected faulty components = $0.04 \times 2500 = 100$.
+    2. The probability of a working component is $1 - 0.04 = 0.96$.
+    3. Expected working components = $0.96 \times 2500 = 2400$.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 9: Relative Frequency from Data (Extended)">
+    A spinner with three equally sized sectors, labelled A, B and C, is spun 100 times. The results are shown in the table.
+
+    | Sector | A | B | C |
+    | :--- | :--- | :--- | :--- |
+    | Frequency | 48 | 32 | 20 |
+
+    a) Work out the relative frequency of spinning A. Give your answer as a fully simplified fraction.
+
+    b) Use this experiment to estimate $P(\text{B})$. Give your answer as a fully simplified fraction.
+
+    c) If the spinner is spun 1000 times, how many times would you expect B to land, using your estimate from part b)?
+
+    d) Do you think the spinner is fair? Give a reason for your answer.
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    **a)**
+
+    <Steps>
+    1. Relative frequency = successful outcomes divided by total trials.
+    2. Relative frequency of A = $\frac{48}{100}$.
+    3. Simplify by dividing by 4: $\frac{12}{25}$.
+    </Steps>
+
+    **b)**
+
+    <Steps>
+    1. Use the relative frequency of B as the estimate: $\frac{32}{100}$.
+    2. Simplify by dividing by 4: $\frac{8}{25}$.
+    </Steps>
+
+    **c)**
+
+    <Steps>
+    1. Expected frequency = probability estimate $\times$ total number of spins.
+    2. Expected B = $\frac{8}{25} \times 1000 = 8 \times 40 = 320$.
+    </Steps>
+
+    **d)**
+
+    <Steps>
+    1. If the spinner were fair, each sector would have a probability of $\frac{1}{3}$, so A would be expected about 33 times in 100 spins.
+    2. A actually landed 48 times, well above the expected value, while C landed only 20 times.
+    3. The spinner does not look fair.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 10: Probability from a Frequency Table (Core)">
+    A die is rolled 240 times. The results are shown in the table.
+
+    | Number | 1 | 2 | 3 | 4 | 5 | 6 |
+    | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+    | Frequency | 52 | 48 | 41 | 39 | 38 | 22 |
+
+    a) Work out the relative frequency of rolling a 6. Give your answer as a fully simplified fraction.
+
+    b) Work out the relative frequency of rolling an odd number.
+
+    c) Work out the relative frequency of not rolling a 1.
+
+    d) Using the relative frequency from part a), how many 6s would you expect in 1200 rolls?
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    **a)**
+
+    <Steps>
+    1. Relative frequency of a 6 = $\frac{22}{240}$.
+    2. Simplify by dividing by 2: $\frac{11}{120}$.
+    </Steps>
+
+    **b)**
+
+    <Steps>
+    1. The odd numbers are 1, 3 and 5, with frequencies $52$, $41$ and $38$.
+    2. Total odd frequency = $52 + 41 + 38 = 131$.
+    3. Relative frequency of an odd number = $\frac{131}{240}$.
+    </Steps>
+
+    **c)**
+
+    <Steps>
+    1. Use the complement: $1 - \frac{52}{240} = \frac{188}{240}$.
+    2. Simplify by dividing by 4: $\frac{47}{60}$.
+    </Steps>
+
+    **d)**
+
+    <Steps>
+    1. Expected frequency = probability estimate $\times$ total number of rolls.
+    2. Expected 6s = $\frac{11}{120} \times 1200 = 11 \times 10 = 110$.
+    </Steps>
+  </TabItem>
+</Tabs>
 
 <QuizWidget code="E9.2" />

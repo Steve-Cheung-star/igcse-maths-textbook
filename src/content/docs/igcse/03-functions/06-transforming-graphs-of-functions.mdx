@@ -214,6 +214,24 @@ If the multiplier sits outside the brackets, stretch or squeeze vertically and d
 
 </details>
 
+<details className="styled-details">
+<summary>Example 3: Describe the graph of $y = -f(x)$, given that the graph of $y = f(x)$ passes through $(2, 5)$.</summary>
+
+<Steps>
+  1. The minus sign in front of $f(x)$ multiplies every $y$-value by $-1$, so every point is reflected in the $x$-axis.
+  2. The $x$-coordinate of every point is unchanged, and the shape is otherwise unchanged.
+  3. For the point $(2, 5)$, keep $x = 2$ and change the sign of the $y$-coordinate: $5$ becomes $-5$.
+  4. The image is $(2, -5)$.
+</Steps>
+
+$$y = -f(x) \text{ is a reflection in the } x\text{-axis, image } (2, -5)$$
+
+<Aside type="tip" title="Reflection flips the sign, not the position">
+A negative multiplier outside the brackets flips every $y$-value. The point stays directly above or below the same $x$-value, only on the opposite side of the $x$-axis.
+</Aside>
+
+</details>
+
 ## Practice Problems
 
 <Tabs>
@@ -515,5 +533,112 @@ If the multiplier sits outside the brackets, stretch or squeeze vertically and d
   </TabItem>
 </Tabs>
 
+
+<Tabs>
+  <TabItem label="📝 Question 8: Reflections and Images (Core)">
+    The graph of $y = f(x)$ passes through $(-1, 4)$ and $(4, -2)$.
+
+    a) Describe the graph of $y = -f(x)$.
+
+    b) Find the images of both points under $y = -f(x)$.
+
+    c) Describe the graph of $y = f(x) - 3$, and find the image of $(-1, 4)$ under this transformation.
+  </TabItem>
+  <TabItem label="✅ Solution 8">
+    **a)**
+    <Steps>
+      1. The minus sign outside the brackets multiplies every $y$-value by $-1$.
+      2. The graph is a **reflection in the $x$-axis**.
+    </Steps>
+
+    **b)**
+    <Steps>
+      1. Keep each $x$-coordinate and change the sign of the $y$-coordinate.
+      2. $(-1, 4)$ becomes $(-1, -4)$.
+      3. $(4, -2)$ becomes $(4, 2)$.
+    </Steps>
+
+    **c)**
+    <Steps>
+      1. The $-3$ outside the brackets is a vertical shift down by $3$.
+      2. Keep $x = -1$ and subtract $3$ from $y$: $4 - 3 = 1$.
+      3. The image is $(-1, 1)$.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 9: Stretch and Squeeze (Core)">
+    The graph of $y = f(x)$ passes through $(3, 2)$.
+
+    a) Describe $y = 3f(x)$ and find the image of $(3, 2)$.
+
+    b) Describe $y = f(3x)$ and find the image of $(3, 2)$.
+
+    c) Describe $y = \frac{1}{2}f(x)$ and find the image of $(3, 2)$.
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    **a)**
+    <Steps>
+      1. The factor $3$ outside the brackets multiplies every $y$-value by $3$: a vertical stretch by a factor of $3$.
+      2. The image is $(3, 6)$, since $3 \times 2 = 6$.
+    </Steps>
+
+    **b)**
+    <Steps>
+      1. The factor $3$ inside the brackets multiplies every $x$-value by $3$: a horizontal compression by a factor of $\frac{1}{3}$.
+      2. Divide the $x$-coordinate by $3$: $3 \div 3 = 1$. The image is $(1, 2)$.
+    </Steps>
+
+    **c)**
+    <Steps>
+      1. The factor $\frac{1}{2}$ outside the brackets halves every $y$-value: a vertical compression by a factor of $\frac{1}{2}$.
+      2. The image is $(3, 1)$, since $2 \div 2 = 1$.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 10: Combined Transformation (Extended)">
+    The graph of $y = f(x)$ passes through $(2, 4)$ and $(-3, 1)$. The graph is transformed to $y = -2f(x + 3) + 5$.
+
+    a) State the horizontal shift and the vertical shift.
+
+    b) Describe the stretch and the reflection involved.
+
+    c) Find the image of $(2, 4)$.
+
+    d) Find the image of $(-3, 1)$.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    **a)**
+    <Steps>
+      1. The $+3$ inside the brackets shifts the graph left by $3$ units.
+      2. The $+5$ outside the brackets shifts the graph up by $5$ units.
+    </Steps>
+
+    **b)**
+    <Steps>
+      1. The factor $2$ outside the brackets is a vertical stretch by a factor of $2$.
+      2. The negative sign outside the brackets is a reflection in the $x$-axis.
+    </Steps>
+
+    **c)**
+    <Steps>
+      1. Apply the horizontal shift first: $2 - 3 = -1$.
+      2. Stretch and reflect the $y$-coordinate: $-2 \times 4 = -8$.
+      3. Apply the vertical shift: $-8 + 5 = -3$.
+      4. The image is $(-1, -3)$.
+    </Steps>
+
+    **d)**
+    <Steps>
+      1. Apply the horizontal shift: $-3 - 3 = -6$.
+      2. Stretch and reflect the $y$-coordinate: $-2 \times 1 = -2$.
+      3. Apply the vertical shift: $-2 + 5 = 3$.
+      4. The image is $(-6, 3)$.
+    </Steps>
+  </TabItem>
+</Tabs>
 
 <QuizWidget code="E3.6" />

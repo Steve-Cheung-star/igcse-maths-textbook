@@ -98,16 +98,14 @@ Given $\mathbf{p} = \begin{pmatrix} 12 \\ -5 \end{pmatrix}$, find $2\mathbf{p}$ 
 
 *Source: 2019 11 TZ1 Paper 2, Q9 [3 marks].*
 
-First, multiply each component of $\mathbf{p}$ by $2$:
+<Steps>
+  1. Multiply each component of $\mathbf{p}$ by $2$: $2\mathbf{p} = 2\begin{pmatrix} 12 \\ -5 \end{pmatrix} = \begin{pmatrix} 24 \\ -10 \end{pmatrix}$.
+  2. Use the magnitude formula, squaring each component: $|\mathbf{p}| = \sqrt{12^2 + (-5)^2}$.
+  3. Simplify the squares: $|\mathbf{p}| = \sqrt{144 + 25} = \sqrt{169} = 13$.
+</Steps>
 
 $$
-2\mathbf{p} = 2\begin{pmatrix} 12 \\ -5 \end{pmatrix} = \begin{pmatrix} 24 \\ -10 \end{pmatrix}
-$$
-
-Then use the magnitude formula, squaring each component:
-
-$$
-|\mathbf{p}| = \sqrt{12^2 + (-5)^2} = \sqrt{144 + 25} = \sqrt{169} = 13
+2\mathbf{p} = \begin{pmatrix} 24 \\ -10 \end{pmatrix} \qquad |\mathbf{p}| = 13
 $$
 
 </details>
@@ -119,13 +117,32 @@ Find the magnitude of $\begin{pmatrix} 9 \\ -3 \end{pmatrix}$ in simplest surd f
 
 *Source: 2024 06 TZ1 Paper 2, Q7 [2 marks].*
 
-Substitute the components into the magnitude formula and simplify:
-
-$$
-\sqrt{9^2 + (-3)^2} = \sqrt{81 + 9} = \sqrt{90} = \sqrt{9 \times 10} = 3\sqrt{10}
-$$
+<Steps>
+  1. Substitute the components into the magnitude formula: $\sqrt{9^2 + (-3)^2}$.
+  2. Square each component and add: $\sqrt{81 + 9} = \sqrt{90}$.
+  3. Factor out the largest square factor: $\sqrt{90} = \sqrt{9 \times 10} = 3\sqrt{10}$.
+</Steps>
 
 The answer is $3\sqrt{10}$.
+
+</details>
+
+<details className="styled-details">
+<summary>Worked Example 3: Combining vectors, then finding magnitude</summary>
+
+Given $\mathbf{a} = \begin{pmatrix} 2 \\ -1 \end{pmatrix}$ and $\mathbf{b} = \begin{pmatrix} 3 \\ 4 \end{pmatrix}$, find $2\mathbf{a} - \mathbf{b}$ and its magnitude in simplest surd form.
+
+<Steps>
+  1. Double $\mathbf{a}$: $2\mathbf{a} = \begin{pmatrix} 4 \\ -2 \end{pmatrix}$.
+  2. Subtract $\mathbf{b}$ component by component: $2\mathbf{a} - \mathbf{b} = \begin{pmatrix} 4 - 3 \\ -2 - 4 \end{pmatrix} = \begin{pmatrix} 1 \\ -6 \end{pmatrix}$.
+  3. Apply the magnitude formula: $\sqrt{1^2 + (-6)^2} = \sqrt{1 + 36} = \sqrt{37}$.
+</Steps>
+
+Since $37$ is prime, $\sqrt{37}$ is already in simplest surd form.
+
+<Aside type="tip" title="Combine first, then measure">
+Do the scalar multiplication and addition before using the magnitude formula. The magnitude formula only works on the final column vector, not on the separate vectors you started with.
+</Aside>
 
 </details>
 
@@ -396,5 +413,91 @@ The answer is $3\sqrt{10}$.
   </TabItem>
 </Tabs>
 
+<Tabs>
+  <TabItem label="📝 Question 8 (Core): Vector Addition and Surd Magnitude">
+    Let $\mathbf{a} = \begin{pmatrix} -2 \\ 9 \end{pmatrix}$ and $\mathbf{b} = \begin{pmatrix} 5 \\ -3 \end{pmatrix}$.
+
+    a) Calculate $\mathbf{a} + \mathbf{b}$.
+
+    b) Find the magnitude of $\mathbf{a} + \mathbf{b}$ in simplest surd form.
+
+    c) Calculate $|\mathbf{a}|$ and $|\mathbf{b}|$ to 2 decimal places. Is $|\mathbf{a} + \mathbf{b}| = |\mathbf{a}| + |\mathbf{b}|$? Give a reason.
+  </TabItem>
+  <TabItem label="✅ Solution 8">
+    **a)**
+    <Steps>
+      1. Add the horizontal components: $-2 + 5 = 3$.
+      2. Add the vertical components: $9 + (-3) = 6$.
+      3. Resultant vector: $\mathbf{a} + \mathbf{b} = \begin{pmatrix} 3 \\ 6 \end{pmatrix}$.
+    </Steps>
+
+    **b)**
+    <Steps>
+      1. Apply the magnitude formula: $|\mathbf{a} + \mathbf{b}| = \sqrt{3^2 + 6^2}$.
+      2. Simplify the squares: $|\mathbf{a} + \mathbf{b}| = \sqrt{9 + 36} = \sqrt{45}$.
+      3. Factor out the largest square factor: $\sqrt{45} = \sqrt{9 \times 5} = 3\sqrt{5}$.
+    </Steps>
+
+    **c)**
+    <Steps>
+      1. Calculate $|\mathbf{a}| = \sqrt{(-2)^2 + 9^2} = \sqrt{85} \approx 9.22$.
+      2. Calculate $|\mathbf{b}| = \sqrt{5^2 + (-3)^2} = \sqrt{34} \approx 5.83$.
+      3. Sum of magnitudes: $9.22 + 5.83 = 15.05$, which is not equal to $3\sqrt{5} \approx 6.71$. So $|\mathbf{a} + \mathbf{b}| \neq |\mathbf{a}| + |\mathbf{b}|$, because the two vectors point in different directions and the resultant is shorter than the two lengths added together.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 9 (Core): Negative Scalar Multiple">
+    Let $\mathbf{v} = \begin{pmatrix} 3 \\ 4 \end{pmatrix}$.
+
+    a) Find $-2\mathbf{v}$.
+
+    b) Calculate $|\mathbf{v}|$ and $|-2\mathbf{v}|$.
+
+    c) What happens to the magnitude when a vector is multiplied by $-2$?
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    **a)**
+    <Steps>
+      1. Multiply each component by $-2$: $-2\mathbf{v} = \begin{pmatrix} -6 \\ -8 \end{pmatrix}$.
+    </Steps>
+
+    **b)**
+    <Steps>
+      1. Calculate $|\mathbf{v}| = \sqrt{3^2 + 4^2} = \sqrt{9 + 16} = \sqrt{25} = 5$.
+      2. Calculate $|-2\mathbf{v}| = \sqrt{(-6)^2 + (-8)^2} = \sqrt{36 + 64} = \sqrt{100} = 10$.
+    </Steps>
+
+    **c)**
+    <Steps>
+      1. The magnitude doubles, from $5$ to $10$. The negative sign reverses the direction, but magnitude is always positive, so it depends only on the size of the scalar.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 10 (Extended): Unknown Component and Scalar Scaling">
+    a) A vector $\mathbf{v} = \begin{pmatrix} k \\ -12 \end{pmatrix}$ has magnitude $13$. Find the two possible values of $k$.
+
+    b) Let $\mathbf{u} = \begin{pmatrix} 4 \\ -3 \end{pmatrix}$. Calculate $|\mathbf{u}|$ and $|-3\mathbf{u}|$, and state the relationship between them.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    **a)**
+    <Steps>
+      1. Write the magnitude formula: $\sqrt{k^2 + (-12)^2} = 13$.
+      2. Square both sides: $k^2 + 144 = 169$.
+      3. Subtract $144$: $k^2 = 25$.
+      4. Take the square root, remembering both signs: $k = 5$ or $k = -5$.
+    </Steps>
+
+    **b)**
+    <Steps>
+      1. Calculate $|\mathbf{u}| = \sqrt{4^2 + (-3)^2} = \sqrt{16 + 9} = \sqrt{25} = 5$.
+      2. Calculate $-3\mathbf{u} = \begin{pmatrix} -12 \\ 9 \end{pmatrix}$, so $|-3\mathbf{u}| = \sqrt{(-12)^2 + 9^2} = \sqrt{144 + 81} = \sqrt{225} = 15$.
+      3. $|-3\mathbf{u}|$ is three times $|\mathbf{u}|$, since $15 = 3 \times 5$. Multiplying by a scalar multiplies the magnitude by the absolute value of that scalar.
+    </Steps>
+  </TabItem>
+</Tabs>
 
 <QuizWidget code="E8.3" />

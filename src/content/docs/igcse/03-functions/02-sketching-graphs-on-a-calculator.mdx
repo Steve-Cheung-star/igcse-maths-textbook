@@ -358,6 +358,31 @@ An equation of the form $a^x = k$ always becomes two graphs: the exponential cur
 
 </details>
 
+<details className="styled-details">
+<summary>Example 3: Solve a quadratic graphically</summary>
+
+Solve $x^2 - 5x + 6 = 0$ graphically.
+
+<Steps>
+  1. Rewrite the equation as two graphs on the same window: $y = x^2 - 5x + 6$ and $y = 0$. The solutions are the $x$-coordinates where the curve meets the $x$-axis.
+  2. Set a window that shows the whole curve around its turning point, for example $XMin = -1$, $XMax = 6$, $YMin = -2$ and $YMax = 10$. The parabola dips below the $x$-axis, so it should cross the axis twice inside this window.
+  3. Draw $y = x^2 - 5x + 6$ and use the Zero tool: press `Menu`, then `6`, then `1` for Zero. Bracket the first crossing with a Lower Bound on the left and an Upper Bound on the right.
+  4. Repeat the Zero tool around the second crossing, using a separate pair of bounds. The calculator gives two $x$-coordinates.
+  5. Read off the zeros: $x = 2$ and $x = 3$.
+</Steps>
+
+$$x = 2 \text{ or } x = 3$$
+
+<Aside type="tip" title="Check against algebra">
+Factorise to check: $x^2 - 5x + 6 = (x - 2)(x - 3)$, so the roots are indeed $x = 2$ and $x = 3$. In an exam you may only need the graphical answer, but a quick factorisation or substitution check catches a window set too narrow to show a second root.
+</Aside>
+
+<SteveTip title="Zero means meets the x-axis">
+Graphing $y = 0$ is just a way of saying "find where the curve crosses the $x$-axis". The Zero tool does exactly that, so you do not need to enter a second function for a plain quadratic equation.
+</SteveTip>
+
+</details>
+
 ## Practice Problems
 
 <Tabs>
@@ -540,5 +565,90 @@ An equation of the form $a^x = k$ always becomes two graphs: the exponential cur
   </TabItem>
 </Tabs>
 
+<Tabs>
+  <TabItem label="📝 Q9 (Core): Solve a Quadratic Graphically">
+    Solve $x^2 - 2x - 8 = 0$ graphically.
+
+    a) State a suitable window to use, giving $XMin$, $XMax$, $YMin$ and $YMax$.
+
+    b) Using the Zero tool, find the two solutions.
+
+    c) Check one of your answers by substituting it into the equation.
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    **a)**
+    <Steps>
+      1. The parabola opens upwards and has roots on both sides of the $y$-axis, so use a window wide enough to show both crossings, for example $XMin = -4$, $XMax = 5$, $YMin = -10$ and $YMax = 10$.
+      2. Draw $y = x^2 - 2x - 8$.
+    </Steps>
+
+    **b)**
+    <Steps>
+      1. Use `Menu` > `6` > `1: Zero` around the left crossing, then repeat around the right crossing.
+      2. The zeros are $x = -2$ and $x = 4$.
+    </Steps>
+
+    **c)**
+    <Steps>
+      1. Substitute $x = 4$: $4^2 - 2 \times 4 - 8 = 16 - 8 - 8 = 0$.
+      2. The value satisfies the equation, confirming the graphical reading.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q10 (Core): Intersection of Two Curves">
+    Let $f(x) = x^2 - 5x + 6$ and $g(x) = 2x - 2$.
+
+    a) Find the coordinates of the two intersection points, giving each $x$-coordinate to 2 decimal places.
+
+    b) Hence solve the inequality $f(x) < g(x)$.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    **a)**
+    <Steps>
+      1. Graph both functions on the same window, for example $XMin = -1$, $XMax = 7$, $YMin = -2$ and $YMax = 10$.
+      2. Use `Menu` > `6` > `4: Intersection` around each crossing in turn.
+      3. The intersection points are approximately $(1.44, 0.88)$ and $(5.56, 9.12)$.
+    </Steps>
+
+    **b)**
+    <Steps>
+      1. The parabola $f(x)$ lies below the line $g(x)$ between the two intersection points.
+      2. Answer: $1.44 < x < 5.56$.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q11 (Extended): Choosing a Window and Solving an Inequality">
+    Let $f(x) = x^2 - 4x + 3$ and $g(x) = 2x - 1$.
+
+    a) Explain why a window such as $XMin = -1$, $XMax = 7$, $YMin = -5$ and $YMax = 11$ is suitable for finding both intersections.
+
+    b) Find the $x$-coordinates of the two intersection points, to 2 decimal places.
+
+    c) Solve the inequality $f(x) > g(x)$.
+  </TabItem>
+  <TabItem label="✅ Solution 11">
+    **a)**
+    <Steps>
+      1. The parabola opens upwards, so it meets the line twice, once on each side of its turning point at $x = 2$.
+      2. The window includes $x$-values well beyond both crossings and $y$-values high enough to show the upper intersection, so neither crossing is hidden off the edge of the screen.
+    </Steps>
+
+    **b)**
+    <Steps>
+      1. Graph both functions and use the Intersection tool around each crossing in turn.
+      2. The $x$-coordinates are approximately $x = 0.76$ and $x = 5.24$.
+    </Steps>
+
+    **c)**
+    <Steps>
+      1. Since the parabola opens upwards, it lies above the line outside the interval between the intersection points.
+      2. Answer: $x < 0.76$ or $x > 5.24$.
+    </Steps>
+  </TabItem>
+</Tabs>
 
 <QuizWidget code="E3.2" />

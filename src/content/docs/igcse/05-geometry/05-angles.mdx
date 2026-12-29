@@ -227,17 +227,15 @@ The interior angle of a regular polygon is $140^\circ$. Find the number of sides
 
 *Source: 2023 06 TZ1 Paper 2, Q7 [3 marks].*
 
-**Solution**
+<Steps>
+1. The interior angle and the exterior angle at a vertex sum to $180^\circ$, so the exterior angle is $180^\circ - 140^\circ = 40^\circ$.
+2. The exterior angles of any polygon sum to $360^\circ$, so the number of sides is $360^\circ \div 40^\circ = 9$.
+3. The polygon has $9$ sides, a nonagon.
+</Steps>
 
-The interior angle and the exterior angle at a vertex sum to $180^\circ$.
-
-$$ \text{Exterior angle} = 180^\circ - 140^\circ = 40^\circ $$
-
-The exterior angles of any polygon sum to $360^\circ$, so for $n$ sides:
-
-$$ n = \frac{360^\circ}{40^\circ} = 9 $$
-
-**Answer: 9 sides (a nonagon).**
+<Aside type="tip" title="Exterior first">
+Working from the exterior angle keeps the division clean. Dividing $360^\circ$ by $40^\circ$ is far easier than working with the interior angle directly.
+</Aside>
 
 </details>
 
@@ -246,13 +244,32 @@ $$ n = \frac{360^\circ}{40^\circ} = 9 $$
 
 Find the size of one interior angle of a regular hexagon.
 
-**Solution**
+<Steps>
+1. A hexagon has $n = 6$ sides, so the sum of the interior angles is $(6 - 2) \times 180^\circ = 720^\circ$.
+2. A regular hexagon shares this sum equally among its $6$ angles: $720^\circ \div 6 = 120^\circ$.
+3. One interior angle is $120^\circ$.
+</Steps>
 
-A hexagon has $n = 6$ sides. The sum of the interior angles is $(n - 2) \times 180^\circ$, shared equally among the $n$ angles:
+<Aside type="caution" title="Faster route">
+Find the exterior angle first: $360^\circ \div 6 = 60^\circ$, then subtract from $180^\circ$ to get $120^\circ$. Both routes agree, but the exterior route avoids the $(n - 2)$ calculation.
+</Aside>
 
-$$ \text{Interior angle} = \frac{(6 - 2) \times 180^\circ}{6} = \frac{720^\circ}{6} = 120^\circ $$
+</details>
 
-**Answer: $120^\circ$.**
+<details className="styled-details">
+<summary>Worked Example 3: Angle chasing with parallel lines</summary>
+
+Two horizontal lines are parallel. A transversal cuts them, making an angle of $132^\circ$ at the upper intersection, on the upper left. Find the size of the co-interior angle on the same side of the transversal at the lower intersection, and the corresponding angle at the lower intersection.
+
+<Steps>
+1. The corresponding angle at the lower intersection is in the same position as the $132^\circ$ angle, so it is also $132^\circ$ because corresponding angles are equal.
+2. The co-interior angle at the lower intersection is on the same side of the transversal and between the parallel lines. Co-interior angles sum to $180^\circ$.
+3. So the co-interior angle is $180^\circ - 132^\circ = 48^\circ$.
+</Steps>
+
+<Aside type="tip" title="Name the reason">
+Write the reason in words, not letters: corresponding angles are equal, and co-interior angles sum to $180^\circ$. Examiners award reason marks only for the correct name.
+</Aside>
 
 </details>
 
@@ -506,5 +523,102 @@ $$ \text{Interior angle} = \frac{(6 - 2) \times 180^\circ}{6} = \frac{720^\circ}
   </TabItem>
 </Tabs>
 
+
+<Tabs>
+  <TabItem label="📝 Question 9: Regular 15-gon (Core)">
+    A regular polygon has $15$ sides.
+
+    a) Calculate the size of one exterior angle.
+
+    b) Calculate the size of one interior angle.
+
+    c) Calculate the sum of all the interior angles, and check it against the interior angle from part (b).
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    **a)**
+    <Steps>
+      1. One exterior angle is $360^\circ \div n$, with $n = 15$.
+      2. $360^\circ \div 15 = 24^\circ$.
+    </Steps>
+
+    **b)**
+    <Steps>
+      1. Interior and exterior angles at a vertex sum to $180^\circ$.
+      2. $180^\circ - 24^\circ = 156^\circ$.
+    </Steps>
+
+    **c)**
+    <Steps>
+      1. The interior angle sum is $(n - 2) \times 180^\circ = (15 - 2) \times 180^\circ = 13 \times 180^\circ = 2340^\circ$.
+      2. Check: $15 \times 156^\circ = 2340^\circ$. The two methods agree.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 10: Missing Interior Angle of an Irregular Pentagon (Extended)">
+    An irregular pentagon has interior angles of $110^\circ$, $105^\circ$, $100^\circ$ and $95^\circ$. Find the size of the fifth interior angle.
+
+    a) State the sum of the interior angles of a pentagon.
+
+    b) Find the missing interior angle.
+
+    c) State whether the pentagon could be regular, giving a reason.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    **a)** A pentagon has $n = 5$ sides, so the interior angle sum is $(5 - 2) \times 180^\circ = 540^\circ$.
+
+    **b)**
+    <Steps>
+      1. Add the four known angles: $110^\circ + 105^\circ + 100^\circ + 95^\circ = 410^\circ$.
+      2. Subtract from the total: $540^\circ - 410^\circ = 130^\circ$.
+    </Steps>
+
+    **c)**
+    <Steps>
+      1. In a regular pentagon all interior angles would be equal, each $540^\circ \div 5 = 108^\circ$.
+      2. The given angles are not all equal, so the pentagon cannot be regular.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 11: Parallel Lines Angle Chasing (Extended)">
+    Two lines, $AB$ and $CD$, are parallel. A transversal cuts them. At the intersection with $AB$, the angle above $AB$ on the left of the transversal is $68^\circ$.
+
+    a) Find the angle below $AB$ on the left of the transversal, stating the reason.
+
+    b) Find the corresponding angle at the intersection with $CD$, in the same position as the $68^\circ$ angle.
+
+    c) Find the co-interior angle at the intersection with $CD$ on the left of the transversal, between the parallel lines, stating the reason.
+
+    d) Find the vertically opposite angle to the $68^\circ$ angle.
+  </TabItem>
+  <TabItem label="✅ Solution 11">
+    **a)**
+    <Steps>
+      1. The two angles lie on the straight line $AB$, so they sum to $180^\circ$.
+      2. $180^\circ - 68^\circ = 112^\circ$.
+    </Steps>
+
+    **b)**
+    <Steps>
+      1. The angle is in the same relative position at the second intersection, so it is a corresponding angle.
+      2. Corresponding angles are equal, so the angle is $68^\circ$.
+    </Steps>
+
+    **c)**
+    <Steps>
+      1. This angle is on the same side of the transversal and between the parallel lines, so it is co-interior with the $112^\circ$ angle from part (a).
+      2. Co-interior angles sum to $180^\circ$: $180^\circ - 112^\circ = 68^\circ$.
+    </Steps>
+
+    **d)**
+    <Steps>
+      1. Vertically opposite angles are equal.
+      2. The angle opposite the $68^\circ$ angle is $68^\circ$.
+    </Steps>
+  </TabItem>
+</Tabs>
 
 <QuizWidget code="E5.5" />

@@ -307,6 +307,48 @@ $$
 
 ---
 
+## Worked Examples
+
+### Worked Example 1: A Die with Repeated Faces, Rolled Twice
+
+The faces of a die are numbered $1$, $1$, $2$, $3$, $3$ and $4$. When it is rolled it is equally likely to show any face. The die is rolled twice. Find the probability that it shows an odd number both times. *Source: 2021 06 TZ3 Paper 2, Q10 [2 marks].*
+
+<details className="styled-details">
+  <summary><strong>View Worked Solution</strong></summary>
+  <Steps>
+    1. Count the faces carefully. There are $6$ faces in total, and the odd faces are $1$, $1$ and $3$, $3$, so there are $4$ odd faces.
+    2. For one roll, the probability of an odd number is $P(\text{odd}) = \frac{4}{6} = \frac{2}{3}$.
+    3. The two rolls are independent, because the first roll does not affect the second roll.
+    4. Multiply the probabilities for the two rolls, using the AND rule: $P(\text{odd both times}) = \frac{2}{3} \times \frac{2}{3}$.
+    5. Therefore $P(\text{odd both times}) = \frac{4}{9}$.
+  </Steps>
+</details>
+
+<Aside type="caution" title="Count Faces, Not Numbers">
+  This die has repeated faces. Count each face separately, so the total is $6$ and the odd faces number $4$. Do not count the distinct numbers $1$, $2$, $3$ and $4$ as if each appeared once.
+</Aside>
+
+### Worked Example 2: Different Colours Without Replacement
+
+Sara has a bag containing $4$ yellow balls and $5$ white balls. Sara takes a ball from the bag at random without replacement. She then takes a second ball from the bag at random. Find the probability that the two balls are different colours. *Source: 2024 06 TZ1 Paper 2, Q13 [3 marks].*
+
+<details className="styled-details">
+  <summary><strong>View Worked Solution</strong></summary>
+  <Steps>
+    1. The bag contains $4 + 5 = 9$ balls in total. Different colours means either yellow then white, or white then yellow.
+    2. For yellow then white: the first ball is yellow with probability $\frac{4}{9}$. One yellow ball has been removed, so $5$ white balls remain out of $8$, giving $\frac{5}{8}$. This path has probability $\frac{4}{9} \times \frac{5}{8} = \frac{20}{72}$.
+    3. For white then yellow: the first ball is white with probability $\frac{5}{9}$. One white ball has been removed, so $4$ yellow balls remain out of $8$, giving $\frac{4}{8}$. This path has probability $\frac{5}{9} \times \frac{4}{8} = \frac{20}{72}$.
+    4. The two paths cannot happen together, so add them: $\frac{20}{72} + \frac{20}{72} = \frac{40}{72}$.
+    5. Simplify: $\frac{40}{72} = \frac{5}{9}$.
+  </Steps>
+</details>
+
+<Aside type="tip" title="Both Orders Count">
+  For different colours, work out both orders and add them. If you only do yellow then white, you get half of the required probability. Remember that without replacement, the denominator for the second pick falls from $9$ to $8$.
+</Aside>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -1009,5 +1051,104 @@ $$
   </TabItem>
 </Tabs>
 
+
+<Tabs>
+  <TabItem label="📝 Question 11: Tree Diagram With Replacement (Core)">
+    A bag contains $3$ red counters and $2$ blue counters. A counter is taken at random, its colour is recorded, and it is replaced in the bag. A second counter is then taken at random.
+
+    a) State the probability of red on the first pick and the probability of red on the second pick.
+
+    b) Calculate the probability that both counters are red.
+
+    c) Calculate the probability that the two counters are different colours.
+  </TabItem>
+  <TabItem label="✅ Solution 11">
+    **a)**
+    <Steps>
+      1. There are $5$ counters in total, of which $3$ are red.
+      2. The counter is replaced, so the second pick is the same as the first.
+      3. **The probability of red on each pick is $\frac{3}{5}$.**
+    </Steps>
+
+    **b)**
+    <Steps>
+      1. The picks are independent, so multiply along the path: $\frac{3}{5} \times \frac{3}{5}$.
+      2. **The probability that both counters are red is $\frac{9}{25}$.**
+    </Steps>
+
+    **c)**
+    <Steps>
+      1. Different colours means red then blue, or blue then red.
+      2. Red then blue has probability $\frac{3}{5} \times \frac{2}{5} = \frac{6}{25}$.
+      3. Blue then red has probability $\frac{2}{5} \times \frac{3}{5} = \frac{6}{25}$.
+      4. Add the two paths: $\frac{6}{25} + \frac{6}{25} = \frac{12}{25}$.
+      5. **The probability that the two counters are different colours is $\frac{12}{25}$.**
+    </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 12: Sample Space Diagram for Two Dice (Core)">
+    Two fair six-sided dice are rolled.
+
+    a) State the total number of possible outcomes in the sample space.
+
+    b) Calculate the probability that the sum of the two numbers is $9$.
+
+    c) Calculate the probability that both numbers are odd.
+  </TabItem>
+  <TabItem label="✅ Solution 12">
+    **a)**
+    <Steps>
+      1. The first die has $6$ outcomes and the second die has $6$ outcomes.
+      2. The total number of outcomes is $6 \times 6 = 36$.
+      3. **There are $36$ possible outcomes.**
+    </Steps>
+
+    **b)**
+    <Steps>
+      1. The pairs that sum to $9$ are $(3, 6)$, $(4, 5)$, $(5, 4)$ and $(6, 3)$.
+      2. There are $4$ successful outcomes out of $36$ in total.
+      3. **The probability that the sum is $9$ is $\frac{4}{36} = \frac{1}{9}$.**
+    </Steps>
+
+    **c)**
+    <Steps>
+      1. The odd numbers on one die are $1$, $3$ and $5$, giving $3$ choices for each die.
+      2. The number of pairs with both numbers odd is $3 \times 3 = 9$.
+      3. **The probability that both numbers are odd is $\frac{9}{36} = \frac{1}{4}$.**
+    </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 13: Without Replacement, Different Colours (Extended)">
+    A bag contains $3$ green balls and $4$ white balls. Two balls are taken at random, without replacement.
+
+    a) Calculate the probability that the two balls are different colours.
+
+    b) Calculate the probability that the two balls are the same colour.
+  </TabItem>
+  <TabItem label="✅ Solution 13">
+    **a)**
+    <Steps>
+      1. The bag contains $3 + 4 = 7$ balls in total. Different colours means green then white, or white then green.
+      2. Green then white has probability $\frac{3}{7} \times \frac{4}{6} = \frac{12}{42}$.
+      3. White then green has probability $\frac{4}{7} \times \frac{3}{6} = \frac{12}{42}$.
+      4. Add the two paths: $\frac{12}{42} + \frac{12}{42} = \frac{24}{42}$.
+      5. **The probability that the two balls are different colours is $\frac{24}{42} = \frac{4}{7}$.**
+    </Steps>
+
+    **b)**
+    <Steps>
+      1. The same colour means green then green, or white then white.
+      2. Green then green has probability $\frac{3}{7} \times \frac{2}{6} = \frac{6}{42}$.
+      3. White then white has probability $\frac{4}{7} \times \frac{3}{6} = \frac{12}{42}$.
+      4. Add the two paths: $\frac{6}{42} + \frac{12}{42} = \frac{18}{42}$.
+      5. **The probability that the two balls are the same colour is $\frac{18}{42} = \frac{3}{7}$.**
+      6. Check: $\frac{4}{7} + \frac{3}{7} = 1$, as required.
+    </Steps>
+  </TabItem>
+</Tabs>
 
 <QuizWidget code="E9.3" />
