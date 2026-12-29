@@ -82,9 +82,10 @@ If a question states "point $D$ is due east of point $C$", it means the bearing 
     <text x="250" y="462" font-size="16" font-weight="bold" text-anchor="middle" fill="#1e293b">S (180°)</text>
     <text x="42" y="254" font-size="16" font-weight="bold" text-anchor="middle" fill="#1e293b">W (270°)</text>
 
-    {/* Angle arc to East: radius 140, from north (250,110) to (390,250) */}
+    {/* Angle arc to East: radius 140, from north (250,110) to (390,250).
+        Arrowhead points DOWN: clockwise motion at the east point heads south. */}
     <path d="M 250 110 A 140 140 0 0 1 390 250" fill="none" stroke="#3b82f6" stroke-width="3" />
-    <polygon points="390,250 378,243 378,257" fill="#3b82f6" />
+    <polygon points="390,250 382,238 398,238" fill="#3b82f6" />
   </svg>
 </div>
 </section>
@@ -114,43 +115,41 @@ Because North lines are always parallel, we can use the "allied angles" (co-inte
        \text{Bearing of } A \text{ from } B = 025^\circ + 180^\circ = 205^\circ
        $$
   </Steps>
+
+  <div className="fig-wrap">
+    <svg className="fig" viewBox="0 0 500 350">
+      {/* Ground line */}
+      <line x1="30" y1="300" x2="470" y2="300" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="4,4" />
+
+      {/* Bearing wedges (shaded) */}
+      <path d="M 120 280 L 120 225 A 55 55 0 0 1 143 230 Z" fill="#ef4444" opacity="0.14" />
+      <path d="M 196 117 L 196 69 A 48 48 0 0 1 176 161 Z" fill="#3b82f6" opacity="0.14" />
+
+      {/* Point A */}
+      <circle cx="120" cy="280" r="6" fill="#ef4444" stroke="#fff" stroke-width="2.5" />
+      <text x="100" y="308" font-size="16" font-weight="bold" fill="#ef4444">A</text>
+      <line x1="120" y1="280" x2="120" y2="80" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5,5" />
+      <text x="120" y="64" font-size="14" text-anchor="middle" fill="#64748b">N</text>
+
+      {/* Point B (bearing 025 deg from A) */}
+      <circle cx="196" cy="117" r="6" fill="#3b82f6" stroke="#fff" stroke-width="2.5" />
+      <text x="212" y="124" font-size="16" font-weight="bold" fill="#3b82f6">B</text>
+      <line x1="196" y1="117" x2="196" y2="30" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5,5" />
+      <text x="196" y="20" font-size="14" text-anchor="middle" fill="#64748b">N</text>
+
+      {/* Line connecting A and B */}
+      <line x1="120" y1="280" x2="196" y2="117" stroke="#1e293b" stroke-width="2.5" />
+
+      {/* Angle at A (025 deg): arc radius 55, from north (120,225) to (143,230) */}
+      <path d="M 120 225 A 55 55 0 0 1 143 230" fill="none" stroke="#ef4444" stroke-width="2.5" />
+      <text x="148" y="248" font-size="14" font-weight="bold" fill="#ef4444">025°</text>
+
+      {/* Angle at B (205 deg): arc radius 48, from north (196,69) to (176,161) */}
+      <path d="M 196 69 A 48 48 0 0 1 176 161" fill="none" stroke="#3b82f6" stroke-width="2.5" />
+      <text x="212" y="145" font-size="14" font-weight="bold" fill="#3b82f6">205°</text>
+    </svg>
+  </div>
 </details>
-</section>
-
-<section className="lesson-chunk">
-<div className="fig-wrap">
-  <svg className="fig" viewBox="0 0 500 350">
-    {/* Ground line */}
-    <line x1="30" y1="300" x2="470" y2="300" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="4,4" />
-
-    {/* Bearing wedges (shaded) */}
-    <path d="M 120 280 L 120 225 A 55 55 0 0 1 143 230 Z" fill="#ef4444" opacity="0.14" />
-    <path d="M 196 117 L 196 69 A 48 48 0 0 1 176 161 Z" fill="#3b82f6" opacity="0.14" />
-
-    {/* Point A */}
-    <circle cx="120" cy="280" r="6" fill="#ef4444" stroke="#fff" stroke-width="2.5" />
-    <text x="100" y="308" font-size="16" font-weight="bold" fill="#ef4444">A</text>
-    <line x1="120" y1="280" x2="120" y2="80" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5,5" />
-    <text x="120" y="64" font-size="14" text-anchor="middle" fill="#64748b">N</text>
-
-    {/* Point B (bearing 025 deg from A) */}
-    <circle cx="196" cy="117" r="6" fill="#3b82f6" stroke="#fff" stroke-width="2.5" />
-    <text x="212" y="124" font-size="16" font-weight="bold" fill="#3b82f6">B</text>
-    <line x1="196" y1="117" x2="196" y2="30" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5,5" />
-    <text x="196" y="20" font-size="14" text-anchor="middle" fill="#64748b">N</text>
-
-    {/* Line connecting A and B */}
-    <line x1="120" y1="280" x2="196" y2="117" stroke="#1e293b" stroke-width="2.5" />
-
-    {/* Angle at A (025 deg): arc radius 55, from north (120,225) to (143,230) */}
-    <path d="M 120 225 A 55 55 0 0 1 143 230" fill="none" stroke="#ef4444" stroke-width="2.5" />
-    <text x="152" y="214" font-size="14" font-weight="bold" fill="#ef4444">025°</text>
-
-    {/* Angle at B (205 deg): arc radius 48, from north (196,69) to (176,161) */}
-    <path d="M 196 69 A 48 48 0 0 1 176 161" fill="none" stroke="#3b82f6" stroke-width="2.5" />
-    <text x="138" y="172" font-size="14" font-weight="bold" fill="#3b82f6">205°</text>
-  </svg>
-</div>
 </section>
 
 ---
