@@ -33,6 +33,42 @@ A common trap involves squaring negative numbers. The position of the bracket ch
 
 ---
 
+## Worked Examples
+
+### Example 1: Nested Brackets with a Negative
+
+Solve $20 - [ 8 + (3 \times -2) ]$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Solve the innermost bracket first: $3 \times -2 = -6$.
+2. Rewrite the expression: $20 - [ 8 + (-6) ]$.
+3. Solve the remaining bracket: $8 + (-6) = 2$.
+4. Finish: $20 - 2 = 18$.
+</Steps>
+</details>
+
+### Example 2: $(-3)^2$ Is Not $-3^2$
+
+Evaluate $(-3)^2$ and $-3^2$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. In $(-3)^2$, the brackets include the minus sign, so multiply $-3 \times -3 = 9$.
+2. In $-3^2$, the square applies to 3 only, so $3^2 = 9$ first.
+3. Then apply the minus sign: $-9$.
+4. So $(-3)^2 = 9$ but $-3^2 = -9$.
+</Steps>
+</details>
+
+<Aside type="caution" title="Watch the Brackets">
+A negative power is only negative when the bracket covers the minus sign. Without brackets, $-3^2$ means the negative of $3^2$.
+</Aside>
+
+---
+
 ## 3. Practice & Homework
 
 ### Q1: Nested Brackets
@@ -107,5 +143,37 @@ A common trap involves squaring negative numbers. The position of the bracket ch
     $9 + (-6)$
     
     $9 - 6 = 3$
+  </TabItem>
+</Tabs>
+
+### Q5: Nested Brackets with Negatives
+<Tabs>
+  <TabItem label="📝 Question">
+    Solve the following:
+
+    a) $30 - [ 12 - (4 \times -3) ]$
+
+    b) $6 \times [ -5 + (20 \div -4) ]$
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. a) Innermost: $4 \times -3 = -12$. Bracket: $12 - (-12) = 24$. Then $30 - 24 = 6$.
+    2. b) Innermost: $20 \div -4 = -5$. Bracket: $-5 + (-5) = -10$. Then $6 \times -10 = -60$.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+### Q6: Negative Powers and Substitution
+<Tabs>
+  <TabItem label="📝 Question">
+    a) Evaluate $(-4)^3$ and $-4^2$.
+
+    b) If $x = -2$, find the value of $x^3 - 3x$.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. a) $(-4)^3 = -4 \times -4 \times -4 = -64$. For $-4^2$, square first: $-16$.
+    2. b) Substitute: $(-2)^3 - 3(-2) = -8 + 6 = -2$.
+    </Steps>
   </TabItem>
 </Tabs>

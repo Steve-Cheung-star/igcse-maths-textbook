@@ -141,6 +141,49 @@ You can use a Venn diagram of the prime factors to easily find HCF and LCM.
 ---
 
 <section className="lesson-chunk">
+## Worked Examples
+
+### Worked Example 1: Is $29$ Prime?
+
+State whether $29$ is prime or composite.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Test small prime divisors: $29$ is not even, so $2$ does not divide it, and $2 + 9 = 11$ is not a multiple of $3$, so $3$ does not divide it.
+2. $29$ does not end in $0$ or $5$, so $5$ does not divide it either.
+3. We only need to test primes up to $5$, since $7 \times 7 = 49$ is already greater than $29$.
+4. The only factors of $29$ are $1$ and $29$ itself, so $29$ is prime.
+</Steps>
+</details>
+
+<Aside type="caution" title="Testing Primality">
+Only test prime divisors up to the largest prime whose square is less than the number. Testing every integer up to the number itself wastes time.
+</Aside>
+
+### Worked Example 2: Listing All Factors of $36$
+
+List all the factors of $36$, in pairs.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Start with $1 \times 36$, then work upwards: $1 \times 36 = 36$.
+2. Continue with the next pairs: $2 \times 18 = 36$ and $3 \times 12 = 36$.
+3. Continue: $4 \times 9 = 36$ and $6 \times 6 = 36$.
+4. Stop when the two factors meet at $6 \times 6$; the pairs list every factor exactly once.
+5. The factors of $36$ are $1, 2, 3, 4, 6, 9, 12, 18, 36$.
+</Steps>
+</details>
+
+<SteveTip title="Pair Up Factors">
+Listing factors in pairs stops you missing one and makes the list easy to check: the first numbers go up, the second numbers go down, and they meet in the middle.
+</SteveTip>
+</section>
+
+---
+
+<section className="lesson-chunk">
 ## 5. Practice & Homework
 
 Apply what you've learned! Work through these practice questions, starting with the basics and moving up to the puzzles.
@@ -252,6 +295,46 @@ Apply what you've learned! Work through these practice questions, starting with 
     **Puzzle A:** Multiples of $4$ under $20$ are $4, 8, 12, 16$. Testing pairs for an LCM of $48$ gives **12 and 16**.
     
     **Puzzle B:** Finding the prime factors of $143$: Since $143 \div 11 = 13$, the two prime numbers are $11$ and $13$. The sum is $11 + 13 = \mathbf{24}$.
+  </TabItem>
+</Tabs>
+</section>
+
+<section className="lesson-chunk">
+### Q6: Prime, Composite, or Neither — and Their Factors
+
+<Tabs>
+  <TabItem label="📝 Question">
+    a) State whether each number is prime, composite, or neither: $27$, $34$, $47$, $55$, $1$.  
+    b) List all the factors of $60$.  
+    c) List all the factors of $21$, and explain how you know you have them all.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. a) $27$ is composite ($3 \times 9$); $34$ is composite ($2 \times 17$); $47$ is prime; $55$ is composite ($5 \times 11$); $1$ is neither, since it has only one factor.
+    2. b) Work in pairs: $1 \times 60$, $2 \times 30$, $3 \times 20$, $4 \times 15$, $5 \times 12$, $6 \times 10$. The factors are $1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60$.
+    3. c) The pairs are $1 \times 21$ and $3 \times 7$, so the factors are $1, 3, 7, 21$. The next pair would start with $5$, but $5 \times 5$ is already greater than $21$, so no factors are missing.
+    </Steps>
+  </TabItem>
+</Tabs>
+</section>
+
+<section className="lesson-chunk">
+### Q7: Prime Factorisation, HCF and LCM
+
+<Tabs>
+  <TabItem label="📝 Question">
+    a) Write $54$ and $72$ as products of their prime factors, using index notation where possible.  
+    b) Hence find the HCF of $54$ and $72$.  
+    c) Hence find the LCM of $54$ and $72$.  
+    d) Check your work: what is $54 \times 72 \div \text{HCF}$? How does this relate to the LCM?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. a) $54 = 2 \times 3 \times 3 \times 3 = 2 \times 3^3$ and $72 = 2 \times 2 \times 2 \times 3 \times 3 = 2^3 \times 3^2$.
+    2. b) The shared prime factors, taking the lowest power of each, are $2$ and $3^2$, so $\text{HCF} = 2 \times 3^2 = 18$.
+    3. c) Take the highest power of each prime: $2^3 \times 3^3 = 8 \times 27 = 216$, so $\text{LCM} = 216$.
+    4. d) $54 \times 72 \div 18 = 216$. This equals the LCM, as expected, because $\text{HCF} \times \text{LCM} = 54 \times 72$.
+    </Steps>
   </TabItem>
 </Tabs>
 </section>
