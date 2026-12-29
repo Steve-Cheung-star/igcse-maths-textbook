@@ -127,6 +127,56 @@ $$
 
 ---
 
+## Worked Examples
+
+### Example 1: Pythagorean Identity and a Double Angle (Past Paper)
+
+Let $\sin \theta = \dfrac{\sqrt{5}}{3}$, where $\theta$ is acute.
+
+**a)** Find $\cos \theta$.
+
+**b)** Find $\cos 2\theta$.
+
+*IB AA SL, 2016 Paper 1 [5 marks]*
+
+<details className="styled-details">
+  <summary>View Step-by-Step Solution</summary>
+  <Steps>
+    1. **Use the Pythagorean identity for part a):** $\sin^2\theta + \cos^2\theta = 1$, so $\cos^2\theta = 1 - \sin^2\theta = 1 - \dfrac{5}{9} = \dfrac{4}{9}$.
+    2. **Apply the acute sign:** $\theta$ is acute, so cosine is positive, giving $\cos\theta = \dfrac{2}{3}$.
+    3. **Choose the sine-only form for part b):** We know $\sin\theta$, so use $\cos 2\theta = 1 - 2\sin^2\theta$ and avoid needing $\cos\theta$.
+    4. **Substitute and evaluate:** $\cos 2\theta = 1 - 2\left(\dfrac{\sqrt{5}}{3}\right)^2 = 1 - \dfrac{10}{9} = -\dfrac{1}{9}$.
+  </Steps>
+</details>
+
+<Aside type="tip" title="Pick the Form That Matches Your Data">
+$\cos 2\theta$ has three forms. If only $\sin\theta$ is given, $1 - 2\sin^2\theta$ finishes the question in one substitution; if only $\cos\theta$ is given, use $2\cos^2\theta - 1$. Squaring removes the sign, so the quadrant is irrelevant for $\cos 2\theta$.
+</Aside>
+
+### Example 2: From Cosine to Both Double Angles
+
+Given that $\cos\theta = -\dfrac{3}{5}$ and $\theta$ is obtuse, find the exact values of $\sin\theta$, $\cos 2\theta$ and $\sin 2\theta$.
+
+<details className="styled-details">
+  <summary>View Step-by-Step Solution</summary>
+  <Steps>
+    1. **Find $\sin\theta$ first:** $\sin^2\theta = 1 - \cos^2\theta = 1 - \dfrac{9}{25} = \dfrac{16}{25}$, so $\sin\theta = \pm\dfrac{4}{5}$.
+    2. **Apply the obtuse sign:** $\theta$ is in the second quadrant, where sine is positive, so $\sin\theta = \dfrac{4}{5}$.
+    3. **Use the cosine form for $\cos 2\theta$:** $\cos 2\theta = 2\cos^2\theta - 1 = 2\left(\dfrac{9}{25}\right) - 1 = \dfrac{18}{25} - 1 = -\dfrac{7}{25}$.
+    4. **Use the product form for $\sin 2\theta$:** $\sin 2\theta = 2\sin\theta\cos\theta = 2\left(\dfrac{4}{5}\right)\left(-\dfrac{3}{5}\right) = -\dfrac{24}{25}$.
+  </Steps>
+</details>
+
+<Aside type="caution" title="Do Not Drop the Sign Before Squaring">
+$\sin 2\theta = 2\sin\theta\cos\theta$ uses the *signed* values of $\sin\theta$ and $\cos\theta$. Square only when the identity squares the ratio itself, as in $\cos 2\theta = 2\cos^2\theta - 1$. Here $\cos\theta$ is negative, which is why $\sin 2\theta$ is negative.
+</Aside>
+
+<SteveTip title="One Identity, Three Ratios">
+When you know one ratio and the quadrant, the Pythagorean identity unlocks the second ratio, and then both double angle identities follow. Always settle the signs before you multiply.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -510,6 +560,50 @@ $$
        \end{aligned}
        $$
 </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q9: Double Angles from Sine">
+    Given that $\sin\alpha = \dfrac{5}{13}$ and $\alpha$ is acute:
+
+    **a)** Find the exact value of $\cos\alpha$.
+
+    **b)** Hence, find the exact values of $\sin 2\alpha$ and $\cos 2\alpha$.
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    **a)**
+    <Steps>
+      1. **Use the Pythagorean identity:** $\cos^2\alpha = 1 - \sin^2\alpha = 1 - \dfrac{25}{169} = \dfrac{144}{169}$, so $\cos\alpha = \pm\dfrac{12}{13}$.
+      2. **Apply the acute sign:** Cosine is positive in the first quadrant, so $\cos\alpha = \dfrac{12}{13}$.
+    </Steps>
+    **b)**
+    <Steps>
+      1. **Find $\sin 2\alpha$:** $\sin 2\alpha = 2\sin\alpha\cos\alpha = 2\left(\dfrac{5}{13}\right)\left(\dfrac{12}{13}\right) = \dfrac{120}{169}$.
+      2. **Find $\cos 2\alpha$ using the sine-only form:** $\cos 2\alpha = 1 - 2\sin^2\alpha = 1 - 2\left(\dfrac{25}{169}\right) = 1 - \dfrac{50}{169} = \dfrac{119}{169}$.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q10: Double Angles in the Fourth Quadrant">
+    Given that $\cos x = \dfrac{7}{25}$ and $x$ is in the fourth quadrant:
+
+    **a)** Find the exact value of $\sin x$.
+
+    **b)** Hence, find the exact values of $\sin 2x$ and $\cos 2x$.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    **a)**
+    <Steps>
+      1. **Use the Pythagorean identity:** $\sin^2 x = 1 - \cos^2 x = 1 - \dfrac{49}{625} = \dfrac{576}{625}$, so $\sin x = \pm\dfrac{24}{25}$.
+      2. **Apply the quadrant sign:** Sine is negative in the fourth quadrant, so $\sin x = -\dfrac{24}{25}$.
+    </Steps>
+    **b)**
+    <Steps>
+      1. **Find $\sin 2x$:** $\sin 2x = 2\sin x\cos x = 2\left(-\dfrac{24}{25}\right)\left(\dfrac{7}{25}\right) = -\dfrac{336}{625}$.
+      2. **Find $\cos 2x$ using the cosine form:** $\cos 2x = 2\cos^2 x - 1 = 2\left(\dfrac{49}{625}\right) - 1 = \dfrac{98}{625} - 1 = -\dfrac{527}{625}$.
+    </Steps>
   </TabItem>
 </Tabs>
 

@@ -295,6 +295,49 @@ b &= \dfrac{\pi}{6} \\
 \end{aligned}
 $$
 
+## Worked Examples
+
+### Example 1: Reading Amplitude, Period, Midline and Range
+
+State the amplitude, period, midline and range of $y = 3\sin(2x) + 1$.
+
+<details className="styled-details">
+  <summary>View Step-by-Step Solution</summary>
+  <Steps>
+    1. **Identify the parameters:** Compare with $y = a\sin(bx) + d$, so $a = 3$, $b = 2$ and $d = 1$.
+    2. **Amplitude:** The amplitude is $|a| = |3| = 3$.
+    3. **Period:** The period is $\dfrac{2\pi}{b} = \dfrac{2\pi}{2} = \pi$.
+    4. **Midline:** The midline (principal axis) is $y = d$, so $y = 1$.
+    5. **Range:** The sine values lie between $-1$ and $1$, so the $y$-values lie between $1 - 3 = -2$ and $1 + 3 = 4$. The range is $-2 \leqslant y \leqslant 4$.
+  </Steps>
+</details>
+
+<Aside type="tip" title="Range from Midline and Amplitude">
+  For $y = a\sin(bx) + d$ or $y = a\cos(bx) + d$, the range is always $d - |a| \leqslant y \leqslant d + |a|$. Read $d$ and $|a|$ first, then build the range from them.
+</Aside>
+
+### Example 2: Modelling a Tide (IB AA SL, 2017 Paper 2)
+
+The depth of water in a port is modelled by $d(t) = p \cos qt + 7.5$ for $0 \le t \le 12$, where $t$ is hours after high tide. At high tide the depth is $9.7$ m. At low tide, 7 hours later, the depth is $5.3$ m.
+
+(a) Find $p$.
+
+(b) Find $q$.
+
+<details className="styled-details">
+  <summary>View Step-by-Step Solution</summary>
+  <Steps>
+    1. **(a) Use the high-tide value:** High tide occurs at $t = 0$, so substitute $t = 0$ and $d(0) = 9.7$: $9.7 = p \cos(0) + 7.5$.
+    2. **Simplify (a):** Since $\cos(0) = 1$, this gives $9.7 = p + 7.5$, so $p = 9.7 - 7.5 = 2.2$.
+    3. **(b) Use the low-tide position:** Low tide is a minimum of the cosine curve, and the first minimum occurs when the argument $qt$ equals $\pi$. At low tide $t = 7$, so $q \times 7 = \pi$.
+    4. **Solve for $q$:** $q = \dfrac{\pi}{7}$.
+  </Steps>
+</details>
+
+<SteveTip title="Maximum and Minimum Give You the Parameters">
+  At a maximum of a cosine model, the argument is $0$ (or $2\pi$); at the first minimum it is $\pi$. Substituting $t = 0$ at high tide and $qt = \pi$ at low tide pins down $p$ and $q$ without needing a graph.
+</SteveTip>
+
 ---
 
 ## Practice Questions
@@ -702,6 +745,90 @@ $$
        \begin{aligned}
        c &= 172 - 91.25 \\
        c &= 80.75
+       \end{aligned}
+       $$
+</Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q9: Cosine Amplitude, Period and Range">
+    Consider the function $y = 4\cos\left(\dfrac{\pi x}{2}\right) - 2$.
+
+    **a)** State the amplitude and the midline.
+
+    **b)** Calculate the period.
+
+    **c)** State the range of $y$.
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    **a)**
+<Steps>
+    1. **Identify the parameters.**
+       Comparing with $y = a\cos(bx) + d$ gives $a = 4$ and $d = -2$.
+
+       $$
+       \begin{aligned}
+       \text{Amplitude} &= |a| = 4 \\
+       \text{Midline} &= y = -2
+       \end{aligned}
+       $$
+</Steps>
+    **b)**
+<Steps>
+    1. **Use the period formula.**
+       Here $b = \dfrac{\pi}{2}$.
+
+       $$
+       \begin{aligned}
+       \text{Period} &= \dfrac{2\pi}{b} = \dfrac{2\pi}{\dfrac{\pi}{2}} = 4
+       \end{aligned}
+       $$
+</Steps>
+    **c)**
+<Steps>
+    1. **Build the range from the midline and amplitude.**
+
+       $$
+       \begin{aligned}
+       -2 - 4 \leqslant y \leqslant -2 + 4 \\
+       -6 \leqslant y \leqslant 2
+       \end{aligned}
+       $$
+</Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q10: Finding Parameters from Maximum and Minimum">
+    A function is modelled by $y = a\cos(bx) + d$, with $a > 0$ and $b > 0$. The maximum value of $y$ is $12$ and the minimum value is $4$. The period of the function is $10$ hours.
+
+    **a)** Find the values of $a$ and $d$.
+
+    **b)** Find the value of $b$, giving your answer in terms of $\pi$.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    **a)**
+<Steps>
+    1. **Use the maximum and minimum.**
+       The midline is halfway between the maximum and the minimum, and the amplitude is half the difference.
+
+       $$
+       \begin{aligned}
+       d &= \dfrac{12 + 4}{2} = 8 \\
+       a &= \dfrac{12 - 4}{2} = 4
+       \end{aligned}
+       $$
+</Steps>
+    **b)**
+<Steps>
+    1. **Use the period formula.**
+
+       $$
+       \begin{aligned}
+       \text{Period} &= \dfrac{2\pi}{b} \\
+       10 &= \dfrac{2\pi}{b} \\
+       b &= \dfrac{2\pi}{10} = \dfrac{\pi}{5}
        \end{aligned}
        $$
 </Steps>

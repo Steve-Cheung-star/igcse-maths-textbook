@@ -147,6 +147,50 @@ We use the regression line of $y$ on $x$ to **predict** the value of $y$ for a g
 
 ---
 
+## Worked Examples
+
+### Example 1: Interpreting $r = 0.87$
+
+For a sample of students, Pearson's correlation coefficient between the number of hours studied ($x$) and the test score ($y$) is $r = 0.87$. Describe the linear correlation.
+
+<details className="styled-details">
+  <summary>
+    View Step-by-Step Solution
+  </summary>
+  <Steps>
+    1. **Check the sign:** $r$ is positive, so as $x$ increases, $y$ tends to increase.
+    2. **Check the strength:** $\lvert r \rvert = 0.87$, and $0.75 \le \lvert r \rvert \le 1.00$, so the correlation is **strong**.
+    3. **State the result:** There is a strong positive linear correlation between hours studied and test score.
+    4. **Qualify it:** $r$ measures only the *linear* association, and a strong correlation does not prove that studying causes the higher scores, nor that the points lie exactly on a line.
+  </Steps>
+</details>
+
+<Aside type="tip" title="Strong Is Not Perfect">
+  $r = 0.87$ means the points cluster fairly tightly around a rising trend, but they still scatter around it. Only $\lvert r \rvert = 1$ gives a perfect straight-line relationship.
+</Aside>
+
+### Example 2: Reading a Negative Correlation from a Scatter Plot
+
+A scatter plot shows the age of a car ($x$, in years) against its resale value ($y$, in thousands). The points fall in a fairly tight band sloping downwards: a $1$-year-old car is worth about $18$, a $5$-year-old car about $11$, and a $10$-year-old car about $5$. Describe the correlation and state one possible confounding factor.
+
+<details className="styled-details">
+  <summary>
+    View Step-by-Step Solution
+  </summary>
+  <Steps>
+    1. **Direction:** As the age $x$ increases, the resale value $y$ decreases, so the correlation is **negative**.
+    2. **Strength:** The points stay close to a downward-sloping trend rather than spreading widely, so the negative correlation is **strong**.
+    3. **Do not claim causation:** The plot shows association only; age itself is not necessarily what lowers the value.
+    4. **Name a confounding factor:** Mileage. Older cars have usually been driven more, and higher mileage independently reduces resale value. Mileage could therefore be driving both the age pattern and the fall in value.
+  </Steps>
+</details>
+
+<Aside type="caution" title="Correlation Is Not Causation">
+  A tight scatter pattern makes a relationship look convincing, but a hidden third variable — a confounding factor — may be influencing both variables. Check for one before suggesting cause and effect.
+</Aside>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -342,5 +386,48 @@ We use the regression line of $y$ on $x$ to **predict** the value of $y$ for a g
      *TI-Nspire Trick: Open a `Calculator` page and type `f1(8)`. The GDC will use the exact unrounded equation to calculate the answer!*
      $$ y = 74.3 \text{ (to 3 s.f.)} $$
 </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q9: Strong Negative Correlation and a Confounding Factor">
+    A study of students finds Pearson's correlation coefficient between hours of recreational screen time ($x$) and hours of sleep ($y$) to be $r = -0.82$.
+
+    **a)** Categorise the strength and direction of this linear correlation.
+
+    **b)** State one possible confounding factor that could influence both variables, and explain why this prevents a conclusion that screen time itself causes poorer sleep.
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    **a)** $\lvert r \rvert = 0.82$ lies in the range $0.75 \le \lvert r \rvert \le 1.00$, and the sign is negative, so this is a **strong negative** linear correlation: as screen time increases, hours of sleep tend to decrease.
+
+    **b)** One possible confounding factor is the amount of homework or study pressure. Heavy workloads could independently increase screen time (for entertainment or research) and reduce sleep, so the two variables move together even if screen time itself is not the cause. Correlation alone does not establish causation.
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q10: Mean Point and Direction">
+    A researcher records study time ($x$, in hours) and marks ($y$, out of $10$) for $5$ students.
+
+    | Study time, $x$ | $1$ | $3$ | $5$ | $7$ | $9$ |
+    | :--- | :--- | :--- | :--- | :--- | :--- |
+    | Marks, $y$ | $2$ | $5$ | $4$ | $8$ | $10$ |
+
+    **a)** Calculate the coordinates of the mean point $(\bar{x}, \bar{y})$.
+
+    **b)** State the expected direction of the correlation.
+
+    **c)** Any line of best fit drawn by eye must pass through the mean point. State the coordinates it must pass through.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    **a)**
+<Steps>
+  1. **Mean of $x$:** $\bar{x} = \dfrac{1 + 3 + 5 + 7 + 9}{5} = \dfrac{25}{5} = 5$.
+  2. **Mean of $y$:** $\bar{y} = \dfrac{2 + 5 + 4 + 8 + 10}{5} = \dfrac{29}{5} = 5.8$.
+</Steps>
+    The mean point is $(5, 5.8)$.
+
+    **b)** Positive correlation. As study time increases, marks tend to increase.
+
+    **c)** The line of best fit must pass through $(5, 5.8)$.
   </TabItem>
 </Tabs>

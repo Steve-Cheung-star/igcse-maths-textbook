@@ -243,6 +243,60 @@ If the median is perfectly in the centre of the box, and the whiskers are of equ
 
 ---
 
+## Worked Examples
+
+### Example 1: Reading Unknown Values from a Box-and-Whisker Plot
+
+*IB AA SL, 2015 Paper 1 [5m]*
+
+The five-number summary of examination scores, in order from smallest to largest, is $40$, $d$, $60$, $74$, $c$. The range is $47$ marks and the IQR is $22$ marks.
+
+(a) Write down the median score.
+
+(b) Find (i) $c$; (ii) $d$.
+
+<details className="styled-details">
+<summary>View Solution</summary>
+
+<Steps>
+1. **Read the median.** The five values in order are the minimum, $Q_1$, the median, $Q_3$ and the maximum, so the middle value, $60$, is the median score.
+2. **Find $c$ from the range.** The range is the maximum minus the minimum, so $c - 40 = 47$. Hence $c = 40 + 47 = 87$.
+3. **Find $d$ from the IQR.** Here $d$ is $Q_1$ and $74$ is $Q_3$, so the IQR is $74 - d = 22$. Hence $d = 74 - 22 = 52$.
+4. **Check the order.** The five values are now $40, 52, 60, 74, 87$, which are increasing, as required.
+</Steps>
+
+<Aside type="caution" title="$d$ is a quartile, not the minimum">
+The first value, $40$, is the minimum. The unknown $d$ sits in the second position, so it is $Q_1$. The IQR uses $Q_3 - Q_1$, not the maximum minus $d$.
+</Aside>
+</details>
+
+### Example 2: Grouping a Frequency Table
+
+The frequency table below gives the scores of $20$ pupils in a quiz.
+
+| Score | $2$ | $3$ | $4$ | $5$ | $6$ |
+| --- | --- | --- | --- | --- | --- |
+| Frequency | $3$ | $5$ | $7$ | $4$ | $1$ |
+
+Group the data into the class intervals $2 \le x < 4$, $4 \le x < 6$ and $6 \le x < 8$, and state the grouped frequency of each class.
+
+<details className="styled-details">
+<summary>View Solution</summary>
+
+<Steps>
+1. **Group the first class.** The interval $2 \le x < 4$ contains the scores $2$ and $3$, so its grouped frequency is $3 + 5 = 8$.
+2. **Group the second class.** The interval $4 \le x < 6$ contains the scores $4$ and $5$, so its grouped frequency is $7 + 4 = 11$.
+3. **Group the third class.** The interval $6 \le x < 8$ contains only the score $6$, so its grouped frequency is $1$.
+4. **Check the total.** The grouped frequencies sum to $8 + 11 + 1 = 20$, which matches the original total frequency.
+</Steps>
+
+<SteveTip title="Boundary values go up">
+In intervals written as $a \le x < b$, a score of exactly $b$ belongs to the next interval. Here, for example, $4$ goes in $4 \le x < 6$, not in $2 \le x < 4$.
+</SteveTip>
+</details>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -457,6 +511,48 @@ If the median is perfectly in the centre of the box, and the whiskers are of equ
 
     **b)**
     Because the median is exactly in the middle of $Q_1$ and $Q_3$ (both distances are $20\text{ g}$), and the whiskers are of equal length (both $20\text{ g}$ long), the box plot is perfectly symmetrical. This suggests the data may be **normally distributed**.
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q9: Five-Number Summary">
+    A box-and-whisker plot has minimum $12$, $Q_1 = 28$, median $41$, $Q_3 = 55$ and maximum $89$.
+
+    **a)** Calculate the IQR and the range.
+
+    **b)** Calculate the upper fence and state whether the maximum, $89$, is an outlier.
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    **a)**
+
+    The IQR is $Q_3 - Q_1 = 55 - 28 = 27$. The range is $89 - 12 = 77$.
+
+    **b)**
+
+    The upper fence is $Q_3 + 1.5 \times \text{IQR}$.
+
+    $$ Q_3 + 1.5 \times \text{IQR} = 55 + 1.5 \times 27 = 55 + 40.5 = 95.5 $$
+
+    Since $89 < 95.5$, the maximum is **not** an outlier.
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q10: Grouped Frequency">
+    The frequency table below gives the scores of $20$ pupils.
+
+    | Score | $1$ | $2$ | $3$ | $4$ | $5$ |
+    | --- | --- | --- | --- | --- | --- |
+    | Frequency | $2$ | $4$ | $3$ | $6$ | $5$ |
+
+    **a)** Group the data into the intervals $1 \le x < 3$, $3 \le x < 5$ and $5 \le x < 7$, and state the grouped frequency of each interval.
+
+    **b)** State the modal class.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    **a)** The interval $1 \le x < 3$ contains scores $1$ and $2$, giving $2 + 4 = 6$. The interval $3 \le x < 5$ contains scores $3$ and $4$, giving $3 + 6 = 9$. The interval $5 \le x < 7$ contains only score $5$, giving $5$.
+
+    **b)** The interval with the highest grouped frequency is $3 \le x < 5$ (frequency $9$), so this is the **modal class**.
   </TabItem>
 </Tabs>
 

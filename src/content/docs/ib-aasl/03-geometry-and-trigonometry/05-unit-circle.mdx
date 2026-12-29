@@ -214,6 +214,46 @@ Verify if $R_2$ is valid: If $R = 149.7^\circ$ and $Q = 45^\circ$, the sum is $1
 
 ---
 
+## Worked Examples
+
+### Example 1: Exact Values in the Second Quadrant
+
+Find the exact values of $\sin 150^\circ$ and $\cos 150^\circ$.
+
+<details className="styled-details">
+  <summary>View Step-by-Step Solution</summary>
+  <Steps>
+    1. **Locate the angle:** $150^\circ$ lies between $90^\circ$ and $180^\circ$, so it is in the second quadrant. Sine is positive there and cosine is negative (CAST: **S**).
+    2. **Find the reference angle:** $180^\circ - 150^\circ = 30^\circ$. On the unit circle, $150^\circ$ and $30^\circ$ have the same $y$-coordinate, but opposite $x$-coordinates.
+    3. **Use the first-quadrant values:** $\sin 30^\circ = \dfrac{1}{2}$ and $\cos 30^\circ = \dfrac{\sqrt{3}}{2}$.
+    4. **Apply the signs:** $\sin 150^\circ = \dfrac{1}{2}$ and $\cos 150^\circ = -\dfrac{\sqrt{3}}{2}$.
+  </Steps>
+</details>
+
+<Aside type="tip" title="Reference Angle, Then CAST">
+Find the acute reference angle first, look up its exact values, then fix the signs with CAST. The magnitude comes from the first quadrant; only the sign depends on the quadrant.
+</Aside>
+
+### Example 2: Exact Values in the Third Quadrant
+
+Find the exact values of $\sin 210^\circ$, $\cos 210^\circ$ and $\tan 210^\circ$.
+
+<details className="styled-details">
+  <summary>View Step-by-Step Solution</summary>
+  <Steps>
+    1. **Locate the angle:** $210^\circ$ lies between $180^\circ$ and $270^\circ$, so it is in the third quadrant. Only tangent is positive there (CAST: **T**).
+    2. **Find the reference angle:** $210^\circ - 180^\circ = 30^\circ$, so use $\sin 30^\circ = \dfrac{1}{2}$ and $\cos 30^\circ = \dfrac{\sqrt{3}}{2}$.
+    3. **Apply the signs:** $\sin 210^\circ = -\dfrac{1}{2}$ and $\cos 210^\circ = -\dfrac{\sqrt{3}}{2}$.
+    4. **Find the tangent:** $\tan 210^\circ = \dfrac{\sin 210^\circ}{\cos 210^\circ} = \dfrac{-1/2}{-\sqrt{3}/2} = \dfrac{1}{\sqrt{3}} = \dfrac{\sqrt{3}}{3}$.
+  </Steps>
+</details>
+
+<SteveTip title="Third Quadrant: Both Signs Flip">
+In the third quadrant the point on the unit circle is below the $x$-axis and to the left of the $y$-axis, so both coordinates are negative. Their ratio, the tangent, comes out positive — which is exactly why only tangent is positive in CAST's **T**.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -669,6 +709,58 @@ Verify if $R_2$ is valid: If $R = 149.7^\circ$ and $Q = 45^\circ$, the sum is $1
        \end{aligned}
        $$
 </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q9: Exact Values from Radians">
+    Without using a calculator, evaluate the following exact expressions:
+
+    **a)** $\sin\left(\dfrac{11\pi}{6}\right) + \cos\left(\dfrac{11\pi}{6}\right)$
+
+    **b)** $\tan\left(\dfrac{5\pi}{3}\right) \times \cos\left(\dfrac{\pi}{6}\right)$
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    **a)**
+    <Steps>
+      1. **Locate $\dfrac{11\pi}{6}$:** It is in the fourth quadrant, with reference angle $2\pi - \dfrac{11\pi}{6} = \dfrac{\pi}{6}$.
+      2. **Apply the signs:** Cosine is positive and sine is negative in the fourth quadrant, so $\cos\left(\dfrac{11\pi}{6}\right) = \dfrac{\sqrt{3}}{2}$ and $\sin\left(\dfrac{11\pi}{6}\right) = -\dfrac{1}{2}$.
+      3. **Add the values:** $-\dfrac{1}{2} + \dfrac{\sqrt{3}}{2} = \dfrac{\sqrt{3} - 1}{2}$.
+    </Steps>
+    **b)**
+    <Steps>
+      1. **Locate $\dfrac{5\pi}{3}$:** It is in the fourth quadrant, with reference angle $2\pi - \dfrac{5\pi}{3} = \dfrac{\pi}{3}$.
+      2. **Apply the signs:** Tangent is negative in the fourth quadrant, so $\tan\left(\dfrac{5\pi}{3}\right) = -\tan\left(\dfrac{\pi}{3}\right) = -\sqrt{3}$, while $\cos\left(\dfrac{\pi}{6}\right) = \dfrac{\sqrt{3}}{2}$.
+      3. **Multiply the values:** $(-\sqrt{3}) \times \dfrac{\sqrt{3}}{2} = -\dfrac{3}{2}$.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q10: Signs on the Unit Circle">
+    An angle $\theta$ is such that $\sin\theta = \dfrac{4}{5}$ and $\theta$ lies in the second quadrant.
+
+    **a)** Find the exact value of $\cos\theta$.
+
+    **b)** Hence, evaluate the exact value of $\tan\theta$.
+
+    **c)** Hence, evaluate the exact value of $\sin 2\theta$.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    **a)**
+    <Steps>
+      1. **Use the Pythagorean identity:** $\sin^2\theta + \cos^2\theta = 1$, so $\left(\dfrac{4}{5}\right)^2 + \cos^2\theta = 1$.
+      2. **Rearrange:** $\cos^2\theta = 1 - \dfrac{16}{25} = \dfrac{9}{25}$, so $\cos\theta = \pm\dfrac{3}{5}$.
+      3. **Apply the quadrant sign:** Cosine is negative in the second quadrant, so $\cos\theta = -\dfrac{3}{5}$.
+    </Steps>
+    **b)**
+    <Steps>
+      1. **Use the tangent identity:** $\tan\theta = \dfrac{\sin\theta}{\cos\theta} = \dfrac{4/5}{-3/5} = -\dfrac{4}{3}$.
+    </Steps>
+    **c)**
+    <Steps>
+      1. **Use the sine double angle identity:** $\sin 2\theta = 2\sin\theta\cos\theta = 2\left(\dfrac{4}{5}\right)\left(-\dfrac{3}{5}\right) = -\dfrac{24}{25}$.
+    </Steps>
   </TabItem>
 </Tabs>
 

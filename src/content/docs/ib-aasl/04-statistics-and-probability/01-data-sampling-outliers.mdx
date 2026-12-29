@@ -239,6 +239,49 @@ Since $54$ is strictly greater than the upper boundary of $52$, it **is an outli
 
 ---
 
+## Worked Examples
+
+### Example 1: Identifying an Outlier from Quartiles
+
+The data set is $3, 5, 6, 7, 8, 9, 40$. State the median, $Q_1$ and $Q_3$, and determine whether $40$ is an outlier.
+
+<details className="styled-details">
+<summary>View Solution</summary>
+
+<Steps>
+1. **Find the median.** The data are already in increasing order and there are $7$ values, so the median is the $4$th value: $7$.
+2. **Find the quartiles.** Below the median, the values are $3, 5, 6$, whose median is $Q_1 = 5$. Above the median, the values are $8, 9, 40$, whose median is $Q_3 = 9$.
+3. **Calculate the IQR.** The interquartile range is $Q_3 - Q_1 = 9 - 5 = 4$.
+4. **Calculate the upper fence.** The upper fence is $Q_3 + 1.5(\text{IQR}) = 9 + 1.5(4) = 9 + 6 = 15$. The lower fence is $Q_1 - 1.5(\text{IQR}) = 5 - 6 = -1$.
+5. **Compare with the data.** Since $40 > 15$, the value $40$ lies strictly above the upper fence and is an **outlier**. All the other values lie between $-1$ and $15$.
+</Steps>
+
+<Aside type="tip" title="Strictly beyond the fence">
+A value is an outlier only if it is strictly less than the lower fence or strictly greater than the upper fence. A value exactly on a fence is not an outlier.
+</Aside>
+</details>
+
+### Example 2: Population or Sample?
+
+A researcher measures the heights of (a) every student in a school and (b) $30$ students chosen at random from that school. Identify the population and the sample in each case.
+
+<details className="styled-details">
+<summary>View Solution</summary>
+
+<Steps>
+1. **Define the population first.** The whole group of interest is all the students in the school, so the population is every student in the school.
+2. **Identify case (a).** Measuring every student in the school means the data cover the whole population, not a subset.
+3. **Identify case (b).** Measuring only $30$ randomly chosen students is a subset of the population, so those $30$ students form a **sample**.
+4. **State the conclusion.** Case (a) is a census of the population; case (b) uses a sample of size $n = 30$ to make inferences about the population.
+</Steps>
+
+<Aside type="caution" title="Random matters">
+A sample of $30$ friends, or $30$ students from one class only, is not a random sample. Random selection gives every member of the population an equal chance of being chosen, which is what makes the sample representative.
+</Aside>
+</details>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -489,6 +532,50 @@ Since $54$ is strictly greater than the upper boundary of $52$, it **is an outli
   <TabItem label="✅ Solution 9">
     **a)**
     If the two missing scores were significantly higher or lower than the rest of the class, their absence will artificially skew the mean downwards or upwards, making the final calculated mean an unrepresentative reflection of the true overall class performance.
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q10: Outlier Fences">
+    A set of test scores has $Q_1 = 20$ and $Q_3 = 34$.
+
+    **a)** Calculate the IQR.
+
+    **b)** Calculate the upper fence for outliers.
+
+    **c)** Is a score of $57$ an outlier? Justify your answer.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    **a)** The IQR is $Q_3 - Q_1 = 34 - 20 = 14$.
+
+    **b)**
+
+    The upper fence is $Q_3 + 1.5 \times \text{IQR}$.
+
+    $$ Q_3 + 1.5 \times \text{IQR} = 34 + 1.5 \times 14 = 34 + 21 = 55 $$
+
+    **c)** Since $57 > 55$, the score of $57$ is strictly above the upper fence and is therefore **an outlier**.
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q11: Population, Sample and Systematic Sampling">
+    A school has $800$ students. A researcher wants to survey a sample of $40$ students and uses systematic sampling from an alphabetical list.
+
+    **a)** State the population and the sample size.
+
+    **b)** Calculate $k$, where the researcher selects every $k$-th student on the list.
+  </TabItem>
+  <TabItem label="✅ Solution 11">
+    **a)** The population is all $800$ students in the school. The sample size is $n = 40$.
+
+    **b)**
+
+    Divide the population by the sample size:
+
+    $$ k = \frac{800}{40} = 20 $$
+
+    The researcher should select every **20th** student on the list.
   </TabItem>
 </Tabs>
 
