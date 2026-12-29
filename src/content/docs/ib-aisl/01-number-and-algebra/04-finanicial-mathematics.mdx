@@ -111,6 +111,58 @@ Your TI-Nspire treats money as cash flows.
 
 ---
 
+## Worked Examples
+
+**Example 1: Compound Interest, Compounded Yearly**
+
+$\$5000$ is invested at $5\%$ compound interest, compounded yearly, for $4$ years. Find the future value.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 1</summary>
+<Steps>
+1. **Write down the parameters**
+   Here $PV = 5000$, $r = 5$, $n = 4$ years, and $k = 1$ (compounded yearly).
+2. **Substitute into the compound interest formula**
+   $FV = PV \times \left(1 + \frac{r}{100k}\right)^{kn} = 5000 \times \left(1 + \frac{5}{100}\right)^{4}$.
+3. **Simplify the multiplier**
+   $1 + \frac{5}{100} = 1.05$, so $FV = 5000 \times 1.05^4$.
+4. **Evaluate**
+   $1.05^4 = 1.21550625$, so $FV = 5000 \times 1.21550625 \approx \$6077.53$.
+</Steps>
+</details>
+
+<Aside type="tip" title="Yearly Compounding Is the Special Case $k = 1$">
+When interest is compounded yearly, the general formula $FV = PV \times \left(1 + \frac{r}{100k}\right)^{kn}$ reduces to $FV = PV \times \left(1 + \frac{r}{100}\right)^n$. You do not need a separate formula — just set $k = 1$.
+</Aside>
+
+**Example 2: Annual Depreciation**
+
+A machine is bought for $\$20000$ and depreciates by $10\%$ per year. Find its value after $3$ years.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 2</summary>
+<Steps>
+1. **Write down the parameters**
+   Here $PV = 20000$, the depreciation rate is $r = 10$, and $n = 3$ years.
+2. **Use the depreciation formula**
+   $FV = PV \times \left(1 - \frac{r}{100}\right)^n = 20000 \times \left(1 - \frac{10}{100}\right)^3$.
+3. **Simplify the multiplier**
+   $1 - \frac{10}{100} = 0.9$, which is the fraction of value the machine retains each year. So $FV = 20000 \times 0.9^3$.
+4. **Evaluate**
+   $0.9^3 = 0.729$, so $FV = 20000 \times 0.729 = \$14580$.
+</Steps>
+</details>
+
+<Aside type="caution" title="Depreciate by the Retention Rate, Not the Loss Rate">
+A $10\%$ depreciation does not mean multiplying by $0.10$ each year. The multiplier is $1 - 0.10 = 0.90$: the asset keeps $90\%$ of its value and loses $10\%$.
+</Aside>
+
+<SteveTip title="Depreciation in the Finance Solver">
+For depreciation, enter $I(\%)$ as a negative rate (for example, $-10$ for $10\%$ depreciation), set $Pmt = 0$, and write down $PV$, $N$, $I(\%)$ and $Pmt$ on your paper before solving for $FV$ — that is what earns the method marks.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -333,3 +385,45 @@ Your TI-Nspire treats money as cash flows.
 </Tabs>
 
 <SmartAIGenerator topic="Using the Finance Solver to calculate the required nominal annual interest rate for a lump-sum investment" />
+
+<Tabs>
+  <TabItem label="📝 Question 6: Compound Interest, Compounded Yearly">
+    $\$8000$ is invested at $6\%$ compound interest, compounded yearly, for $3$ years.
+
+    Calculate the future value of the investment, giving your answer to the nearest cent.
+  </TabItem>
+  <TabItem label="✅ Solution 6">
+    Here $PV = 8000$, $r = 6$, $n = 3$ and $k = 1$:
+
+    $$FV = PV \times \left(1 + \frac{r}{100}\right)^n = 8000 \times 1.06^3$$
+
+    $$1.06^3 = 1.191016$$
+
+    $$FV = 8000 \times 1.191016 = 9528.128$$
+
+    The future value is $\$9528.13$ to the nearest cent.
+  </TabItem>
+</Tabs>
+
+<SmartAIGenerator topic="Calculating compound interest compounded yearly for a lump-sum investment" />
+
+<Tabs>
+  <TabItem label="📝 Question 7: Annual Depreciation">
+    A laptop costing $\$12000$ depreciates by $15\%$ per year.
+
+    Calculate its value after $4$ years, giving your answer to the nearest cent.
+  </TabItem>
+  <TabItem label="✅ Solution 7">
+    Here $PV = 12000$, $r = 15$ and $n = 4$:
+
+    $$FV = PV \times \left(1 - \frac{r}{100}\right)^n = 12000 \times 0.85^4$$
+
+    $$0.85^4 = 0.52200625$$
+
+    $$FV = 12000 \times 0.52200625 = 6264.075$$
+
+    The value after $4$ years is $\$6264.08$ to the nearest cent.
+  </TabItem>
+</Tabs>
+
+<SmartAIGenerator topic="Calculating the depreciated value of an asset over several years" />

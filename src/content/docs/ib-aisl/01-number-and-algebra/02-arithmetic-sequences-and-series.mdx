@@ -146,6 +146,60 @@ In reality, data rarely perfectly follows a mathematical model. When given a tab
 
 ---
 
+## Worked Examples
+
+<section className="lesson-chunk">
+**Example 1: Finding a Term and the Sum of a Sequence**
+
+An arithmetic sequence begins $5, 9, 13, \dots$. Find $u_{10}$ and $S_{10}$.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 1</summary>
+<Steps>
+1. **Find the common difference**
+   $d = 9 - 5 = 4$, and the first term is $u_1 = 5$.
+2. **Find the 10th term**
+   Use $u_n = u_1 + (n-1)d$ with $n = 10$: $u_{10} = 5 + 9 \times 4 = 5 + 36 = 41$.
+3. **Find the sum of the first 10 terms**
+   Use $S_n = \frac{n}{2}(u_1 + u_n)$ with $n = 10$: $S_{10} = \frac{10}{2}(5 + 41) = 5(46) = 230$.
+4. **Check the result**
+   The average of the first and last terms is $23$, and $23 \times 10 = 230$, which agrees with the sum.
+</Steps>
+</details>
+</section>
+
+<section className="lesson-chunk">
+**Example 2: A Decreasing Sequence**
+
+An arithmetic sequence begins $20, 17, 14, \dots$. Find $u_{15}$.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 2</summary>
+<Steps>
+1. **Find the common difference**
+   $d = 17 - 20 = -3$. A decreasing sequence has a negative common difference.
+2. **Identify the first term**
+   $u_1 = 20$.
+3. **Count the steps to the 15th term**
+   Reaching $u_{15}$ from $u_1$ takes $15 - 1 = 14$ steps.
+4. **Substitute into the $n$th term formula**
+   $u_{15} = 20 + 14 \times (-3) = 20 - 42 = -22$.
+5. **Write the answer**
+   The 15th term is $-22$.
+</Steps>
+</details>
+</section>
+
+<Aside type="caution" title="Negative Differences Are Common">
+Do not drop the sign of $d$ when the sequence decreases. Writing $d = 3$ for $20, 17, 14, \dots$ would make the sequence grow instead of shrink, and every later term would be wrong.
+</Aside>
+
+<SteveTip title="Use $n-1$ Steps">
+The first term needs no step at all, so the $n$th term is $(n-1)$ jumps from $u_1$. For $u_{15}$ that is $14$ jumps — not $15$.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -453,3 +507,69 @@ In reality, data rarely perfectly follows a mathematical model. When given a tab
 </Tabs>
 
 <SmartAIGenerator topic="Finding the smallest value of n for which a sequence exceeds a given boundary" />
+
+<Tabs>
+  <TabItem label="📝 Question 8: Term, Sum and Position">
+    An arithmetic sequence begins $3, 9, 15, \dots$
+
+    a) Find $u_{20}$.  
+    b) Find $S_{20}$, the sum of the first $20$ terms.  
+    c) Which term in the sequence has the value $99$?
+  </TabItem>
+  <TabItem label="✅ Solution 8">
+    **Part a:**
+    The common difference is $d = 9 - 3 = 6$ and $u_1 = 3$:
+
+    $$
+    u_{20} = 3 + (20 - 1) \times 6 = 3 + 19 \times 6 = 117
+    $$
+
+    **Part b:**
+    Use $S_n = \frac{n}{2}(u_1 + u_n)$:
+
+    $$
+    S_{20} = \frac{20}{2}(3 + 117) = 10 \times 120 = 1200
+    $$
+
+    **Part c:**
+    Solve $99 = 3 + (n-1) \times 6$:
+
+    $$
+    96 = 6(n-1) \quad \Rightarrow \quad n - 1 = 16 \quad \Rightarrow \quad n = 17
+    $$
+
+    So $99$ is the 17th term.
+  </TabItem>
+</Tabs>
+
+<SmartAIGenerator topic="Finding the nth term, the sum of terms and the position of a term in an arithmetic sequence" />
+
+<Tabs>
+  <TabItem label="📝 Question 9: A Decreasing Sequence">
+    A savings balance decreases by the same amount each month. In month $1$ the balance is $50$, and in month $2$ it is $46$.
+
+    a) Write down the common difference, $d$.  
+    b) Find the balance in month $12$, $u_{12}$.  
+    c) Find the total of the balances in the first $12$ months, $S_{12}$.
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    **Part a:**
+    $d = 46 - 50 = -4$.
+
+    **Part b:**
+    Use $u_n = u_1 + (n-1)d$ with $u_1 = 50$ and $n = 12$:
+
+    $$
+    u_{12} = 50 + 11 \times (-4) = 50 - 44 = 6
+    $$
+
+    **Part c:**
+    Use $S_n = \frac{n}{2}(u_1 + u_n)$:
+
+    $$
+    S_{12} = \frac{12}{2}(50 + 6) = 6 \times 56 = 336
+    $$
+  </TabItem>
+</Tabs>
+
+<SmartAIGenerator topic="Modelling a decreasing arithmetic sequence and finding terms and sums" />

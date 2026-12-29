@@ -65,6 +65,62 @@ When building an annuity:
 
 ---
 
+## Worked Examples
+
+<section className="lesson-chunk">
+**Example 1: Equal Annual Payments on a Loan (Amortisation)**
+
+A loan of $\$12000$ is repaid by equal annual payments over $3$ years at an annual interest rate of $5\%$, with payments made at the end of each year. Find the annual payment.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 1</summary>
+<Steps>
+1. **Set up the Finance Solver**
+   Enter **N** $= 3$, **I(%)** $= 5$, **PV** $= 12000$, **FV** $= 0$, **PpY** $= 1$, **CpY** $= 1$ and **PmtAt** $=$ END, then solve for **Pmt**.
+2. **Check with the payment formula**
+   The equal payment is $P = \dfrac{12000 \times 0.05}{1 - 1.05^{-3}}$.
+3. **Evaluate the denominator**
+   $1.05^3 = 1.157625$, so $1.05^{-3} = \dfrac{1}{1.157625} \approx 0.86384$ and $1 - 1.05^{-3} \approx 0.13616$.
+4. **Calculate the payment**
+   $P = \dfrac{600}{0.13616} \approx 4406.50$.
+5. **State the answer**
+   The annual payment is approximately $\$4406.50$, made at the end of each year for $3$ years. The total paid is $3 \times 4406.50 = \$13219.51$, so the total interest is $\$13219.51 - \$12000 = \$1219.51$.
+</Steps>
+</details>
+</section>
+
+<section className="lesson-chunk">
+**Example 2: Future Value of an Annuity**
+
+$\$200$ is deposited at the end of each year for $5$ years into an account paying $4\%$ per year. Find the future value of the annuity.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 2</summary>
+<Steps>
+1. **Set up the Finance Solver**
+   Enter **N** $= 5$, **I(%)** $= 4$, **PV** $= 0$, **Pmt** $= -200$, **PpY** $= 1$, **CpY** $= 1$ and **PmtAt** $=$ END, then solve for **FV**.
+2. **Check with the annuity formula**
+   For deposits at the end of each period, the future value is $FV = 200 \times \dfrac{1.04^5 - 1}{0.04}$.
+3. **Evaluate the power**
+   $1.04^5 = 1.2166529024$, so $1.04^5 - 1 = 0.2166529024$.
+4. **Calculate the future value**
+   $FV = 200 \times \dfrac{0.2166529024}{0.04} = 200 \times 5.41632256 \approx 1083.26$.
+5. **State the answer**
+   The future value is approximately $\$1083.26$.
+</Steps>
+</details>
+</section>
+
+<Aside type="tip" title="Signs Tell the Story">
+In the Finance Solver, a positive **PV** means money comes to you (a loan), a negative **Pmt** means money leaves your pocket, and a positive **FV** means money comes back to you at the end. If a sign feels wrong, re-read the story before you solve.
+</Aside>
+
+<SteveTip title="Check the Solver Against One Hand Calculation">
+Use the formula once to confirm your Finance Solver entries give a sensible answer. If the solver and the formula disagree, a sign or a **PmtAt** setting is almost always the culprit — check those first.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -242,3 +298,48 @@ When building an annuity:
 </Tabs>
 
 <SmartAIGenerator topic="Calculating time periods and total interest for poorly planned, high-interest credit card purchases" />
+
+<Tabs>
+  <TabItem label="📝 Question 7: Annual Loan Payments">
+    A loan of $15000 is repaid by equal annual payments over $5$ years at an annual interest rate of $4\%$, with payments made at the end of each year.
+    a) Using the TI-Nspire Finance Solver, calculate the annual payment.
+    b) Calculate the total interest paid over the $5$ years.
+  </TabItem>
+  <TabItem label="✅ Solution 7">
+    **Part a:** Set up the solver to find **Pmt**.
+    * **N** = $5$
+    * **I(%)** = $4$
+    * **PV** = $15000$ (positive, as the borrower receives the loan)
+    * **FV** = $0$ (the loan will be fully paid off)
+    * **PpY** = $1$
+    * **CpY** = $1$
+    * **PmtAt** = END
+
+    Solve for **Pmt**: **Pmt** $\approx -3369.41$. The annual payment is $3369.41$.
+
+    **Part b:** Total paid $= 5 \times 3369.41 = 16847.03$. Interest $= 16847.03 - 15000 = 1847.03$.
+  </TabItem>
+</Tabs>
+
+<SmartAIGenerator topic="Finding equal annual loan payments and total interest with the Finance Solver" />
+
+<Tabs>
+  <TabItem label="📝 Question 8: Future Value of an Annuity">
+    $\$300$ is deposited at the end of each year for $4$ years into an account paying $5\%$ per year.
+    Calculate the future value of the annuity, using the TI-Nspire Finance Solver.
+  </TabItem>
+  <TabItem label="✅ Solution 8">
+    Set up the solver to find **FV**.
+    * **N** = $4$
+    * **I(%)** = $5$
+    * **PV** = $0$ (starting from scratch)
+    * **Pmt** = $-300$ (negative, as money is paid into the account)
+    * **PpY** = $1$
+    * **CpY** = $1$
+    * **PmtAt** = END
+
+    Solve for **FV**: **FV** $\approx 1293.04$. The future value is approximately $\$1293.04$.
+  </TabItem>
+</Tabs>
+
+<SmartAIGenerator topic="Finding the future value of an annuity using the Finance Solver" />

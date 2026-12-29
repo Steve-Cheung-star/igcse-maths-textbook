@@ -102,6 +102,58 @@ Because logarithms find the *exponent*, they are incredibly useful for compressi
 
 ---
 
+## Worked Examples
+
+<section className="lesson-chunk">
+**Example 1: Simplifying a Quotient of Powers**
+
+Simplify $\frac{2^7}{2^3}$.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 1</summary>
+<Steps>
+1. **Use the division law**
+   When dividing powers with the same base, subtract the exponents: $\frac{2^7}{2^3} = 2^{7-3}$.
+2. **Simplify the exponent**
+   $7 - 3 = 4$, so the expression becomes $2^4$.
+3. **Evaluate the power**
+   $2^4 = 2 \times 2 \times 2 \times 2 = 16$.
+</Steps>
+</details>
+</section>
+
+<section className="lesson-chunk">
+**Example 2: Solving an Exponential Equation and Evaluating a Logarithm**
+
+a) Solve $3^x = 27$.
+
+b) Evaluate $\log_5 125$.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 2</summary>
+<Steps>
+1. **Express the result as a power of the base**
+   For part a), write $27$ as a power of $3$: $27 = 3^3$, so the equation is $3^x = 3^3$.
+2. **Equate the exponents**
+   Since the bases are the same, the exponents must be equal: $x = 3$.
+3. **Express the logarithm as a power of the base**
+   For part b), $\log_5 125 = 3$ means $5^3 = 125$.
+4. **Check the power**
+   $5^3 = 5 \times 5 \times 5 = 125$, so $\log_5 125 = 3$.
+</Steps>
+</details>
+</section>
+
+<Aside type="tip" title="Recognise Powers of the Base">
+If you can write the right-hand side as a power of the base, you can solve the equation by equating exponents — no calculator is needed. Keep a mental table of small powers: $2^3 = 8$, $2^4 = 16$, $3^3 = 27$, $4^2 = 16$, $5^3 = 125$ and $10^3 = 1000$.
+</Aside>
+
+<SteveTip title="Write the Answer as a Logarithm, Not a Guess">
+When a question asks for $\log_a b$, do not hunt through powers and hope. State the equivalent exponential equation $a^x = b$ first, then read off $x$. That equivalence is exactly what the mark scheme is looking for.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -341,3 +393,65 @@ Because logarithms find the *exponent*, they are incredibly useful for compressi
 </Tabs>
 
 <SmartAIGenerator topic="Solving exponential growth models involving base e using natural logarithms" />
+
+<Tabs>
+  <TabItem label="📝 Question 6: Powers with Negative Indices">
+    Simplify the following expressions using the laws of exponents. Give your answers without negative indices.
+
+    a) $\frac{3^6}{3^4}$  
+    b) $4^{-2} \times 4^3$  
+    c) $(2y)^3$
+  </TabItem>
+  <TabItem label="✅ Solution 6">
+    **Part a:** Subtract the exponents.
+
+    $$
+    \frac{3^6}{3^4} = 3^{6-4} = 3^2 = 9
+    $$
+
+    **Part b:** Add the exponents.
+
+    $$
+    4^{-2} \times 4^3 = 4^{-2+3} = 4^1 = 4
+    $$
+
+    **Part c:** Raise both the $2$ and the $y$ to the power of $3$.
+
+    $$
+    (2y)^3 = 2^3 \times y^3 = 8y^3
+    $$
+  </TabItem>
+</Tabs>
+
+<SmartAIGenerator topic="Simplifying powers with negative indices and powers of products" />
+
+<Tabs>
+  <TabItem label="📝 Question 7: Solving with Different Bases">
+    a) Solve $5^x = 125$.  
+    b) Evaluate $\log_4 64$.  
+    c) Write $\log_2 32 = 5$ in exponential form.
+  </TabItem>
+  <TabItem label="✅ Solution 7">
+    **Part a:** Write $125$ as a power of $5$.
+
+    $$
+    5^x = 5^3
+    $$
+
+    Equating the exponents gives $x = 3$.
+
+    **Part b:** $\log_4 64 = 3$ because $4^3 = 64$.
+
+    $$
+    \log_4 64 = 3
+    $$
+
+    **Part c:** The base is $2$, the exponent is $5$, and the argument is $32$.
+
+    $$
+    2^5 = 32
+    $$
+  </TabItem>
+</Tabs>
+
+<SmartAIGenerator topic="Solving exponential equations and evaluating logarithms with different bases" />

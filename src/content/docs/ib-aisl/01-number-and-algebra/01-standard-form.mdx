@@ -151,6 +151,62 @@ $$
 
 ---
 
+## Worked Examples
+
+<section className="lesson-chunk">
+**Example 1: Writing a Small Number in Standard Form**
+
+Write $0.000456$ in standard form.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 1</summary>
+<Steps>
+1. **Find the first non-zero digit**
+   The first non-zero digit is $4$, so the mantissa must start with $4$.
+2. **Place the decimal point after it**
+   Moving the decimal point to sit just after the $4$ gives the mantissa $4.56$, which satisfies $1 \le a < 10$.
+3. **Count the places shifted**
+   The decimal point has moved $4$ places to the right.
+4. **Write the power of $10$**
+   Shifting right means a negative exponent, so $k = -4$.
+5. **Write the answer**
+   The number in standard form is $4.56 \times 10^{-4}$.
+</Steps>
+</details>
+</section>
+
+<section className="lesson-chunk">
+**Example 2: Multiplying Numbers in Standard Form**
+
+Calculate $(3.2 \times 10^5) \times (4 \times 10^3)$, giving your answer in standard form.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 2</summary>
+<Steps>
+1. **Multiply the mantissas**
+   $3.2 \times 4 = 12.8$.
+2. **Add the exponents**
+   $10^5 \times 10^3 = 10^{5+3} = 10^8$.
+3. **Combine the results**
+   This gives $12.8 \times 10^8$.
+4. **Adjust the mantissa**
+   $12.8$ is not less than $10$, so divide it by $10$ to get $1.28$ and add $1$ to the exponent.
+5. **Write the answer in standard form**
+   The product is $1.28 \times 10^9$.
+</Steps>
+</details>
+</section>
+
+<Aside type="tip" title="Adjust Before You Finish">
+After multiplying or dividing, always check the mantissa. If it is $10$ or more, or less than $1$, adjust it and the exponent together — the product above is not finished until the mantissa sits between $1$ and $10$.
+</Aside>
+
+<SteveTip title="Count the Decimal Shift, Not the Zeros">
+For a small number like $0.000456$, count how many places the decimal point moves to reach the first non-zero digit — $4$ places here. Counting only the zeros is an easy way to be off by one.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -496,3 +552,67 @@ $$
 </Tabs>
 
 <SmartAIGenerator topic="Solving algebraic expressions with standard form and showing exponent manipulation" />
+
+<Tabs>
+  <TabItem label="📝 Question 10: Multiplication and Division in Standard Form">
+    Calculate the following, giving your final answers in standard form:
+
+    a) $(2.4 \times 10^6) \times (1.5 \times 10^{-3})$  
+    b) $(9 \times 10^{-4}) \div (3 \times 10^2)$
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    **Part a:**
+    Multiply the mantissas and add the exponents:
+
+    $$
+    (2.4 \times 1.5) \times 10^{6 + (-3)} = 3.6 \times 10^3
+    $$
+
+    **Part b:**
+    Divide the mantissas and subtract the exponents:
+
+    $$
+    (9 \div 3) \times 10^{-4 - 2} = 3 \times 10^{-6}
+    $$
+
+    Both mantissas already lie between $1$ and $10$, so no adjustment is needed.
+  </TabItem>
+</Tabs>
+
+<SmartAIGenerator topic="Multiplying and dividing numbers in standard form with mixed positive and negative indices" />
+
+<Tabs>
+  <TabItem label="📝 Question 11: Unit Conversion and Addition">
+    a) The width of a bacterium is $8 \times 10^{-6}$ metres. Convert this width into millimetres, giving your answer in standard form. *(Hint: $1 \text{ m} = 10^3 \text{ mm}$)*.  
+    b) Calculate $(2 \times 10^4) + (3.5 \times 10^3)$ without using a calculator, giving your answer in standard form.
+  </TabItem>
+  <TabItem label="✅ Solution 11">
+    **Part a:**
+    To convert metres to millimetres, multiply by $10^3$:
+
+    $$
+    (8 \times 10^{-6}) \times 10^3 = 8 \times 10^{-3} \text{ mm}
+    $$
+
+    **Part b:**
+    Rewrite the first term with exponent $3$ to match the second term:
+
+    $$
+    2 \times 10^4 = 20 \times 10^3
+    $$
+
+    Now add the mantissas:
+
+    $$
+    (20 + 3.5) \times 10^3 = 23.5 \times 10^3
+    $$
+
+    Adjust the mantissa $23.5$ into standard form:
+
+    $$
+    2.35 \times 10^4
+    $$
+  </TabItem>
+</Tabs>
+
+<SmartAIGenerator topic="Converting units in standard form and adding numbers in standard form" />

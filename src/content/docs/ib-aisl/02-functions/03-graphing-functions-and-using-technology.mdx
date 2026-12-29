@@ -149,6 +149,62 @@ A classic economics example is Profit. If Revenue is modelled by $R(x)$ and Cost
 
 ---
 
+## Worked Examples
+
+<section className="lesson-chunk">
+**Example 1: Finding Roots Using a GDC**
+
+Use your GDC to find the roots of $y = x^2 - 5x + 6$, and check the answers algebraically.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 1</summary>
+<Steps>
+1. **Enter the function**
+   On a Graphs page, enter `f1(x) = x^2 - 5x + 6` and use Zoom-Fit so the curve and the $x$-axis are clearly visible.
+2. **Use the Zero tool**
+   Press **Menu > 6: Analyze Graph > 1: Zero**. Set a Lower Bound just to the left of the first crossing and an Upper Bound just to the right, then repeat with bounds around the second crossing.
+3. **Read off the GDC answers**
+   The GDC gives the two $x$-intercepts as $x = 2$ and $x = 3$.
+4. **Check by factorisation**
+   Factorise: $x^2 - 5x + 6 = (x - 2)(x - 3)$. The factors are zero when $x = 2$ or $x = 3$, exactly as the GDC reported.
+5. **Check by substitution**
+   $2^2 - 5(2) + 6 = 4 - 10 + 6 = 0$ and $3^2 - 5(3) + 6 = 9 - 15 + 6 = 0$. Both values make $y = 0$, so both are roots.
+</Steps>
+</details>
+</section>
+
+<section className="lesson-chunk">
+**Example 2: Finding the Intersection of Two Curves**
+
+Find the points where $y = x^2$ and $y = 3x - 2$ intersect.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 2</summary>
+<Steps>
+1. **Graph both curves**
+   Enter `f1(x) = x^2` and `f2(x) = 3x - 2` and use Zoom-Fit. The curves cross twice.
+2. **Use the Intersection tool**
+   Press **Menu > 6: Analyze Graph > 4: Intersection**. Set bounds around the first crossing to get $(1, 1)$, then repeat with bounds around the second crossing to get $(2, 4)$.
+3. **Set the two expressions equal**
+   At an intersection, both curves give the same $y$, so $x^2 = 3x - 2$.
+4. **Rearrange and factorise**
+   $x^2 - 3x + 2 = 0$, which factorises as $(x - 1)(x - 2) = 0$, giving $x = 1$ or $x = 2$.
+5. **Find each $y$-coordinate**
+   When $x = 1$: $y = 1^2 = 1$. When $x = 2$: $y = 2^2 = 4$. The intersections are $(1, 1)$ and $(2, 4)$, matching the GDC.
+</Steps>
+</details>
+</section>
+
+<Aside type="caution" title="One Crossing at a Time">
+The Zero and Intersection tools only return one answer per use, and only the crossing inside your Lower and Upper Bounds. If the GDC returns the same point twice, widen or move your bounds — you have not found a second root or intersection.
+</Aside>
+
+<SteveTip title="Trust, Then Verify">
+A GDC root such as $2.0000001$ is almost always an exact $2$ in disguise. Whenever the function factorises neatly, finish with the algebraic check above: it confirms the GDC answer and earns the exact-answer marks.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -537,3 +593,46 @@ A classic economics example is Profit. If Revenue is modelled by $R(x)$ and Cost
 </Tabs>
 
 <SmartAIGenerator topic="Interpreting coordinate meaning and using horizontal line intersections to solve equations graphically" />
+
+<Tabs>
+  <TabItem label="📝 Question 9: GDC Roots and a Check by Factorisation">
+    Use your GDC to find the roots of $y = x^2 - 7x + 12$. Check your answers by factorising the expression, and use your GDC to find the coordinates of the minimum point.
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    Enter `f1(x) = x^2 - 7x + 12` and use **Menu > 6 > 1: Zero** with bounds around each crossing. The GDC gives $x = 3$ and $x = 4$.
+
+    Check by factorisation:
+
+    $$x^2 - 7x + 12 = (x - 3)(x - 4)$$
+
+    The factors are zero at $x = 3$ and $x = 4$, confirming the GDC answers.
+
+    Use **Menu > 6 > 2: Minimum** to find the minimum point $(3.5, -0.25)$.
+  </TabItem>
+</Tabs>
+
+<SmartAIGenerator topic="Finding roots of a quadratic using a GDC and verifying them by factorisation" />
+
+<Tabs>
+  <TabItem label="📝 Question 10: Intersections Requiring an Algebraic Check">
+    The curves $y = x^2 + 1$ and $y = 2x + 3$ intersect at two points.
+
+    a) Use your GDC to find the two intersection points, giving the coordinates to 3 significant figures.  
+    b) Find the exact values of $x$ at the intersections by solving $x^2 + 1 = 2x + 3$ algebraically.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    **a)** Graph `f1(x) = x^2 + 1` and `f2(x) = 2x + 3`, then use **Menu > 6 > 4: Intersection** with bounds around each crossing. The intersections are approximately $(-0.732, 1.54)$ and $(2.73, 8.46)$.
+
+    **b)** Setting the two expressions equal gives:
+
+    $$x^2 - 2x - 2 = 0$$
+
+    Using the quadratic formula:
+
+    $$x = \frac{2 \pm \sqrt{4 + 8}}{2} = 1 \pm \sqrt{3}$$
+
+    So $x = 1 - \sqrt{3} \approx -0.732$ and $x = 1 + \sqrt{3} \approx 2.73$, matching the GDC values.
+  </TabItem>
+</Tabs>
+
+<SmartAIGenerator topic="Finding intersections of a parabola and a line using a GDC and the quadratic formula" />

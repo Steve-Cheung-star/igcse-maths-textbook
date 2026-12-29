@@ -75,6 +75,58 @@ Before you blindly accept an answer from your Graphic Display Calculator (GDC), 
 
 ---
 
+## Worked Examples
+
+<section className="lesson-chunk">
+**Example 1: Finding the Bounds of a Value**
+
+$x = 4.7$, correct to 1 decimal place. Write down the bounds of $x$ in the form $a \leqslant x < b$.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 1</summary>
+<Steps>
+1. **Identify the unit of accuracy**
+   One decimal place means the unit is $0.1$.
+2. **Halve the unit**
+   Half of $0.1$ is $0.1 \div 2 = 0.05$.
+3. **Find the lower bound**
+   Lower bound $= 4.7 - 0.05 = 4.65$.
+4. **Find the upper bound**
+   Upper bound $= 4.7 + 0.05 = 4.75$.
+5. **Write the inequality**
+   The lower bound is included and the upper bound is excluded: $4.65 \leqslant x < 4.75$.
+</Steps>
+</details>
+</section>
+
+<section className="lesson-chunk">
+**Example 2: Maximum and Minimum Perimeter**
+
+A rectangle has sides $5.2 \text{ cm}$ and $3.4 \text{ cm}$, each correct to 1 decimal place. Find the maximum and minimum possible values of its perimeter.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 2</summary>
+<Steps>
+1. **Find the bounds of each side**
+   For $5.2 \text{ cm}$: $5.15 \leqslant \text{length} < 5.25$. For $3.4 \text{ cm}$: $3.35 \leqslant \text{width} < 3.45$.
+2. **Use the upper bounds for the maximum perimeter**
+   Maximum perimeter $= 2(5.25 + 3.45) = 2(8.70) = 17.4 \text{ cm}$.
+3. **Use the lower bounds for the minimum perimeter**
+   Minimum perimeter $= 2(5.15 + 3.35) = 2(8.50) = 17.0 \text{ cm}$.
+</Steps>
+</details>
+</section>
+
+<Aside type="tip" title="Largest with Largest, Smallest with Smallest">
+For a perimeter or area, the maximum comes from using the upper bound of every measurement, and the minimum comes from using the lower bound of every measurement. Mixing bounds gives a value somewhere in between — not an extreme.
+</Aside>
+
+<SteveTip title="The Upper Bound Is Excluded">
+Write bounds as $a \leqslant x < b$, not with two $\leqslant$ signs. The true value could be exactly the lower bound, but if it were exactly the upper bound it would have rounded up to the next value.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -231,3 +283,56 @@ Before you blindly accept an answer from your Graphic Display Calculator (GDC), 
 </Tabs>
 
 <SmartAIGenerator topic="Integrating population modeling, discrete estimation, and percentage error calculation" />
+
+<Tabs>
+  <TabItem label="📝 Question 7: Bounds at Different Accuracies">
+    a) $x = 8.3$, correct to 1 decimal place. Write down the bounds of $x$ in the form $a \leqslant x < b$.  
+    b) $y = 42$, correct to the nearest whole number. Write down the bounds of $y$ in the form $a \leqslant y < b$.
+  </TabItem>
+  <TabItem label="✅ Solution 7">
+    **Part a:** The unit is $0.1$, so half the unit is $0.05$.
+
+    $$
+    8.3 - 0.05 \leqslant x < 8.3 + 0.05
+    $$
+
+    $$
+    8.25 \leqslant x < 8.35
+    $$
+
+    **Part b:** The unit is $1$, so half the unit is $0.5$.
+
+    $$
+    42 - 0.5 \leqslant y < 42 + 0.5
+    $$
+
+    $$
+    41.5 \leqslant y < 42.5
+    $$
+  </TabItem>
+</Tabs>
+
+<SmartAIGenerator topic="Determining bounds for values rounded to different accuracies" />
+
+<Tabs>
+  <TabItem label="📝 Question 8: Bounds for a Perimeter">
+    A rectangle has sides $6.1 \text{ cm}$ and $2.8 \text{ cm}$, each correct to 1 decimal place. Calculate the maximum and minimum possible values of its perimeter.
+  </TabItem>
+  <TabItem label="✅ Solution 8">
+    The bounds are $6.05 \leqslant \text{length} < 6.15$ and $2.75 \leqslant \text{width} < 2.85$.
+
+    Maximum perimeter, using the upper bounds:
+
+    $$
+    2(6.15 + 2.85) = 2(9.00) = 18.0 \text{ cm}
+    $$
+
+    Minimum perimeter, using the lower bounds:
+
+    $$
+    2(6.05 + 2.75) = 2(8.80) = 17.6 \text{ cm}
+    $$
+  </TabItem>
+</Tabs>
+
+<SmartAIGenerator topic="Using bounds of rounded measurements to find maximum and minimum perimeters" />

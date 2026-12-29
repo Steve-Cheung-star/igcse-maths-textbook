@@ -197,6 +197,56 @@ A prime example is **Market Equilibrium** in economics:
 
 ---
 
+## Worked Examples
+
+<section className="lesson-chunk">
+**Example 1: Key Features of a Quadratic**
+
+Find the vertex, the range, the $x$-intercepts and the $y$-intercept of $f(x) = x^2 - 4x + 1$.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 1</summary>
+<Steps>
+1. **Find the vertex**
+   The $x$-coordinate of the vertex is $x = \frac{-b}{2a} = \frac{4}{2} = 2$. Then $f(2) = 2^2 - 4(2) + 1 = 4 - 8 + 1 = -3$, so the vertex is $(2, -3)$.
+2. **State the range**
+   The parabola opens upwards, so its lowest point is the vertex. The $y$-values therefore start at $-3$ and increase without bound: $y \geqslant -3$.
+3. **Find the $x$-intercepts**
+   Set $f(x) = 0$: $x^2 - 4x + 1 = 0$. Using the quadratic formula, $x = \frac{4 \pm \sqrt{16 - 4}}{2} = \frac{4 \pm \sqrt{12}}{2} = 2 \pm \sqrt{3}$. The $x$-intercepts are $2 - \sqrt{3}$ and $2 + \sqrt{3}$.
+4. **Find the $y$-intercept**
+   Set $x = 0$: $f(0) = 1$. The $y$-intercept is $(0, 1)$.
+</Steps>
+</details>
+</section>
+
+<section className="lesson-chunk">
+**Example 2: Asymptotes of $g(x) = \frac{1}{x}$**
+
+State the vertical and horizontal asymptotes of $g(x) = \frac{1}{x}$.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 2</summary>
+<Steps>
+1. **Find the vertical asymptote**
+   A vertical asymptote occurs where the denominator is zero. Here $x = 0$ makes the fraction undefined, so the vertical asymptote is $x = 0$.
+2. **Find the horizontal asymptote**
+   As $x$ becomes very large in either direction, the fraction $\frac{1}{x}$ gets arbitrarily close to $0$ without ever reaching it. The horizontal asymptote is $y = 0$.
+3. **Check against the graph**
+   The graph consists of two branches in the first and third quadrants, approaching the axes but never touching either one.
+</Steps>
+</details>
+</section>
+
+<Aside type="tip" title="Find the Vertex First">
+For a quadratic, the vertex determines both the range and the line of symmetry. Calculate it before anything else, and most of the other features follow quickly.
+</Aside>
+
+<SteveTip title="Asymptotes Are Limits, Not Values">
+Do not write that $g(x) = 0$ is a point on the graph of $\frac{1}{x}$ — the graph approaches $y = 0$ but never reaches it, and it can never take the value $x = 0$. Asymptotes describe behaviour, not intercepts.
+</SteveTip>
+
+---
+
 ## 5. Practice Questions
 
 <Tabs>
@@ -446,3 +496,37 @@ A prime example is **Market Equilibrium** in economics:
 </Tabs>
 
 <SmartAIGenerator topic="Finding exact vertical asymptotes using the algebraic denominator method" />
+
+<Tabs>
+  <TabItem label="📝 Question 6: Key Features of a Quadratic">
+    For $f(x) = x^2 + 6x + 5$, state the vertex, the range, the $x$-intercepts and the $y$-intercept.
+  </TabItem>
+  <TabItem label="✅ Solution 6">
+    The $x$-coordinate of the vertex is $x = \frac{-6}{2} = -3$, and $f(-3) = 9 - 18 + 5 = -4$, so the vertex is $(-3, -4)$.
+
+    The parabola opens upwards, so the range is:
+
+    $$y \geqslant -4$$
+
+    Setting $f(x) = 0$ gives $x^2 + 6x + 5 = (x + 1)(x + 5) = 0$, so the $x$-intercepts are $-5$ and $-1$. Setting $x = 0$ gives $f(0) = 5$, so the $y$-intercept is $(0, 5)$.
+  </TabItem>
+</Tabs>
+
+<SmartAIGenerator topic="Extracting the vertex, range, and intercepts of a quadratic function" />
+
+<Tabs>
+  <TabItem label="📝 Question 7: Asymptotes of a Shifted Rational Function">
+    State the vertical and horizontal asymptotes of $g(x) = \frac{2}{x + 1} + 3$.
+  </TabItem>
+  <TabItem label="✅ Solution 7">
+    The vertical asymptote occurs where the denominator is zero:
+
+    $$x + 1 = 0$$
+
+    $$x = -1$$
+
+    As $x$ becomes very large in either direction, the fraction $\frac{2}{x + 1}$ approaches $0$, so the graph approaches the value $3$. The horizontal asymptote is $y = 3$.
+  </TabItem>
+</Tabs>
+
+<SmartAIGenerator topic="Finding the asymptotes of a shifted rational function" />

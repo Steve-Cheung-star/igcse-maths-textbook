@@ -158,6 +158,41 @@ To quickly find a perpendicular gradient, take the **negative reciprocal** of th
 
 ---
 
+## Worked Examples
+
+**Example 1: The Equation of a Line through Two Points**
+
+Find the gradient of the line through $(1, 3)$ and $(5, 11)$, and hence find its equation in the form $y = mx + c$.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 1</summary>
+<Steps>
+1. **Calculate the gradient:** Use $m = \frac{y_2 - y_1}{x_2 - x_1}$ with $(x_1, y_1) = (1, 3)$ and $(x_2, y_2) = (5, 11)$, giving $m = \frac{11 - 3}{5 - 1} = \frac{8}{4} = 2$.
+2. **Use the point-gradient form:** With $m = 2$ and the point $(1, 3)$, write $y - 3 = 2(x - 1)$.
+3. **Rearrange to $y = mx + c$ form:** Expanding the brackets gives $y - 3 = 2x - 2$, so $y = 2x + 1$.
+4. **Check:** Substituting $x = 5$ gives $y = 2(5) + 1 = 11$, as required.
+</Steps>
+</details>
+
+**Example 2: A Parallel Line**
+
+Find the equation of the line parallel to $y = 3x - 2$ that passes through $(0, 5)$.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 2</summary>
+<Steps>
+1. **Identify the gradient:** The given line is already in the form $y = mx + c$, so its gradient is $m = 3$. Parallel lines have the same gradient, so the new line also has gradient $3$.
+2. **Use the point-gradient form:** With $m = 3$ and the point $(0, 5)$, write $y - 5 = 3(x - 0)$.
+3. **Rearrange:** This simplifies to $y - 5 = 3x$, so $y = 3x + 5$.
+</Steps>
+</details>
+
+<SteveTip title="The Point on the $y$-Axis">
+If a line passes through a point with $x = 0$, such as $(0, 5)$, that point is the $y$-intercept, so you can read $c$ straight from the point. In Example 2, $c = 5$ immediately — the point-gradient working confirms it.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -387,3 +422,71 @@ To quickly find a perpendicular gradient, take the **negative reciprocal** of th
 </Tabs>
 
 <SmartAIGenerator topic="Calculating and interpreting negative gradients in descending real-world models" />
+
+<Tabs>
+  <TabItem label="📝 Question 7: Two Points and General Form">
+    A straight line passes through the points $(-1, 4)$ and $(3, 0)$.
+    
+    a) Calculate the gradient of the line.  
+    b) Find the equation of the line, giving your answer in the form $ax + by + d = 0$, where $a, b, d \in \mathbb{Z}$.
+  </TabItem>
+  <TabItem label="✅ Solution 7">
+    **a)** Use the gradient formula:
+    
+    $$
+    m = \frac{0 - 4}{3 - (-1)}
+    $$
+    
+    $$
+    m = \frac{-4}{4} = -1
+    $$
+    
+    **b)** Use the point-gradient form with $(-1, 4)$:
+    
+    $$
+    y - 4 = -1(x - (-1))
+    $$
+    
+    $$
+    y - 4 = -x - 1
+    $$
+    
+    $$
+    x + y - 3 = 0
+    $$
+  </TabItem>
+</Tabs>
+
+<SmartAIGenerator topic="Finding the equation of a line through two points and converting to general form with integer coefficients" />
+
+<Tabs>
+  <TabItem label="📝 Question 8: Parallel and Perpendicular Lines">
+    A line $L_1$ has the equation $y = -2x + 1$.
+    
+    a) Find the equation of a line $L_2$ parallel to $L_1$ and passing through $(2, 5)$.  
+    b) Find the equation of a line $L_3$ perpendicular to $L_1$ and passing through $(0, -1)$.
+  </TabItem>
+  <TabItem label="✅ Solution 8">
+    **a)** Parallel lines have the same gradient, so $L_2$ has gradient $m = -2$. Use the point-gradient form with $(2, 5)$:
+    
+    $$
+    y - 5 = -2(x - 2)
+    $$
+    
+    $$
+    y - 5 = -2x + 4
+    $$
+    
+    $$
+    y = -2x + 9
+    $$
+    
+    **b)** A perpendicular gradient is the negative reciprocal of $-2$, so $L_3$ has gradient $m = \frac{1}{2}$. Since $(0, -1)$ is the $y$-intercept, $c = -1$:
+    
+    $$
+    y = \frac{1}{2}x - 1
+    $$
+  </TabItem>
+</Tabs>
+
+<SmartAIGenerator topic="Finding parallel and perpendicular lines from a given equation and a point" />

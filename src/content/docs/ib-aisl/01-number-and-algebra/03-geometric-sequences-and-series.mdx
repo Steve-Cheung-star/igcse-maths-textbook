@@ -133,6 +133,60 @@ The IB examiners explicitly state: *"If technology is used in examinations, stud
 
 ---
 
+## Worked Examples
+
+**Example 1: Finding a Term and a Partial Sum**
+
+A geometric sequence has first term $u_1 = 4$ and common ratio $r = 3$.
+
+a) Find the 4th term, $u_4$.
+
+b) Find the sum of the first 4 terms, $S_4$.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 1</summary>
+<Steps>
+1. **Write down the given values**
+   We have $u_1 = 4$, $r = 3$, and we need the term with $n = 4$.
+2. **Use the $n$th term formula**
+   $u_n = u_1 \times r^{n-1}$, so $u_4 = 4 \times 3^{4-1} = 4 \times 3^3 = 4 \times 27 = 108$.
+3. **Use the sum formula for $r > 1$**
+   $S_n = \frac{u_1(r^n - 1)}{r - 1}$, so $S_4 = \frac{4(3^4 - 1)}{3 - 1} = \frac{4(81 - 1)}{2} = \frac{320}{2} = 160$.
+4. **Check by adding the terms**
+   The terms are $4$, $12$, $36$ and $108$, and $4 + 12 + 36 + 108 = 160$, which confirms the sum.
+</Steps>
+</details>
+
+<Aside type="tip" title="Choose the Sum Formula to Avoid Negatives">
+When $r > 1$, use $S_n = \frac{u_1(r^n - 1)}{r - 1}$ so that both the numerator and denominator are positive. When $r < 1$, use the equivalent form $S_n = \frac{u_1(1 - r^n)}{1 - r}$.
+</Aside>
+
+**Example 2: An Infinite Geometric Series**
+
+A geometric sequence has first term $u_1 = 12$ and common ratio $r = -\frac{1}{3}$.
+
+Find the sum of all the terms of the sequence, $S_\infty$.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 2</summary>
+<Steps>
+1. **Check that the infinite sum converges**
+   The terms shrink toward zero only when $|r| < 1$. Here $|r| = \left|-\frac{1}{3}\right| = \frac{1}{3} < 1$, so $S_\infty$ exists.
+2. **Use the infinite sum formula**
+   For $|r| < 1$, $S_\infty = \frac{u_1}{1 - r}$.
+3. **Substitute the values**
+   $S_\infty = \frac{12}{1 - \left(-\frac{1}{3}\right)} = \frac{12}{1 + \frac{1}{3}} = \frac{12}{\frac{4}{3}} = 12 \times \frac{3}{4} = 9$.
+4. **Interpret the sign pattern**
+   The terms alternate in sign ($12$, $-4$, $\frac{4}{3}$, $-\frac{4}{9}$, $\dots$) but decrease in size, so the total settles at $9$.
+</Steps>
+</details>
+
+<Aside type="caution" title="Infinite Sums Need $|r| < 1$">
+If $|r| \geq 1$ the terms do not shrink to zero, so the series does not converge and $S_\infty$ does not exist. Always check this condition before using $S_\infty = \frac{u_1}{1 - r}$.
+</Aside>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -580,3 +634,47 @@ The IB examiners explicitly state: *"If technology is used in examinations, stud
 </Tabs>
 
 <SmartAIGenerator topic="Solving inequalities to find the minimum number of terms for a geometric sum to exceed a limit" />
+
+<Tabs>
+  <TabItem label="📝 Question 10: Fractional Ratio — Term and Sum">
+    A geometric sequence has first term $u_1 = 27$ and common ratio $r = \frac{1}{2}$.
+
+    a) Find the 5th term, $u_5$.  
+    b) Find the sum of the first 5 terms, $S_5$.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    **Part a:**
+
+    $$u_5 = u_1 \times r^{5-1} = 27 \times \left(\frac{1}{2}\right)^4 = 27 \times \frac{1}{16} = \frac{27}{16} = 1.6875$$
+
+    **Part b:**
+    Use the sum formula for $r < 1$:
+
+    $$S_5 = \frac{u_1(1 - r^5)}{1 - r} = \frac{27\left(1 - \left(\frac{1}{2}\right)^5\right)}{1 - \frac{1}{2}} = \frac{27 \times \frac{31}{32}}{\frac{1}{2}} = \frac{837}{16} = 52.3125$$
+
+    So $S_5 \approx 52.31$ to 2 decimal places.
+  </TabItem>
+</Tabs>
+
+<SmartAIGenerator topic="Finding terms and sums of a geometric sequence with a fractional ratio of one half" />
+
+<Tabs>
+  <TabItem label="📝 Question 11: Negative Ratio — Term and Infinite Sum">
+    A geometric sequence has first term $u_1 = 81$ and common ratio $r = -\frac{1}{3}$.
+
+    a) Find the 5th term, $u_5$.  
+    b) Find the sum of all the terms of the sequence, $S_\infty$.
+  </TabItem>
+  <TabItem label="✅ Solution 11">
+    **Part a:**
+
+    $$u_5 = u_1 \times r^{5-1} = 81 \times \left(-\frac{1}{3}\right)^4 = 81 \times \frac{1}{81} = 1$$
+
+    **Part b:**
+    Since $|r| = \frac{1}{3} < 1$, the infinite sum converges:
+
+    $$S_\infty = \frac{u_1}{1 - r} = \frac{81}{1 - \left(-\frac{1}{3}\right)} = \frac{81}{\frac{4}{3}} = 81 \times \frac{3}{4} = 60.75$$
+  </TabItem>
+</Tabs>
+
+<SmartAIGenerator topic="Finding terms and infinite sums of a geometric sequence with a negative ratio" />
