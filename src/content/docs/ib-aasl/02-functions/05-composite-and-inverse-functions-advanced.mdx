@@ -123,6 +123,60 @@ Because of this coordinate swap, the graph of an inverse function is always a pe
 
 ---
 
+## Worked Examples
+
+### Example 1: Inverse of a Cubic and an Unknown Composite
+
+*IB AA SL, 2015 Paper 1*
+
+Let $f(x) = (x - 5)^3$, for $x \in \mathbb{R}$.
+
+**a)** Find $f^{-1}(x)$.
+
+**b)** Let $g$ be a function so that $(f \circ g)(x) = 8x^6$. Find $g(x)$.
+
+<details className="styled-details">
+  <summary>
+  <strong>View Solution</strong>
+  </summary>
+
+  <Steps>
+    1. **Part a:** Write $y = (x - 5)^3$ and swap $x$ and $y$ to get $x = (y - 5)^3$.
+    2. **Part a (continued):** Take the cube root of both sides — a cubic has exactly one real cube root, so no $\pm$ ambiguity arises: $x^{1/3} = y - 5$.
+    3. **Part a (continued):** Add $5$ to both sides: $y = x^{1/3} + 5$. Hence $f^{-1}(x) = x^{1/3} + 5$.
+    4. **Part b:** By definition, $(f \circ g)(x) = f(g(x)) = (g(x) - 5)^3$, so $(g(x) - 5)^3 = 8x^6$.
+    5. **Part b (continued):** Take the cube root of both sides: $g(x) - 5 = 2x^2$, since $(2x^2)^3 = 8x^6$.
+    6. **Part b (continued):** Add $5$ to both sides: $g(x) = 5 + 2x^2$.
+  </Steps>
+</details>
+
+<SteveTip title="Undo the Cube, Not the Power">
+  For a function of the form $(x - a)^3$, the inverse is found by taking a cube root — never a square root — then undoing the shift. The cube root is unique for every real input, so a cubic like this needs no domain restriction before inverting.
+</SteveTip>
+
+### Example 2: Inverse of a Restricted Quadratic
+
+Let $f(x) = 2x^2 + 3$ for $x \geqslant 0$. Find $f^{-1}(x)$.
+
+<details className="styled-details">
+  <summary>
+  <strong>View Solution</strong>
+  </summary>
+
+  <Steps>
+    1. Write $y = 2x^2 + 3$ and swap $x$ and $y$: $x = 2y^2 + 3$.
+    2. Isolate $y^2$: $x - 3 = 2y^2$, so $y^2 = \frac{x - 3}{2}$.
+    3. Take the square root: $y = \pm\sqrt{\frac{x - 3}{2}}$. The restriction $x \geqslant 0$ on the original function means the inverse's outputs must be $\geqslant 0$, so take the positive root only.
+    4. Hence $f^{-1}(x) = \sqrt{\frac{x - 3}{2}}$, with domain $x \geqslant 3$.
+  </Steps>
+</details>
+
+<Aside type="caution" title="Drop the $\pm$ — With a Reason">
+  The $\pm$ is not dropped arbitrarily. It is dropped because the domain restriction $x \geqslant 0$ on $f$ becomes a range restriction on $f^{-1}$, and only the positive square root keeps outputs $\geqslant 0$. State that reason in the exam.
+</Aside>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -359,3 +413,35 @@ Result: $f^{-1}(x) = \frac{-2x - 1}{x - 3}$. Magic!
 </Tabs>
 
 <SmartAIGenerator topic="Solving self-inverse functions and domain restrictions" />
+
+<Tabs>
+  <TabItem label="📝 Question 9: Inverse of a Shifted Cubic">
+    Let $f(x) = (x - 3)^3 + 2$, for $x \in \mathbb{R}$.
+
+    Find $f^{-1}(x)$.
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    <Steps>
+    1. Write $y = (x - 3)^3 + 2$ and swap $x$ and $y$: $x = (y - 3)^3 + 2$.
+    2. Isolate the cube: $x - 2 = (y - 3)^3$.
+    3. Take the cube root of both sides: $(x - 2)^{1/3} = y - 3$.
+    4. Add $3$ to both sides: $y = (x - 2)^{1/3} + 3$.
+    5. Hence $f^{-1}(x) = (x - 2)^{1/3} + 3$.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 10: Finding an Unknown Function in a Composite">
+    Let $f(x) = (x - 2)^3$.
+
+    Let $g$ be a function so that $(f \circ g)(x) = (3x - 1)^3$. Find $g(x)$.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    <Steps>
+    1. By definition, $(f \circ g)(x) = f(g(x)) = (g(x) - 2)^3$, so $(g(x) - 2)^3 = (3x - 1)^3$.
+    2. Take the cube root of both sides: $g(x) - 2 = 3x - 1$.
+    3. Add $2$ to both sides: $g(x) = 3x + 1$.
+    </Steps>
+  </TabItem>
+</Tabs>

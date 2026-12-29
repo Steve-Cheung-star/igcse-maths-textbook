@@ -90,6 +90,53 @@ $$ e^{\ln x} = x $$
 
 ---
 
+## Worked Examples
+
+### Example 1: Finding the Decay Constant (IB AA SL, 2022 Paper 2)
+
+The population of a town $t$ years after 1 January 2014 can be modelled by $P(t) = 15000 e^{kt}$, where $k < 0$. Between 1 January 2014 and 1 January 2022 the population decreased by 11%. Find $k$.
+
+<details className="styled-details">
+  <summary>
+  <strong>View Solution</strong>
+  </summary>
+
+  <Steps>
+    1. Eight years after 1 January 2014 is 1 January 2022, so use $t = 8$.
+    2. A decrease of $11\%$ leaves $100\% - 11\% = 89\%$, so $P(8) = 0.89 \times 15000$.
+    3. Substitute into the model: $0.89 \times 15000 = 15000 e^{8k}$.
+    4. Divide both sides by $15000$: $e^{8k} = 0.89$.
+    5. Take natural logarithms of both sides: $8k = \ln 0.89$.
+    6. Divide by $8$: $k = \frac{\ln 0.89}{8} \approx -0.0146$.
+  </Steps>
+</details>
+
+<Aside type="tip" title="Percent Decrease Means a Multiplier Below 1">
+  "Decreased by $11\%$" gives the multiplier $1 - 0.11 = 0.89$, not $1.11$ and not $11$. The initial value $15000$ cancels when you divide both sides, so $k$ depends only on the percentage change and the time interval.
+</Aside>
+
+### Example 2: Solving an Exponential Equation with Logarithms
+
+Solve $e^{2x} = 7$.
+
+<details className="styled-details">
+  <summary>
+  <strong>View Solution</strong>
+  </summary>
+
+  <Steps>
+    1. Take natural logarithms of both sides to bring the exponent down: $\ln(e^{2x}) = \ln 7$.
+    2. Use $\ln(e^u) = u$: $2x = \ln 7$.
+    3. Divide by $2$: $x = \frac{\ln 7}{2} \approx 0.97$.
+  </Steps>
+</details>
+
+<SteveTip title="$\ln$ Is the Undo Button for $e$">
+  When the base is $e$, taking $\ln$ of both sides removes it in one step — no change of base needed. If the base were $3$ or $2$, you would use $\log_3$ or $\log_2$ (or change of base) instead.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -290,3 +337,36 @@ $$ e^{\ln x} = x $$
 </Tabs>
 
 <SmartAIGenerator topic="Solving decay models and finding half-life using logarithmic properties" />
+
+<Tabs>
+  <TabItem label="📝 Question 5: Solving an Exponential Equation">
+    Solve $e^{3x - 1} = 5$, giving your answer correct to 2 decimal places.
+  </TabItem>
+  <TabItem label="✅ Solution 5">
+    <Steps>
+      1. Take natural logarithms of both sides: $\ln(e^{3x - 1}) = \ln 5$.
+      2. Use $\ln(e^u) = u$: $3x - 1 = \ln 5$.
+      3. Rearrange: $3x = \ln 5 + 1$.
+      4. Divide by $3$: $x = \frac{\ln 5 + 1}{3} \approx 0.87$.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+<SmartAIGenerator topic="Solving exponential equations using natural logarithms" />
+
+<Tabs>
+  <TabItem label="📝 Question 6: Finding a Decay Constant">
+    The number of bacteria in a culture is modelled by $N(t) = 20000 e^{kt}$, where $t$ is the time in hours and $k < 0$. After 4 hours the number has decreased by $20\%$. Find $k$.
+  </TabItem>
+  <TabItem label="✅ Solution 6">
+    <Steps>
+      1. A decrease of $20\%$ leaves $80\%$, so $N(4) = 0.8 \times 20000$.
+      2. Substitute into the model: $0.8 \times 20000 = 20000 e^{4k}$.
+      3. Divide both sides by $20000$: $e^{4k} = 0.8$.
+      4. Take natural logarithms of both sides: $4k = \ln 0.8$.
+      5. Divide by $4$: $k = \frac{\ln 0.8}{4} \approx -0.056$.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+<SmartAIGenerator topic="Finding decay constants from percentage change in exponential models" />

@@ -96,6 +96,56 @@ To sketch a rational function by hand, follow a strict checklist:
 
 ---
 
+## Worked Examples
+
+### Example 1: Asymptotes and $y$-Intercept of a Rational Function
+
+For $f(x) = \frac{2x + 1}{x - 3}$, write down the equation of the vertical asymptote, the equation of the horizontal asymptote, and the $y$-intercept.
+
+<details className="styled-details">
+  <summary>
+  <strong>View Solution</strong>
+  </summary>
+
+  <Steps>
+    1. **Vertical asymptote:** set the denominator equal to zero, so $x - 3 = 0$, giving $x = 3$.
+    2. **Horizontal asymptote:** compare the leading coefficients, so $y = \frac{2}{1} = 2$.
+    3. **$y$-intercept:** set $x = 0$, so $y = \frac{2(0) + 1}{0 - 3} = \frac{1}{-3} = -\frac{1}{3}$. The $y$-intercept is $\left(0, -\frac{1}{3}\right)$.
+  </Steps>
+</details>
+
+<Aside type="tip" title="Read the Asymptotes Straight Off">
+  For $f(x) = \frac{ax + b}{cx + d}$, the vertical asymptote is $x = -\frac{d}{c}$ and the horizontal asymptote is $y = \frac{a}{c}$ — here $x = -\frac{-3}{1} = 3$ and $y = \frac{2}{1} = 2$. No sketching or technology is needed for these two parts.
+</Aside>
+
+### Example 2: Solving a Rational Equation
+
+Solve $\frac{x + 2}{x - 1} = 3$.
+
+<details className="styled-details">
+  <summary>
+  <strong>View Solution</strong>
+  </summary>
+
+  <Steps>
+    1. Multiply both sides by the denominator, $x - 1$: $x + 2 = 3(x - 1)$.
+    2. Expand the right-hand side: $x + 2 = 3x - 3$.
+    3. Rearrange to collect the $x$-terms: $2 + 3 = 3x - x$, so $5 = 2x$.
+    4. Divide by $2$: $x = \frac{5}{2}$.
+    5. Check that $x \neq 1$, so the denominator is not zero — $x = \frac{5}{2}$ is valid.
+  </Steps>
+</details>
+
+<Aside type="caution" title="Always Check the Denominator">
+  Multiplying through by $x - 1$ assumes $x \neq 1$. Any solution that makes the original denominator zero must be rejected, even if it satisfies the multiplied-out equation.
+</Aside>
+
+<SteveTip title="Multiply First, Then It Is Just Linear">
+  A rational equation with linear numerator and denominator becomes a linear equation once you clear the denominator. Do that first, solve as normal, then check the denominator — do not try to rearrange the fraction term by term.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -270,3 +320,40 @@ To sketch a rational function by hand, follow a strict checklist:
 </Tabs>
 
 <SmartAIGenerator topic="Applying rational functions to economic and contextual average cost models" />
+
+<Tabs>
+  <TabItem label="📝 Question 4: Asymptotes and Intercepts of a Rational Function">
+    Consider the rational function $f(x) = \dfrac{3x - 5}{2x + 1}$.
+
+    a) Write down the equation of the vertical asymptote.  
+    b) Write down the equation of the horizontal asymptote.  
+    c) Find the coordinates of the $x$-intercept and $y$-intercept.
+  </TabItem>
+  <TabItem label="✅ Solution 4">
+    <Steps>
+      1. **Part a — vertical asymptote:** set the denominator equal to zero: $2x + 1 = 0$, so $x = -\frac{1}{2}$.
+      2. **Part b — horizontal asymptote:** compare the leading coefficients: $y = \frac{3}{2}$.
+      3. **Part c — $y$-intercept:** set $x = 0$, so $y = \frac{3(0) - 5}{2(0) + 1} = -5$. The $y$-intercept is $(0, -5)$.
+      4. **Part c — $x$-intercept:** set the numerator equal to zero: $3x - 5 = 0$, so $x = \frac{5}{3}$. The $x$-intercept is $\left(\frac{5}{3}, 0\right)$.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+<SmartAIGenerator topic="Finding asymptotes and intercepts of rational functions" />
+
+<Tabs>
+  <TabItem label="📝 Question 5: Solving a Rational Equation">
+    Solve $\dfrac{2x - 3}{x + 2} = 4$, stating any restriction on $x$.
+  </TabItem>
+  <TabItem label="✅ Solution 5">
+    <Steps>
+      1. The denominator cannot be zero, so $x \neq -2$.
+      2. Multiply both sides by $x + 2$: $2x - 3 = 4(x + 2)$.
+      3. Expand and rearrange: $2x - 3 = 4x + 8$, so $-11 = 2x$.
+      4. Divide by $2$: $x = -\frac{11}{2}$.
+      5. Check the restriction: $-\frac{11}{2} \neq -2$, so $x = -\frac{11}{2}$ is valid.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+<SmartAIGenerator topic="Solving rational equations and checking for extraneous solutions" />

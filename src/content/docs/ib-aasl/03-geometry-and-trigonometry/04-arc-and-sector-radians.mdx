@@ -181,6 +181,45 @@ $$
 
 ---
 
+## Worked Examples
+
+### Example 1: Arc Length and Sector Area
+
+A sector has radius $5$ cm and central angle $1.2$ rad. Find the arc length and the area of the sector.
+
+<details className="styled-details">
+  <summary>View Step-by-Step Solution</summary>
+  <Steps>
+    1. **Confirm the angle is in radians:** $1.2$ rad is already in radians, so $l = r\theta$ and $A = \frac{1}{2}r^2\theta$ can be used directly.
+    2. **Arc length:** $l = r\theta = 5 \times 1.2 = 6$ cm.
+    3. **Sector area:** $A = \frac{1}{2}r^2\theta = \frac{1}{2} \times 25 \times 1.2 = 12.5 \times 1.2 = 15$ cm².
+  </Steps>
+</details>
+
+<Aside type="tip" title="Why Radians Make This Easy">
+In degrees you would first write the sector as a fraction $\frac{\theta^\circ}{360}$ of the full circle. In radians the full circle is $2\pi$, so the fraction $\frac{\theta}{2\pi}$ collapses directly into $l = r\theta$ and $A = \frac{1}{2}r^2\theta$ — no fraction needed.
+</Aside>
+
+### Example 2: Converting Degrees to Radians
+
+Convert $150^\circ$ to radians, leaving your answer in terms of $\pi$.
+
+<details className="styled-details">
+  <summary>View Step-by-Step Solution</summary>
+  <Steps>
+    1. **Use the conversion factor:** Degrees to radians means multiplying by $\frac{\pi}{180}$.
+    2. **Substitute:** $150 \times \frac{\pi}{180} = \frac{150\pi}{180}$.
+    3. **Simplify the fraction** (divide numerator and denominator by $30$): $\frac{150\pi}{180} = \frac{5\pi}{6}$.
+    4. **State the answer:** $150^\circ = \frac{5\pi}{6}$ rad.
+  </Steps>
+</details>
+
+<SteveTip title="Keep Exact Answers in Terms of $\pi$">
+Unless the question asks for a decimal, leave conversions as exact multiples of $\pi$ (like $\frac{5\pi}{6}$). Cancelling first and keeping $\pi$ symbolic avoids rounding errors in later steps that use $l = r\theta$ or $A = \frac{1}{2}r^2\theta$.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -596,6 +635,38 @@ $$
        \end{aligned}
        $$
 </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q9: Arc Length, Area and Perimeter">
+    A sector of a circle has radius $7$ cm and central angle $0.9$ rad.
+
+    **a)** Calculate the length of the arc.  
+    **b)** Calculate the area of the sector.  
+    **c)** Calculate the total perimeter of the sector.
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    **a) Arc length**
+    $$l = r\theta = 7 \times 0.9 = 6.3 \text{ cm}$$
+    **b) Sector area**
+    $$A = \frac{1}{2}r^2\theta = \frac{1}{2}(7)^2(0.9) = \frac{1}{2}(49)(0.9) = 22.05 \text{ cm}^2$$
+    **c) Perimeter**
+    The perimeter is the arc plus the two radii:
+    $$\text{Perimeter} = 6.3 + 2(7) = 6.3 + 14 = 20.3 \text{ cm}$$
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q10: Angle Conversions">
+    **a)** Convert $210^\circ$ to radians, leaving your answer in terms of $\pi$.  
+    **b)** Convert $\dfrac{2\pi}{5}$ radians to degrees.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    **a) Degrees to radians**
+    $$210 \times \frac{\pi}{180} = \frac{7\pi}{6} \text{ rad}$$
+    **b) Radians to degrees**
+    $$\frac{2\pi}{5} \times \frac{180}{\pi} = \frac{2 \times 180}{5} = 72^\circ$$
   </TabItem>
 </Tabs>
 

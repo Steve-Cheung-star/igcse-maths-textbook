@@ -115,6 +115,45 @@ Always check the top right corner of your TI-Nspire screen before starting an ex
 
 ---
 
+## Worked Examples
+
+### Example 1: Finding Two Sides from the Hypotenuse and an Angle
+
+In a right-angled triangle, the hypotenuse is $10$ cm and one acute angle is $40^\circ$. Find the opposite and adjacent sides.
+
+<details className="styled-details">
+  <summary>View Step-by-Step Solution</summary>
+  <Steps>
+    1. **Identify opposite and adjacent:** Relative to the $40^\circ$ angle, the side across from it is the opposite, and the side along the base next to the angle is the adjacent.
+    2. **Use SOH for the opposite:** $\sin 40^\circ = \frac{\text{Opposite}}{10}$, so $\text{Opposite} = 10\sin 40^\circ \approx 6.43$ cm.
+    3. **Use CAH for the adjacent:** $\cos 40^\circ = \frac{\text{Adjacent}}{10}$, so $\text{Adjacent} = 10\cos 40^\circ \approx 7.66$ cm.
+    4. **Check with Pythagoras:** $6.43^2 + 7.66^2 \approx 41.3 + 58.7 \approx 100 = 10^2$, so the values are consistent.
+  </Steps>
+</details>
+
+<Aside type="tip" title="Label Before You Substitute">
+Opposite and adjacent are defined relative to the angle you are using. Relabelling against the other acute angle swaps the two sides.
+</Aside>
+
+### Example 2: Finding an Angle from Opposite and Hypotenuse
+
+In a right-angled triangle, the opposite side is $5$ cm and the hypotenuse is $8$ cm. Find the acute angle.
+
+<details className="styled-details">
+  <summary>View Step-by-Step Solution</summary>
+  <Steps>
+    1. **Choose SOH:** The given sides are the opposite and the hypotenuse, so $\sin\theta = \frac{5}{8}$.
+    2. **Invert the sine:** $\theta = \sin^{-1}\left(\frac{5}{8}\right)$.
+    3. **Evaluate in degrees:** $\theta \approx 38.7^\circ$.
+  </Steps>
+</details>
+
+<SteveTip title="Inverse Trig Means the Calculator Works Backwards">
+When the angle is unknown, the ratio is known and you need $\sin^{-1}$, $\cos^{-1}$ or $\tan^{-1}$ — the inverse buttons, not the plain trig keys. Make sure the calculator is in DEG mode for Topic 3.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -399,3 +438,26 @@ Always check the top right corner of your TI-Nspire screen before starting an ex
 </Tabs>
 
 <SmartAIGenerator topic="Using the sine rule to find missing sides and calculate perimeter" />
+
+<Tabs>
+  <TabItem label="📝 Question 9: Sides from Hypotenuse and Angle">
+    In a right-angled triangle, the hypotenuse is $15$ cm and one acute angle is $35^\circ$.
+
+    a) Calculate the length of the opposite side.
+    b) Calculate the length of the adjacent side.
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    **a)** SOH: $\text{Opposite} = 15\sin 35^\circ \approx 8.60$ cm.
+
+    **b)** CAH: $\text{Adjacent} = 15\cos 35^\circ \approx 12.3$ cm.
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 10: Angle from Opposite and Hypotenuse">
+    In a right-angled triangle, the opposite side is $7$ cm and the hypotenuse is $11$ cm. Calculate the size of the acute angle.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    SOH gives $\sin\theta = \frac{7}{11}$, so $\theta = \sin^{-1}\left(\frac{7}{11}\right) \approx 39.5^\circ$.
+  </TabItem>
+</Tabs>

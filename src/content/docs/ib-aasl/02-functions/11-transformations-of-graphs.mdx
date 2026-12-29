@@ -114,6 +114,52 @@ You can use your GDC to quickly verify how a transformation behaves without re-t
 
 ---
 
+## Worked Examples
+
+### Example 1: Range of a Transformed Sine Function
+
+Let $f(x) = 2\sin(3x) + 4$. The range of $f$ is $k \leqslant f(x) \leqslant m$. Find $k$ and $m$. (IB AA SL, 2019 Paper 2)
+
+<details className="styled-details">
+  <summary>
+  <strong>View Solution</strong>
+  </summary>
+
+  <Steps>
+    1. Recall that $-1 \leqslant \sin(3x) \leqslant 1$ for all $x$.
+    2. Multiply by $2$: $-2 \leqslant 2\sin(3x) \leqslant 2$.
+    3. Add $4$: $2 \leqslant 2\sin(3x) + 4 \leqslant 6$.
+    4. Therefore, $k = 2$ and $m = 6$.
+  </Steps>
+</details>
+
+<Aside type="tip" title="Midline and Amplitude">
+  For $A\sin(Bx) + C$, the range is $C - |A| \leqslant y \leqslant C + |A|$. Here the midline is $y = 4$ and the amplitude is $2$, giving $2 \leqslant f(x) \leqslant 6$ directly.
+</Aside>
+
+### Example 2: Writing a Composite Transformation in Standard Form
+
+Let $f(x) = 2\sin(3x) + 4$ and let $g(x) = 5f(2x)$. Write $g$ as $g(x) = 10\sin(bx) + c$. Find $b$ and $c$, and the period of $g$. (IB AA SL, 2019 Paper 2)
+
+<details className="styled-details">
+  <summary>
+  <strong>View Solution</strong>
+  </summary>
+
+  <Steps>
+    1. Substitute $2x$ for $x$ in $f$: $f(2x) = 2\sin(3(2x)) + 4 = 2\sin(6x) + 4$.
+    2. Multiply by $5$: $g(x) = 5(2\sin(6x) + 4) = 10\sin(6x) + 20$.
+    3. Comparing with $g(x) = 10\sin(bx) + c$, read off $b = 6$ and $c = 20$.
+    4. The period is $\frac{2\pi}{b} = \frac{2\pi}{6} = \frac{\pi}{3}$.
+  </Steps>
+</details>
+
+<SteveTip title="Inside and Outside, Separately">
+  Do the horizontal change inside the brackets first ($3x$ becomes $6x$), then expand the vertical stretch outside. Keeping the two apart prevents the common error of multiplying the $4$ by only part of the expression.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -331,3 +377,37 @@ You can use your GDC to quickly verify how a transformation behaves without re-t
 </Tabs>
 
 <SmartAIGenerator topic="Reverse engineering transformation equations and checking order of operations" />
+
+<Tabs>
+  <TabItem label="📝 Question 9: Range and Period of a Cosine Function">
+    Let $h(x) = 3\cos(2x) - 1$.
+
+    a) Write down the range of $h$, in the form $k \leqslant h(x) \leqslant m$.
+
+    b) Find the period of $h$.
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    **a)** Since $-1 \leqslant \cos(2x) \leqslant 1$, multiply by $3$ to get $-3 \leqslant 3\cos(2x) \leqslant 3$, then subtract $1$: $-4 \leqslant h(x) \leqslant 2$. So $k = -4$ and $m = 2$.
+
+    **b)** The period is $\frac{2\pi}{2} = \pi$.
+  </TabItem>
+</Tabs>
+
+<SmartAIGenerator topic="Finding the range and period of transformed cosine functions" />
+
+<Tabs>
+  <TabItem label="📝 Question 10: Range of a Transformed Sine Function">
+    Let $f(x) = \sin(x)$ and let $g(x) = 4f(3x) + 2$.
+
+    a) Write $g$ in the form $A\sin(bx) + c$, and state the values of $A$, $b$ and $c$.
+
+    b) Write down the range of $g$, and find its period.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    **a)** $g(x) = 4\sin(3x) + 2$, so $A = 4$, $b = 3$ and $c = 2$.
+
+    **b)** Since $-1 \leqslant \sin(3x) \leqslant 1$, multiply by $4$ and add $2$: $-2 \leqslant g(x) \leqslant 6$. The period is $\frac{2\pi}{3}$.
+  </TabItem>
+</Tabs>
+
+<SmartAIGenerator topic="Writing transformed sine functions in standard form and finding their range and period" />

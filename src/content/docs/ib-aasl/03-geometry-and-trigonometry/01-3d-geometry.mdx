@@ -222,6 +222,46 @@ Always draw the 2D cross-section flat on your page before applying trigonometry!
 
 ---
 
+## Worked Examples
+
+### Example 1: Space Diagonal of a Cuboid
+
+A cuboid has dimensions $3$ cm, $4$ cm and $12$ cm. Find the length of its space diagonal.
+
+<details className="styled-details">
+  <summary>View Step-by-Step Solution</summary>
+  <Steps>
+    1. **Place the cuboid in coordinates:** Let the cuboid run from $(0, 0, 0)$ to $(3, 4, 12)$, so the space diagonal joins these two opposite corners.
+    2. **Use the 3D distance formula:** $d = \sqrt{(3 - 0)^2 + (4 - 0)^2 + (12 - 0)^2}$.
+    3. **Substitute and square each difference:** $d = \sqrt{9 + 16 + 144}$.
+    4. **Add and simplify:** $d = \sqrt{169} = 13$ cm.
+  </Steps>
+</details>
+
+<Aside type="tip" title="Two Applications of Pythagoras">
+The 3D distance formula is Pythagoras applied twice: first for the base diagonal, then again with the vertical edge. Adding all three squares at once gives the same result.
+</Aside>
+
+### Example 2: Angle Between a Space Diagonal and the Base
+
+For the same cuboid with dimensions $3$ cm by $4$ cm by $12$ cm, find the angle between the space diagonal and the base.
+
+<details className="styled-details">
+  <summary>View Step-by-Step Solution</summary>
+  <Steps>
+    1. **Find the projection on the base:** The projection of the space diagonal onto the base is the base diagonal, $\sqrt{3^2 + 4^2} = \sqrt{9 + 16} = \sqrt{25} = 5$ cm.
+    2. **Form the right-angled triangle:** The vertical edge of length $12$ cm is perpendicular to the base, so it forms a right-angled triangle with the base diagonal. The diagonal is the hypotenuse.
+    3. **Use TOA:** The height $12$ is opposite the required angle and the base diagonal $5$ is adjacent, so $\tan\theta = \frac{12}{5}$.
+    4. **Invert the tangent:** $\theta = \tan^{-1}\left(\frac{12}{5}\right) \approx 67.4^\circ$.
+  </Steps>
+</details>
+
+<SteveTip title="Angle with a Plane Means Angle with Its Projection">
+Never measure the angle between the diagonal and a base edge. Drop a perpendicular and use the diagonal's shadow — the projection — on the plane. The required angle is always between the line and that projection.
+</SteveTip>
+
+---
+
 ## Comprehensive Practice Questions
 
 <Tabs>
@@ -654,5 +694,38 @@ Always draw the 2D cross-section flat on your page before applying trigonometry!
     $$ r = \sqrt[3]{\frac{150}{13\pi}} $$
     
     The exact radius is $\sqrt[3]{\frac{150}{13\pi}}$ cm (approx 1.54 cm).
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q16: Cuboid Diagonal and Angle with the Base">
+    A cuboid has dimensions $4$ cm, $6$ cm and $8$ cm.
+
+    a) Calculate the length of the space diagonal.
+    b) Calculate the angle between the space diagonal and the base.
+  </TabItem>
+  <TabItem label="✅ Solution 16">
+    **a)** The space diagonal joins $(0, 0, 0)$ to $(4, 6, 8)$:
+    $$ d = \sqrt{4^2 + 6^2 + 8^2} = \sqrt{16 + 36 + 64} = \sqrt{116} = 2\sqrt{29} \approx 10.8 \text{ cm} $$
+
+    **b)** The projection of the diagonal on the base is the base diagonal:
+    $$ \sqrt{4^2 + 6^2} = \sqrt{52} $$
+    The vertical edge of length $8$ cm is opposite the required angle and the base diagonal is adjacent:
+    $$ \tan\theta = \frac{8}{\sqrt{52}} \implies \theta = \tan^{-1}\left(\frac{8}{\sqrt{52}}\right) \approx 48.0^\circ $$
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q17: Distance and Midpoint in 3D">
+    Consider the points $A(1, 2, 3)$ and $B(6, 10, 9)$.
+
+    a) Find the exact distance between $A$ and $B$.
+    b) Find the coordinates of the midpoint of $AB$.
+  </TabItem>
+  <TabItem label="✅ Solution 17">
+    **a)** $$ d = \sqrt{(6 - 1)^2 + (10 - 2)^2 + (9 - 3)^2} = \sqrt{25 + 64 + 36} = \sqrt{125} = 5\sqrt{5} \text{ units} $$
+
+    **b)** Average each coordinate:
+    $$ M = \left( \frac{1 + 6}{2}, \frac{2 + 10}{2}, \frac{3 + 9}{2} \right) = (3.5, 6, 6) $$
   </TabItem>
 </Tabs>

@@ -168,6 +168,54 @@ Don't guess coordinates by just looking at the screen! Use the built-in intersec
 
 ---
 
+## Worked Examples
+
+### Example 1: Key Features of a Quadratic
+
+Let $f(x) = x^2 - 4x + 1$. State the domain and range of $f$, and find the $x$-intercepts, the $y$-intercept, and the turning point.
+
+<details className="styled-details">
+  <summary>
+  <strong>View Solution</strong>
+  </summary>
+
+  <Steps>
+    1. **Domain:** A polynomial is defined for every real input, so the domain is $x \in \mathbb{R}$.
+    2. **Turning point:** Complete the square: $f(x) = (x - 2)^2 - 4 + 1 = (x - 2)^2 - 3$. The vertex is therefore at $(2, -3)$, a minimum since the $x^2$ coefficient is positive.
+    3. **Range:** The graph opens upwards from its minimum value of $-3$, so $y \geqslant -3$.
+    4. **$x$-intercepts:** Solve $x^2 - 4x + 1 = 0$ using the quadratic formula: $x = \frac{4 \pm \sqrt{16 - 4}}{2} = \frac{4 \pm \sqrt{12}}{2} = 2 \pm \sqrt{3}$. The intercepts are $(2 - \sqrt{3}, 0)$ and $(2 + \sqrt{3}, 0)$.
+    5. **$y$-intercept:** Substitute $x = 0$: $f(0) = 1$. The $y$-intercept is $(0, 1)$.
+  </Steps>
+</details>
+
+<Aside type="tip" title="Complete the Square First">
+  Completing the square gives the vertex and the range in one move. Read the vertex off $(x - h)^2 + k$ as $(h, k)$, then use the sign of the $x^2$ coefficient to decide whether the range is $y \geqslant k$ or $y \leqslant k$.
+</Aside>
+
+### Example 2: Asymptotes of $g(x) = \dfrac{1}{x}$
+
+State the domain and range of $g(x) = \frac{1}{x}$, and find its asymptotes.
+
+<details className="styled-details">
+  <summary>
+  <strong>View Solution</strong>
+  </summary>
+
+  <Steps>
+    1. **Vertical asymptote:** $g$ is undefined where the denominator is zero: $x = 0$. This is the vertical asymptote.
+    2. **Horizontal asymptote:** As $x \to \pm\infty$, $\frac{1}{x} \to 0$, so the graph approaches $y = 0$ but never reaches it. This is the horizontal asymptote.
+    3. **Domain:** Every real input except the one that makes the function undefined: $x \in \mathbb{R}$, $x \neq 0$.
+    4. **Range:** Every real output except the horizontal-asymptote value: $y \in \mathbb{R}$, $y \neq 0$.
+    5. **Intercepts:** There are none — the graph never crosses $x = 0$ (the vertical asymptote) and never crosses $y = 0$ (the horizontal asymptote).
+  </Steps>
+</details>
+
+<Aside type="caution" title="Write the Full Equation">
+  State asymptotes as $x = 0$ and $y = 0$, not just $0$. An asymptote is a line, and examiners mark the equation of the line, not a bare number.
+</Aside>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -261,6 +309,47 @@ Don't guess coordinates by just looking at the screen! Use the built-in intersec
        \end{aligned}
        $$
        The total quantity supplied is 300 kilograms.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 4: Key Features of a Quadratic">
+    Let $h(x) = x^2 + 6x + 5$.
+
+    **a)** State the domain of $h$.
+
+    **b)** Find the coordinates of the turning point, and state whether it is a maximum or a minimum.
+
+    **c)** State the range of $h$.
+
+    **d)** Find the coordinates of the $x$-intercepts and the $y$-intercept.
+  </TabItem>
+  <TabItem label="✅ Solution 4">
+    <Steps>
+    1. **Part a:** A polynomial is defined for every real input, so the domain is $x \in \mathbb{R}$.
+    2. **Part b:** Complete the square: $h(x) = (x + 3)^2 - 9 + 5 = (x + 3)^2 - 4$. The vertex is $(-3, -4)$, and since the $x^2$ coefficient is positive, it is a minimum.
+    3. **Part c:** The graph opens upwards from $-4$, so $y \geqslant -4$.
+    4. **Part d:** The $x$-intercepts come from $x^2 + 6x + 5 = 0$, which factorises as $(x + 5)(x + 1) = 0$, giving $(-5, 0)$ and $(-1, 0)$. The $y$-intercept is $(0, h(0)) = (0, 5)$.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 5: Asymptotes of a Rational Function">
+    Let $k(x) = \frac{2x + 4}{x - 1}$.
+
+    **a)** State the domain of $k$.
+
+    **b)** Find the coordinates of the $x$-intercept and the $y$-intercept.
+
+    **c)** State the equation of the vertical asymptote and the equation of the horizontal asymptote.
+  </TabItem>
+  <TabItem label="✅ Solution 5">
+    <Steps>
+    1. **Part a:** $k$ is undefined where the denominator is zero: $x - 1 = 0$, so $x = 1$. The domain is $x \in \mathbb{R}$, $x \neq 1$.
+    2. **Part b:** The $x$-intercept is where the numerator is zero: $2x + 4 = 0$, so $x = -2$, giving $(-2, 0)$. The $y$-intercept is $k(0) = \frac{4}{-1} = -4$, giving $(0, -4)$.
+    3. **Part c:** The vertical asymptote is $x = 1$. As $x$ becomes large, the lower-order terms matter less and $k(x)$ behaves like $\frac{2x}{x} = 2$, so the horizontal asymptote is $y = 2$.
     </Steps>
   </TabItem>
 </Tabs>

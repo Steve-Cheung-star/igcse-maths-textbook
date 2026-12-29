@@ -118,6 +118,47 @@ When a problem involves multiple locations, draw a new North line at *every* poi
 
 ---
 
+## Worked Examples
+
+### Example 1: The Sine Rule
+
+In a triangle $ABC$, $A = 65^\circ$, $a = 12$ and $B = 40^\circ$. Find $b$.
+
+<details className="styled-details">
+  <summary>View Step-by-Step Solution</summary>
+  <Steps>
+    1. **Choose the Sine Rule:** We know an angle and its opposite side ($A$ and $a$), and we want the side opposite another known angle ($B$ and $b$). This is a Sine Rule situation.
+    2. **Write the proportion:** $\frac{b}{\sin B} = \frac{a}{\sin A}$, so $\frac{b}{\sin 40^\circ} = \frac{12}{\sin 65^\circ}$.
+    3. **Rearrange for $b$:** $b = \frac{12 \sin 40^\circ}{\sin 65^\circ}$.
+    4. **Calculate, keeping full precision until the final step:** $b \approx \frac{12 \times 0.6428}{\,0.9063} \approx 8.51$.
+  </Steps>
+</details>
+
+<Aside type="tip" title="Sine Rule Checklist">
+First check that you have a known angle–opposite-side pair and that the unknown side is opposite a known angle. If the angle opposite the unknown side is missing, find it from the angle sum first.
+</Aside>
+
+### Example 2: The Cosine Rule
+
+In a triangle $ABC$, $a = 5$, $b = 7$ and $C = 110^\circ$. Find $c$.
+
+<details className="styled-details">
+  <summary>View Step-by-Step Solution</summary>
+  <Steps>
+    1. **Choose the Cosine Rule:** We know two sides ($a$ and $b$) and the included angle $C$, and we want the third side $c$.
+    2. **Write the Cosine Rule:** $c^2 = a^2 + b^2 - 2ab\cos C$.
+    3. **Substitute the values:** $c^2 = 5^2 + 7^2 - 2 \times 5 \times 7 \cos 110^\circ$.
+    4. **Evaluate, remembering $\cos 110^\circ$ is negative:** $c^2 = 25 + 49 - 70 \times (-0.3420) \approx 74 + 23.9 \approx 97.9$.
+    5. **Take the positive square root** (a length cannot be negative): $c = \sqrt{97.9} \approx 9.90$.
+  </Steps>
+</details>
+
+<SteveTip title="Obtuse Angles and the Cosine Rule">
+When $C > 90^\circ$, $\cos C$ is negative, so the $-2ab\cos C$ term *adds* to $a^2 + b^2$. If your $c^2$ comes out smaller than $a^2 + b^2$ for an obtuse included angle, you have likely dropped the sign.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -440,5 +481,45 @@ When a problem involves multiple locations, draw a new North line at *every* poi
     * The bearing to A is 135° clockwise, plus the interior angle of 34.4° down to the line CB.
     * $\text{Bearing} = 135^\circ + 34.4^\circ = 169.4^\circ$.
     The required bearing is **169°**.
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q9: Sine Rule (Finding a Side)">
+    In a triangle $ABC$, $A = 52^\circ$, $a = 9$ and $C = 38^\circ$.
+
+    **a)** Find $b$.  
+    **b)** Hence, find the area of the triangle.
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    **a) Finding $b$**
+
+    Use the Sine Rule with the known angle-opposite-side pair $A$ and $a$:
+
+    $\frac{b}{\sin 38^\circ} = \frac{9}{\sin 52^\circ}$, so $b = \frac{9 \sin 38^\circ}{\sin 52^\circ} \approx 7.03$.
+
+    **b) Area**
+
+    First find $B = 180^\circ - 52^\circ - 38^\circ = 90^\circ$. Then use $\text{Area} = \frac{1}{2}ab\sin C$:
+
+    $\text{Area} = \frac{1}{2}(9)(7.0316\ldots)\sin 38^\circ \approx 19.4$.
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q10: Cosine Rule (Obtuse Included Angle)">
+    In a triangle $ABC$, $b = 6$, $c = 9$ and $A = 95^\circ$.
+
+    **a)** Find $a$.  
+    **b)** Find the size of angle $B$, giving your answer to 3 significant figures.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    **a) Finding $a$**
+
+    Use the Cosine Rule (SAS): $a^2 = b^2 + c^2 - 2bc\cos A = 6^2 + 9^2 - 2(6)(9)\cos 95^\circ \approx 126.4$, so $a \approx 11.2$.
+
+    **b) Finding angle $B$**
+
+    Use the Sine Rule with the unrounded value of $a$: $\frac{\sin B}{b} = \frac{\sin A}{a}$, so $\sin B = \frac{6 \sin 95^\circ}{11.2433\ldots} \approx 0.5316$, giving $B \approx 32.1^\circ$.
   </TabItem>
 </Tabs>

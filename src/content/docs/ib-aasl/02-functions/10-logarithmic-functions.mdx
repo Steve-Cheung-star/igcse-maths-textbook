@@ -59,6 +59,53 @@ There are two main ways to solve complex equations on your GDC:
 
 ---
 
+## Worked Examples
+
+### Example 1: Solving a Logarithm Equation
+
+Solve $\log_2 x = 5$.
+
+<details className="styled-details">
+  <summary>
+  <strong>View Solution</strong>
+  </summary>
+
+  <Steps>
+    1. Rewrite the logarithm as an exponent: $\log_2 x = 5$ means $2^5 = x$.
+    2. Evaluate the power: $2^5 = 2 \times 2 \times 2 \times 2 \times 2 = 32$.
+    3. Check that the argument is valid: $32 > 0$, so it is a legitimate solution.
+    4. Therefore, $x = 32$.
+  </Steps>
+</details>
+
+<Aside type="tip" title="Definition First">
+  The fastest route with a logarithm equation is to undo the logarithm by rewriting it as a power with the same base. The argument of the logarithm becomes the power, and the right-hand side becomes the exponent.
+</Aside>
+
+### Example 2: Domain and Range of a Natural Logarithm
+
+Find the domain and range of $f(x) = \ln(x - 1)$.
+
+<details className="styled-details">
+  <summary>
+  <strong>View Solution</strong>
+  </summary>
+
+  <Steps>
+    1. For the domain, the argument of a logarithm must be positive: $x - 1 > 0$.
+    2. Solve the inequality: $x > 1$. The domain is $x > 1$.
+    3. As $x$ approaches $1$ from above, $x - 1$ approaches $0$, so $\ln(x - 1)$ decreases without bound.
+    4. As $x$ grows without bound, $\ln(x - 1)$ increases without bound.
+    5. The range is therefore all real numbers.
+  </Steps>
+</details>
+
+<Aside type="caution" title="The Argument Must Be Positive">
+  A logarithm is undefined when its argument is $0$ or negative. Always test the inequality on the whole argument, $x - 1$, not just on $x$.
+</Aside>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -243,3 +290,35 @@ There are two main ways to solve complex equations on your GDC:
 </Tabs>
 
 <SmartAIGenerator topic="Solving higher-order polynomial roots using a GDC for kinematics" />
+
+<Tabs>
+  <TabItem label="📝 Question 5: Solving Logarithm Equations">
+    Solve each equation, giving your answer in exact form.
+
+    a) $\log_2(x - 1) = 3$
+
+    b) $\log_3(x + 1) = 2$
+  </TabItem>
+  <TabItem label="✅ Solution 5">
+    **a)** Rewrite as a power: $x - 1 = 2^3 = 8$, so $x = 9$.
+
+    **b)** Rewrite as a power: $x + 1 = 3^2 = 9$, so $x = 8$.
+
+    Both arguments are positive, so both solutions are valid.
+  </TabItem>
+</Tabs>
+
+<SmartAIGenerator topic="Solving logarithm equations by rewriting as powers" />
+
+<Tabs>
+  <TabItem label="📝 Question 6: Domain and Range of a Logarithm">
+    Find the domain and range of $f(x) = \ln(2x + 4)$.
+  </TabItem>
+  <TabItem label="✅ Solution 6">
+    The argument must be positive: $2x + 4 > 0$, so $2x > -4$ and $x > -2$. The domain is $x > -2$.
+
+    As $x$ approaches $-2$ from above, $2x + 4$ approaches $0$ and $\ln(2x + 4)$ decreases without bound; as $x$ grows without bound, $\ln(2x + 4)$ increases without bound. The range is all real numbers.
+  </TabItem>
+</Tabs>
+
+<SmartAIGenerator topic="Finding the domain and range of natural logarithm functions" />
