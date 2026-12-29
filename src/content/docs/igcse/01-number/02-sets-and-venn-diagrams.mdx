@@ -375,6 +375,54 @@ The most important rule for 3-set problems is to **work from the inside out**. A
 
 ---
 
+## Worked Examples: Union, Intersection and Complement
+
+### Worked Example: $P \cup Q$, $P \cap Q$ and the Complement
+
+Let $U = \{1, 2, 3, 4, 5, 6, 8\}$, $P = \{1, 2, 3, 4, 5, 6\}$, and $Q = \{2, 4, 6, 8\}$.
+
+Find $P \cup Q$, $P \cap Q$, and $P \cap Q'$. Also find $P'$.
+
+<details className="styled-details">
+  <summary>View Step-by-Step Solution</summary>
+  <Steps>
+  1. **Union:** Combine every element that appears in $P$ or in $Q$, writing each element once.
+     $$P \cup Q = \{1, 2, 3, 4, 5, 6, 8\}$$
+  2. **Intersection:** Keep only the elements that appear in both lists.
+     $$P \cap Q = \{2, 4, 6\}$$
+  3. **$P \cap Q'$:** First find $Q'$, the elements of $U$ that are not in $Q$: $Q' = \{1, 3, 5\}$. Then keep the elements that are in both $P$ and $Q'$. All three of these are in $P$, so
+     $$P \cap Q' = \{1, 3, 5\}$$
+     On a Venn diagram this is the part of the $P$ circle that lies outside the $Q$ circle, the $P$-only region.
+  4. **Complement:** $P'$ means everything in $U$ that is not in $P$. The only element of $U$ missing from $P$ is $8$, so
+     $$P' = \{8\}$$
+     Do not confuse $P'$ with $P \cap Q'$: the prime alone looks at the whole universal set, while $P \cap Q'$ also restricts attention to $P$.
+  </Steps>
+</details>
+
+<Aside type="caution" title="The Complement Always Depends on $U$">
+$P'$ is not fixed by $P$ alone. Change the universal set and $P'$ changes, even when $P$ stays the same. Always state, or check, which $U$ the question is using before listing a complement.
+</Aside>
+
+### Worked Example: Reading $P \cap Q' = \{a, b\}$
+
+Suppose $P \cap Q' = \{a, b\}$.
+
+<details className="styled-details">
+  <summary>View Interpretation</summary>
+  <Steps>
+  1. Read the symbol from right to left in parts: $Q'$ means the elements of $U$ that are not in $Q$, and $P \cap Q'$ means the elements that are in both $P$ and $Q'$.
+  2. So $a$ and $b$ are in $P$, but neither of them is in $Q$.
+  3. On a two-set Venn diagram, place $a$ and $b$ inside the $P$ circle but outside the $Q$ circle, in the part of the $P$ circle that does not overlap with $Q$.
+  4. This does **not** tell you everything about $P$ or about $Q$. The overlap $P \cap Q$ and the $Q$-only region could contain other elements. The given information only fixes the $P$-only region.
+  </Steps>
+</details>
+
+<SteveTip title="Say Which Region You Mean">
+When you explain a set expression in words, name the region: overlap, $P$-only, $Q$-only, or outside both circles. Examiners give method marks for a correct region description even when a list has a slip.
+</SteveTip>
+
+---
+
 ## Practice Problems
 
 <Tabs>
@@ -486,5 +534,68 @@ The most important rule for 3-set problems is to **work from the inside out**. A
   </TabItem>
 </Tabs>
 
+
+<Tabs>
+  <TabItem label="📝 Question 6: Set Operations with a Universe (Core)">
+    Let $U = \{1, 2, 3, 4, 5, 6, 7, 8, 9, 10\}$, $P = \{1, 3, 5, 7, 9\}$, and $Q = \{2, 3, 5, 7\}$.
+
+    List the elements of:
+
+    1. $P \cup Q$
+    2. $P \cap Q$
+    3. $P'$
+    4. $Q'$
+    5. $P \cap Q'$
+
+    Give the value of $n(P \cup Q)'$.
+  </TabItem>
+  <TabItem label="✅ Solution 6">
+    1. **$P \cup Q = \{1, 2, 3, 5, 7, 9\}$:** all elements from either set, each written once.
+    2. **$P \cap Q = \{3, 5, 7\}$:** the elements common to both sets.
+    3. **$P' = \{2, 4, 6, 8, 10\}$:** the elements of $U$ that are not in $P$.
+    4. **$Q' = \{1, 4, 6, 8, 9, 10\}$:** the elements of $U$ that are not in $Q$.
+    5. **$P \cap Q' = \{1, 9\}$:** in $P$ but not in $Q$, the $P$-only region.
+    6. $(P \cup Q)'$ is the elements of $U$ outside both sets, namely $\{4, 6, 8, 10\}$, so $\boldsymbol{n(P \cup Q)' = 4}$.
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 7: Two-Set Counting (Extended)">
+    In a survey of 20 people, 12 people chose option $P$, 9 people chose option $Q$, and 4 people chose both options.
+
+    Find:
+
+    1. How many people chose only $P$?
+    2. How many people chose only $Q$?
+    3. How many people chose at least one of $P$ or $Q$?
+    4. How many people chose neither $P$ nor $Q$?
+  </TabItem>
+  <TabItem label="✅ Solution 7">
+    1. Only $P$: subtract the overlap from the total for $P$: $12 - 4 = \boldsymbol{8}$.
+    2. Only $Q$: subtract the overlap from the total for $Q$: $9 - 4 = \boldsymbol{5}$.
+    3. At least one: add the three inside regions, $8 + 4 + 5 = \boldsymbol{17}$, which is $n(P \cup Q)$.
+    4. Neither: subtract from the survey total: $20 - 17 = \boldsymbol{3}$, which is $n(P \cup Q)'$.
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 8: Complement Notation and Regions (Extended)">
+    In a Venn diagram for sets $P$ and $Q$, the regions contain the following elements:
+
+    * $P \cap Q' = \{a, b\}$
+    * $P \cap Q = \{c\}$
+    * $Q \cap P' = \{d, e\}$
+    * $(P \cup Q)' = \{f\}$
+
+    Find $P$, $Q$, and $U$. State $n(P \cup Q)$ and $n(P')$.
+  </TabItem>
+  <TabItem label="✅ Solution 8">
+    1. $P$ is the $P$-only region together with the overlap: $\boldsymbol{P = \{a, b, c\}}$.
+    2. $Q$ is the $Q$-only region together with the overlap: $\boldsymbol{Q = \{c, d, e\}}$.
+    3. $U$ is every region together: $\boldsymbol{U = \{a, b, c, d, e, f\}}$.
+    4. $P \cup Q = \{a, b, c, d, e\}$, so $\boldsymbol{n(P \cup Q) = 5}$.
+    5. $P' = \{d, e, f\}$, so $\boldsymbol{n(P') = 3}$.
+  </TabItem>
+</Tabs>
 
 <QuizWidget code="E1.2" />

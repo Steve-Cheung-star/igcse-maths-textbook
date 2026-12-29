@@ -262,6 +262,53 @@ Be careful when the "base" isn't a whole integer, or when the index is both nega
 
 ---
 
+<section className="lesson-chunk">
+## Worked Examples
+
+### Past Paper Example: Brackets and a Decimal Power
+
+**Source:** Cambridge IGCSE Mathematics (0606), 2023, 06 TZ1 Paper 2, Question 1, 3 marks.
+
+Insert one pair of brackets to make the statement correct.
+
+$$3 \times 7 + 2 + 9 = 36$$
+
+Work out $(0.2)^3$.
+
+<details className="styled-details">
+<summary>View the past-paper solution</summary>
+<Steps>
+1. Try the brackets around $7 + 2 + 9$. Then $3 \times (7 + 2 + 9) = 3 \times 18 = 36$, which is correct.
+2. Check the other obvious try: $(3 \times 7) + 2 + 9 = 21 + 11 = 32$, which is not $36$, so only the first placement works.
+3. For the decimal power, write $(0.2)^3 = 0.2 \times 0.2 \times 0.2$.
+4. Multiply in stages: $0.2 \times 0.2 = 0.04$, then $0.04 \times 0.2 = 0.008$.
+</Steps>
+</details>
+
+<Aside type="caution" title="Test Brackets, Do Not Guess">
+Brackets change the order of operations. If your first placement does not give the required total, try the next natural placement and check it numerically before moving on. One correct placement is enough, but a wrong guess earns no mark.
+</Aside>
+
+### Textbook-Style Example: Powers Before Multiplication
+
+Work out $3^2 \times 2 - 0.4^2$.
+
+<details className="styled-details">
+<summary>View the worked solution</summary>
+<Steps>
+1. Do the powers first: $3^2 = 9$ and $0.4^2 = 0.4 \times 0.4 = 0.16$.
+2. Now multiply: $9 \times 2 = 18$.
+3. Subtract: $18 - 0.16 = 17.84$.
+</Steps>
+</details>
+
+<SteveTip title="Decimal Powers: Count the Decimal Places">
+When you multiply decimals, add the numbers of decimal places. $0.2^3$ has three factors with one decimal place each, so the answer has three decimal places: $0.008$. The leading zeros matter.
+</SteveTip>
+</section>
+
+---
+
 ## Practice Problems
 
 <Tabs>
@@ -370,5 +417,56 @@ Be careful when the "base" isn't a whole integer, or when the index is both nega
   </TabItem>
 </Tabs>
 
+
+<Tabs>
+  <TabItem label="📝 Question 6: Brackets and Decimal Powers (Core)">
+
+    * **a)** Insert one pair of brackets to make the statement correct: $2 \times 6 + 4 = 20$.
+    * **b)** Work out $0.3^2$.
+    * **c)** Work out $0.4^3$.
+
+  </TabItem>
+  <TabItem label="✅ Solution 6">
+
+    * **a)** $2 \times (6 + 4) = 2 \times 10 = 20$.
+    * **b)** $0.3 \times 0.3 = 0.09$.
+    * **c)** $0.4 \times 0.4 \times 0.4 = 0.16 \times 0.4 = 0.064$.
+
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 7: Order of Operations with Powers (Core)">
+
+    * **a)** Calculate $3^2 + 2^3$.
+    * **b)** Calculate $2 \times 3^2 - 5^2$.
+    * **c)** Calculate $5 + 2^3 \times 3$.
+
+  </TabItem>
+  <TabItem label="✅ Solution 7">
+
+    * **a)** $9 + 8 = 17$.
+    * **b)** $2 \times 9 - 25 = 18 - 25 = -7$.
+    * **c)** $5 + 8 \times 3 = 5 + 24 = 29$.
+
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 8: Powers of Decimals and Fractions (Extended)">
+
+    * **a)** Evaluate $(0.2)^{-2}$.
+    * **b)** Evaluate $0.09^{\frac{1}{2}}$.
+    * **c)** Work out the exact value of $\left(\dfrac{3}{5}\right)^2 + 0.2^2$.
+
+  </TabItem>
+  <TabItem label="✅ Solution 8">
+
+    * **a)** $\dfrac{1}{0.2^2} = \dfrac{1}{0.04} = 25$.
+    * **b)** $\sqrt{0.09} = 0.3$.
+    * **c)** $\dfrac{9}{25} + 0.04 = 0.36 + 0.04 = 0.40$.
+
+  </TabItem>
+</Tabs>
 
 <QuizWidget code="E1.3" />

@@ -225,6 +225,27 @@ If you rounded $7.85557...$ to $7.86$ before dividing, you would still get a clo
 
 </details>
 
+### Example 3: Adding two square roots, to 3 significant figures
+
+Work out $\frac{\sqrt{3} + \sqrt{7}}{2}$, correct to 3 significant figures.
+
+<details className="styled-details">
+<summary>Show worked solution</summary>
+<Steps>
+1. **Evaluate $\sqrt{3}$ and keep the full display.** $\sqrt{3} = 1.7320508...$. Do not write down $1.73$ yet.
+2. **Evaluate $\sqrt{7}$ and keep the full display.** $\sqrt{7} = 2.6457513...$. Do not write down $2.65$ yet.
+3. **Add the two unrounded values.** $\sqrt{3} + \sqrt{7} = 4.3778021...$.
+4. **Divide by $2$, still without rounding.** $\frac{4.3778021...}{2} = 2.1889010...$.
+5. **Round only the final answer to 3 significant figures.** The first three significant figures are $2$, $1$ and $8$, and the next digit, $8$, rounds the $8$ up.
+</Steps>
+
+**Answer:** $2.19$
+</details>
+
+<Aside type="tip" title="Store it or type it in one go">
+The safest route is to type the whole expression into the calculator in one go, using the fraction template: $\sqrt{3} + \sqrt{7}$ on the top and $2$ underneath. If you must work in steps, use `ANS` to carry the unrounded value forward, or use the up arrow to copy the exact previous answer down. Rounding $\sqrt{3}$ to $1.732$ and $\sqrt{7}$ to $2.646$ first still gives $2.19$ here by luck, but in general early rounding can shift the final digit.
+</Aside>
+
 ---
 
 ## Practice Problems
@@ -331,6 +352,53 @@ You haven't covered these topics yet, but they will become huge parts of your ma
     3. Type `42` and make sure to close the bracket `)`.
     4. Hit equals to get the long decimal, then round it to 1 decimal place.
     **Answer:** 10.0 (from 10.0369...)
+  </TabItem>
+</Tabs>
+
+## More Practice: Calculator Drills
+
+### Part F: BIDMAS with Powers and Roots (Core)
+
+<Tabs>
+  <TabItem label="📝 Question 6">
+    * **a)** Work out $3 + 2 \times 4^2$.
+    * **b)** Work out $\sqrt{81} - 3^2$.
+    * **c)** Work out $\frac{(2 + 3)^2}{\sqrt{25}}$.
+  </TabItem>
+  <TabItem label="✅ Solution 6">
+    * **a)** Powers before multiplication: $2 \times 16 = 32$, then add $3$. **Answer: $35$**
+    * **b)** Roots and powers before subtraction: $9 - 9$. **Answer: $0$**
+    * **c)** Brackets first: $(2 + 3)^2 = 25$, and $\sqrt{25} = 5$. Then $25 \div 5$. **Answer: $5$**
+  </TabItem>
+</Tabs>
+
+### Part G: Significant-Figure Rounding Traps (Core)
+
+<Tabs>
+  <TabItem label="📝 Question 7">
+    * **a)** Work out $2.49 \times 10$, giving your answer to 2 significant figures.
+    * **b)** Work out $1.04 \times 10$, giving your answer to 2 significant figures.
+    * **c)** Work out $24.9 \div 2.5$, giving your answer to 2 significant figures.
+  </TabItem>
+  <TabItem label="✅ Solution 7">
+    * **a)** Calculator gives $24.9$. The first two significant figures are $2$ and $4$, and the next digit, $9$, rounds the $4$ up to $5$. **Answer: $25$**
+    * **b)** Calculator gives $10.4$. The first two significant figures are $1$ and $0$, and the next digit, $4$, leaves the $0$ unchanged. **Answer: $10$**
+    * **c)** Calculator gives $9.96$. The first two significant figures are $9$ and $9$, and the next digit, $6$, rounds the second $9$ up to $10$, carrying into the units place. **Answer: $10.0$**. The trailing zero shows two significant figures.
+  </TabItem>
+</Tabs>
+
+### Part H: Chained Calculations (Extended)
+
+<Tabs>
+  <TabItem label="📝 Question 8">
+    * **a)** Work out $100 \div 3 \times 6$, keeping the full value of $100 \div 3$ in the calculator.
+    * **b)** Work out $\sqrt{49} \times 2.5$, using `ANS` for the square root if you work in steps.
+    * **c)** Work out $12^2 \div (\sqrt{9} + 1)$.
+  </TabItem>
+  <TabItem label="✅ Solution 8">
+    * **a)** Do not round $100 \div 3$ to $33.3$ first. Keeping $33.333...$ and multiplying by $6$ gives exactly $200$. **Answer: $200$**
+    * **b)** $\sqrt{49} = 7$, then $7 \times 2.5$. **Answer: $17.5$**
+    * **c)** $12^2 = 144$ and $\sqrt{9} + 1 = 4$, so $144 \div 4$. **Answer: $36$**
   </TabItem>
 </Tabs>
 

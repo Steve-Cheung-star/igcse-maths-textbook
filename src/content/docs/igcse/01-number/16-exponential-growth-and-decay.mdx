@@ -127,6 +127,46 @@ Sometimes you are asked to compare two different investments or populations to s
 
 ---
 
+## Worked Examples
+
+<details className="styled-details">
+<summary>Worked Example 1: Depreciation of a Motor Bike (Past Paper)</summary>
+
+Each year the value of a motor bike decreases by $10\%$ of its value at the start of the year. At the start of 2019 its value was $\$2025$. Find the value at the end of 4 years, correct to the nearest dollar.
+
+*Source: 2019 11 TZ1 Paper 4, Q5 [10 marks].*
+
+<Steps>
+1.  **Find the multiplier:** The value decreases by $10\%$, so it keeps $90\%$. The multiplier is $1 - 0.10 = 0.90$.
+2.  **Set up the formula:** The value after $4$ years is $2025 \times 0.9^4$.
+3.  **Calculate:** $2025 \times 0.6561 = 1328.6025...$
+4.  **Round to the nearest dollar:** The value is $\$1329$.
+</Steps>
+
+<Aside type="caution" title="Percentage of what?">
+Each year's $10\%$ is taken from the value at the start of that year, not from the original $\$2025$. That is why repeated multiplication by $0.9$ is needed, rather than subtracting $10\%$ of $\$2025$ four times.
+</Aside>
+</details>
+
+<details className="styled-details">
+<summary>Worked Example 2: Population Growth</summary>
+
+A population of $5000$ grows by $8\%$ per year. Find the population after $3$ years.
+
+<Steps>
+1.  **Find the multiplier:** The population increases by $8\%$, so the new value is $108\%$ of the old. The multiplier is $1 + 0.08 = 1.08$.
+2.  **Set up the formula:** The population after $3$ years is $5000 \times 1.08^3$.
+3.  **Calculate:** $5000 \times 1.259712 = 6301.44...$
+4.  **Round to a whole person:** The population is about $6300$.
+</Steps>
+
+<SteveTip title="Growth and decay are the same skill">
+Only the multiplier changes: add the percentage for growth, subtract it for decay. If you write the multiplier correctly first, the rest of the question is just one power calculation.
+</SteveTip>
+</details>
+
+---
+
 ## Practice Problems
 
 <Tabs>
@@ -221,5 +261,44 @@ Sometimes you are asked to compare two different investments or populations to s
   </TabItem>
 </Tabs>
 
+
+<Tabs>
+  <TabItem label="📝 Question 7 (Core): Decay Multipliers">
+    * **a)** A washing machine costs $\$450$ and depreciates by $20\%$ each year. Find its value after $2$ years.
+    * **b)** A computer costs $\$3200$ and depreciates by $15\%$ each year. Find its value after $4$ years, correct to the nearest cent.
+    * **c)** A radioactive sample has mass $600$ g and decays by $10\%$ each hour. Find its mass after $5$ hours, correct to $1$ decimal place.
+  </TabItem>
+  <TabItem label="✅ Solution 7">
+    * **a)** Multiplier: $1 - 0.20 = 0.80$. Calculation: $450 \times 0.8^2 = 450 \times 0.64 = 288$. **Answer: $\$288$**
+    * **b)** Multiplier: $1 - 0.15 = 0.85$. Calculation: $3200 \times 0.85^4 = 3200 \times 0.52200625 = 1670.42$. **Answer: $\$1670.42$**
+    * **c)** Multiplier: $1 - 0.10 = 0.90$. Calculation: $600 \times 0.9^5 = 600 \times 0.59049 = 354.294...$ **Answer: $354.3$ g**
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 8 (Extended): Working Backwards">
+    * **a)** An investment grows by $6\%$ per year. After $3$ years it is worth $\$1191.02$. Find the amount originally invested.
+    * **b)** A car depreciates by $25\%$ each year. After $2$ years it is worth $\$3600$. Find its original price.
+    * **c)** A population grows by $10\%$ per year. After $4$ years it is $8784.60$. Find the original population.
+  </TabItem>
+  <TabItem label="✅ Solution 8">
+    * **a)** Let the original amount be $P$. Then $P \times 1.06^3 = 1191.02$, so $P = 1191.02 \div 1.06^3 = 1191.02 \div 1.191016$. **Answer: $\$1000$**
+    * **b)** Let the original price be $P$. Then $P \times 0.75^2 = 3600$, so $P = 3600 \div 0.5625$. **Answer: $\$6400$**
+    * **c)** Let the original population be $P$. Then $P \times 1.1^4 = 8784.60$, so $P = 8784.60 \div 1.4641$. **Answer: $6000$**
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 9 (Extended): Linear or Exponential?">
+    * **a)** Account A starts with $\$2000$ and increases by $\$150$ each year. Find its value after $10$ years.
+    * **b)** Account B starts with $\$2000$ and increases by $7\%$ each year. Find its value after $10$ years, correct to the nearest cent. Which account is worth more after $10$ years?
+    * **c)** A savings pot starts at $\$1000$ and increases linearly by $\$50$ per year. Another pot grows exponentially by $5\%$ per year from the same $\$1000$. Find both values after $20$ years and state which model gives the larger value.
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    * **a)** Linear, so add each year: $2000 + 10 \times 150 = 3500$. **Answer: $\$3500$**
+    * **b)** Exponential, multiplier $1.07$: $2000 \times 1.07^{10} = 2000 \times 1.967151... = 3934.30...$ **Answer: $\$3934.30$. Account B is worth more.**
+    * **c)** Linear: $1000 + 20 \times 50 = 2000$. Exponential: $1000 \times 1.05^{20} = 2653.30...$ **Answers: $\$2000$ and $\$2653.30$. The exponential model gives the larger value.**
+  </TabItem>
+</Tabs>
 
 <QuizWidget code="E1.16" />

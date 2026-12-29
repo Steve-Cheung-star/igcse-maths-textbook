@@ -281,6 +281,84 @@ Your Graphic Display Calculator (GDC) can quickly find graphical regions or solv
 
 ---
 
+## 5. Absolute-Value Inequalities
+
+The symbol $|a|$ is the **distance** of $a$ from zero on a number line. It is never negative, and $|a| = |-a|$.
+
+That distance idea gives two rules you will use constantly:
+
+* $|x| < k$ means $x$ is within distance $k$ of zero: $-k < x < k$.
+* $|x| > k$ means $x$ is more than distance $k$ from zero: $x < -k$ or $x > k$.
+
+For a more general expression, replace $x$ by the whole expression inside the bars, then solve the two separate inequalities. Watch the strictness: $|x| \leqslant k$ includes the endpoints, while $|x| < k$ does not.
+
+<Aside type="caution" title="Absolute Value Gives Two Answers">
+An inequality such as $|2x + 1| > 9$ has two ranges, not one. Writing only $x > 4$ loses half the marks. Always write both parts, joined by **or**.
+</Aside>
+
+### Worked Example: Reversing the Inequality When Dividing by a Negative
+
+Solve $-3x + 2 \leqslant 11$.
+
+<details className="styled-details">
+  <summary>View Step-by-Step Solution</summary>
+  <Steps>
+  1. Subtract 2 from both sides to isolate the term in $x$.
+     $$
+     \begin{aligned}
+     -3x + 2 - 2 &\leqslant 11 - 2 \\
+     -3x &\leqslant 9
+     \end{aligned}
+     $$
+  2. Divide both sides by $-3$. Because the divisor is negative, **flip** the inequality sign from $\leqslant$ to $\geqslant$.
+     $$
+     \begin{aligned}
+     x &\geqslant -3
+     \end{aligned}
+     $$
+  3. Check: $x = -3$ gives $11 \leqslant 11$, true. A value just below $-3$, such as $x = -4$, gives $14 \leqslant 11$, which is false. The flip was needed.
+  </Steps>
+</details>
+
+<Aside type="tip" title="Flip Only When Multiplying or Dividing by a Negative">
+Adding or subtracting any number, or multiplying or dividing by a positive number, never changes the direction of the inequality. The flip happens only for a negative multiplier or divisor.
+</Aside>
+
+### Worked Example: Past-Paper Absolute-Value Inequality
+
+**Past paper: 2024, 0606, TZ1, Paper 4, Q1 [12 marks] — final part only.** Solve the inequality $|2x + 1| > 9$.
+
+<details className="styled-details">
+  <summary>View Step-by-Step Solution</summary>
+  <Steps>
+  1. Split into two inequalities: $2x + 1 > 9$ or $2x + 1 < -9$. The second case is the negative-distance side of the number line.
+     $$
+     \begin{aligned}
+     2x + 1 &> 9 \\
+     2x &> 8 \\
+     x &> 4
+     \end{aligned}
+     \qquad\text{or}\qquad
+     \begin{aligned}
+     2x + 1 &< -9 \\
+     2x &< -10 \\
+     x &< -5
+     \end{aligned}
+     $$
+  2. Combine the two ranges with **or**, since $x$ satisfies one case or the other, never both at once.
+     $$
+     \boldsymbol{x < -5 \text{ or } x > 4}
+     $$
+  3. On a number line this is two separate rays: an open circle at $-5$ with an arrow to the left, and an open circle at $4$ with an arrow to the right. The middle values between $-5$ and $4$ do **not** satisfy the inequality.
+  </Steps>
+</details>
+
+<SteveTip title="Test a Value in the Gap">
+When your absolute-value answer has a gap, pick a number inside the gap and substitute it back into the original expression. If it fails, your split is right. If it passes, you have probably joined the parts with **and** by mistake.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 ### Solving Linear Inequalities
@@ -925,5 +1003,76 @@ Your Graphic Display Calculator (GDC) can quickly find graphical regions or solv
   </TabItem>
 </Tabs>
 
+
+<Tabs>
+  <TabItem label="📝 Question 6: Reversing the Sign (Core)">
+    Solve the following inequalities for $x$. Be careful whenever the coefficient of $x$ is negative.
+
+    a) $5 - 2x < -7$
+
+    b) $-4x \geqslant 12$
+
+    c) $6 - 3x \leqslant -9$
+
+    d) $-2 \leqslant -x - 1 < 4$
+
+    e) $1 - \dfrac{x}{2} > 3$
+  </TabItem>
+  <TabItem label="✅ Solution 6">
+    **a)** $-2x < -12$. Divide by $-2$ and flip: $\boldsymbol{x > 6}$
+
+    **b)** Divide by $-4$ and flip: $\boldsymbol{x \leqslant -3}$
+
+    **c)** $-3x \leqslant -15$. Divide by $-3$ and flip: $\boldsymbol{x \geqslant 5}$
+
+    **d)** Add 1 to all three parts: $-1 \leqslant -x < 5$. Divide by $-1$ and flip both signs: $1 \geqslant x > -5$, so $\boldsymbol{-5 < x \leqslant 1}$
+
+    **e)** Subtract 1: $-\dfrac{x}{2} > 2$. Multiply by $-2$ and flip: $\boldsymbol{x < -4}$
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 7: Absolute-Value Inequalities (Extended)">
+    Solve the following inequalities for $x$.
+
+    a) $|x - 3| < 5$
+
+    b) $|2x + 1| \geqslant 7$
+
+    c) $|3x - 1| > 5$
+
+    d) $|x + 2| \leqslant 4$
+  </TabItem>
+  <TabItem label="✅ Solution 7">
+    **a)** $-5 < x - 3 < 5$, so $\boldsymbol{-2 < x < 8}$ (one range, within distance 5 of 3).
+
+    **b)** $2x + 1 \geqslant 7$ or $2x + 1 \leqslant -7$, so $\boldsymbol{x \geqslant 3 \text{ or } x \leqslant -4}$.
+
+    **c)** $3x - 1 > 5$ or $3x - 1 < -5$, so $\boldsymbol{x > 2 \text{ or } x < -\dfrac{4}{3}}$.
+
+    **d)** $-4 \leqslant x + 2 \leqslant 4$, so $\boldsymbol{-6 \leqslant x \leqslant 2}$. The $\leqslant$ signs mean both endpoints are included.
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 8: Number Lines and Integer Solutions">
+    a) Describe how to draw $-2 \leqslant x < 3$ on a number line, stating the type of circle at each end point.
+
+    b) List all the integer values of $x$ that satisfy $-1 < 2x + 3 \leqslant 7$.
+
+    c) Describe, in words, how $|x| > 2$ appears on a number line.
+
+    d) Find the largest integer satisfying $x < \dfrac{9}{2}$ and $x \geqslant -1$.
+  </TabItem>
+  <TabItem label="✅ Solution 8">
+    **a)** A closed circle at $-2$ (included, because of $\leqslant$), an open circle at $3$ (not included, because of $<$), and a line joining them.
+
+    **b)** $-4 < 2x \leqslant 4$, so $-2 < x \leqslant 2$. The integers are $\boldsymbol{-1, 0, 1, 2}$.
+
+    **c)** Two separate rays: an open circle at $-2$ with an arrow to the left, and an open circle at $2$ with an arrow to the right. The values strictly between $-2$ and $2$ are not included.
+
+    **d)** $x$ is an integer with $-1 \leqslant x < 4.5$, so the largest such integer is $\boldsymbol{4}$.
+  </TabItem>
+</Tabs>
 
 <QuizWidget code="E2.6" />

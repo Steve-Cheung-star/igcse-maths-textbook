@@ -706,6 +706,36 @@ And if you expand $(n+2)^2$, you get $n^2 + 4n + 4$. The formulas prove each oth
 
 ---
 
+<section className="lesson-chunk">
+## 8. Worked Example: Simplifying a Geometric $n$th Term
+
+Find the $n$th term of the sequence $9, 27, 81, 243, \dots$
+
+*Source: 2019 11 TZ1 Paper 2, Q6 [2 marks].*
+
+<details className="styled-details">
+<summary>View solution</summary>
+<Steps>
+
+1. **Find the first term and the common ratio.** The first term is $a = 9$ and each term is three times the previous term, so the common ratio is $r = 3$.
+2. **Write the standard form.** The $n$th term of a geometric sequence is $T_n = a \times r^{n-1}$, so here it is $T_n = 9 \times 3^{n-1}$.
+3. **Simplify using index laws.** Write $9$ as $3^2$ and add the powers: $9 \times 3^{n-1} = 3^2 \times 3^{n-1} = 3^{2 + n - 1} = 3^{n+1}$.
+4. **Check.** For $n = 1$, $3^{1+1} = 3^2 = 9$. For $n = 4$, $3^{4+1} = 3^5 = 243$. Both match the sequence.
+
+</Steps>
+</details>
+
+<Aside type="tip" title="Do not stop at the unsimplified form">
+$9 \times 3^{n-1}$ is correct, but examiners reward the single-power form $3^{n+1}$ when the first term and the ratio share a base. Always ask whether the first term can be written as a power of the ratio.
+</Aside>
+
+<SteveTip title="Same base means add the powers">
+If the first term is itself a power of the common ratio, combine them instead of leaving two separate powers. $9 \times 3^{n-1}$ and $3^{n+1}$ say the same thing, but the second form makes checking $n = 1$ and $n = 2$ much faster.
+</SteveTip>
+</section>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -1451,6 +1481,175 @@ And if you expand $(n+2)^2$, you get $n^2 + 4n + 4$. The formulas prove each oth
     <TeacherNotes title="Say it ain't so">
       Kanna thinks I'm the goat. 🐐 Does she literally mean that?
     </TeacherNotes>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 7. Core: Geometric Sequences">
+    Find the $n$th term of each geometric sequence.
+
+    a) $4, 20, 100, 500, \dots$
+
+    b) $486, 162, 54, 18, \dots$
+
+    c) $3, -12, 48, -192, \dots$
+
+    d) $0.8, 0.4, 0.2, 0.1, \dots$
+
+    e) $5, -10, 20, -40, \dots$
+  </TabItem>
+  <TabItem label="✅ Solution 7">
+    **a)**
+    <Steps>
+    1. First term $a = 4$. Common ratio $r = 20 \div 4 = 5$.
+    2. **$T_n = 4 \times 5^{n-1}$**
+    </Steps>
+
+    **b)**
+    <Steps>
+    1. First term $a = 486$. Common ratio $r = 162 \div 486 = \dfrac{1}{3}$.
+    2. **$T_n = 486 \times \left(\dfrac{1}{3}\right)^{n-1}$**
+    </Steps>
+
+    **c)**
+    <Steps>
+    1. First term $a = 3$. Common ratio $r = -12 \div 3 = -4$. The signs alternate, so the ratio is negative.
+    2. **$T_n = 3 \times (-4)^{n-1}$**
+    </Steps>
+
+    **d)**
+    <Steps>
+    1. First term $a = 0.8$. Common ratio $r = 0.4 \div 0.8 = 0.5$.
+    2. **$T_n = 0.8 \times 0.5^{n-1}$**
+    </Steps>
+
+    **e)**
+    <Steps>
+    1. First term $a = 5$. Common ratio $r = -10 \div 5 = -2$.
+    2. **$T_n = 5 \times (-2)^{n-1}$**
+    </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 8. Extended: $n$th Term from Only Three Terms">
+    Only the first three terms are given. Find the $n$th term of each sequence.
+
+    a) $3, 8, 15, \dots$
+
+    b) $2, 11, 26, \dots$
+
+    c) $7, 4, 1, \dots$
+
+    d) $10, 13, 18, \dots$
+
+    e) $-2, 3, 14, \dots$
+  </TabItem>
+  <TabItem label="✅ Solution 8">
+    Three terms are enough for a linear or quadratic formula, because there are three unknowns to solve for.
+
+    **a)**
+    * 1st differences: $+5, +7$. 2nd difference: $+2$.
+    <Steps>
+    1. $2a = 2$, so $a = 1$.
+    2. $3(1) + b = 5$, so $b = 2$.
+    3. $1 + 2 + c = 3$, so $c = 0$.
+    4. **$T_n = n^2 + 2n$**
+    </Steps>
+
+    **b)**
+    * 1st differences: $+9, +15$. 2nd difference: $+6$.
+    <Steps>
+    1. $2a = 6$, so $a = 3$.
+    2. $3(3) + b = 9$, so $b = 0$.
+    3. $3 + 0 + c = 2$, so $c = -1$.
+    4. **$T_n = 3n^2 - 1$**
+    </Steps>
+
+    **c)**
+    * 1st differences: $-3, -3$. This is linear, so use $T_n = dn + c$.
+    <Steps>
+    1. $d = -3$, so the formula starts with $-3n$.
+    2. The 0th term is $7 + 3 = 10$.
+    3. **$T_n = -3n + 10$**
+    </Steps>
+
+    **d)**
+    * 1st differences: $+3, +5$. 2nd difference: $+2$.
+    <Steps>
+    1. $2a = 2$, so $a = 1$.
+    2. $3(1) + b = 3$, so $b = 0$.
+    3. $1 + 0 + c = 10$, so $c = 9$.
+    4. **$T_n = n^2 + 9$**
+    </Steps>
+
+    **e)**
+    * 1st differences: $+5, +11$. 2nd difference: $+6$.
+    <Steps>
+    1. $2a = 6$, so $a = 3$.
+    2. $3(3) + b = 5$, so $b = -4$.
+    3. $3 - 4 + c = -2$, so $c = -1$.
+    4. **$T_n = 3n^2 - 4n - 1$**
+    </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 9. Extended: Arithmetic or Geometric?">
+    For each sequence, state whether it is arithmetic or geometric, and then find its $n$th term.
+
+    a) $5, 10, 15, 20, \dots$
+
+    b) $5, 10, 20, 40, \dots$
+
+    c) $100, 90, 80, 70, \dots$
+
+    d) $81, 27, 9, 3, \dots$
+
+    e) $2, 5, 8, 11, \dots$
+
+    f) $4, -8, 16, -32, \dots$
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    **a)** Arithmetic: the difference is a constant $+5$.
+    <Steps>
+    1. $d = 5$ and the 0th term is $5 - 5 = 0$.
+    2. **$T_n = 5n$**
+    </Steps>
+
+    **b)** Geometric: each term is multiplied by $2$.
+    <Steps>
+    1. $a = 5$ and $r = 2$.
+    2. **$T_n = 5 \times 2^{n-1}$**
+    </Steps>
+
+    **c)** Arithmetic: the difference is a constant $-10$.
+    <Steps>
+    1. $d = -10$ and the 0th term is $100 + 10 = 110$.
+    2. **$T_n = -10n + 110$**
+    </Steps>
+
+    **d)** Geometric: each term is multiplied by $\dfrac{1}{3}$.
+    <Steps>
+    1. $a = 81$ and $r = \dfrac{1}{3}$.
+    2. **$T_n = 81 \times \left(\dfrac{1}{3}\right)^{n-1}$**
+    </Steps>
+
+    **e)** Arithmetic: the difference is a constant $+3$.
+    <Steps>
+    1. $d = 3$ and the 0th term is $2 - 3 = -1$.
+    2. **$T_n = 3n - 1$**
+    </Steps>
+
+    **f)** Geometric: each term is multiplied by $-2$.
+    <Steps>
+    1. $a = 4$ and $r = -2$.
+    2. **$T_n = 4 \times (-2)^{n-1}$**
+    </Steps>
+
+    <Aside type="caution" title="Test both, not just the first step">
+    A constant difference means arithmetic and a constant ratio means geometric. Check at least two steps: a sequence can look like it adds by the same amount once by accident, so verify the pattern holds through the third term before choosing a formula.
+    </Aside>
   </TabItem>
 </Tabs>
 
