@@ -17,6 +17,22 @@
 }
 
 
+/* --- FIGURE HOUSE STYLE (pilot: 5.2) ---
+   One wrapper, one size, one label system. Use:
+     <div className="fig-wrap"><svg className="fig" viewBox="0 0 300 300">…</svg></div>
+   Palette: main #3b82f6 (sw 3), construction #10b981 dashed, ink #1e293b,
+   annotations #64748b, fills #f1f5f9, right-angle markers #ef4444. */
+.fig-wrap { display: flex; justify-content: center; margin: 2rem 0; }
+.fig {
+  display: block;
+  width: 100%;
+  max-width: 350px;
+  background: #f8fafc;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+.fig text { font-family: sans-serif; }
+
 /* --- GLOBAL FIX FOR OVERFLOWING LATEX MATH --- */
 .katex-display {
   overflow-x: auto;
