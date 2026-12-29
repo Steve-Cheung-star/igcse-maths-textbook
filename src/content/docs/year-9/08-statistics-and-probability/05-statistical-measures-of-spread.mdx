@@ -38,6 +38,46 @@ An **outlier** is a value significantly different from the rest.
 
 ---
 
+## Worked Examples
+
+### Worked Example 1: The Range of $2, 5, 9, 11, 14$
+
+Find the range of $2, 5, 9, 11, 14$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Find the largest value: $14$.
+2. Find the smallest value: $2$.
+3. Subtract the smallest value from the largest value: $14 - 2 = 12$.
+4. The range is $\mathbf{12}$.
+</Steps>
+</details>
+
+<Aside type="tip" title="Largest Minus Smallest">
+The range uses only two values — the extremes. A single outlier can make the range look much larger than the spread of the rest of the data.
+</Aside>
+
+### Worked Example 2: Interquartile Range from Quartiles
+
+In a data set, $Q_1 = 4$ and $Q_3 = 10$. Find the interquartile range.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Use the formula: $\text{IQR} = Q_3 - Q_1$.
+2. Substitute the quartiles: $\text{IQR} = 10 - 4$.
+3. Calculate: $10 - 4 = 6$.
+4. The interquartile range is $\mathbf{6}$.
+</Steps>
+</details>
+
+<SteveTip title="IQR Ignores the Extremes">
+The IQR measures only the middle $50\%$ of the data, so outliers do not affect it. That makes it a more reliable measure of spread than the range when extreme values are present.
+</SteveTip>
+
+---
+
 ## 5. Practice & Homework (20 Minutes)
 
 ### Q1: Calculating IQR
@@ -58,5 +98,34 @@ An **outlier** is a value significantly different from the rest.
   </TabItem>
   <TabItem label="✅ Solution">
     The **Mean**. The CEO's high salary (outlier) will make the "average" salary look much higher than what most employees actually earn.
+  </TabItem>
+</Tabs>
+
+### Q3: Finding the Range
+<Tabs>
+  <TabItem label="📝 Question">
+    Find the range of $7, 3, 15, 9, 12$.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. Find the largest value: $15$.
+    2. Find the smallest value: $3$.
+    3. Subtract the smallest value from the largest value: $15 - 3 = 12$.
+    4. The range is $\mathbf{12}$.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+### Q4: Calculating the IQR
+<Tabs>
+  <TabItem label="📝 Question">
+    In a data set, $Q_1 = 18$ and $Q_3 = 32$. Calculate the interquartile range.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. Use the formula: $\text{IQR} = Q_3 - Q_1$.
+    2. Substitute the quartiles: $\text{IQR} = 32 - 18$.
+    3. Calculate: $32 - 18 = \mathbf{14}$.
+    </Steps>
   </TabItem>
 </Tabs>
