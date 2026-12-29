@@ -174,6 +174,54 @@ $$ \text{Expected occurrences} = \text{Total trials} \times \text{P}(A) $$
 
 **Worked Example:** If there are 128 students in a year group and the historical probability of a student being absent on any given Friday is 0.1, the expected number of absent students is $128 \times 0.1 = 12.8$. (Note: Even though we cannot have 0.8 of a student, we leave expected values as exact decimals unless asked to round to the nearest integer contextually).
 
+## Worked Examples
+
+### Example 1: Theoretical Probability and Complements
+
+A bag contains 4 red marbles, 5 green marbles and 3 blue marbles. A marble is chosen at random.
+
+(a) Find $\text{P}(\text{red})$ and $\text{P}(\text{not red})$.
+(b) If a marble is chosen at random 60 times, with the marble replaced each time, find the expected number of times a green marble is chosen.
+
+<details className="styled-details">
+  <summary>View Step-by-Step Solution</summary>
+  <Steps>
+    1. **Count the sample space and favourable outcomes:** There are $4 + 5 + 3 = 12$ marbles in total, so $n(U) = 12$ and $n(\text{red}) = 4$.
+    2. **Apply $\text{P}(A) = \dfrac{n(A)}{n(U)}$:** $\text{P}(\text{red}) = \dfrac{4}{12} = \dfrac{1}{3}$.
+    3. **Use the complement:** $\text{P}(\text{not red}) = 1 - \text{P}(\text{red}) = 1 - \dfrac{1}{3} = \dfrac{2}{3}$. (Check: green or blue gives $\dfrac{5 + 3}{12} = \dfrac{2}{3}$.)
+    4. **Find the expected number of green marbles:** $\text{P}(\text{green}) = \dfrac{5}{12}$, so the expected number in 60 draws is $60 \times \dfrac{5}{12} = 25$.
+  </Steps>
+</details>
+
+<Aside type="tip" title="Use the Complement for 'Not'">
+Counting the outcomes you do *not* want is often faster than counting the ones you do. If an event is described as "not" (or "at least one" in a later lesson), try calculating $1 - \text{P}(A)$ first and check whether it is easier.
+</Aside>
+
+### Example 2: Experimental Probability
+
+A fair 6-sided die is rolled 120 times. The frequencies recorded are:
+
+| Result | 1 | 2 | 3 | 4 | 5 | 6 |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| Frequency | 22 | 18 | 21 | 19 | 20 | 20 |
+
+(a) Find the experimental probability of rolling an even number.
+(b) Compare this with the theoretical probability, and state the expected number of even outcomes in 200 rolls of a fair die.
+
+<details className="styled-details">
+  <summary>View Step-by-Step Solution</summary>
+  <Steps>
+    1. **Add the even frequencies:** Even results are 2, 4 and 6, with frequencies $18 + 19 + 20 = 57$.
+    2. **Use relative frequency:** $\text{Experimental P(even)} = \dfrac{57}{120} = 0.475$.
+    3. **Find the theoretical probability:** There are 3 even faces out of 6, so $\text{Theoretical P(even)} = \dfrac{3}{6} = 0.5$.
+    4. **Compare and predict:** The experimental value (0.475) is close to, but not exactly, 0.5 — expected with only 120 trials. For 200 rolls of a fair die, the expected number of even outcomes is $200 \times 0.5 = 100$.
+  </Steps>
+</details>
+
+<Aside type="caution" title="Small Samples Can Mislead">
+Experimental probabilities only settle close to theoretical probabilities as the number of trials grows (the Law of Large Numbers). A value such as 0.475 from 120 trials does not by itself prove a die is biased — look for a large, persistent gap, as in Practice Question 5.
+</Aside>
+
 ---
 
 ## Practice Questions
@@ -418,6 +466,62 @@ $$ \text{Expected occurrences} = \text{Total trials} \times \text{P}(A) $$
      &= 2000 \text{ USD}
      \end{aligned}
      $$
+</Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q9: Spinner, Complement and Expected Value">
+    A fair spinner is numbered 1 to 10. It is spun once. Let $A$ be the event "the spinner lands on a multiple of 4".
+
+    **a)** Find $\text{P}(A)$ and $\text{P}(A')$.
+
+    **b)** The spinner is spun 200 times. Find the expected number of times the event $A'$ occurs.
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    **a)**
+<Steps>
+    1. **Identify the favourable outcomes:** $U = \{1, 2, \ldots, 10\}$ and $A = \{4, 8\}$, so $n(U) = 10$ and $n(A) = 2$.
+    2. **Apply the probability formula:** $\text{P}(A) = \dfrac{2}{10} = \dfrac{1}{5}$.
+    3. **Use the complement:** $\text{P}(A') = 1 - \dfrac{1}{5} = \dfrac{4}{5}$.
+</Steps>
+
+    **b)**
+<Steps>
+    1. **Multiply the probability by the number of trials:** $\text{Expected occurrences} = 200 \times \dfrac{4}{5} = 160$.
+</Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q10: Experimental Probability">
+    A 6-sided die is rolled 200 times. The frequencies recorded are:
+
+    | Result | 1 | 2 | 3 | 4 | 5 | 6 |
+    | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+    | Frequency | 28 | 34 | 31 | 39 | 33 | 35 |
+
+    **a)** Find the experimental probability of rolling a 6.
+
+    **b)** Find the theoretical probability of rolling a 6, and state whether the experimental result is close to it.
+
+    **c)** Find the expected number of sixes in 120 rolls of a fair die.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    **a)**
+<Steps>
+    1. **Use relative frequency:** $\text{Experimental P}(6) = \dfrac{35}{200} = 0.175$.
+</Steps>
+
+    **b)**
+<Steps>
+    1. **Find the theoretical probability:** $\text{Theoretical P}(6) = \dfrac{1}{6} \approx 0.167$.
+    2. **Compare:** $0.175$ is close to $0.167$, as expected from 200 trials.
+</Steps>
+
+    **c)**
+<Steps>
+    1. **Multiply the theoretical probability by the number of trials:** $\text{Expected sixes} = 120 \times \dfrac{1}{6} = 20$.
 </Steps>
   </TabItem>
 </Tabs>

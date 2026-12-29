@@ -104,6 +104,46 @@ Find the equation of the regression line of $x$ on $y$, and use it to estimate t
 
 ---
 
+## Worked Examples
+
+### Example 1: Predicting $y$ from $x$ Using $y$ on $x$
+
+The regression line of $y$ on $x$ is $y = 2x + 1$. Predict $y$ when $x = 5$.
+
+<details className="styled-details">
+  <summary>View Step-by-Step Solution</summary>
+  <Steps>
+    1. **Use the correct line.** We are predicting $y$ from $x$, so use the regression line of $y$ on $x$.
+    2. **Substitute $x = 5$.** $y = 2(5) + 1$.
+    3. **Evaluate.** $y = 10 + 1 = 11$.
+    4. **State the prediction.** The predicted value of $y$ is $11$.
+  </Steps>
+</details>
+
+<Aside type="tip" title="Predict in the Direction the Line Was Built">
+A regression line of $y$ on $x$ predicts $y$ from $x$. A regression line of $x$ on $y$ predicts $x$ from $y$. Matching the line to the direction of prediction is the whole point of having two lines.
+</Aside>
+
+### Example 2: Building a Line from the Mean Point and Gradient
+
+A regression line passes through the mean point $(\bar{x}, \bar{y}) = (4, 9)$ and has gradient $1.5$. Find its equation in the form $y = mx + c$.
+
+<details className="styled-details">
+  <summary>View Step-by-Step Solution</summary>
+  <Steps>
+    1. **Use point–gradient form.** With gradient $m = 1.5$ through $(4, 9)$: $y - 9 = 1.5(x - 4)$.
+    2. **Expand the right-hand side.** $y - 9 = 1.5x - 6$.
+    3. **Rearrange to $y = mx + c$ form.** Add $9$ to both sides: $y = 1.5x + 3$.
+    4. **Check with the mean point.** $y = 1.5(4) + 3 = 6 + 3 = 9$, which matches $\bar{y}$.
+  </Steps>
+</details>
+
+<SteveTip title="The Mean Point Is Always on the Line">
+Both regression lines pass through $(\bar{x}, \bar{y})$. If you are given a gradient and the mean point, you do not need any other data — point–gradient form gives the line immediately, and substituting the mean point back in is a free check.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -271,5 +311,73 @@ Find the equation of the regression line of $x$ on $y$, and use it to estimate t
   1. The value $m = 12.5$ kg is significantly outside the given data range for weight ($7.1$ kg to $11.2$ kg).
   2. This is an example of **extrapolation**. Therefore, the estimate is **unreliable**, as we do not know if the linear relationship continues beyond the measured data set.
 </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q5: x on y from the Mean Point and Gradient">
+    The regression line of $x$ on $y$ passes through the mean point $(\bar{x}, \bar{y}) = (6, 3)$ and has gradient $2$.
+
+    **a)** Find the equation of the regression line of $x$ on $y$ in the form $x = cy + d$.
+
+    **b)** Use your equation to estimate $x$ when $y = 5$.
+
+    **c)** Show that your equation passes through the mean point.
+  </TabItem>
+  <TabItem label="✅ Solution 5">
+    **a)**
+    <Steps>
+      1. **Use point–gradient form.** With gradient $2$ through $(6, 3)$, written with $y$ as the independent variable: $x - 6 = 2(y - 3)$.
+      2. **Expand and rearrange.** $x - 6 = 2y - 6$, so $x = 2y$.
+    </Steps>
+
+    **b)**
+    <Steps>
+      1. **Substitute $y = 5$.** $x = 2(5)$.
+      2. **Evaluate.** The estimated value of $x$ is $10$.
+    </Steps>
+
+    **c)**
+    <Steps>
+      1. **Substitute $\bar{y} = 3$.** $x = 2(3) = 6$.
+      2. **Compare with $\bar{x}$.** This gives $x = 6 = \bar{x}$, so the line passes through $(6, 3)$.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q6: Study Hours and Test Scores">
+    A teacher records the number of hours studied ($x$) and the test score out of 100 ($y$) for 5 students.
+
+    | Hours ($x$) | 2 | 3 | 4 | 5 | 6 |
+    | :--- | :--- | :--- | :--- | :--- | :--- |
+    | **Score ($y$)** | 45 | 55 | 62 | 70 | 82 |
+
+    **a)** Find the equation of the regression line of $x$ on $y$.
+
+    **b)** Use your equation to estimate the hours studied by a student who scored 68.
+
+    **c)** Use your equation to estimate the hours studied by a student who scored 90. State, with a reason, whether this estimate is reliable.
+  </TabItem>
+  <TabItem label="✅ Solution 6">
+    **a)**
+    <Steps>
+      1. **Run linear regression with the lists swapped.** Set `X List` to the scores ($y$) and `Y List` to the hours ($x$).
+      2. **Read off $m$ and $b$.** $m \approx 0.111$ and $b \approx -3.00$.
+      3. **Write the equation.** $x = 0.111y - 3.00$.
+    </Steps>
+
+    **b)**
+    <Steps>
+      1. **Substitute $y = 68$.** $x = 0.111(68) - 3.00$.
+      2. **Evaluate.** $x \approx 7.55 - 3.00 = 4.58$ hours (3 s.f.).
+      3. **Note the range.** $68$ lies within the observed scores ($45$ to $82$), so this is interpolation and the estimate is reasonable.
+    </Steps>
+
+    **c)**
+    <Steps>
+      1. **Substitute $y = 90$.** $x = 0.111(90) - 3.00 \approx 9.99 - 3.00 = 7.03$ hours (3 s.f.).
+      2. **Assess reliability.** $90$ is outside the observed score range ($45$ to $82$), so this is extrapolation. The estimate is unreliable because we do not know whether the linear relationship continues beyond the data.
+    </Steps>
   </TabItem>
 </Tabs>

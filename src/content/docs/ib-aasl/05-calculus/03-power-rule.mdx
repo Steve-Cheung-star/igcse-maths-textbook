@@ -169,6 +169,45 @@ If $x$ is in the denominator, move it to the numerator by using negative indices
 
 ---
 
+## Worked Examples
+
+### Example 1: Differentiating a Polynomial Term by Term
+
+Differentiate $f(x) = 3x^5 - 2x^2 + 7x - 4$.
+
+<details className="styled-details">
+  <summary>View Step-by-Step Solution</summary>
+  <Steps>
+    1. Differentiate each term separately, applying the power rule to each one: multiply by the exponent and subtract $1$ from the exponent.
+    2. $3x^5$ becomes $3 \times 5 x^{5-1} = 15x^4$.
+    3. $-2x^2$ becomes $-2 \times 2 x^{2-1} = -4x$.
+    4. $7x$ is $7x^1$, so it becomes $7 \times 1 x^{1-1} = 7x^0 = 7$.
+    5. The constant $-4$ has derivative $0$.
+    6. Combine the results: $f'(x) = 15x^4 - 4x + 7$.
+  </Steps>
+</details>
+
+### Example 2: Differentiating a Fractional Power
+
+Find $g'(x)$ for $g(x) = 4\sqrt{x}$.
+
+<details className="styled-details">
+  <summary>View Step-by-Step Solution</summary>
+  <Steps>
+    1. Rewrite the square root as a fractional power first: $g(x) = 4x^{1/2}$, since $\sqrt{x} = x^{1/2}$.
+    2. Apply the power rule, multiplying the coefficient by the exponent: $4 \times \frac{1}{2} = 2$.
+    3. Subtract $1$ from the exponent: $\frac{1}{2} - 1 = -\frac{1}{2}$.
+    4. Combine the results: $g'(x) = 2x^{-1/2}$.
+    5. Rewrite the negative power as a fraction: $g'(x) = 2 / \sqrt{x}$.
+  </Steps>
+</details>
+
+<Aside type="caution" title="Fractional Powers Need Rewriting First">
+  The power rule works for any exponent, but only once the term is written as $ax^n$. Rewrite roots as fractional powers before differentiating — and remember $g'(x) = 2 / \sqrt{x}$ is undefined at $x = 0$, so this derivative only applies for $x > 0$.
+</Aside>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -404,6 +443,56 @@ If $x$ is in the denominator, move it to the numerator by using negative indices
      \end{aligned}
      $$
   2. Interpret the result. When $100$ units are currently being produced, the rate of change of the cost is 20 EUR per unit. This means producing the 101st unit will cost approximately 20 EUR.
+</Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q9: Fractional and Negative Powers">
+    **a)** Find $f'(x)$ for $f(x) = 6x^{3/2} - 5x^{-1} + 3$.
+
+    **b)** Calculate $f'(9)$.
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    **a)**
+<Steps>
+    1. Differentiate term by term using the power rule.
+    2. $6x^{3/2}$ becomes $6 \times \frac{3}{2} x^{3/2-1} = 9x^{1/2}$.
+    3. $-5x^{-1}$ becomes $-5 \times (-1) x^{-1-1} = 5x^{-2}$.
+    4. The constant $3$ has derivative $0$.
+    5. Combine the results: $f'(x) = 9x^{1/2} + 5x^{-2}$.
+</Steps>
+
+    **b)**
+<Steps>
+    1. Substitute $x = 9$ into $f'(x)$: $f'(9) = 9 \times 9^{1/2} + 5 \times 9^{-2}$.
+    2. Since $9^{1/2} = 3$ and $9^{-2} = 1/81$, this gives $f'(9) = 27 + 5/81$.
+    3. Hence $f'(9) = \frac{2192}{81}$.
+</Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q10: Square Roots and Gradients">
+    Let $g(x) = 2x^4 - 3\sqrt{x}$.
+
+    **a)** Find $g'(x)$, giving your answer in the form involving $x^{-1/2}$.
+
+    **b)** Calculate the gradient of the curve at $x = 4$.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    **a)**
+<Steps>
+    1. Rewrite the square root as a fractional power: $g(x) = 2x^4 - 3x^{1/2}$.
+    2. Differentiate term by term: $2x^4$ becomes $8x^3$, and $-3x^{1/2}$ becomes $-3 \times \frac{1}{2} x^{1/2-1} = -\frac{3}{2}x^{-1/2}$.
+    3. Combine the results: $g'(x) = 8x^3 - \frac{3}{2}x^{-1/2}$.
+</Steps>
+
+    **b)**
+<Steps>
+    1. Substitute $x = 4$ into $g'(x)$: $g'(4) = 8(4)^3 - \frac{3}{2} \times 4^{-1/2}$.
+    2. Since $4^3 = 64$ and $4^{-1/2} = 1/2$, this gives $g'(4) = 512 - \frac{3}{4}$.
+    3. Hence the gradient at $x = 4$ is $511.25$.
 </Steps>
   </TabItem>
 </Tabs>

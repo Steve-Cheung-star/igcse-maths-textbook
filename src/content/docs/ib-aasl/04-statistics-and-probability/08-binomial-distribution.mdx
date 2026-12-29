@@ -140,6 +140,46 @@ In IB examinations, you are expected to find binomial probabilities using your G
 
 ---
 
+## Worked Examples
+
+### Example 1: Expected Number of Left-Handed Students
+
+*IB AA SL, 2017 Paper 2*
+
+In a large university, the probability that a student is left-handed is $0.08$. A sample of $150$ students is randomly selected. Let $k$ be the expected number of left-handed students. Find $k$.
+
+<details className="styled-details">
+  <summary>
+    View Step-by-Step Solution
+  </summary>
+  <Steps>
+    1. **Model the count:** let $X$ be the number of left-handed students in the sample, so $X \sim \text{B}(150, 0.08)$.
+    2. **Use the mean formula:** $k = \text{E}(X) = np = 150 \times 0.08$.
+    3. **Evaluate:** $k = 12$.
+  </Steps>
+</details>
+
+<Aside type="tip" title="Expected Number">
+  The expected number is a long-run average, not a guarantee for one particular sample. A sample of 150 students might contain 11 or 13 left-handed students; over many such samples, the average count would approach 12.
+</Aside>
+
+### Example 2: Binomial Probability by Formula
+
+Let $X \sim \text{B}(10, 0.4)$. Find $\text{P}(X=3)$.
+
+<details className="styled-details">
+  <summary>
+    View Step-by-Step Solution
+  </summary>
+  <Steps>
+    1. **Identify the parameters:** $n = 10$, $p = 0.4$, and $x = 3$, so $1 - p = 0.6$.
+    2. **Apply the binomial probability formula:** $\text{P}(X=3) = \binom{10}{3}(0.4)^3(0.6)^7$.
+    3. **Evaluate:** $\binom{10}{3} = 120$, so $\text{P}(X=3) = 120 \times 0.4^3 \times 0.6^7 \approx 0.215$.
+  </Steps>
+</details>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -424,6 +464,58 @@ In IB examinations, you are expected to find binomial probabilities using your G
      We want $\text{P}(Y = 3)$.
      Using `binomPdf(5, 0.22223, 3)`:
      $$ \text{P}(Y = 3) \approx 0.0700 \text{ (3 s.f.)} $$
+</Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q9: Mean, Variance and a Binomial Probability">
+    A random variable $X$ is binomially distributed with $X \sim \text{B}(12, 0.25)$.
+
+    **a)** Find $\text{E}(X)$.
+
+    **b)** Find $\text{Var}(X)$ and the standard deviation of $X$.
+
+    **c)** Find $\text{P}(X=3)$ using the binomial formula.
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    **a)**
+<Steps>
+  1. **Use the mean formula:** $\text{E}(X) = np = 12 \times 0.25 = 3$.
+</Steps>
+
+    **b)**
+<Steps>
+  1. **Use the variance formula:** $\text{Var}(X) = np(1-p) = 12 \times 0.25 \times 0.75 = 2.25$.
+  2. **Take the square root:** $\sigma = \sqrt{2.25} = 1.5$.
+</Steps>
+
+    **c)**
+<Steps>
+  1. **Apply the binomial formula:** $\text{P}(X=3) = \binom{12}{3}(0.25)^3(0.75)^9$.
+  2. **Evaluate:** $\binom{12}{3} = 220$, so $\text{P}(X=3) = 220 \times 0.25^3 \times 0.75^9 \approx 0.258$.
+</Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q10: At Least Six Successes">
+    A fair coin is tossed 8 times. Let $X$ be the number of heads obtained.
+
+    **a)** State the binomial distribution of $X$.
+
+    **b)** Find $\text{P}(X \ge 6)$ using the binomial formula.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    **a)**
+<Steps>
+  1. **Identify the parameters:** there are $n = 8$ independent tosses, each with probability of heads $p = 0.5$, so $X \sim \text{B}(8, 0.5)$.
+</Steps>
+
+    **b)**
+<Steps>
+  1. **List the cases:** $X \ge 6$ means $X = 6$, $X = 7$, or $X = 8$.
+  2. **Add the probabilities:** $\text{P}(X \ge 6) = \dfrac{\binom{8}{6} + \binom{8}{7} + \binom{8}{8}}{2^8} = \dfrac{28 + 8 + 1}{256} = \dfrac{37}{256} \approx 0.145$.
 </Steps>
   </TabItem>
 </Tabs>

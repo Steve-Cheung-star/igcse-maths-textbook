@@ -99,6 +99,50 @@ Instead, you must **standardise the problem** by temporarily working in the $Z$-
 
 ---
 
+## Worked Examples
+
+### Example 1: Finding a $z$-Value
+
+Let $X \sim \text{N}(50, 8)$, where $\mu = 50$ and $\sigma = 8$. Find the $z$-value for $x = 66$.
+
+<details className="styled-details">
+  <summary>
+    View Step-by-Step Solution
+  </summary>
+  <Steps>
+    1. **Identify the parameters.** $\mu = 50$, $\sigma = 8$, and $x = 66$.
+    2. **Substitute into the standardisation formula.** $z = (x - \mu) / \sigma = (66 - 50) / 8$.
+    3. **Evaluate.** $z = 16 / 8 = 2$.
+    4. **Interpret the result.** The value $66$ is $2$ standard deviations above the mean.
+  </Steps>
+</details>
+
+### Example 2: Finding an Unknown Standard Deviation
+
+A value $x = 30$ has $z$-value $z = -1.5$, and the mean is $\mu = 40$. Find the standard deviation $s$.
+
+<details className="styled-details">
+  <summary>
+    View Step-by-Step Solution
+  </summary>
+  <Steps>
+    1. **Write the standardisation formula with $s$ in place of $\sigma$.** $z = (x - \mu) / s$.
+    2. **Substitute the given values.** $-1.5 = (30 - 40) / s = -10 / s$.
+    3. **Rearrange for $s$.** Multiplying both sides by $s$ and dividing by $-1.5$ gives $s = -10 / -1.5 = 10 / 1.5$.
+    4. **Evaluate.** $s = 6.666\ldots \approx 6.67$ (to 3 s.f.).
+  </Steps>
+</details>
+
+<Aside type="caution" title="Signs Matter">
+  A negative $z$-value means the value lies below the mean, so $x - \mu$ must be negative. When rearranging for $s$, the standard deviation itself is always positive, so the two negative signs must cancel, as in Example 2. A negative answer for $s$ is a sign that a sign has been dropped somewhere.
+</Aside>
+
+<SteveTip title="Rearranging the Formula">
+  Rearranged, the formula gives $x = \mu + z\sigma$ and $\sigma = (x - \mu) / z$. Keep the sign of $x - \mu$ attached to the numerator: a value below the mean makes $x - \mu$ negative, and a negative $z$ does the same job in the other rearrangement.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -343,6 +387,53 @@ Instead, you must **standardise the problem** by temporarily working in the $Z$-
      \mu &= 50
      \end{aligned}
      $$
+</Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q8: Standardising Below the Mean">
+    The variable $X \sim \text{N}(70, 10^2)$.
+
+    **a)** Find the $z$-value corresponding to $x = 45$.
+
+    **b)** Find $\text{P}(X < 45)$.
+  </TabItem>
+  <TabItem label="✅ Solution 8">
+    **a)**
+<Steps>
+  1. Identify the parameters: $\mu = 70$ and $\sigma = 10$.
+  2. Substitute into the standardisation formula: $z = (45 - 70) / 10 = -25 / 10 = -2.5$.
+</Steps>
+    **b)**
+<Steps>
+  1. Use the $z$-value from part (a) with the standard normal distribution: $\text{P}(X < 45) = \text{P}(Z < -2.5)$.
+  2. From your GDC, `normCdf(-9E999, -2.5, 0, 1) \approx 0.00621$.
+  3. Equivalently, `normCdf(-9E999, 45, 70, 10)` gives the same result.
+</Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q9: Recovering the Standard Deviation">
+    A variable has mean $\mu = 50$. A value of $x = 58$ has $z$-value $z = 1.2$.
+
+    **a)** Find the standard deviation $s$.
+
+    **b)** Find the value of $x$ corresponding to $z = -0.5$.
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    **a)**
+<Steps>
+  1. Write the standardisation formula: $z = (x - \mu) / s$.
+  2. Substitute the given values: $1.2 = (58 - 50) / s = 8 / s$.
+  3. Rearrange and evaluate: $s = 8 / 1.2 = 6.666\ldots \approx 6.67$ (to 3 s.f.).
+</Steps>
+    **b)**
+<Steps>
+  1. Rearrange the formula to $x = \mu + z s$, using the unrounded value $s = 8 / 1.2$.
+  2. Substitute: $x = 50 + (-0.5)(8 / 1.2) = 50 - 4 / 1.2 = 50 - 3.333\ldots = 46.666\ldots$.
+  3. Give the answer to 3 significant figures: $x \approx 46.7$.
 </Steps>
   </TabItem>
 </Tabs>

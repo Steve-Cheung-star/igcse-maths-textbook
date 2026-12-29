@@ -169,6 +169,47 @@ Sometimes, you are given the probability (the area under the curve) and you need
 
 ---
 
+## Worked Examples
+
+### Example 1: Low Birth Weight (Inverse Normal)
+
+*IB AA SL, 2016 Paper 2, part (a) only*
+
+The weights $W$ of newborn babies are normally distributed with mean $3.41$ kg and standard deviation $0.57$ kg. A baby has low birth weight if it weighs less than $w$ kg. Given that $5.3\%$ have low birth weight, find $w$.
+
+<details className="styled-details">
+  <summary>View Step-by-Step Solution</summary>
+  <Steps>
+    1. **Identify the probability and the parameters.** We need $\text{P}(W < w) = 5.3\% = 0.053$, with $\mu = 3.41$ and $\sigma = 0.57$.
+    2. **Find the corresponding $z$-value.** From the normal tables, the area of $0.053$ to the left corresponds to $z \approx -1.61$.
+    3. **Convert back from $z$ to $w$.** Use $w = \mu + z\sigma$, so $w = 3.41 + (-1.61)(0.57) = 3.41 - 0.9177 \approx 2.49$ kg.
+    4. **Interpret the answer.** A baby weighing less than about $2.49$ kg is classified as having low birth weight.
+  </Steps>
+</details>
+
+<Aside type="caution" title="The $z$-Value Must Be Negative">
+A tail probability of only $5.3\%$ lies well below the mean, so its $z$-value must be negative. If your table lookup gives a positive value, you have found the area to the right instead of the area to the left.
+</Aside>
+
+### Example 2: Standardising to Find a Tail Probability
+
+Let $X \sim \text{N}(100, 15^2)$, so $\mu = 100$ and $\sigma = 15$. Find $\text{P}(X > 130)$.
+
+<details className="styled-details">
+  <summary>View Step-by-Step Solution</summary>
+  <Steps>
+    1. **Standardise the boundary.** $z = \dfrac{130 - 100}{15} = \dfrac{30}{15} = 2$, so $\text{P}(X > 130) = \text{P}(z > 2)$.
+    2. **Find the upper tail area.** From the standard normal tables, $\text{P}(z < 2) \approx 0.9772$, so $\text{P}(z > 2) = 1 - 0.9772 = 0.0228$.
+    3. **State the answer.** $\text{P}(X > 130) \approx 0.0228$.
+  </Steps>
+</details>
+
+<SteveTip title="Check with the GDC">
+`normCdf(130, 9E999, 100, 15)` gives $0.0228$, confirming the table calculation. Enter the standard deviation ($15$), not the variance ($225$).
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -487,5 +528,73 @@ Sometimes, you are given the probability (the area under the curve) and you need
   1. **Explain the context.**
      A multinational tech company likely pays significantly higher than the global average. Applying this specific normal distribution to all industries globally would drastically overestimate average global wealth and completely ignore the heavily right-skewed nature of global income distribution (where a massive population earns very little, and a few earn billions). This could lead to disastrously poor economic policies or misallocation of aid.
 </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q9: Exam Marks (Normal Probabilities)">
+    The marks awarded to students in a mathematics examination are normally distributed with a mean of 65 and a standard deviation of 10.
+
+    **a)** Find the probability that a randomly selected student scores more than 80.
+
+    **b)** Find the probability that a randomly selected student scores between 55 and 75.
+
+    **c)** Find the lowest mark that places a student in the top 20% of scores.
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    Let $X \sim \text{N}(65, 10^2)$.
+
+    **a)**
+    <Steps>
+      1. **Calculate using `normCdf`.** Lower: $80$, Upper: `9E999`, $\mu = 65$, $\sigma = 10$.
+      2. **State the probability.** $\text{P}(X > 80) \approx 0.0668$.
+    </Steps>
+
+    **b)**
+    <Steps>
+      1. **Calculate using `normCdf`.** Lower: $55$, Upper: $75$, $\mu = 65$, $\sigma = 10$.
+      2. **State the probability.** $\text{P}(55 < X < 75) \approx 0.683$.
+    </Steps>
+
+    **c)**
+    <Steps>
+      1. **Set up the inverse normal.** The top 20% means the area to the right is $0.20$, so the area to the left is $1 - 0.20 = 0.80$.
+      2. **Calculate using `invNorm`.** `invNorm(0.80, 65, 10)` gives a mark of approximately $73.4$.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q10: Heights, Intervals and Expected Numbers">
+    The heights of adult women in a population are normally distributed with a mean of 168 cm and a standard deviation of 7 cm.
+
+    **a)** Find the probability that a randomly selected woman is shorter than 160 cm.
+
+    **b)** Find the symmetric interval around the mean that contains exactly 90% of women.
+
+    **c)** A survey samples 400 women at random. Estimate the expected number in the sample who are taller than 175 cm.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    Let $H \sim \text{N}(168, 7^2)$.
+
+    **a)**
+    <Steps>
+      1. **Calculate using `normCdf`.** Lower: `-9E999`, Upper: $160$, $\mu = 168$, $\sigma = 7$.
+      2. **State the probability.** $\text{P}(H < 160) \approx 0.127$.
+    </Steps>
+
+    **b)**
+    <Steps>
+      1. **Split the remaining area.** The middle 90% leaves 10% outside, split symmetrically as 5% in each tail.
+      2. **Find the lower bound.** `invNorm(0.05, 168, 7)` gives approximately $156.5$ cm.
+      3. **Find the upper bound.** `invNorm(0.95, 168, 7)` gives approximately $179.5$ cm.
+      4. **State the interval.** The interval is $156.5$ cm to $179.5$ cm (1 d.p.).
+    </Steps>
+
+    **c)**
+    <Steps>
+      1. **Find the probability first.** $\text{P}(H > 175) \approx 0.1587$ from `normCdf(175, 9E999, 168, 7)`.
+      2. **Multiply by the sample size.** Expected number $= 400 \times 0.1587 \approx 63.5$, so expect about 63 women.
+    </Steps>
   </TabItem>
 </Tabs>

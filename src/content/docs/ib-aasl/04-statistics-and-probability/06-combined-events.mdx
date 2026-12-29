@@ -180,6 +180,52 @@ Tree diagrams are perfect for sequential events.
 
 ---
 
+## Worked Examples
+
+### Example 1: Independent Events with an Unknown Probability (IB AA SL, 2015 Paper 2)
+
+Let $C$ and $D$ be independent events, with $\mathrm{P}(C) = 2k$ and $\mathrm{P}(D) = 3k^2$, where $0 < k < 0.5$.
+
+(a) Find $\mathrm{P}(C \cap D)$ in terms of $k$.
+(b) Given that $\mathrm{P}(C \cap D) = 0.162$, find $k$.
+(c) Find $\mathrm{P}(C' \mid D)$.
+
+<details className="styled-details">
+  <summary>View Step-by-Step Solution</summary>
+  <Steps>
+    1. **Use independence for part (a):** Since $C$ and $D$ are independent, $\mathrm{P}(C \cap D) = \mathrm{P}(C)\mathrm{P}(D) = (2k)(3k^2) = 6k^3$.
+    2. **Substitute the given value for part (b):** $6k^3 = 0.162$, so $k^3 = \dfrac{0.162}{6} = 0.027$.
+    3. **Take the cube root:** $k = \sqrt[3]{0.027} = 0.3$, which is consistent with $0 < k < 0.5$.
+    4. **Use independence for part (c):** Conditioning on $D$ does not change the probability of $C$, so $\mathrm{P}(C' \mid D) = \mathrm{P}(C') = 1 - \mathrm{P}(C) = 1 - 2k = 1 - 0.6 = 0.4$.
+  </Steps>
+</details>
+
+<Aside type="tip" title="Independence Simplifies Conditionals">
+When two events are independent, $\mathrm{P}(A \mid B) = \mathrm{P}(A)$ — and the same holds for complements: $\mathrm{P}(A' \mid B) = \mathrm{P}(A')$. Do not go hunting for an intersection value when independence is given; the conditioning event can be ignored.
+</Aside>
+
+### Example 2: Union and "Neither" for Independent Events
+
+Events $X$ and $Y$ are independent, with $\mathrm{P}(X) = 0.4$ and $\mathrm{P}(Y) = 0.35$.
+
+(a) Find $\mathrm{P}(X \cup Y)$.
+(b) Hence find $\mathrm{P}(X' \cap Y')$, the probability that neither event occurs.
+
+<details className="styled-details">
+  <summary>View Step-by-Step Solution</summary>
+  <Steps>
+    1. **Find the intersection first, using independence:** $\mathrm{P}(X \cap Y) = \mathrm{P}(X)\mathrm{P}(Y) = 0.4 \times 0.35 = 0.14$.
+    2. **Apply the combined-events formula:** $\mathrm{P}(X \cup Y) = \mathrm{P}(X) + \mathrm{P}(Y) - \mathrm{P}(X \cap Y) = 0.4 + 0.35 - 0.14 = 0.61$.
+    3. **Use the complement of the union for part (b):** "Neither $X$ nor $Y$" is exactly the complement of "$X$ or $Y$", so $\mathrm{P}(X' \cap Y') = 1 - \mathrm{P}(X \cup Y) = 1 - 0.61 = 0.39$.
+  </Steps>
+</details>
+
+<SteveTip title="The 'Neither' Shortcut">
+"Neither $A$ nor $B$" always means $\mathrm{P}(A' \cap B') = 1 - \mathrm{P}(A \cup B)$. Finding the union first, then taking the complement, avoids having to work out $\mathrm{P}(A')$ and $\mathrm{P}(B')$ separately — unless the events are independent, in which case you can also multiply $\mathrm{P}(A')\mathrm{P}(B')$ as a check.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -460,5 +506,56 @@ Tree diagrams are perfect for sequential events.
      \end{aligned}
      $$
 </Steps>
-  </TabItem>
+</TabItem>
+</Tabs>
+
+<Tabs>
+<TabItem label="📝 Q9: Independent Events and Conditionals">
+Events $A$ and $B$ are independent, with $\text{P}(A) = 0.45$ and $\text{P}(B) = 0.6$.
+
+**a)** Find $\text{P}(A \cap B)$ and $\text{P}(A \cup B)$.
+
+**b)** Find $\text{P}(A' \mid B)$.
+</TabItem>
+<TabItem label="✅ Solution 9">
+**a)**
+<Steps>
+1. **Use independence for the intersection:** $\text{P}(A \cap B) = \text{P}(A)\text{P}(B) = 0.45 \times 0.6 = 0.27$.
+2. **Apply the combined-events formula:** $\text{P}(A \cup B) = 0.45 + 0.6 - 0.27 = 0.78$.
+</Steps>
+
+**b)**
+<Steps>
+1. **Use independence:** Conditioning on $B$ does not change the probability of $A'$, so $\text{P}(A' \mid B) = \text{P}(A') = 1 - 0.45 = 0.55$.
+</Steps>
+</TabItem>
+</Tabs>
+
+<Tabs>
+<TabItem label="📝 Q10: Conditionals from Given Probabilities">
+$\text{P}(A) = 0.5$, $\text{P}(B) = 0.4$ and $\text{P}(A \cap B) = 0.1$.
+
+**a)** Find $\text{P}(A \mid B)$ and $\text{P}(B \mid A)$.
+
+**b)** Find $\text{P}(A \cup B)$.
+
+**c)** State whether $A$ and $B$ are independent, giving a reason.
+</TabItem>
+<TabItem label="✅ Solution 10">
+**a)**
+<Steps>
+1. **Apply the conditional probability formula:** $\text{P}(A \mid B) = \dfrac{\text{P}(A \cap B)}{\text{P}(B)} = \dfrac{0.1}{0.4} = 0.25$.
+2. **Swap the roles of $A$ and $B$:** $\text{P}(B \mid A) = \dfrac{\text{P}(A \cap B)}{\text{P}(A)} = \dfrac{0.1}{0.5} = 0.2$.
+</Steps>
+
+**b)**
+<Steps>
+1. **Apply the combined-events formula:** $\text{P}(A \cup B) = 0.5 + 0.4 - 0.1 = 0.8$.
+</Steps>
+
+**c)**
+<Steps>
+1. **Test for independence:** Independence would require $\text{P}(A \cap B) = \text{P}(A)\text{P}(B) = 0.5 \times 0.4 = 0.2$, but $\text{P}(A \cap B) = 0.1 \neq 0.2$, so $A$ and $B$ are not independent.
+</Steps>
+</TabItem>
 </Tabs>

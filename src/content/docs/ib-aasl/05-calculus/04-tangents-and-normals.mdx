@@ -154,6 +154,44 @@ In Paper 2 exams, you are expected to use your Graphic Display Calculator to byp
 
 ---
 
+## Worked Examples
+
+### Example 1: Tangent to $y = x^2 + 2x$ at $x = 1$
+
+Find the equation of the tangent to the curve $y = x^2 + 2x$ at the point where $x = 1$.
+
+<details className="styled-details">
+  <summary>View Step-by-Step Solution</summary>
+  <Steps>
+    1. Find the $y$-coordinate by substituting $x = 1$ into the original equation: $y = 1^2 + 2(1) = 3$. The point is $(1, 3)$.
+    2. Differentiate to find the gradient function: $\frac{dy}{dx} = 2x + 2$.
+    3. Substitute $x = 1$ into the derivative to find the gradient of the tangent: $f'(1) = 2(1) + 2 = 4$.
+    4. Use the point-gradient form with the point $(1, 3)$ and gradient $4$: $y - 3 = 4(x - 1)$.
+    5. Rearrange: $y = 4x - 4 + 3$, so the tangent is $y = 4x - 1$.
+  </Steps>
+</details>
+
+### Example 2: Normal to the Same Curve at the Same Point
+
+Find the equation of the normal to the curve $y = x^2 + 2x$ at the point where $x = 1$.
+
+<details className="styled-details">
+  <summary>View Step-by-Step Solution</summary>
+  <Steps>
+    1. Reuse the point from Example 1: substituting $x = 1$ into $y = x^2 + 2x$ gives $y = 3$, so the point is $(1, 3)$.
+    2. The gradient of the tangent at this point is $f'(1) = 4$, as found in Example 1.
+    3. The normal is perpendicular, so its gradient is the negative reciprocal: $m_N = -\frac{1}{4}$.
+    4. Use the point-gradient form with the point $(1, 3)$ and gradient $-\frac{1}{4}$: $y - 3 = -\frac{1}{4}(x - 1)$.
+    5. Rearrange: $y = -\frac{1}{4}x + \frac{1}{4} + 3$, so the normal is $y = -\frac{1}{4}x + \frac{13}{4}$.
+  </Steps>
+</details>
+
+<Aside type="tip" title="Check Perpendicular Gradients Multiply to $-1$">
+  Before writing the normal, quickly check that $m_T \times m_N = -1$. Here $4 \times \left(-\frac{1}{4}\right) = -1$, so the two lines are indeed perpendicular. If the product is not $-1$, the negative reciprocal was taken incorrectly.
+</Aside>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -500,7 +538,48 @@ In Paper 2 exams, you are expected to use your Graphic Display Calculator to byp
   2. Type the expression into the template: `normalLine(x^4 - 3x^3 + 2x - 1, x, 1)`.
   3. Press Enter. The GDC outputs `y = \dfrac{1}{3}x - \dfrac{4}{3}`.
   4. Write down the final answer as shown on the GDC.
-     $$ \begin{aligned} y &= \dfrac{1}{3}x - \dfrac{4}{3} \end{aligned} $$
-</Steps>
+   $$ \begin{aligned} y &= \dfrac{1}{3}x - \dfrac{4}{3} \end{aligned} $$
+  </Steps>
   </TabItem>
-</Tabs>
+  </Tabs>
+
+  <Tabs>
+  <TabItem label="📝 Q10: Tangent at a Negative $x$-Value">
+  Find the equation of the tangent to the curve $y = 3x^2 - x + 2$ at the point where $x = -2$, in the form $y = mx + c$.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+  <Steps>
+  1. Find the $y$-coordinate by substituting $x = -2$ into the original equation: $y = 3(-2)^2 - (-2) + 2 = 12 + 2 + 2 = 16$. The point is $(-2, 16)$.
+  2. Differentiate: $\frac{dy}{dx} = 6x - 1$.
+  3. Substitute $x = -2$ into the derivative to find the gradient of the tangent: $m_T = 6(-2) - 1 = -13$.
+  4. Use the point-gradient form with the point $(-2, 16)$ and gradient $-13$: $y - 16 = -13(x + 2)$.
+  5. Rearrange: $y = -13x - 26 + 16$, so the tangent is $y = -13x - 10$.
+  </Steps>
+  </TabItem>
+  </Tabs>
+
+  <Tabs>
+  <TabItem label="📝 Q11: Normal at $x = 3$">
+  Let $f(x) = x^3 - 3x^2$.
+
+    **a)** Find the coordinates of the point on the curve where $x = 3$.
+
+    **b)** Find the equation of the normal to the curve at this point, in the form $y = mx + c$.
+  </TabItem>
+  <TabItem label="✅ Solution 11">
+  **a)**
+  <Steps>
+  1. Substitute $x = 3$ into the original function: $f(3) = 3^3 - 3(3)^2 = 27 - 27 = 0$.
+  2. The point is $(3, 0)$.
+  </Steps>
+
+  **b)**
+  <Steps>
+  1. Differentiate: $f'(x) = 3x^2 - 6x$.
+  2. Substitute $x = 3$ into the derivative to find the gradient of the tangent: $m_T = 3(3)^2 - 6(3) = 27 - 18 = 9$.
+  3. The gradient of the normal is the negative reciprocal: $m_N = -\frac{1}{9}$.
+  4. Use the point-gradient form with the point $(3, 0)$ and gradient $-\frac{1}{9}$: $y - 0 = -\frac{1}{9}(x - 3)$.
+  5. Rearrange: $y = -\frac{1}{9}x + \frac{1}{3}$, so the normal is $y = -\frac{1}{9}x + \frac{1}{3}$.
+  </Steps>
+  </TabItem>
+  </Tabs>

@@ -158,6 +158,46 @@ Depending on the context, we use different symbols to represent the first deriva
 
 ---
 
+## Worked Examples
+
+### Example 1: Evaluating a Limit by Factorising
+
+Find $\lim_{x \to 2} \frac{x^2 - 4}{x - 2}$.
+
+<details className="styled-details">
+  <summary>View Step-by-Step Solution</summary>
+  <Steps>
+    1. **Check direct substitution.** Substituting $x = 2$ gives $\frac{2^2 - 4}{2 - 2} = \frac{0}{0}$, which is undefined, so the expression must be simplified first.
+    2. **Factorise the numerator.** $x^2 - 4 = (x - 2)(x + 2)$, so $\frac{x^2 - 4}{x - 2} = \frac{(x - 2)(x + 2)}{x - 2}$.
+    3. **Cancel the common factor.** For $x \neq 2$, the factor $(x - 2)$ cancels, leaving $x + 2$.
+    4. **Substitute into the simplified expression.** $\lim_{x \to 2} \frac{x^2 - 4}{x - 2} = \lim_{x \to 2}(x + 2) = 2 + 2 = 4$.
+  </Steps>
+</details>
+
+<Aside type="tip" title="Why Cancelling Works">
+  The limit only cares about values of $x$ *near* $2$, never $x = 2$ itself. Since $x \neq 2$ throughout the limit, cancelling $(x - 2)$ is legitimate even though the original expression is undefined at $x = 2$.
+</Aside>
+
+### Example 2: The Derivative from First Principles
+
+Find $\frac{d}{dx}x^2$ from first principles.
+
+<details className="styled-details">
+  <summary>View Step-by-Step Solution</summary>
+  <Steps>
+    1. **Start from the definition.** The derivative is the limit of the gradient of the secant line: $f'(x) = \lim_{h \to 0} \frac{f(x + h) - f(x)}{h}$, where $f(x) = x^2$.
+    2. **Substitute $f(x + h)$ and $f(x)$.** This gives $f'(x) = \lim_{h \to 0} \frac{(x + h)^2 - x^2}{h}$.
+    3. **Expand and simplify the numerator.** $(x + h)^2 - x^2 = x^2 + 2xh + h^2 - x^2 = 2xh + h^2$, so the quotient becomes $\frac{2xh + h^2}{h} = \frac{h(2x + h)}{h} = 2x + h$.
+    4. **Take the limit as $h \to 0$.** $f'(x) = \lim_{h \to 0}(2x + h) = 2x$. Hence $\frac{d}{dx}x^2 = 2x$.
+  </Steps>
+</details>
+
+<SteveTip title="First Principles, Step by Step">
+  The pattern is always the same: substitute $x + h$, expand, subtract $f(x)$, factor out $h$, cancel $h$, then let $h \to 0$. The only algebra that changes from question to question is the expansion — so practise that until it is automatic.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -355,6 +395,32 @@ Depending on the context, we use different symbols to represent the first deriva
      $$
 </Steps>
     **c)**
-    As $h$ approaches $0$ ($\lim\limits_{h \to 0}$), the horizontal distance between point $A$ and point $B$ shrinks to zero, meaning point $B$ slides perfectly on top of point $A$. The secant line becomes the tangent line at $x=1$. Therefore, the limit of this expression as $h \to 0$ gives the exact instantaneous gradient (derivative) of the curve at $x = 1$.
+    As $h$ approaches $0$ ($\lim\limits_{h \to 0}$), the horizontal distance between point $A$ and point $B$ shrinks to zero, meaning point $B$ slides perfectly on top of point $A$.    The secant line becomes the tangent line at $x=1$. Therefore, the limit of this expression as $h \to 0$ gives the exact instantaneous gradient (derivative) of the curve at $x = 1$.
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q9: Limit by Factorising">
+    Find $\lim_{x \to 5} \frac{x^2 - 25}{x - 5}$.
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+<Steps>
+  1. Direct substitution gives $\frac{25 - 25}{5 - 5} = \frac{0}{0}$, so factorise the numerator: $x^2 - 25 = (x - 5)(x + 5)$.
+  2. Cancel the common factor $(x - 5)$ for $x \neq 5$, leaving $x + 5$.
+  3. Substitute $x = 5$ into the simplified expression: $\lim_{x \to 5} \frac{x^2 - 25}{x - 5} = \lim_{x \to 5}(x + 5) = 10$.
+</Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q10: Derivative from First Principles">
+    Using first principles, find $\frac{d}{dx}\left(3x^2\right)$.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+<Steps>
+  1. Start from the definition with $f(x) = 3x^2$: $f'(x) = \lim_{h \to 0} \frac{3(x + h)^2 - 3x^2}{h}$.
+  2. Expand the numerator: $3(x^2 + 2xh + h^2) - 3x^2 = 6xh + 3h^2$, so the quotient is $\frac{6xh + 3h^2}{h} = \frac{h(6x + 3h)}{h} = 6x + 3h$.
+  3. Take the limit as $h \to 0$: $f'(x) = \lim_{h \to 0}(6x + 3h) = 6x$. Hence $\frac{d}{dx}\left(3x^2\right) = 6x$.
+</Steps>
   </TabItem>
 </Tabs>

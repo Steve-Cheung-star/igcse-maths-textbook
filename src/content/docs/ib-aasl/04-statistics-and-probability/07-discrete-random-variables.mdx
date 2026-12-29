@@ -141,6 +141,54 @@ Expected value is highly applicable in insurance, economics, and games of chance
 
 ---
 
+## Worked Examples
+
+### Example 1: Finding $k$ and a Single Probability
+
+*IB AA SL, 2017 Paper 2*
+
+A discrete random variable $X$ has probability distribution:
+
+| $X$ | 0 | 1 | 2 | 3 |
+| :--- | :--- | :--- | :--- | :--- |
+| $\text{P}(X=x)$ | $0.475$ | $2k^2$ | $\dfrac{k}{10}$ | $6k^2$ |
+
+**a)** Find $k$.
+
+**b)** Find $\text{P}(X=2)$.
+
+<details className="styled-details">
+  <summary>
+    View Step-by-Step Solution
+  </summary>
+  <Steps>
+    1. **a) Set the total probability equal to 1:** $0.475 + 2k^2 + \dfrac{k}{10} + 6k^2 = 1$.
+    2. **Collect terms:** $8k^2 + 0.1k - 0.525 = 0$.
+    3. **Solve the quadratic:** the discriminant is $0.1^2 + 4(8)(0.525) = 16.81$, so $\sqrt{16.81} = 4.1$ and $k = \dfrac{-0.1 + 4.1}{2(8)} = \dfrac{4.0}{16} = 0.25$ (taking the positive root, since a probability cannot be negative).
+    4. **Check:** $8(0.25)^2 + 0.1(0.25) - 0.525 = 0.5 + 0.025 - 0.525 = 0$, so $k = 0.25$ ✓.
+    5. **b) Substitute $k = 0.25$:** $\text{P}(X=2) = \dfrac{k}{10} = \dfrac{0.25}{10} = 0.025$.
+  </Steps>
+</details>
+
+### Example 2: Expected Value with Equal Probabilities
+
+A die has faces numbered 1, 2, 3, and 4, each with probability $\dfrac{1}{4}$. Let $X$ be the number shown. Find $\text{E}(X)$.
+
+<details className="styled-details">
+  <summary>
+    View Step-by-Step Solution
+  </summary>
+  <Steps>
+    1. **List the outcomes and probabilities:** $x = 1, 2, 3, 4$, each with $\text{P}(X=x) = \dfrac{1}{4}$.
+    2. **Apply the expected value formula:** $\text{E}(X) = 1\left(\dfrac{1}{4}\right) + 2\left(\dfrac{1}{4}\right) + 3\left(\dfrac{1}{4}\right) + 4\left(\dfrac{1}{4}\right)$.
+    3. **Evaluate:** $\text{E}(X) = \dfrac{1 + 2 + 3 + 4}{4} = \dfrac{10}{4} = 2.5$.
+  </Steps>
+</details>
+
+<Aside type="tip" title="Equal Probabilities">
+  When every outcome has the same probability, the expected value is just the ordinary average of the outcomes. With unequal probabilities, each outcome must be weighted by its own probability, as in Example 1's distribution.
+</Aside>
+
 ## Practice Questions
 
 <Tabs>
@@ -443,5 +491,55 @@ Expected value is highly applicable in insurance, economics, and games of chance
      \end{aligned}
      $$
 </Steps>
-  </TabItem>
+</TabItem>
+</Tabs>
+
+<Tabs>
+<TabItem label="📝 Q9: Finding $k$ and the Expected Value">
+A discrete random variable $X$ has the following probability distribution:
+
+| $x$ | 0 | 1 | 2 | 3 |
+| :--- | :--- | :--- | :--- | :--- |
+| $\text{P}(X=x)$ | $0.2$ | $k$ | $2k$ | $0.3$ |
+
+**a)** Find the value of $k$.
+
+**b)** Find $\text{P}(X=2)$ and $\text{E}(X)$.
+</TabItem>
+<TabItem label="✅ Solution 9">
+**a)**
+<Steps>
+1. **Use the property that probabilities sum to 1:** $0.2 + k + 2k + 0.3 = 1$.
+2. **Solve for $k$:** $0.5 + 3k = 1$, so $3k = 0.5$ and $k = \dfrac{1}{6}$.
+</Steps>
+
+**b)**
+<Steps>
+1. **Substitute $k = \dfrac{1}{6}$:** $\text{P}(X=2) = 2k = \dfrac{1}{3}$.
+2. **Apply the expected value formula:** $\text{E}(X) = 0(0.2) + 1\left(\dfrac{1}{6}\right) + 2\left(\dfrac{1}{3}\right) + 3(0.3) = \dfrac{1}{6} + \dfrac{2}{3} + 0.9 = \dfrac{26}{15} \approx 1.73$.
+</Steps>
+</TabItem>
+</Tabs>
+
+<Tabs>
+<TabItem label="📝 Q10: Using the Expected Value to Find a Probability">
+A discrete random variable $X$ takes the values 1, 2, and 3, with $\text{P}(X=1) = k$, $\text{P}(X=2) = k$, and $\text{P}(X=3) = 1 - 2k$. Given that $\text{E}(X) = 2$:
+
+**a)** Find the value of $k$.
+
+**b)** Find $\text{P}(X \ge 2)$.
+</TabItem>
+<TabItem label="✅ Solution 10">
+**a)**
+<Steps>
+1. **Apply the expected value formula:** $1(k) + 2(k) + 3(1 - 2k) = 2$.
+2. **Solve for $k$:** $3 - 4k = 2$, so $4k = 1$ and $k = 0.25$.
+</Steps>
+
+**b)**
+<Steps>
+1. **List the probabilities:** $\text{P}(X=1) = 0.25$, $\text{P}(X=2) = 0.25$, and $\text{P}(X=3) = 1 - 2(0.25) = 0.5$.
+2. **Add the probabilities for $X \ge 2$:** $\text{P}(X \ge 2) = \text{P}(X=2) + \text{P}(X=3) = 0.25 + 0.5 = 0.75$.
+</Steps>
+</TabItem>
 </Tabs>

@@ -129,6 +129,59 @@ $$ \text{P}(A \cap B) = \text{P}(A) \times \text{P}(B) $$
 
 ---
 
+## Worked Examples
+
+### Example 1: Independent Events and a Complement
+
+*IB AA SL, 2015 Paper 2*
+
+Let $C$ and $D$ be independent events, with $\text{P}(C) = 2k$ and $\text{P}(D) = 3k^2$.
+
+**a)** Find $\text{P}(C \cap D)$ in terms of $k$.
+
+**b)** Given that $\text{P}(C \cap D) = 0.162$, find the value of $k$.
+
+**c)** Find $\text{P}(C' \mid D)$.
+
+<details className="styled-details">
+  <summary>
+    View Step-by-Step Solution
+  </summary>
+  <Steps>
+    1. **a) Use the independence test.** Since $C$ and $D$ are independent, $\text{P}(C \cap D) = \text{P}(C) \times \text{P}(D)$.
+    2. **Substitute and simplify.** $\text{P}(C \cap D) = (2k)(3k^2) = 6k^3$.
+    3. **b) Set the expression equal to $0.162$.** $6k^3 = 0.162$, so $k^3 = 0.162 / 6 = 0.027$.
+    4. **Take the cube root.** $k = \sqrt[3]{0.027} = 0.3$ (the positive root, since a probability cannot be negative).
+    5. **c) Use independence to replace the conditional probability.** Because $C$ and $D$ are independent, $\text{P}(C \mid D) = \text{P}(C) = 2k = 2(0.3) = 0.6$.
+    6. **Pass to the complement.** $\text{P}(C' \mid D) = 1 - \text{P}(C \mid D) = 1 - 0.6 = 0.4$.
+  </Steps>
+</details>
+
+<Aside type="tip" title="Complements of Conditional Probabilities">
+  For any events $A$ and $B$, $\text{P}(A' \mid B) = 1 - \text{P}(A \mid B)$, because within the reduced sample space $B$ the probabilities of $A$ and $A'$ must sum to $1$. Independence then lets you replace $\text{P}(A \mid B)$ by the unconditional $\text{P}(A)$.
+</Aside>
+
+### Example 2: Applying the Conditional Probability Formula
+
+Given that $\text{P}(A \cap B) = 0.12$ and $\text{P}(B) = 0.4$, find $\text{P}(A \mid B)$.
+
+<details className="styled-details">
+  <summary>
+    View Step-by-Step Solution
+  </summary>
+  <Steps>
+    1. **Identify the given event.** The notation $\text{P}(A \mid B)$ means $B$ has already happened, so $\text{P}(B)$ is the denominator.
+    2. **Write the formula.** $\text{P}(A \mid B) = \text{P}(A \cap B) / \text{P}(B)$.
+    3. **Substitute the values.** $\text{P}(A \mid B) = 0.12 / 0.4 = 0.3$.
+  </Steps>
+</details>
+
+<SteveTip title="Denominator First">
+  Before substituting, name the event after the vertical bar. That event is the new sample space and therefore the denominator. Swapping the two events changes the answer: $\text{P}(A \mid B)$ and $\text{P}(B \mid A)$ use different denominators.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -512,6 +565,61 @@ $$ \text{P}(A \cap B) = \text{P}(A) \times \text{P}(B) $$
 <Steps>
   1. It represents the probability of drawing an Ace, **given that** the card drawn was not a King.
   2. Because we know a King was not drawn, the total pool of possible outcomes is smaller, making the likelihood of drawing an Ace slightly higher (from 0.15 to 0.1875).
+</Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q10: Both Directions of a Conditional">
+    Events $A$ and $B$ are such that $\text{P}(A) = 0.3$, $\text{P}(B) = 0.5$, and $\text{P}(A \cap B) = 0.12$.
+
+    **a)** Find $\text{P}(A \mid B)$.
+
+    **b)** Find $\text{P}(B \mid A)$.
+
+    **c)** State, with a mathematical reason, whether $A$ and $B$ are independent.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    **a)**
+<Steps>
+  1. Use the conditional probability formula with $B$ as the given event: $\text{P}(A \mid B) = \text{P}(A \cap B) / \text{P}(B) = 0.12 / 0.5 = 0.24$.
+</Steps>
+    **b)**
+<Steps>
+  1. Swap the roles of the events, so $A$ is the given event: $\text{P}(B \mid A) = \text{P}(B \cap A) / \text{P}(A) = 0.12 / 0.3 = 0.4$.
+</Steps>
+    **c)**
+<Steps>
+  1. Test independence: $\text{P}(A) \times \text{P}(B) = 0.3 \times 0.5 = 0.15$.
+  2. Since $\text{P}(A \cap B) = 0.12$ and $\text{P}(A) \times \text{P}(B) = 0.15$, the products are not equal, so $A$ and $B$ are **not independent**.
+</Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q11: Independence with a Cubic in $k$">
+    Events $E$ and $F$ are independent, with $\text{P}(E) = 2k$ and $\text{P}(F) = 4k^2$. It is given that $\text{P}(E \cap F) = 0.216$.
+
+    **a)** Find the value of $k$.
+
+    **b)** Find $\text{P}(E \mid F)$.
+
+    **c)** Find $\text{P}(F \mid E)$.
+  </TabItem>
+  <TabItem label="✅ Solution 11">
+    **a)**
+<Steps>
+  1. Use the independence test: $\text{P}(E \cap F) = \text{P}(E) \times \text{P}(F) = (2k)(4k^2) = 8k^3$.
+  2. Set this equal to the given value: $8k^3 = 0.216$, so $k^3 = 0.216 / 8 = 0.027$.
+  3. Take the positive cube root: $k = \sqrt[3]{0.027} = 0.3$.
+</Steps>
+    **b)**
+<Steps>
+  1. Independence means knowing $F$ has occurred does not change the probability of $E$, so $\text{P}(E \mid F) = \text{P}(E) = 2k = 2(0.3) = 0.6$.
+</Steps>
+    **c)**
+<Steps>
+  1. Similarly, $\text{P}(F \mid E) = \text{P}(F) = 4k^2 = 4(0.3)^2 = 4(0.09) = 0.36$.
 </Steps>
   </TabItem>
 </Tabs>
