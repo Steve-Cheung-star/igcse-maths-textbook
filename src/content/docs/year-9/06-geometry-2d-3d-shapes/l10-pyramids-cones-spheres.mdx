@@ -1,0 +1,116 @@
+---
+title: "9.64 Extension: Pyramids, Cones & Spheres"
+description: The one-third rule for pyramids and cones, the cone's slant height via Pythagoras, and the sphere coincidence at r = 3 — enrichment, no assessment weight.
+---
+
+## 1. Inquiry: One Third, Every Time?
+
+**Inquiry Question:** *Fill a cone with water and pour it into a cylinder of the same base and height. How many pours fill the cylinder?*
+
+The answer is three. That is not a coincidence, and it is not just for cones. A pyramid of the same base area and height as a prism holds exactly one third of the prism. A cone of the same base and height as a cylinder holds exactly one third of the cylinder. The $\frac{1}{3}$ is the signature of everything that tapers to a point.
+
+This is an **extension** lesson: worth understanding, worth enjoying — but it carries no assessment weight in this topic.
+
+## 2. The $\frac{1}{3}$ Relationships
+
+$$V_{\text{pyramid}} = \tfrac{1}{3} \times \text{base area} \times \text{height} \qquad V_{\text{cone}} = \tfrac{1}{3} \pi r^2 h$$
+
+## 3. Slant Height and the Cone's Surface Area
+
+The cone's surface area needs the **slant height** $l$ — the distance down the curved side — not the vertical height. Draw the right-angled triangle inside the cone: radius $r$, vertical height $h$, slant height $l$ as hypotenuse. Pythagoras gives $l^2 = r^2 + h^2$. Then:
+
+$$SA_{\text{cone}} = \pi r l + \pi r^2 = \pi r(l + r)$$
+
+## 4. Spheres
+
+$$SA_{\text{sphere}} = 4\pi r^2 \qquad V_{\text{sphere}} = \tfrac{4}{3}\pi r^3$$
+
+Watch what happens at $r = 3$: the surface area is $4\pi \times 9 = 36\pi \approx 113.1$, and the volume is $\frac{4}{3}\pi \times 27 = 36\pi \approx 113.1$. Same number — the one radius where the two formulas agree. Write it down; it is worth celebrating.
+
+---
+
+## Worked Examples
+
+### Example 1: The Cone — Slant Height First
+
+A cone has radius $3\ \text{cm}$ and vertical height $4\ \text{cm}$. Find its slant height, its surface area, and its volume.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Slant height by Pythagoras: $l = \sqrt{3^2 + 4^2} = \sqrt{9 + 16} = \sqrt{25} = \mathbf{5\ \text{cm}}$ — the 3-4-5 triple.
+2. Surface area: $SA = \pi r(l + r) = \pi \times 3 \times (5 + 3) = 24\pi \approx \mathbf{75.4\ \text{cm}^2}$.
+3. Volume: $V = \tfrac{1}{3}\pi r^2 h = \tfrac{1}{3}\pi \times 9 \times 4 = 12\pi \approx \mathbf{37.7\ \text{cm}^3}$.
+4. Note: the volume is one third of the matching cylinder, $\pi \times 9 \times 4 = 113.1\ \text{cm}^3$. ✓
+</Steps>
+</details>
+
+### Example 2: The Sphere Coincidence
+
+Find the surface area and the volume of a sphere of radius $3\ \text{cm}$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Surface area: $SA = 4\pi r^2 = 4\pi \times 9 = 36\pi \approx \mathbf{113.1\ \text{cm}^2}$.
+2. Volume: $V = \tfrac{4}{3}\pi r^3 = \tfrac{4}{3}\pi \times 27 = 36\pi \approx \mathbf{113.1\ \text{cm}^3}$.
+3. Both come out as $36\pi$. At $r = 3$, the numbers match exactly — surface area and volume give the same value.
+</Steps>
+</details>
+
+<Aside type="tip" title="Draw the Triangle Inside First">
+Before any cone surface-area calculation, draw the right-angled triangle with $r$, $h$, and $l$. If $l$ is not on your diagram yet, you are not ready to use $\pi r(l + r)$.
+</Aside>
+
+<SteveTip title="One Third, Same Base, Same Height">
+Pyramid versus prism, cone versus cylinder: the comparison only works when base area and height match. Change either one and the $\frac{1}{3}$ story no longer applies directly.
+</SteveTip>
+
+---
+
+## Practice & Homework (20 Minutes)
+
+### Q1: Pyramid Volume
+
+A pyramid has a square base of side $6\ \text{cm}$ and a vertical height of $9\ \text{cm}$. Find its volume, and compare it with a prism of the same base and height.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Pyramid: square base side $6\ \text{cm}$, height $9\ \text{cm}$. Volume? Prism comparison?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. Base area $= 6 \times 6 = 36\ \text{cm}^2$.
+    2. Pyramid: $V = \tfrac{1}{3} \times 36 \times 9 = \mathbf{108\ \text{cm}^3}$.
+    3. Matching prism: $36 \times 9 = 324\ \text{cm}^3$ — exactly three times as much. ✓
+  </TabItem>
+</Tabs>
+
+### Q2: Another Cone
+
+A cone has radius $4\ \text{cm}$ and vertical height $3\ \text{cm}$. Find its slant height, surface area, and volume.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Cone: $r = 4\ \text{cm}$, $h = 3\ \text{cm}$. Slant height, surface area, volume?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. $l = \sqrt{4^2 + 3^2} = \sqrt{25} = \mathbf{5\ \text{cm}}$ — the 3-4-5 triple again.
+    2. $SA = \pi \times 4 \times (5 + 4) = 36\pi \approx \mathbf{113.1\ \text{cm}^2}$.
+    3. $V = \tfrac{1}{3}\pi \times 16 \times 3 = 16\pi \approx \mathbf{50.3\ \text{cm}^3}$.
+  </TabItem>
+</Tabs>
+
+### Q3: Sphere Check
+
+Find the surface area and volume of a sphere of radius $2\ \text{cm}$. Is the $r = 3$ coincidence still there?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Sphere: $r = 2\ \text{cm}$. Surface area and volume — do they match?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. $SA = 4\pi \times 4 = 16\pi \approx \mathbf{50.3\ \text{cm}^2}$.
+    2. $V = \tfrac{4}{3}\pi \times 8 = \tfrac{32}{3}\pi \approx \mathbf{33.5\ \text{cm}^3}$.
+    3. No — they differ. The match happens only at $r = 3$.
+  </TabItem>
+</Tabs>

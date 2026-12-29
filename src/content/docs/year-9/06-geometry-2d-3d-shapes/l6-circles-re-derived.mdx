@@ -1,0 +1,125 @@
+---
+title: "9.60 Circles: C & A Re-Derived, Then Deployed"
+description: Restate C = πd = 2πr and A = πr² from your Year 8 discovery, then deploy them — including the d ÷ 2 trap and the semicircle's straight edge.
+---
+
+## 1. The Discovery, Restated
+
+In Year 8 you discovered that a circle's circumference is always the same multiple of its diameter — that multiple is $\pi$, about $3.14$. You also discovered that the area grows with the square of the radius. Here are the formulas, restated exactly as discovered:
+
+- **Circumference (distance around):** $C = \pi d = 2\pi r$.
+- **Area (space inside):** $A = \pi r^2$.
+
+The diameter $d$ is twice the radius $r$: $d = 2r$, so $r = d \div 2$. That single fact causes the classic trap below — so divide first, every time the diameter is given.
+
+---
+
+## 2. Deployment Rules
+
+**Rule 1 — Diameter given? Divide by 2 first.** A circle with diameter $14$ has radius $7$. Substitute $7$, not $14$. This is the d-trap, and it catches people who substitute straight from the question.
+
+**Rule 2 — Leave it in terms of $\pi$ when you can.** $C = 12\pi$ is exact. Then give a decimal to 3 significant figures (3 s.f.) when the question asks: $12\pi \approx 37.7$.
+
+**Rule 3 — A semicircle's perimeter has a straight edge.** The perimeter of a semicircle is not just the curved arc. It is the arc **plus the diameter**: $P = \pi r + 2r$. Forgetting the straight edge is the classic miss — the boundary of the shape includes it.
+
+**Rule 4 — Arcs are fractions of the circumference.** A quarter-circle arc is $\frac{1}{4} \times 2\pi r$. The same fraction applies to sectors: a quarter sector is $\frac{1}{4} \times \pi r^2$.
+
+---
+
+## Worked Examples
+
+### Example 1: Circumference and Area of a Circle
+
+A circle has radius $6\text{ cm}$. Find its circumference and its area. Give each answer in terms of $\pi$ and to 3 significant figures.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Circumference is $C = 2\pi r$, so substitute $r = 6$: $C = 2\pi \times 6 = 12\pi$.
+2. $12\pi \approx 37.699$, so the circumference is $37.7\text{ cm}$ to 3 s.f.
+3. Area is $A = \pi r^2$, so $A = \pi \times 6^2 = 36\pi$.
+4. $36\pi \approx 113.097$, so the area is $113.1\text{ cm}^2$ to 3 s.f.
+</Steps>
+</details>
+
+### Example 2: The Diameter Trap, and the Semicircle's Straight Edge
+
+A circle has diameter $14\text{ cm}$. Find its circumference and area. Then find the perimeter of a semicircle of radius $6\text{ cm}$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Divide by 2 first: radius $r = 14 \div 2 = 7\text{ cm}$. Never substitute the diameter into a radius formula.
+2. Circumference: $C = \pi d = 14\pi \approx 44.0\text{ cm}$ to 3 s.f. (Check with $2\pi r$: $2\pi \times 7 = 14\pi$ — same thing.)
+3. Area: $A = \pi r^2 = \pi \times 7^2 = 49\pi \approx 154\text{ cm}^2$ to 3 s.f.
+4. Semicircle perimeter: the arc is half the circumference, $\pi r = \pi \times 6 = 6\pi$, and the straight edge adds the diameter, $2r = 12$.
+5. So $P = 6\pi + 12 \approx 30.8\text{ cm}$. The straight edge is part of the perimeter — do not leave it out.
+</Steps>
+</details>
+
+<Aside type="tip" title="Divide First, Substitute Second">
+Every formula for circles is written in $r$. The moment a question gives a diameter, write $r = d \div 2$ before you touch anything else. The d-trap only works on people who skip that line.
+</Aside>
+
+<Aside type="caution" title="Perimeter Means the Whole Boundary">
+A semicircle's boundary is a curved arc **and** a straight diameter. "Arc" alone is $\pi r$; "perimeter" is $\pi r + 2r$. Read the question word before you answer.
+</Aside>
+
+<SteveTip title="Check in Terms of π First">
+Leave the answer as $12\pi$ or $49\pi$ until the last line. If the exact form looks wrong, the decimal will only hide the mistake.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: Diameter Given
+
+A circle has diameter $10\text{ cm}$. Find its circumference and its area, in terms of $\pi$ and to 3 s.f.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Find $C$ and $A$ for a circle of diameter $10\text{ cm}$.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. Divide by 2 first: $r = 10 \div 2 = 5\text{ cm}$.
+    2. $C = \pi d = 10\pi \approx 31.4\text{ cm}$.
+    3. $A = \pi r^2 = \pi \times 5^2 = 25\pi \approx 78.5\text{ cm}^2$.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+### Q2: Semicircle Perimeter
+
+Find the perimeter of a semicircle of radius $4\text{ cm}$, to 3 s.f. Remember the straight edge.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    What is the perimeter of a semicircle with radius $4\text{ cm}$?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. The arc is half the circumference: $\pi r = \pi \times 4 = 4\pi$.
+    2. The straight edge is the diameter: $2r = 8$.
+    3. Perimeter $= 4\pi + 8 \approx 20.6\text{ cm}$. Forgetting the $+8$ is the classic miss.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+### Q3: Quarter-Circle Arc
+
+Find the length of the arc of a quarter-circle of radius $8\text{ cm}$, to 3 s.f.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    What is the arc length of a quarter-circle with radius $8\text{ cm}$?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. An arc is a fraction of the full circumference: $\frac{1}{4} \times 2\pi r$.
+    2. Substitute $r = 8$: $\frac{1}{4} \times 2\pi \times 8 = 4\pi$.
+    3. $4\pi \approx 12.6\text{ cm}$ to 3 s.f.
+    </Steps>
+  </TabItem>
+</Tabs>

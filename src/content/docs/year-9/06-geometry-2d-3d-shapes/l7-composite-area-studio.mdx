@@ -1,0 +1,114 @@
+---
+title: "9.61 Composite-Area Studio"
+description: Decompose real shapes by addition or subtraction, defend why you chose that decomposition, and check that two routes give the same answer.
+---
+
+## 1. Real Shapes Are Not One Formula
+
+A running track, an L-shaped garden, a picture frame — none of these is a single rectangle or circle. A **composite shape** is built from parts you already know: rectangles, triangles, circles, semicircles. Your job is to choose a decomposition, then add the parts (or subtract the missing bit) to get the total area.
+
+The studio rule: **a decomposition must be defended.** "Why *that* decomposition?" is part of the answer. A good defence names the parts, and says why they are easier than the shape as given.
+
+---
+
+## 2. Two Routes: Add Up, or Take Away
+
+**Addition route:** split the shape into non-overlapping pieces and add their areas. Best when the pieces are natural and clearly separated — the running track splits into a rectangle plus two semicircles.
+
+**Subtraction route:** complete the shape into one big simple shape, then subtract the missing piece. Best when the missing piece is one clean shape — an L-shaped garden is a big rectangle minus a small rectangle; a picture frame is an outer square minus an inner square. Subtraction shines when the hole or notch is obvious and the pieces are not.
+
+Both routes must give the **same answer**. If they do not, one route has a mistake — and the other route just found it.
+
+---
+
+## Worked Examples
+
+### Example 1: The Running Track
+
+A running track is a rectangle $40\text{ m}$ by $20\text{ m}$ with a semicircle of radius $10\text{ m}$ at each end. Find the total area, to 3 significant figures.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Decompose: a central rectangle plus two semicircles, one at each end. This is the natural split — the semicircles sit exactly on the short sides.
+2. Area of the rectangle: $40 \times 20 = 800\text{ m}^2$.
+3. The two semicircles together make one full circle of radius $10$: $\pi \times 10^2 = 100\pi \approx 314.159\text{ m}^2$.
+4. Add the parts: $800 + 100\pi \approx 800 + 314.159 = 1114.159$, so the total area is $1114\text{ m}^2$ to 3 s.f.
+</Steps>
+</details>
+
+### Example 2: L-Shaped Garden, Two Routes
+
+An L-shaped garden is $12\text{ m}$ long and $10\text{ m}$ wide overall. The missing top-right rectangle is $6\text{ m}$ by $4\text{ m}$. Find the area by addition, then by subtraction, and compare.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Addition route: split the L into a $12\text{ m}$ by $6\text{ m}$ strip and a $6\text{ m}$ by $4\text{ m}$ block: $12 \times 6 + 6 \times 4 = 72 + 24 = 96\text{ m}^2$.
+2. Subtraction route: complete the shape to a $12\text{ m}$ by $10\text{ m}$ rectangle and take away the missing $6\text{ m}$ by $4\text{ m}$ rectangle: $12 \times 10 - 6 \times 4 = 120 - 24 = 96\text{ m}^2$.
+3. Both routes give $96\text{ m}^2$. The addition route is clearest here; the subtraction route is shorter. Either defence works — but you must say which route you chose and why.
+</Steps>
+</details>
+
+<Aside type="tip" title="Two Semicircles Make a Circle">
+When a shape has two semicircles of the same radius, combine them into one full circle before you calculate. It is one substitution instead of two, and there is nothing to double-count.
+</Aside>
+
+<SteveTip title="Defend Before You Calculate">
+Sketch the split first and label the parts. If you cannot point at each piece and name its dimensions, the decomposition is not ready — and neither is the calculation.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: Picture Frame — Subtraction Shines
+
+A picture frame is an outer square $12\text{ cm}$ by $12\text{ cm}$ with an inner square hole $10\text{ cm}$ by $10\text{ cm}$. Find the area of the frame material.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Find the area of the frame (outer square minus inner square).
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. Subtraction route: the hole is one clean shape, so complete-and-subtract is the natural defence.
+    2. Outer area: $12 \times 12 = 144\text{ cm}^2$.
+    3. Inner area: $10 \times 10 = 100\text{ cm}^2$.
+    4. Frame area $= 144 - 100 = 44\text{ cm}^2$.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+### Q2: L-Shape, Both Routes
+
+An L-shaped plot is $10\text{ m}$ long and $13\text{ m}$ wide overall. The missing rectangle is $4\text{ m}$ by $5\text{ m}$. Find the area by addition and by subtraction. Do the routes agree?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Compute the L-shaped area two ways and compare.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. Addition: a $10\text{ m}$ by $8\text{ m}$ strip plus a $4\text{ m}$ by $5\text{ m}$ block: $10 \times 8 + 4 \times 5 = 80 + 20 = 100\text{ m}^2$.
+    2. Subtraction: a $10\text{ m}$ by $13\text{ m}$ rectangle minus the missing $4\text{ m}$ by $5\text{ m}$ rectangle: $10 \times 13 - 4 \times 5 = 130 - 20 = 100\text{ m}^2$.
+    3. The routes agree: $100\text{ m}^2$.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+### Q3: Plus-Shape
+
+A plus-sign shape is made from a vertical rectangle $3\text{ m}$ by $8\text{ m}$ and a horizontal rectangle $8\text{ m}$ by $3\text{ m}$, overlapping in a $3\text{ m}$ by $3\text{ m}$ square. Find the total area.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Find the area of the plus-shape, watching the overlap.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. Add both rectangles: $3 \times 8 + 8 \times 3 = 24 + 24 = 48\text{ m}^2$.
+    2. The overlap square has been counted twice, so subtract it once: $48 - 3 \times 3 = 48 - 9 = 39\text{ m}^2$.
+    </Steps>
+  </TabItem>
+</Tabs>

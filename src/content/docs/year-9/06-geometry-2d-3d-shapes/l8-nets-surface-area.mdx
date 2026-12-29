@@ -1,0 +1,121 @@
+---
+title: "9.62 Nets & Surface Area: Prisms"
+description: Build nets, sum their faces, and feel the net-to-solid bijection — box, cylinder, and the tape-and-build practical.
+---
+
+## 1. A Net Is the Solid, Unfolded
+
+A **net** is a flat pattern that folds up into a solid. Every face of the solid appears exactly once in the net, and every edge of the net becomes an edge of the solid. That is the **net-to-solid bijection**: unfold the solid and you get the net; fold the net and you get the solid back — no face missing, no face duplicated.
+
+This is why surface area is best found from a net. Surface area is the total area of all the outside faces. Lay the faces out flat, add them up, and you cannot miss a hidden face — the net is a checklist.
+
+---
+
+## 2. Surface Area by Faces
+
+**Box (rectangular prism):** six rectangular faces, in three identical pairs. Find the three different face areas once, add them, then double:
+
+$$SA = 2(lw + lh + wh)$$
+
+**Cylinder:** two circular ends plus a curved side. Unfold the curved side and it becomes a rectangle: its height is the cylinder's height $h$, and its width is the circumference $2\pi r$ — the rectangle must wrap exactly around the circle. So:
+
+$$SA = 2\pi r^2 + 2\pi rh$$
+
+**Practical — tape-and-build:** cut the templates, tape the edges, and check that every face meets its neighbour. If the build fails, the net was wrong — the bijection tells you so before any calculation happens.
+
+---
+
+## Worked Examples
+
+### Example 1: Unfold a Box and Sum Its Faces
+
+A box measures $5\text{ cm}$ by $4\text{ cm}$ by $10\text{ cm}$. Unfold it to a net and find its surface area.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Unfold the box: the net has 6 faces — three pairs, each pair sharing the same two dimensions.
+2. Find the three different face areas: $5 \times 4 = 20$, $5 \times 10 = 50$, and $4 \times 10 = 40$.
+3. Add the three: $20 + 50 + 40 = 110$.
+4. Double for the pairs: $SA = 2(20 + 50 + 40) = 2 \times 110 = 220\text{ cm}^2$.
+</Steps>
+</details>
+
+### Example 2: The Cylinder Net
+
+A cylinder has radius $3\text{ cm}$ and height $10\text{ cm}$. Describe its net and find its surface area, to 3 significant figures.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. The net has three parts: two circles of radius $3$, and one rectangle.
+2. The rectangle's height is the cylinder's height, $10\text{ cm}$. Its width is the circumference, $2\pi r = 2\pi \times 3 = 6\pi \approx 18.8\text{ cm}$ — it must wrap exactly around a circle.
+3. Two circular ends: $2 \times \pi r^2 = 2\pi \times 3^2 = 18\pi \approx 56.5\text{ cm}^2$.
+4. Curved side (the rectangle): $2\pi rh = 2\pi \times 3 \times 10 = 60\pi \approx 188.5\text{ cm}^2$.
+5. Surface area: $18\pi + 60\pi = 78\pi \approx 245\text{ cm}^2$ to 3 s.f.
+</Steps>
+</details>
+
+<Aside type="tip" title="The Rectangle's Width Is the Circumference">
+In a cylinder net, the rectangle wraps around the circular ends. Its width must equal the circumference $2\pi r$ — measure your built net to check. If the width is wrong, the build will not close.
+</Aside>
+
+<SteveTip title="Count Faces Before You Add">
+Box: 6 faces. Cylinder: 2 circles + 1 rectangle. Count first, then calculate. Most surface-area errors are a missing face, not bad arithmetic.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: Box Surface Area
+
+Find the surface area of a box $6\text{ cm}$ by $3\text{ cm}$ by $4\text{ cm}$, using the three-pairs method.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Find the surface area of a $6 \times 3 \times 4$ box.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. Three face areas: $6 \times 3 = 18$, $6 \times 4 = 24$, $3 \times 4 = 12$.
+    2. Add: $18 + 24 + 12 = 54$.
+    3. Double: $SA = 2 \times 54 = 108\text{ cm}^2$.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+### Q2: Cylinder Surface Area
+
+A cylinder has radius $5\text{ cm}$ and height $7\text{ cm}$. Find its surface area, to 3 significant figures. State the rectangle's width in its net first.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Find the surface area of a cylinder with $r = 5\text{ cm}$ and $h = 7\text{ cm}$.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. Net rectangle width $= 2\pi r = 10\pi \approx 31.4\text{ cm}$; height $= 7\text{ cm}$.
+    2. Two ends: $2\pi r^2 = 2\pi \times 25 = 50\pi \approx 157\text{ cm}^2$.
+    3. Curved side: $2\pi rh = 2\pi \times 5 \times 7 = 70\pi \approx 220\text{ cm}^2$.
+    4. $SA = 50\pi + 70\pi = 120\pi \approx 377\text{ cm}^2$ to 3 s.f.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+### Q3: Net Audit
+
+A student draws a cylinder net: two circles of radius $4\text{ cm}$ and a rectangle $8\text{ cm}$ by $9\text{ cm}$. Is the net correct? Explain, and fix the rectangle if needed.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Audit the cylinder net — is the rectangle the right size?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. The rectangle's width must be the circumference: $2\pi \times 4 = 8\pi \approx 25.1\text{ cm}$, not $8\text{ cm}$.
+    2. The rectangle's height, $9\text{ cm}$, is the cylinder's height and is fine.
+    3. Fix: rectangle $8\pi\text{ cm}$ by $9\text{ cm}$ (about $25.1\text{ cm}$ by $9\text{ cm}$). As drawn, the net would not wrap around the circles — the bijection fails.
+    </Steps>
+  </TabItem>
+</Tabs>

@@ -1,0 +1,125 @@
+---
+title: "9.55 Interior Angle Properties: Investigate"
+description: Derive the interior angle sum (n − 2) × 180° by tearing corners and triangulating, then use it for hexagons and regular polygons.
+---
+
+## 1. Inquiry: Tear the Corners
+
+**Inquiry Question:** *If you tear off the four corners of a piece of paper, what angle do they make together?*
+
+Tear the corners off a quadrilateral and fit them side by side. They make one full turn, $360^\circ$. Draw one diagonal and the quadrilateral splits into $2$ triangles. Each triangle's angles sum to $180^\circ$, so $2 \times 180^\circ = 360^\circ$ — the tear and the triangulation agree.
+
+Try a pentagon: tear off its five corners and they make two full turns, $540^\circ$. Draw diagonals from one vertex and the pentagon splits into $3$ triangles: $3 \times 180^\circ = 540^\circ$. Again they agree.
+
+## 2. Triangulate and Watch the Formula Emerge
+
+From one vertex of an $n$-sided polygon, you can draw diagonals that split it into $n - 2$ triangles. Why $n - 2$? The two sides meeting at that vertex do not make a diagonal, and the remaining $n - 2$ sides each belong to exactly one triangle. So:
+
+| Sides $n$ | Triangles | Interior angle sum |
+|---|---|---|
+| $3$ (triangle) | $1 = 3 - 2$ | $1 \times 180^\circ = 180^\circ$ |
+| $4$ (quadrilateral) | $2 = 4 - 2$ | $2 \times 180^\circ = 360^\circ$ |
+| $5$ (pentagon) | $3 = 5 - 2$ | $3 \times 180^\circ = 540^\circ$ |
+| $6$ (hexagon) | $4 = 6 - 2$ | $4 \times 180^\circ = 720^\circ$ |
+
+The pattern is the formula:
+
+$$\text{interior angle sum} = (n - 2) \times 180^\circ$$
+
+For a **regular** polygon every interior angle is equal, so divide that sum by $n$. A regular hexagon, for example, has sum $720^\circ$, so each interior angle is $720^\circ \div 6 = 120^\circ$.
+
+---
+
+## Worked Examples
+
+### Worked Example 1: A Pentagon, Two Ways
+
+Find the sum of the interior angles of a pentagon.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. A pentagon has $5$ sides, so $n = 5$.
+2. Draw diagonals from one vertex: the pentagon splits into $5 - 2 = 3$ triangles.
+3. Each triangle sums to $180^\circ$, so the total is $3 \times 180^\circ = 540^\circ$.
+4. **Answer:** The interior angles sum to $540^\circ$ — the same as $(5 - 2) \times 180^\circ$.
+</Steps>
+</details>
+
+### Worked Example 2: Each Angle of a Regular Hexagon
+
+Find each interior angle of a regular hexagon.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. A hexagon has $6$ sides, so the interior angles sum to $(6 - 2) \times 180^\circ = 4 \times 180^\circ = 720^\circ$.
+2. In a regular polygon all interior angles are equal, so divide the sum by the number of sides.
+3. Each interior angle is $720^\circ \div 6 = 120^\circ$.
+4. **Answer:** Each interior angle is $120^\circ$.
+</Steps>
+</details>
+
+<Aside type="tip" title="Why n − 2, Not n?">
+Every side except the two at your chosen vertex belongs to one triangle — so the triangles count one short of the sides, twice over the two sides that meet at the vertex. The diagonals do the counting for you.
+</Aside>
+
+<SteveTip title="Count the Sides Twice">
+Check the number of sides before you substitute, and again before you divide. Most polygon errors come from using the wrong $n$, not from the formula itself.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: A Heptagon
+
+Find the sum of the interior angles of a heptagon (7 sides), by triangulation first.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A heptagon has 7 sides. How many triangles does it split into, and what is the interior angle sum?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. Triangles: $7 - 2 = 5$.
+    2. Sum: $5 \times 180^\circ = 900^\circ$.
+    3. Formula check: $(7 - 2) \times 180^\circ = 900^\circ$.
+    4. **Answer:** $900^\circ$.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+### Q2: Regular Octagon
+
+Find each interior angle of a regular octagon.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    An octagon has 8 sides and is regular. What is each interior angle?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. Interior angle sum: $(8 - 2) \times 180^\circ = 6 \times 180^\circ = 1080^\circ$.
+    2. Divide by $8$: $1080^\circ \div 8 = 135^\circ$.
+    3. **Answer:** Each interior angle is $135^\circ$.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+### Q3: Regular Pentagon, Then Check
+
+Find each interior angle of a regular pentagon, and state how many triangles it splits into.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A regular pentagon has 5 sides. Find each interior angle.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. Triangles: $5 - 2 = 3$, so the sum is $3 \times 180^\circ = 540^\circ$.
+    2. Divide by $5$: $540^\circ \div 5 = 108^\circ$.
+    3. **Answer:** Each interior angle is $108^\circ$.
+    </Steps>
+  </TabItem>
+</Tabs>

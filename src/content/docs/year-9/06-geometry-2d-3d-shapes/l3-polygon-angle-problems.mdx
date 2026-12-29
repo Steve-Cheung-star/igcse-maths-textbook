@@ -1,0 +1,108 @@
+---
+title: "9.57 Polygon Angle Problems"
+description: Mixed interior, exterior and regular-polygon problems with reasons — missing angles, side counts and diagonals, step by step.
+---
+
+## 1. Inquiry: Label First, Then Solve
+
+**Inquiry Question:** *When a polygon problem gives you three angles and asks for a fourth, what do you write down first?*
+
+Label every known angle on the shape before you calculate anything. Then pick the tool that fits: the interior angle sum $(n - 2) \times 180^\circ$, the exterior sum $360^\circ$, the linear pair $180^\circ - \text{interior}$, or a triangle sum of $180^\circ$ when diagonals split the shape. Attach a reason to every step — "because angles on a line" or "because the interior angles of a pentagon sum to $540^\circ$" — so a checker can follow you.
+
+## 2. Three Moves That Cover Most Problems
+
+Start from what you are given and work towards what is asked, one reason at a time: (1) interior angle to exterior angle by subtracting from $180^\circ$; (2) exterior angle to number of sides by dividing $360^\circ$ by it; (3) for a figure cut by diagonals, use the triangle sum inside each triangle, or the polygon sum split among the triangles.
+
+---
+
+## Worked Examples
+
+### Worked Example 1: Regular Polygon with Interior Angle 140°
+
+How many sides does a regular polygon have if each interior angle is $140^\circ$?
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Exterior angle: $180^\circ - 140^\circ = 40^\circ$ (linear pair, angles on a line).
+2. Exterior angles sum to $360^\circ$, so the number of sides is $360^\circ \div 40^\circ = 9$.
+3. **Answer:** $9$ sides — a nonagon.
+</Steps>
+</details>
+
+### Worked Example 2: A Quadrilateral with Three Equal Angles
+
+A quadrilateral has three equal angles and one angle of $60^\circ$. Find each equal angle.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. A quadrilateral has $4$ sides, so its interior angles sum to $(4 - 2) \times 180^\circ = 360^\circ$.
+2. Take away the $60^\circ$ angle: $360^\circ - 60^\circ = 300^\circ$ left for the three equal angles.
+3. Divide by $3$: $300^\circ \div 3 = 100^\circ$.
+4. **Answer:** Each equal angle is $100^\circ$.
+</Steps>
+</details>
+
+<Aside type="tip" title="Diagonals Mean Triangles">
+A hexagon split by diagonals from one vertex becomes $4$ triangles. The $720^\circ$ interior sum is shared among those triangles — if you know two angles of one triangle, the third is $180^\circ$ minus their sum.
+</Aside>
+
+<SteveTip title="State the Reason, Not Just the Number">
+"Because the interior angles of a hexagon sum to $720^\circ$" earns the mark that "$720$" alone may not. Name the rule every time.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: Hexagon Split into Triangles
+
+A hexagon is split by diagonals from one vertex into $4$ triangles. One of the triangles has angles of $70^\circ$ and $50^\circ$. Find the third angle of that triangle, and state the hexagon's interior angle sum.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    One triangle in a split hexagon has two angles $70^\circ$ and $50^\circ$. Find the third angle.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. Triangle angles sum to $180^\circ$: $180^\circ - 70^\circ - 50^\circ = 60^\circ$.
+    2. Hexagon interior sum: $(6 - 2) \times 180^\circ = 720^\circ$, split among $4$ triangles.
+    3. **Answer:** Third angle $60^\circ$; hexagon sum $720^\circ$.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+### Q2: Regular Polygon, Interior 150°
+
+How many sides does a regular polygon have if each interior angle is $150^\circ$?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A regular polygon's interior angles are $150^\circ$. How many sides?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. Exterior angle: $180^\circ - 150^\circ = 30^\circ$ (linear pair).
+    2. Sides: $360^\circ \div 30^\circ = 12$.
+    3. **Answer:** $12$ sides — a dodecagon.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+### Q3: Interior Equals Exterior
+
+A regular polygon has interior angles equal to its exterior angles. What shape is it?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Interior angle $=$ exterior angle, for a regular polygon. Identify the shape.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. Interior and exterior are a linear pair summing to $180^\circ$, and they are equal, so each is $180^\circ \div 2 = 90^\circ$.
+    2. Exterior angle $90^\circ$ gives sides $360^\circ \div 90^\circ = 4$.
+    3. **Answer:** A square (a regular quadrilateral).
+    </Steps>
+  </TabItem>
+</Tabs>
