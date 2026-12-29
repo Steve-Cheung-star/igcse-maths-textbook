@@ -1,0 +1,113 @@
+---
+title: "8.21 Design a fair game"
+description: Design a prize-draw game for four players, play-test it, spot bias, and rebuild it so every player really has a 1 in 4 chance.
+---
+
+## 1. Fair Is a Claim You Have to Prove
+
+A game is **fair** when every player has the same chance of winning, whatever their order, skill or luck. For four players, that means each player should win about $\frac{1}{4}$ of the time.
+
+Designing a fair game is easy on paper. *Proving* it is fair is harder: a spinner that looks even can spin unevenly if it is heavy on one side, and raffle tickets that look identical can be different sizes or thicknesses. Misleading odds are everywhere — a "1 in 4" prize draw where one sector is secretly bigger, or where one player draws twice as many tickets as the others.
+
+The only way to know is to **test**: play the game many times, record the results, and compare them with what fairness predicts.
+
+---
+
+## 2. The Play-Test Method
+
+1. Decide the fair target first: with $4$ players, expect each player to win about $\frac{1}{4}$ of the rounds.
+2. Play-test at least $20$ rounds and tally the wins.
+3. Compare: in $20$ rounds, each player should win about $5$ times. A player winning $9$ or $10$ times, or $0$ or $1$, is a warning sign.
+4. Look for a physical cause — a heavy spinner, unequal tickets, a draw that favours whoever draws first.
+5. Fix the cause, then test again. Fairness is proven by the second test, not by the redesign alone.
+
+Twenty rounds is a start, not a proof. Small samples wobble: a fair game can produce an uneven-looking tally by chance. A bias claim needs a pattern *and* a physical explanation.
+
+---
+
+## Worked Examples
+
+### Worked Example 1: Spinner Sectors vs Raffle Tickets for "1 in 4"
+
+A prize draw must give each of $4$ players a chance of $\frac{1}{4}$. Which is fairer: a spinner with $4$ equal sectors, $1$ marked "win", or a raffle with $4$ tickets, $1$ marked "win"? What must you check in each case?
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. On the spinner, $1$ winning sector out of $4$ equal sectors gives $P(\text{win}) = \frac{1}{4}$, provided the sectors really are equal in area and the spinner spins freely.
+2. In the raffle, $1$ winning ticket out of $4$ tickets gives $P(\text{win}) = \frac{1}{4}$, provided the tickets are identical and drawn blindly.
+3. Both can be fair; both can be rigged. Check the spinner for equal sectors and a balanced pointer, and check the tickets for equal size and a blind draw.
+4. Then play-test each $20$ times and compare the wins with the expected $5$ per player.
+</Steps>
+</details>
+
+<Aside type="caution" title="Equal-Looking Is Not Equal">
+A sector that looks the same size can be a few degrees wider, and a ticket that looks the same can be thicker or easier to spot. Measure, do not just look.
+</Aside>
+
+### Worked Example 2: Reading a Play-Test Tally
+
+A "1 in 4" game is play-tested for $20$ rounds. Player A wins $9$ times, Player B wins $4$ times, Player C wins $4$ times and Player D wins $3$ times. Is the game fair?
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Fairness predicts about $\frac{1}{4} \times 20 = 5$ wins for each player.
+2. Player A has $9$ wins, well above $5$; Player D has only $3$. The tally is uneven.
+3. $20$ rounds alone do not prove bias — a fair game can wobble — but the pattern is suspicious enough to investigate.
+4. Check for a cause: a heavy spinner pointing at A's sector, or A drawing two tickets each round. Fix the cause and test $20$ rounds again.
+</Steps>
+</details>
+
+<SteveTip title="What Was Biased, and How Did You Prove It?">
+A rebuild is only convincing if you can name the bias, show evidence for it, and show a second test that is fairer. State all three.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: Design a Fair Prize Draw
+
+Design a prize draw for $4$ players where each player has a chance of $\frac{1}{4}$ of winning. State your equipment, how a round is played, and what you would check to make sure it is fair.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Design a prize draw for $4$ players where each player has a chance of $\frac{1}{4}$ of winning. State your equipment, how a round is played, and what you would check to make sure it is fair.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. Use a spinner with $4$ equal sectors, one per player, and a free-spinning pointer.
+    2. Each round: spin once; the player named by the pointer wins.
+    3. Check the sectors are equal in area and the spinner is balanced. Then play-test $20$ rounds and expect about $5$ wins each.
+  </TabItem>
+</Tabs>
+
+### Q2: Spot the Bias
+
+In $20$ play-test rounds of a raffle, Player A wins $12$ times and the other three players win $3$, $3$ and $2$ times. Give two possible physical causes of bias and one test to check each cause.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    In $20$ play-test rounds of a raffle, Player A wins $12$ times and the other three players win $3$, $3$ and $2$ times. Give two possible physical causes of bias and one test to check each cause.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. Cause 1: A's tickets are thicker or a different colour, so they are easier to pick. Test: mix the tickets blind and check them by touch only, or measure thickness.
+    2. Cause 2: A draws first and the draw is not blind, or A is given extra tickets. Test: count each player's tickets and watch the draw with all tickets hidden.
+    3. Fix the cause, then play-test $20$ rounds again and compare with $5$ wins each.
+  </TabItem>
+</Tabs>
+
+### Q3: Rebuild Fair
+
+Your spinner game is biased because one sector is slightly wider. Describe how to rebuild it fairly and how you would prove the new version is fair.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Your spinner game is biased because one sector is slightly wider. Describe how to rebuild it fairly and how you would prove the new version is fair.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. Redraw the spinner with $4$ sectors of exactly $90^{\circ}$ each and balance the pointer so it spins freely.
+    2. Play-test the new spinner for $20$ rounds, tallying wins per player.
+    3. Fairness is shown if each player wins about $5$ times, and the previous bias cause has been removed.
+  </TabItem>
+</Tabs>

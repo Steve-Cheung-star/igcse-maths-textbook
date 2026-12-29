@@ -1,0 +1,132 @@
+---
+title: "8.17 Dice Laboratory: Experimental vs Theoretical"
+description: "Roll dice in pairs, pool the class results, and compare experimental frequencies with theoretical probabilities."
+---
+
+## Dice Laboratory: Experimental vs Theoretical
+
+There are two kinds of probability in this lesson.
+
+* **Theoretical probability** is what the maths predicts: on a fair die, $P(\text{odd}) = \frac{3}{6} = \frac{1}{2}$, because $3$ of the $6$ faces are odd.
+* **Experimental probability** is what actually happens when you try: if you roll odd $14$ times in $30$ rolls, your experimental probability is $\frac{14}{30}$.
+
+In a laboratory, each pair rolls a fair die $30$ times and records every result in a tally table. On its own, $30$ rolls can stray well away from theory — one pair might get $11$ odds and another $19$. The class then **pools** all its results, aiming for $300$ rolls or more. The pooled experimental probability usually lands much closer to $\frac{1}{2}$.
+
+That settling down as the number of trials grows is the **law of large numbers**, experienced rather than proved: small samples are volatile, large samples are calmer. As rolls accumulate, the experimental probability tends towards the theoretical one — it does not become exactly equal, and it does not "catch up" by forcing extra odds or evens.
+
+---
+
+## Worked Examples
+
+### Worked Example 1: One Pair — 30 Rolls
+
+A pair rolls a fair die $30$ times and gets odd $14$ times. Compare their experimental probability of odd with the theoretical probability.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. The theoretical probability is $P(\text{odd}) = \frac{3}{6} = \frac{1}{2}$, or about $0.50$.
+2. The experimental probability from the pair's rolls is $\frac{14}{30} \approx 0.47$.
+3. The experimental value is close to, but not exactly, the theoretical value.
+4. With only $30$ rolls, a difference of this size is normal — small samples are volatile.
+5. The pair should not conclude the die is unfair from $30$ rolls alone.
+</Steps>
+</details>
+
+### Worked Example 2: The Pooled Class — 300 Rolls
+
+The whole class pools its results: $151$ odd results in $300$ rolls. What is the pooled experimental probability, and how does it compare with theory?
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. The pooled experimental probability is $\frac{151}{300} \approx 0.50$.
+2. The theoretical probability is $\frac{1}{2} = 0.50$.
+3. The pooled result is far closer to theory than most individual pairs' results were.
+4. This is the law of large numbers in action: as the number of rolls grew, the experimental probability settled towards the theoretical probability.
+5. The class can reasonably conclude the die behaves as theory predicts.
+</Steps>
+</details>
+
+<Aside type="tip" title="Compare, Don't Just Collect">
+A tally on its own tells you nothing. Always set the experimental probability beside the theoretical one and ask: how close is it, and how many rolls went into it?
+</Aside>
+
+---
+
+## Practice & Homework
+
+### Q1: Experimental Probability from a Tally
+
+A pair rolls a die $30$ times. Their tally shows: $1$: $4$, $2$: $7$, $3$: $5$, $4$: $4$, $5$: $6$, $6$: $4$.
+
+a) How many odd results did they get?
+
+b) What is their experimental probability of rolling an odd number?
+
+c) How does it compare with the theoretical probability $\frac{1}{2}$?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A pair rolls a die $30$ times. Their tally shows: $1$: $4$, $2$: $7$, $3$: $5$, $4$: $4$, $5$: $6$, $6$: $4$.
+
+    a) How many odd results did they get?
+
+    b) What is their experimental probability of rolling an odd number?
+
+    c) How does it compare with the theoretical probability $\frac{1}{2}$?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. a) Odd faces are $1, 3$ and $5$: $4 + 5 + 6 = 15$ odd results.
+    2. b) The experimental probability is $\frac{15}{30} = \frac{1}{2}$.
+    3. c) It matches the theoretical probability exactly — a nice result, though exact matches in $30$ rolls are luck as much as law; many pairs will land a little above or below $\frac{1}{2}$.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+### Q2: Pooling Calms the Data
+
+Two pairs each roll $30$ times. Pair A gets $11$ odds; Pair B gets $19$ odds.
+
+a) Find each pair's experimental probability of odd.
+
+b) Pool the two pairs' results. What is the pooled experimental probability?
+
+c) Why is the pooled result closer to the theoretical $\frac{1}{2}$ than either pair alone? What would you expect if the class pooled $300$ rolls?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Two pairs each roll $30$ times. Pair A gets $11$ odds; Pair B gets $19$ odds.
+
+    a) Find each pair's experimental probability of odd.
+
+    b) Pool the two pairs' results. What is the pooled experimental probability?
+
+    c) Why is the pooled result closer to the theoretical $\frac{1}{2}$ than either pair alone? What would you expect if the class pooled $300$ rolls?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. a) Pair A: $\frac{11}{30} \approx 0.37$. Pair B: $\frac{19}{30} \approx 0.63$.
+    2. b) Pooled: $11 + 19 = 30$ odds in $60$ rolls, so $\frac{30}{60} = \frac{1}{2}$.
+    3. c) One pair's high result cancels the other's low result. As the number of rolls grows, the extremes balance out and the experimental probability settles towards the theoretical $\frac{1}{2}$ — the law of large numbers.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+### Q3: Predict, Then Check
+
+Before rolling, predict the expected number of $6$s in $60$ rolls of a fair die. Then: a classmate rolls $60$ times and gets $7$ sixes. Is the die necessarily unfair? Justify your answer.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Before rolling, predict the expected number of $6$s in $60$ rolls of a fair die. Then: a classmate rolls $60$ times and gets $7$ sixes. Is the die necessarily unfair? Justify your answer.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. The theoretical probability of a $6$ is $\frac{1}{6}$, so in $60$ rolls you expect about $\frac{1}{6} \times 60 = 10$ sixes.
+    2. Getting $7$ instead of $10$ is a difference of $3$ in only $60$ rolls — small samples are volatile.
+    3. No, the die is not necessarily unfair. The classmate would need many more rolls (for example, pooling to $300$+) before a persistent shortfall would suggest bias.
+    </Steps>
+  </TabItem>
+</Tabs>

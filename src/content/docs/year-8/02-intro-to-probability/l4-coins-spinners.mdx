@@ -1,0 +1,130 @@
+---
+title: "8.18 Coins & Spinners: Frequency Predictions"
+description: "Predict frequencies from probabilities, then test them with coins and spinners — and check a spinner's fairness by area."
+---
+
+## Coins & Spinners: Frequency Predictions
+
+A probability is a prediction waiting to be tested. If $P(\text{heads}) = \frac{1}{2}$ on a fair coin, you expect about half of $200$ flips to land heads — roughly $100$. If a spinner's red sector covers one quarter of the circle, you expect about one quarter of $50$ spins to land red — roughly $12$ or $13$.
+
+The informal rule is:
+
+$$\text{expected frequency} \approx \text{probability} \times \text{number of trials}$$
+
+"Expected" means what you predict, not what you guarantee. The actual count will be close, especially over many trials, but it rarely matches exactly.
+
+For spinners, the probability comes from **area**, not from counting sectors. A spinner with sectors of different sizes is not fair for the colours: the bigger the sector, the more likely the colour. A spinner with equal sectors is fair between those sectors. Checking fairness means comparing areas (or angles) — a spinner that *looks* balanced can still be biased if the sectors are not equal.
+
+---
+
+## Worked Examples
+
+### Worked Example 1: A Biased-Looking Spinner — Predict from Area
+
+A spinner has three sectors: red $90^\circ$, blue $180^\circ$ and yellow $90^\circ$. Predict how many red results you expect in $50$ spins, then test it.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. The whole circle is $360^\circ$, so $P(\text{red}) = \frac{90}{360} = \frac{1}{4}$.
+2. Predict the expected frequency: $\frac{1}{4} \times 50 = 12.5$, so expect about $12$ or $13$ red results.
+3. Spin $50$ times and record the actual number of red results in a tally.
+4. Compare the actual count with the prediction of about $12$ or $13$. A count near $12$ or $13$ supports the area-based prediction.
+5. Note that blue, with double red's area, should appear about twice as often as red.
+</Steps>
+</details>
+
+### Worked Example 2: 200 Coin Flips — Predict Heads
+
+Predict how many heads you expect in $200$ flips of a fair coin, and explain what an actual result of $97$ heads would tell you.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. A fair coin has $P(\text{heads}) = \frac{1}{2}$.
+2. Predict the expected frequency: $\frac{1}{2} \times 200 = 100$ heads.
+3. An actual result of $97$ heads is very close to the prediction of $100$.
+4. The small difference is normal — the prediction is "about $100$", not exactly $100$.
+5. The result supports the coin being fair; with $200$ trials, a fair coin should land near half heads.
+</Steps>
+</details>
+
+<SteveTip title="Area Decides, Not the Number of Sectors">
+Two spinners can both have three sectors and behave completely differently. Always compare sector angles or areas before predicting — equal sectors mean equal probabilities, unequal sectors do not.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: Predict the Frequency
+
+a) A fair coin is flipped $200$ times. Predict how many tails you expect.
+
+b) A fair six-sided die is rolled $60$ times. Predict how many $6$s you expect.
+
+c) A spinner has $P(\text{red}) = \frac{1}{4}$. Predict how many red results you expect in $50$ spins.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    a) A fair coin is flipped $200$ times. Predict how many tails you expect.
+
+    b) A fair six-sided die is rolled $60$ times. Predict how many $6$s you expect.
+
+    c) A spinner has $P(\text{red}) = \frac{1}{4}$. Predict how many red results you expect in $50$ spins.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. a) $P(\text{tails}) = \frac{1}{2}$, so $\frac{1}{2} \times 200 = 100$ tails expected.
+    2. b) $P(6) = \frac{1}{6}$, so $\frac{1}{6} \times 60 = 10$ sixes expected.
+    3. c) $\frac{1}{4} \times 50 = 12.5$, so expect about $12$ or $13$ red results.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+### Q2: Design a Spinner with $P(\text{red}) = \frac{1}{3}$
+
+Design a spinner with sectors for red, blue and yellow so that $P(\text{red}) = \frac{1}{3}$. Give the angle of the red sector, and give angles for the other two sectors. Is your spinner fair between all three colours? Justify your answer.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Design a spinner with sectors for red, blue and yellow so that $P(\text{red}) = \frac{1}{3}$. Give the angle of the red sector, and give angles for the other two sectors. Is your spinner fair between all three colours? Justify your answer.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. Red must cover one third of the circle: $\frac{1}{3} \times 360^\circ = 120^\circ$.
+    2. The remaining $360^\circ - 120^\circ = 240^\circ$ can be split between blue and yellow, for example $120^\circ$ each or $180^\circ$ and $60^\circ$.
+    3. With $120^\circ$ each, all three sectors are equal, so the spinner is fair between all three colours.
+    4. With $180^\circ$ and $60^\circ$, red is fair relative to blue and yellow as a group, but blue and yellow are not equally likely — so the spinner is not fair between all three colours.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+### Q3: A Fairness Check
+
+A spinner has four sectors, but they are not all the same size: red $120^\circ$, blue $120^\circ$, green $60^\circ$ and yellow $60^\circ$.
+
+a) Find $P(\text{red})$ and $P(\text{green})$.
+
+b) In $40$ spins, predict how many red results and how many green results you expect.
+
+c) After $40$ spins, the actual counts are $12$ red and $7$ green. Does this suggest the spinner is unfair? Justify your answer.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A spinner has four sectors, but they are not all the same size: red $120^\circ$, blue $120^\circ$, green $60^\circ$ and yellow $60^\circ$.
+
+    a) Find $P(\text{red})$ and $P(\text{green})$.
+
+    b) In $40$ spins, predict how many red results and how many green results you expect.
+
+    c) After $40$ spins, the actual counts are $12$ red and $7$ green. Does this suggest the spinner is unfair? Justify your answer.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. a) $P(\text{red}) = \frac{120}{360} = \frac{1}{3}$ and $P(\text{green}) = \frac{60}{360} = \frac{1}{6}$.
+    2. b) Red: $\frac{1}{3} \times 40 \approx 13$ results expected. Green: $\frac{1}{6} \times 40 \approx 7$ results expected.
+    3. c) The actual counts, $12$ red and $7$ green, are close to the predictions. The spinner is not fair between the colours — green's sector is half red's — but the results match the area-based probabilities, so there is no evidence it is biased beyond its design.
+    </Steps>
+  </TabItem>
+</Tabs>
