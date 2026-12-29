@@ -1,0 +1,110 @@
+---
+title: "9.17 Compound Interest via Spreadsheets"
+description: Build a year-by-year table, watch the differences grow, and graph compound growth.
+---
+
+## 1. Inquiry: Where Does the Extra Come From?
+
+**Inquiry Question:** *If interest is just a percentage, why does compound interest outrun simple interest — and why does the gap grow faster each year?*
+
+Simple interest pays the same amount every year, calculated only on the starting amount. Compound interest pays on the **whole balance** — principal plus interest already earned. That sounds like a small change, but it changes the shape of growth completely.
+
+Build the table for $£1000$ at $5\%$ compound interest:
+
+| Year | Amount | Difference |
+| :--- | :--- | :--- |
+| 0 | 1000 | — |
+| 1 | 1050 | 50 |
+| 2 | 1102.50 | 52.50 |
+| 3 | 1157.625 | 55.125 |
+
+Look at the differences: $50$, then $52.50$, then $55.125$. They **grow**. Year 2's interest is $5\%$ of $1050$, not of $1000$ — compound interest earns on its own earnings, so each year's gain is itself bigger than the last.
+
+---
+
+## 2. The Graph and the Shortcut
+
+Plot amount against year and you get a curve that climbs ever more steeply — the same climbing-curve shape you met with doubling in Year 8. Simple interest would be a straight line; compound interest bends upwards.
+
+The table also hides a shortcut. Each year is just $\times 1.05$, so three years is:
+
+$$1000 \times 1.05^3 = 1000 \times 1.157625 = £1157.63 \text{ (to the nearest penny)}$$
+
+In a spreadsheet, put the year and amount in columns and copy the formula `=previous × 1.05` down. The table builds itself — and you can change the rate or the years to test what happens. That is the experiment: change one thing, watch the whole table respond.
+
+---
+
+## Worked Examples
+
+### Example 1: Building the Table by Hand
+
+$£1000$ is invested at $5\%$ compound interest. Complete the table for years 1 to 3 and find the yearly differences.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Year 1: $1000 \times 1.05 = 1050$.
+2. Year 2: interest is $5\%$ of the new balance, so $1050 \times 1.05 = 1102.50$.
+3. Year 3: $1102.50 \times 1.05 = 1157.625$.
+4. Differences: $1050 - 1000 = 50$; $1102.50 - 1050 = 52.50$; $1157.625 - 1102.50 = 55.125$.
+5. The differences grow because each year's interest is calculated on a larger balance.
+</Steps>
+</details>
+
+### Example 2: The Formula Preview
+
+Use the shortcut to find the value of $£1000$ at $5\%$ compound interest after 3 years, and compare it with simple interest at the same rate.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Find the multiplier for $5\%$ growth: $1.05$.
+2. Raise it to the number of years: $1.05^3 = 1.157625$.
+3. Multiply by the starting amount: $1000 \times 1.157625 = 1157.625$, so $£1157.63$ to the nearest penny.
+4. Simple interest would add $5\%$ of $1000$ each year: $3 \times 50 = 150$, giving $£1150$.
+5. Compound interest wins by $£7.63$ after 3 years — small now, but the gap grows every year after.
+</Steps>
+</details>
+
+---
+
+## Practice & Homework
+
+### Q1: One More Year
+
+Continue the table: what is the amount after year 4 at $5\%$ compound interest on $£1000$? How much was added in year 4?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Continue the table: what is the amount after year 4 at $5\%$ compound interest on $£1000$? How much was added in year 4?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Year 4: $1157.625 \times 1.05 = \mathbf{1215.51}$ (to the nearest penny). Added in year 4: $1215.51 - 1157.63 \approx \mathbf{£57.89}$ — bigger again than the $£55.13$ added in year 3.
+  </TabItem>
+</Tabs>
+
+### Q2: Simple vs Compound Race
+
+$£2000$ at $4\%$ for 3 years. Find the total under simple interest and under compound interest. Which wins, and by how much?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    $£2000$ at $4\%$ for 3 years. Find the total under simple interest and under compound interest. Which wins, and by how much?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Simple: interest $= 2000 \times 0.04 \times 3 = 240$, total $£2240$. Compound: $2000 \times 1.04^3 = 2000 \times 1.124864 = £2249.73$. Compound wins by $\mathbf{£9.73}$.
+  </TabItem>
+</Tabs>
+
+### Q3: Reading the Graph
+
+Sketch amount against time for $£1000$ at $5\%$ compound interest for 4 years, using your table. State the shape of the graph and one sentence explaining why it bends upwards instead of staying straight.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Sketch amount against time for $£1000$ at $5\%$ compound interest for 4 years, using your table. State the shape of the graph and one sentence explaining why it bends upwards instead of staying straight.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Plot $(0, 1000)$, $(1, 1050)$, $(2, 1102.50)$, $(3, 1157.63)$, $(4, 1215.51)$ and join with a smooth curve. The graph is a climbing curve, bending upwards: each year's difference is larger than the last because interest is earned on the growing balance, so growth accelerates.
+  </TabItem>
+</Tabs>

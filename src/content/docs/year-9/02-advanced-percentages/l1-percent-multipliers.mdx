@@ -1,0 +1,130 @@
+---
+title: "9.11 Percentage change as a multiplier"
+description: Turn any percentage increase or decrease into a single multiplier, and see why +20% then −20% does not undo itself.
+---
+
+## 1. The Multiplier Habit
+
+A percentage change is not something you add or subtract afterwards. It is a **multiplier** — one number you multiply the starting amount by.
+
+* An increase of $15\%$ means you keep $100\%$ and add $15\%$: $115\% = \mathbf{1.15}$.
+* A decrease of $20\%$ means you keep $100\% - 20\% = 80\%$: $80\% = \mathbf{0.8}$.
+
+Build the multiplier first, then multiply once. That single habit replaces the messy "find the percentage, then add it back" method — and it cannot go wrong in the way the old method does.
+
+## 2. Building Any Multiplier
+
+The rule is always the same:
+
+* Increase: $100\% + \text{change}\%$, then divide by $100$.
+* Decrease: $100\% - \text{change}\%$, then divide by $100$.
+
+So $+7\% = 1.07$ and $-42\% = 0.58$. There is no special case.
+
+## 3. The Classic Error: "+20% Then −20%"
+
+Up $20\%$ and then down $20\%$ looks like it should return to the start. It does not, because the two percentages act on **different amounts**: the $20\%$ decrease is taken from the larger, increased value.
+
+$$1.2 \times 0.8 = 0.96$$
+
+On $£100$ that is $£100 \to £120 \to £96$ — you have **lost $4\%$**. Always multiply; never assume a rise and a fall cancel.
+
+---
+
+## Worked Examples
+
+### Example 1: Increase and Decrease on £200
+
+Find the new amount after (a) a $15\%$ increase and (b) a $15\%$ decrease on $£200$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. For (a), build the multiplier: $100\% + 15\% = 115\% = 1.15$.
+2. Multiply once: $200 \times 1.15 = \mathbf{£230}$.
+3. For (b), build the multiplier: $100\% - 15\% = 85\% = 0.85$.
+4. Multiply once: $200 \times 0.85 = \mathbf{£170}$.
+</Steps>
+</details>
+
+### Example 2: Building Multipliers and Spotting the Error
+
+(a) Write multipliers for $+7\%$ and $-42\%$. (b) $£100$ rises by $20\%$, then falls by $20\%$. What is the final amount?
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. For $+7\%$: $100\% + 7\% = 107\% = \mathbf{1.07}$.
+2. For $-42\%$: $100\% - 42\% = 58\% = \mathbf{0.58}$.
+3. For (b), the multipliers are $1.2$ then $0.8$.
+4. Multiply in turn: $100 \times 1.2 = 120$, then $120 \times 0.8 = \mathbf{£96}$.
+5. The net effect is $\times 0.96$ — a $4\%$ loss, not a return to $£100$.
+</Steps>
+</details>
+
+<Aside type="caution" title="The Base Changed">
+A percentage always acts on the amount it is applied to. After an increase, the starting point for the next change is bigger, so the same percentage removes more.
+</Aside>
+
+<SteveTip title="Multiplier First, Multiply Once">
+Write the multiplier before you touch the amount. If your multiplier is above $1$, the amount grows; below $1$, it shrinks. That one check catches most errors.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: Build the Multipliers
+
+Write a multiplier for each percentage change:
+
+a) $+25\%$ &nbsp; b) $-30\%$ &nbsp; c) $+100\%$ &nbsp; d) $-60\%$
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Write a multiplier for each percentage change:
+
+    a) $+25\%$ &nbsp; b) $-30\%$ &nbsp; c) $+100\%$ &nbsp; d) $-60\%$
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) $100\% + 25\% = 125\% = \mathbf{1.25}$.
+
+    b) $100\% - 30\% = 70\% = \mathbf{0.7}$.
+
+    c) $100\% + 100\% = 200\% = \mathbf{2}$.
+
+    d) $100\% - 60\% = 40\% = \mathbf{0.4}$.
+  </TabItem>
+</Tabs>
+
+### Q2: Increase and Decrease on £350
+
+Find the new amount after (a) a $12\%$ increase and (b) a $12\%$ decrease on $£350$.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Find the new amount after (a) a $12\%$ increase and (b) a $12\%$ decrease on $£350$.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) Multiplier $1.12$: $350 \times 1.12 = \mathbf{£392}$.
+
+    b) Multiplier $0.88$: $350 \times 0.88 = \mathbf{£308}$.
+
+    Note the increase adds $£42$ but the decrease removes only $£42$ from a different start — here both happen to move by $£42$ because both start from $£350$.
+  </TabItem>
+</Tabs>
+
+### Q3: Rise, Then Fall
+
+$£100$ rises by $20\%$ and then falls by $20\%$. Predict whether the final amount is more than, equal to, or less than $£100$, then verify by calculating.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    $£100$ rises by $20\%$ and then falls by $20\%$. Predict whether the final amount is more than, equal to, or less than $£100$, then verify by calculating.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Predict: **less than** $£100$, because the $20\%$ fall acts on the larger amount $£120$.
+
+    Verify: $100 \times 1.2 \times 0.8 = 100 \times 0.96 = \mathbf{£96}$. The net change is $-4\%$.
+  </TabItem>
+</Tabs>

@@ -1,0 +1,111 @@
+---
+title: "9.14 Reverse percentages"
+description: Recover the original amount by dividing by the multiplier — never by adding the percentage back.
+---
+
+## 1. The Forward Multiplier, Run Backwards
+
+Going forward, a $20\%$ discount multiplies by $0.8$. Going backwards, you **divide by $0.8$** — you undo the multiplication.
+
+The most common error in all of percentages is to "add it back": $64 \times 1.2 = 76.8$. That is wrong, because the $20\%$ discount was taken from the *original* price, not from the sale price. The base changed. Dividing by the multiplier uses the correct base, every time.
+
+## 2. The Method
+
+1. Write the multiplier for the change.
+2. Divide the final amount by that multiplier.
+3. **Check** by multiplying your answer by the multiplier — you should get back the final amount.
+
+## 3. Increases Reverse the Same Way
+
+After a $15\%$ increase, the amount represents $1.15$ times the original. So the original is $276 \div 1.15$. Increases and decreases reverse identically: divide by the multiplier.
+
+---
+
+## Worked Examples
+
+### Example 1: A Sale Price After 20% Off
+
+A jacket costs $£64$ after a $20\%$ discount. Find the original price.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. The discount multiplier is $100\% - 20\% = 80\% = 0.8$.
+2. Divide by the multiplier: $64 \div 0.8 = \mathbf{£80}$.
+3. Check forwards: $80 \times 0.8 = 64$ ✓.
+</Steps>
+</details>
+
+### Example 2: After a 15% Increase
+
+A price is $£276$ after a $15\%$ increase. Find the original price.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. The increase multiplier is $100\% + 15\% = 115\% = 1.15$.
+2. Divide by the multiplier: $276 \div 1.15 = \mathbf{£240}$.
+3. Check forwards: $240 \times 1.15 = 276$ ✓.
+</Steps>
+</details>
+
+<Aside type="caution" title="Why Adding It Back Fails">
+$64 \times 1.2 = 76.8 \neq 80$. The $20\%$ you add back is $20\%$ of $£64$, but the discount was $20\%$ of $£80$. Different base, different amount. Divide by $0.8$ instead.
+</Aside>
+
+<SteveTip title="Always Check by Multiplying Forward">
+A reverse answer is only finished when the forward check works. It takes seconds and catches every "add it back" slip.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: A Discount Reverse
+
+A pair of shoes costs $£96$ after a $20\%$ discount. Find the original price.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A pair of shoes costs $£96$ after a $20\%$ discount. Find the original price.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Multiplier: $0.8$.
+
+    Original: $96 \div 0.8 = \mathbf{£120}$.
+
+    Check: $120 \times 0.8 = 96$ ✓.
+  </TabItem>
+</Tabs>
+
+### Q2: A Markup Reverse
+
+A price is $£187.50$ after a $25\%$ increase. Find the original price.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A price is $£187.50$ after a $25\%$ increase. Find the original price.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Multiplier: $1.25$.
+
+    Original: $187.50 \div 1.25 = \mathbf{£150}$.
+
+    Check: $150 \times 1.25 = 187.50$ ✓.
+  </TabItem>
+</Tabs>
+
+### Q3: Why Not Add It Back?
+
+A sale price is $£64$ after $20\%$ off. A classmate says: "Add $20\%$ back: $64 \times 1.2 = £76.80$." Explain why this is wrong, and give the correct original price.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A sale price is $£64$ after $20\%$ off. A classmate says: "Add $20\%$ back: $64 \times 1.2 = £76.80$." Explain why this is wrong, and give the correct original price.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    The $20\%$ discount was $20\%$ of the **original** price, but $64 \times 1.2$ adds $20\%$ of the **sale** price — the base changed. $£76.80$ is not the original, because $76.80 \times 0.8 = 61.44 \neq 64$.
+
+    Correct: $64 \div 0.8 = \mathbf{£80}$, and $80 \times 0.8 = 64$ ✓.
+  </TabItem>
+</Tabs>

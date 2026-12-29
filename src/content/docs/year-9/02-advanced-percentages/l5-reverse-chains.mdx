@@ -1,0 +1,110 @@
+---
+title: "9.15 Reverse chains and mixed directions"
+description: Unwind multi-step percentage chains in reverse order — and recover before-tax prices and earlier populations.
+---
+
+## 1. Unwinding in Reverse Order
+
+Forward, a chain applies its multipliers left to right: $+20\%$ then $-10\%$ is $\times 1.2$ then $\times 0.9$. To go backwards, undo the steps in the **reverse order**: divide by $0.9$ first, then by $1.2$. Last change in, first change out — like taking off socks before shoes.
+
+## 2. Combining First Is Allowed Too
+
+You may combine the forward multipliers into one ($1.2 \times 0.9 = 1.08$) and divide by the combined multiplier. Both routes give the same answer; the reverse-order route keeps each step visible and makes mistakes easier to find.
+
+## 3. Repeated Changes and Before-Tax Prices
+
+A change repeated for $n$ years uses the multiplier to the power $n$: falling by $5\%$ per year for $2$ years is $\times 0.95^2$. Reverse it by dividing by $0.95^2$. The same division recovers a pre-VAT price from a total that includes $15\%$ VAT: divide by $1.15$.
+
+---
+
+## Worked Examples
+
+### Example 1: Unwind a Two-Step Chain
+
+A price ends at $£216$ after a $20\%$ rise followed by a $10\%$ fall. Find the original price.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Forward, the multipliers were $1.2$ then $0.9$. Reverse them in reverse order: divide by $0.9$ first.
+2. $216 \div 0.9 = 240$ — this undoes the fall.
+3. Then divide by $1.2$: $240 \div 1.2 = \mathbf{£200}$ — this undoes the rise.
+4. Check forwards: $200 \times 1.2 = 240$, then $240 \times 0.9 = 216$ ✓.
+</Steps>
+</details>
+
+### Example 2: A Population Two Years Ago
+
+A population fell by $5\%$ per year and now stands at $10\,830$. What was it two years ago?
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Each year multiplies by $0.95$, so two years multiply by $0.95^2 = 0.9025$.
+2. Reverse by dividing by $0.9025$: $10\,830 \div 0.9025 = \mathbf{12\,000}$.
+3. Check forwards: $12\,000 \times 0.95 = 11\,400$, then $11\,400 \times 0.95 = 10\,830$ ✓.
+</Steps>
+</details>
+
+<Aside type="caution" title="Reverse Order, Not Forward Order">
+Dividing by $1.2$ first, then by $0.9$, still gives $£200$ here — but only because division by two numbers can be done in either order. The *habit* of unwinding last-first keeps the intermediate values meaningful and is what generalises to longer chains.
+</Aside>
+
+<SteveTip title="Sanity-Check the Direction">
+A "before" price after increases should be smaller than the final amount; after decreases, larger. If your reverse answer goes the wrong way, you divided by the wrong multiplier.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: Pre-VAT Price
+
+A bill total of $£276$ includes $15\%$ VAT. Find the price before VAT.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A bill total of $£276$ includes $15\%$ VAT. Find the price before VAT.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    The total is $1.15$ times the pre-VAT price.
+
+    Pre-VAT: $276 \div 1.15 = \mathbf{£240}$.
+
+    Check: $240 \times 1.15 = 276$ ✓.
+  </TabItem>
+</Tabs>
+
+### Q2: Unwind in the Other Order
+
+A price falls by $10\%$, then rises by $20\%$, ending at $£216$. Find the original price.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A price falls by $10\%$, then rises by $20\%$, ending at $£216$. Find the original price.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Forward: $\times 0.9$ then $\times 1.2$. Unwind in reverse order — divide by $1.2$ first:
+
+    $216 \div 1.2 = 180$, then $180 \div 0.9 = \mathbf{£200}$.
+
+    Check forwards: $200 \times 0.9 = 180$, then $180 \times 1.2 = 216$ ✓.
+  </TabItem>
+</Tabs>
+
+### Q3: Two Years of a 10% Fall
+
+A town's population fell by $10\%$ per year for two years, ending at $6\,480$. What was the population two years ago?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A town's population fell by $10\%$ per year for two years, ending at $6\,480$. What was the population two years ago?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Two years multiply by $0.9^2 = 0.81$.
+
+    Two years ago: $6\,480 \div 0.81 = \mathbf{8\,000}$.
+
+    Check forwards: $8\,000 \times 0.9 = 7\,200$, then $7\,200 \times 0.9 = 6\,480$ ✓.
+  </TabItem>
+</Tabs>

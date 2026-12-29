@@ -1,0 +1,112 @@
+---
+title: "9.16 VAT, Inflation & Real Receipts"
+description: Read genuine price lists, add and remove VAT, and see how inflation quietly changes what money buys.
+---
+
+## 1. Inquiry: What Does the Receipt Really Say?
+
+**Inquiry Question:** *When a till prints a total, what has been added on top — and what did your money actually buy last year?*
+
+Every receipt hides a story. A restaurant bill shows a subtotal, then a VAT line, then a total — and if one line is missing, the other two can reconstruct it. VAT is just a percentage increase with a legal name, so the multiplier habit from earlier lessons does all the work: $15\%$ VAT means $\times 1.15$, and removing VAT means $\div 1.15$.
+
+Inflation is the same idea seen from the other side. When prices rise $3\%$, your $£50$ basket did not cost $£50$ last year — it cost less, because last year's money bought more. And if your savings sit still while prices rise, their **real value** — what they can actually buy — falls even though the number on the account does not change.
+
+---
+
+## 2. VAT: Adding It, and Removing It
+
+To add VAT, multiply by the multiplier. To remove it from a total that already includes VAT, divide by the multiplier — do not subtract the percentage of the total, because the VAT was calculated on the smaller, pre-tax price.
+
+$$£240 \text{ at } 15\% \text{ VAT} = 240 \times 1.15 = £276$$
+
+$$£276 \text{ including } 15\% \text{ VAT} = 276 \div 1.15 = £240 \text{ before VAT}$$
+
+---
+
+## 3. Inflation and Real Value
+
+If prices rose $3\%$ this year and a basket costs $£50$ now, last year's price was:
+
+$$50 \div 1.03 \approx £48.54$$
+
+That $£1.46$ difference is inflation. The same logic applies over years: a population or a value falling $5\%$ per year uses $\times 0.95$ each year, so after two years the multiplier is $0.95^2 = 0.9025$:
+
+$$12\,000 \times 0.9025 = 10\,830$$
+
+**Nominal** value is the number on the page. **Real value** is what that number can buy. Savings that earn nothing while prices rise keep their nominal value but lose real value — the money stays, the buying power goes.
+
+---
+
+## Worked Examples
+
+### Example 1: Reconstructing a Restaurant Bill
+
+A restaurant bill shows a total of $£138$ including $15\%$ VAT. The subtotal line has been torn off. What was the subtotal, and how much was VAT?
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. The total includes $15\%$ VAT, so the total is $115\%$ of the subtotal — the multiplier is $1.15$.
+2. Divide the total by the multiplier to get back to the subtotal: $138 \div 1.15 = 120$.
+3. So the subtotal was $£120$.
+4. The VAT line is the difference: $138 - 120 = 18$.
+5. Check: $15\%$ of $120$ is $18$, and $120 + 18 = 138$. Correct.
+</Steps>
+</details>
+
+### Example 2: What Did the Basket Cost Last Year?
+
+Prices rose $3\%$ this year. A shopping basket that costs $£50$ today — what did it cost last year, to the nearest penny?
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. A $3\%$ rise means this year's price is $103\%$ of last year's price — the multiplier is $1.03$.
+2. To go backwards, divide by the multiplier: $50 \div 1.03 \approx 48.543...$
+3. Rounded to the nearest penny, last year's price was $£48.54$.
+4. Check: $48.54 \times 1.03 \approx 50.00$. The $£1.46$ gap is the effect of inflation.
+</Steps>
+</details>
+
+---
+
+## Practice & Homework
+
+### Q1: VAT on a Price List
+
+A coat costs $£80$ before VAT. VAT is $20\%$. What does the customer pay?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A coat costs $£80$ before VAT. VAT is $20\%$. What does the customer pay?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    $20\%$ VAT means the multiplier is $1.20$. $80 \times 1.20 = \mathbf{£96}$.
+  </TabItem>
+</Tabs>
+
+### Q2: Receipt Forensics
+
+A receipt shows a total of $£55$ including $10\%$ VAT. Reconstruct the receipt: what was the subtotal, and how much was VAT?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A receipt shows a total of $£55$ including $10\%$ VAT. Reconstruct the receipt: what was the subtotal, and how much was VAT?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Divide by the multiplier: $55 \div 1.10 = \mathbf{£50}$ subtotal. VAT $= 55 - 50 = \mathbf{£5}$. Check: $10\%$ of $50$ is $5$.
+  </TabItem>
+</Tabs>
+
+### Q3: Inflation on a Basket
+
+A weekly shop costs $£60$ this year after prices rose $4\%$. What did the same shop cost last year, to the nearest penny? Then explain, in one or two sentences, what "real value" means for money saved over that year.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A weekly shop costs $£60$ this year after prices rose $4\%$. What did the same shop cost last year, to the nearest penny? Then explain, in one or two sentences, what "real value" means for money saved over that year.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Last year: $60 \div 1.04 \approx 57.69$, so about $\mathbf{£57.69}$. Real value is what money can buy: $£60$ saved last year still says $£60$, but it now buys a $£57.69$ shop — its real value has fallen by about $4\%$, even though the number never changed.
+  </TabItem>
+</Tabs>
