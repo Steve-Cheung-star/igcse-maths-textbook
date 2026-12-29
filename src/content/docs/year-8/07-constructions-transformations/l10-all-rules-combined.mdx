@@ -1,0 +1,108 @@
+---
+title: "8.74 Coordinate Plane: All Rules Combined"
+description: Combine rotations, reflections, translations and enlargements on the grid, and name the single transformation from a before-and-after pair.
+---
+
+## 1. Name It Before You Calculate
+
+Given an object and its image on the grid, first name the transformation, then find its details. A rotation needs a centre and an angle. A reflection needs a mirror line. A translation needs a vector. An enlargement needs a centre and a scale factor.
+
+Name it precisely. "It is a rotation" is not enough. "A rotation of $90^{\circ}$ anticlockwise about $(1, 2)$" is a complete description.
+
+---
+
+## 2. The Diagnostic Order
+
+Work through the checks in this order. Stop as soon as one check gives a clear answer.
+
+1. **Size:** Has the size changed? If yes, it is an enlargement. Find the scale factor from a side length, then find the centre.
+2. **Orientation:** Has the shape flipped, so the order of its vertices now runs the other way round? If yes, it is a reflection. The mirror line is the perpendicular bisector of the line joining a point to its image.
+3. **Same vector?** Has every point moved by the same change in $x$ and the same change in $y$? If yes, it is a translation. The vector is that change.
+4. **Otherwise, rotation:** Same size, same orientation, but not the same vector. Find the centre and the angle.
+
+---
+
+## 3. Composites: Work in Order
+
+A composite transformation is two or more transformations done one after another. Execute them **in the order given**. Translating then rotating is not the same as rotating then translating, because the second step acts on the result of the first.
+
+---
+
+## Worked Examples
+
+### Example 1: Diagnosing a Reflection
+
+The triangle with vertices $A(1, 1)$, $B(3, 1)$ and $C(1, 3)$ has image $A'(1, -1)$, $B'(3, -1)$ and $C'(1, -3)$. Name the transformation precisely.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Check size. Each side of the image is the same length as the matching side of the object, so this is not an enlargement.
+2. Check orientation. Going round $A$, $B$, $C$ is anticlockwise, but going round $A'$, $B'$, $C'$ is clockwise. The orientation has flipped, so this is a reflection.
+3. Find the mirror line. Join $A$ to $A'$. The line $AA'$ is vertical, so its perpendicular bisector is horizontal, halfway between $y = 1$ and $y = -1$.
+4. The halfway line is $y = 0$, the $x$-axis. Check with $B$: $B(3, 1)$ reflected in $y = 0$ gives $(3, -1)$, which is $B'$.
+5. The transformation is a reflection in the line $y = 0$.
+</Steps>
+</details>
+
+### Example 2: Executing a Composite
+
+The triangle with vertices $(0, 0)$, $(2, 0)$ and $(0, 2)$ is first translated by $\begin{pmatrix} 3 \\ -1 \end{pmatrix}$ and then rotated $180^{\circ}$ about the origin. Find the final image.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Work in order: translation first. Add $3$ to each $x$-coordinate and $-1$ to each $y$-coordinate.
+2. The translated vertices are $(3, -1)$, $(5, -1)$ and $(3, 1)$.
+3. Now rotate $180^{\circ}$ about the origin. This changes the sign of both coordinates: $(x, y) \rightarrow (-x, -y)$.
+4. Apply this to each translated vertex: $(3, -1) \rightarrow (-3, 1)$, $(5, -1) \rightarrow (-5, 1)$, and $(3, 1) \rightarrow (-3, -1)$.
+5. The final image has vertices $(-3, 1)$, $(-5, 1)$ and $(-3, -1)$.
+</Steps>
+</details>
+
+---
+
+## Practice & Homework
+
+### Q1: Diagnosing an Enlargement
+
+The triangle with vertices $(1, 2)$, $(3, 2)$ and $(1, 4)$ has image $(2, 4)$, $(6, 4)$ and $(2, 8)$. Name the transformation precisely.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    The triangle with vertices $(1, 2)$, $(3, 2)$ and $(1, 4)$ has image $(2, 4)$, $(6, 4)$ and $(2, 8)$. Name the transformation precisely.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    The base length doubles from $2$ to $4$, so this is an enlargement with scale factor $2$. Each image coordinate is double the corresponding object coordinate, so the centre is the origin $(0, 0)$. The transformation is an enlargement, scale factor $2$, centre $(0, 0)$.
+  </TabItem>
+</Tabs>
+
+### Q2: Diagnosing a Translation
+
+The point $(-1, 5)$ is transformed to $(3, 3)$, and the point $(2, 0)$ is transformed to $(6, -2)$. Name the transformation precisely.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    The point $(-1, 5)$ is transformed to $(3, 3)$, and the point $(2, 0)$ is transformed to $(6, -2)$. Name the transformation precisely.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    From $(-1, 5)$ to $(3, 3)$: the $x$-coordinate increases by $4$ and the $y$-coordinate decreases by $2$. From $(2, 0)$ to $(6, -2)$: the same change, $x + 4$ and $y - 2$. Every point moves by the same vector, so this is a translation by $\begin{pmatrix} 4 \\ -2 \end{pmatrix}$.
+  </TabItem>
+</Tabs>
+
+### Q3: Executing a Composite
+
+The triangle with vertices $(1, 1)$, $(3, 1)$ and $(1, 3)$ is first reflected in the $y$-axis and then translated by $\begin{pmatrix} 2 \\ 1 \end{pmatrix}$. Find the final image.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    The triangle with vertices $(1, 1)$, $(3, 1)$ and $(1, 3)$ is first reflected in the $y$-axis and then translated by $\begin{pmatrix} 2 \\ 1 \end{pmatrix}$. Find the final image.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. Reflect in the $y$-axis first: $(x, y) \rightarrow (-x, y)$, giving $(-1, 1)$, $(-3, 1)$ and $(-1, 3)$.
+    2. Translate by $\begin{pmatrix} 2 \\ 1 \end{pmatrix}$: add $2$ to each $x$-coordinate and $1$ to each $y$-coordinate.
+    3. The final vertices are $(1, 2)$, $(-1, 2)$ and $(1, 4)$.
+    </Steps>
+  </TabItem>
+</Tabs>

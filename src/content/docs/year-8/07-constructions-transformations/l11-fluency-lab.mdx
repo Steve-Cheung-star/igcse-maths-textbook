@@ -1,0 +1,104 @@
+---
+title: "8.75 Fluency Lab: Transformation Circuit"
+description: Lock all four transformations and naming with a timed circuit, then autopsy the three common errors.
+---
+
+## 1. The Circuit
+
+The circuit has stations for all four transformations, plus name-the-type stations. At each station, do the task on the grid and then state the transformation in full: centre and angle, mirror line, vector, or centre and scale factor.
+
+* **Rotation station:** rotate about a given centre. State the centre, angle and direction.
+* **Reflection station:** reflect in a given line. State the mirror line.
+* **Translation station:** move by a given vector. State the vector.
+* **Enlargement station:** enlarge about a given centre by a given scale factor. State the centre and scale factor.
+* **Name-the-type station:** given an object and its image, name the transformation using the diagnostic order.
+
+Do two rounds. The second round should be faster, not sloppier. Speed only counts when the description is complete.
+
+---
+
+## 2. Autopsy: Three Errors to Catch
+
+Most wrong answers come from the same three slips. Learn to spot them in other people's work before they appear in yours.
+
+1. **Wrong centre.** Using the origin rule when the centre is somewhere else.
+2. **CW / CCW slip.** Rotating the right amount in the wrong direction.
+3. **Scale factor on coordinates, not distances.** Doubling the coordinates when the centre is not the origin. The scale factor multiplies the **distance from the centre**, not the coordinate itself.
+
+---
+
+## Worked Examples
+
+### Example 1: Autopsy — Wrong Centre
+
+A student rotates the point $(1, 2)$ by $90^{\circ}$ clockwise about the centre $(2, 2)$ using the origin rule $(x, y) \rightarrow (y, -x)$, and gets $(2, -1)$. Find the error and give the correct image.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. The origin rule only works when the centre of rotation is the origin $(0, 0)$. Here the centre is $(2, 2)$, so that rule does not apply.
+2. Work relative to the centre. The point $(1, 2)$ is $1$ unit to the left of $(2, 2)$, so its relative position is $(-1, 0)$.
+3. Rotate the relative position $90^{\circ}$ clockwise: $(x, y) \rightarrow (y, -x)$, so $(-1, 0) \rightarrow (0, 1)$.
+4. Add the centre back: $(2 + 0, 2 + 1) = (2, 3)$.
+5. The correct image is $(2, 3)$. The student's $(2, -1)$ came from using the origin rule about the wrong centre.
+</Steps>
+</details>
+
+### Example 2: Autopsy — Scale Factor on Coordinates
+
+A student enlarges the point $(3, 3)$ by scale factor $2$ about the centre $(1, 1)$ by doubling the coordinates, and gets $(6, 6)$. Find the error and give the correct image.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Doubling the coordinates only works when the centre of enlargement is the origin. Here the centre is $(1, 1)$.
+2. The scale factor multiplies the distance from the centre, not the coordinate itself.
+3. The point $(3, 3)$ is $(3 - 1, 3 - 1) = (2, 2)$ away from the centre.
+4. Double that distance: $(2 \times 2, 2 \times 2) = (4, 4)$.
+5. Add the centre back: $(1 + 4, 1 + 4) = (5, 5)$.
+6. The correct image is $(5, 5)$. The student's $(6, 6)$ came from scaling the coordinates instead of the distance from the centre.
+</Steps>
+</details>
+
+---
+
+## Practice & Homework
+
+### Q1: Circuit Round
+
+Do one circuit round on the grid. (a) Rotate $(4, 1)$ by $90^{\circ}$ anticlockwise about the origin. (b) Reflect $(2, 3)$ in the line $y = x$. (c) Translate $(-2, 4)$ by $\begin{pmatrix} 5 \\ -3 \end{pmatrix}$. (d) Enlarge $(2, 1)$ by scale factor $3$ about the origin. State each transformation in full.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Do one circuit round on the grid. (a) Rotate $(4, 1)$ by $90^{\circ}$ anticlockwise about the origin. (b) Reflect $(2, 3)$ in the line $y = x$. (c) Translate $(-2, 4)$ by $\begin{pmatrix} 5 \\ -3 \end{pmatrix}$. (d) Enlarge $(2, 1)$ by scale factor $3$ about the origin. State each transformation in full.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    (a) $90^{\circ}$ anticlockwise about $(0, 0)$: $(x, y) \rightarrow (-y, x)$, so $(4, 1) \rightarrow (-1, 4)$. (b) Reflection in $y = x$ swaps the coordinates: $(2, 3) \rightarrow (3, 2)$. (c) Translation by $\begin{pmatrix} 5 \\ -3 \end{pmatrix}$: $(-2 + 5, 4 - 3) = (3, 1)$. (d) Enlargement, scale factor $3$, centre $(0, 0)$: $(2 \times 3, 1 \times 3) = (6, 3)$.
+  </TabItem>
+</Tabs>
+
+### Q2: Autopsy — CW / CCW Slip
+
+A student is asked to rotate $(1, 0)$ by $90^{\circ}$ anticlockwise about the origin and answers $(0, -1)$. What went wrong, and what is the correct image?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A student is asked to rotate $(1, 0)$ by $90^{\circ}$ anticlockwise about the origin and answers $(0, -1)$. What went wrong, and what is the correct image?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    The student rotated $90^{\circ}$ clockwise instead of anticlockwise — a direction slip. Anticlockwise, $(x, y) \rightarrow (-y, x)$, so $(1, 0) \rightarrow (0, 1)$. The correct image is $(0, 1)$.
+  </TabItem>
+</Tabs>
+
+### Q3: Name the Type
+
+The shape with vertices $(1, 1)$, $(4, 1)$ and $(1, 4)$ has image $(1, -1)$, $(4, -1)$ and $(1, -4)$. Name the transformation precisely.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    The shape with vertices $(1, 1)$, $(4, 1)$ and $(1, 4)$ has image $(1, -1)$, $(4, -1)$ and $(1, -4)$. Name the transformation precisely.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    The size is unchanged, and the orientation has flipped, so this is a reflection. Each $x$-coordinate is unchanged and each $y$-coordinate changes sign, so the mirror line is the $x$-axis, $y = 0$. The transformation is a reflection in the line $y = 0$.
+  </TabItem>
+</Tabs>

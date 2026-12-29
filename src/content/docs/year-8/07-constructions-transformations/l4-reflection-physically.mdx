@@ -1,0 +1,116 @@
+---
+title: "8.68 Reflection: mirror lines physically"
+description: Reflect shapes in mirror lines by folding and tracing, and watch orientation flip.
+---
+
+## 1. Folding Is a Reflection
+
+A **reflection** flips a shape over a straight line called the **mirror line**. The image is exactly as far from the mirror line as the original, on the other side — and it is turned over, not slid or turned.
+
+You can see this without coordinates: draw a shape on paper, fold the paper on a line, and the shape's image lands on the other side of the fold. Unfold, and the two copies match.
+
+## 2. Mirror Lines on the Grid
+
+The mirror lines you will use most are:
+
+* the $x$-axis and the $y$-axis;
+* the line $y = x$, running from bottom-left to top-right;
+* the line $y = -x$, running from top-left to bottom-right.
+
+Lay a small mirror, or fold the paper, exactly on the line and trace what you see.
+
+## 3. Orientation Flips
+
+Watch the order of the vertices. If the vertices of the original run **clockwise**, the vertices of the image run **anticlockwise** (and vice versa). A reflection reverses left and right — this is why text in a mirror reads backwards. You saw it in the fold; now state it.
+
+---
+
+## Worked Examples
+
+### Example 1: Folding on $y = x$
+
+Reflect the point $(3, 1)$ in the line $y = x$ by folding the paper on that line.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. The line $y = x$ runs diagonally from bottom-left to top-right.
+2. Fold the paper on this line. The point $(3, 1)$ falls onto the point with the coordinates swapped.
+3. Swapping gives $(1, 3)$.
+4. The image lands exactly on $(1, 3)$, the same distance from the mirror line as $(3, 1)$.
+</Steps>
+</details>
+
+### Example 2: The Orientation Test
+
+A triangle has vertices $P(0, 3)$, $Q(3, 1)$ and $R(0, 1)$, listed in clockwise order. Reflect it in the $y$-axis and state what happens to the order.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Reflecting in the $y$-axis negates the $x$-coordinate: $(x, y) \rightarrow (-x, y)$.
+2. $P(0, 3) \rightarrow (0, 3)$, $Q(3, 1) \rightarrow (-3, 1)$ and $R(0, 1) \rightarrow (0, 1)$.
+3. In the image, the vertices $P'$, $Q'$ and $R'$ are now listed in anticlockwise order.
+4. The reflection has flipped the orientation: clockwise became anticlockwise.
+</Steps>
+</details>
+
+<Aside type="tip" title="Check the Distance to the Mirror">
+Every vertex and its image are the same distance from the mirror line. If your image is a different distance away, it is not a reflection.
+</Aside>
+
+<SteveTip title="Fold, Trace, Then State">
+Do not assert that orientation flips — fold the paper and watch it happen. The observation is the point of this lesson.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: Reflecting in $y = -x$
+
+Reflect the point $(3, 1)$ in the line $y = -x$. Give the coordinates of its image.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Reflect the point $(3, 1)$ in the line $y = -x$. Give the coordinates of its image.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. Reflecting in $y = -x$ negates both coordinates and swaps them: $(x, y) \rightarrow (-y, -x)$.
+    2. Apply it to $(3, 1)$: $(-1, -3)$.
+    3. The image is $(-1, -3)$.
+  </TabItem>
+</Tabs>
+
+### Q2: The Axes
+
+Reflect the point $(3, 1)$ in:
+a) the $x$-axis
+b) the $y$-axis
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Reflect the point $(3, 1)$ in:
+    a) the $x$-axis
+    b) the $y$-axis
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. a) In the $x$-axis, the $y$-coordinate changes sign: $(3, 1) \rightarrow (3, -1)$.
+    2. b) In the $y$-axis, the $x$-coordinate changes sign: $(3, 1) \rightarrow (-3, 1)$.
+  </TabItem>
+</Tabs>
+
+### Q3: What Flipped?
+
+A shape with vertices listed in anticlockwise order is reflected in the line $y = x$. What order are the image's vertices listed in, and what does this tell you?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A shape with vertices listed in anticlockwise order is reflected in the line $y = x$. What order are the image's vertices listed in, and what does this tell you?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. The image's vertices are listed in clockwise order.
+    2. A reflection reverses orientation: anticlockwise becomes clockwise.
+    3. This is the same flip you saw when folding the paper on the mirror line.
+  </TabItem>
+</Tabs>

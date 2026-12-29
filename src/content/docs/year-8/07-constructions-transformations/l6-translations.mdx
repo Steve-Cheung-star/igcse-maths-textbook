@@ -1,0 +1,121 @@
+---
+title: "8.70 Translations: distance + direction"
+description: "\"4 across, 2 down\" becomes a coordinate shift — and a first, honest glimpse of the column notation that comes in Year 9."
+---
+
+## 1. Inquiry: The Slide That Isn't a Flip
+
+**Inquiry Questions:** *Yesterday a double reflection looked like a slide. How do we describe a slide exactly, so someone else could copy it perfectly?*
+
+A **translation** moves every point of a shape the same distance in the same direction. No turning, no flipping, no resizing — the shape just slides. Yesterday's double reflection was one in disguise: two parallel mirrors $3$ units apart slid the point $6$ units sideways.
+
+---
+
+## 2. From Words to Coordinate Shifts
+
+Say it in words first: "4 across, 2 down". Then translate the words into a shift of the coordinates.
+
+* Across: add to the $x$-coordinate. Right is positive, left is negative.
+* Down: subtract from the $y$-coordinate. Up is positive, down is negative.
+
+So "4 across, 2 down" is the shift $(x + 4,\ y - 2)$. Every vertex gets the same shift.
+
+**A teaser, honestly labelled:** in Year 9 and 10, this shift is written as a **column** — a $4$ stacked over a $-2$, like $\begin{pmatrix} 4 \\ -2 \end{pmatrix}$.
+
+That column is called a **vector**. Today we keep it as arrows and words — "4 across, 2 down" — and we use the column only as a preview. The vectors themselves arrive properly in Year 9.
+
+---
+
+## Worked Examples
+
+### Example 1: Translating a Point
+
+Translate $(-1, 5)$ by $4$ across and $2$ down.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. "4 across" means add $4$ to the $x$-coordinate: $-1 + 4 = 3$.
+2. "2 down" means subtract $2$ from the $y$-coordinate: $5 - 2 = 3$.
+3. The image is $(3, 3)$.
+4. Check: the shift is the same $(+4, -2)$ whatever the starting point — that is what makes it a translation.
+</Steps>
+</details>
+
+### Example 2: Describing a Translation from a Before/After Pair
+
+A point moves from $(2, 1)$ to $(5, -1)$. Describe the translation in words.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Look at the $x$-coordinate first: $2 \rightarrow 5$ is $+3$, so $3$ across.
+2. Look at the $y$-coordinate next: $1 \rightarrow -1$ is $-2$, so $2$ down.
+3. The translation is "3 across, 2 down" — the shift $(x + 3,\ y - 2)$.
+4. Preview only: Year 9 writes this as a column with $3$ over $-2$. Today: arrows and words.
+</Steps>
+</details>
+
+<Aside type="tip" title="Same Shift, Every Vertex">
+A translation does not move "the shape by a bit". It moves **every vertex by exactly the same shift**. Find the shift from one vertex, then apply it to all the others.
+</Aside>
+
+<SteveTip title="Words First, Columns Later">
+If you can say "3 across, 2 down" and apply it, you understand the translation. The column is just shorthand for those words — don't let the shorthand run ahead of the idea.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: Translate a Point
+
+Translate $(2, -1)$ by $5$ across and $3$ up. Give the coordinates of the image.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Translate $(2, -1)$ by $5$ across and $3$ up. Give the coordinates of the image.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. "5 across" means add $5$ to the $x$-coordinate: $2 + 5 = 7$.
+    2. "3 up" means add $3$ to the $y$-coordinate: $-1 + 3 = 2$.
+    3. The image is $(7, 2)$.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+### Q2: Translate a Triangle
+
+Triangle $ABC$ has vertices $(1, 2)$, $(4, 2)$ and $(2, 5)$. Translate it $3$ across and $1$ down. Give the coordinates of $A'$, $B'$ and $C'$.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Triangle $ABC$ has vertices $(1, 2)$, $(4, 2)$ and $(2, 5)$. Translate it $3$ across and $1$ down. Give the coordinates of $A'$, $B'$ and $C'$.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. The shift is $(x + 3,\ y - 1)$ — the same for every vertex.
+    2. $A(1, 2) \rightarrow A'(4, 1)$.
+    3. $B(4, 2) \rightarrow B'(7, 1)$.
+    4. $C(2, 5) \rightarrow C'(5, 4)$.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+### Q3: Describe the Translation
+
+A shape's vertex moves from $(-2, 4)$ to $(1, 6)$. Describe the translation in words, and write the coordinate shift.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A shape's vertex moves from $(-2, 4)$ to $(1, 6)$. Describe the translation in words, and write the coordinate shift.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. $x$-coordinate: $-2 \rightarrow 1$ is $+3$, so $3$ across.
+    2. $y$-coordinate: $4 \rightarrow 6$ is $+2$, so $2$ up.
+    3. The translation is "3 across, 2 up" — the shift $(x + 3,\ y + 2)$.
+    </Steps>
+  </TabItem>
+</Tabs>
