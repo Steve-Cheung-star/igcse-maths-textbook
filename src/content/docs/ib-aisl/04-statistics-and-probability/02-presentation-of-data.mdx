@@ -211,6 +211,53 @@ The TI-Nspire will automatically calculate $1.5 \times \text{IQR}$ and mark any 
 **What is the difference between information and data?** Raw data is just a collection of numbers without context. It only becomes "information" when we process it, calculate statistics like the median, or display it in a histogram. Does "data" mean the same thing in mathematics as it does in history or the arts?
 </Aside>
 
+## Worked Examples
+
+<section className="lesson-chunk">
+**Example 1: Five-Number Summary, Range and IQR**
+
+The five-number summary of a data set is $40, 52, 60, 74, 87$.
+
+State the median, the range and the IQR, and describe how these values are used in a box plot.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 1</summary>
+<Steps>
+1. The five values, in order, are the minimum $40$, $Q_1 = 52$, the median $60$, $Q_3 = 74$ and the maximum $87$.
+2. The median is the middle value, so the median is $60$.
+3. Calculate the range: $\text{Range} = \text{maximum} - \text{minimum} = 87 - 40 = 47$.
+4. Calculate the IQR: $\text{IQR} = Q_3 - Q_1 = 74 - 52 = 22$.
+5. In a box plot, the box runs from $Q_1 = 52$ to $Q_3 = 74$ with a line at the median $60$, and the whiskers extend to $40$ and $87$.
+</Steps>
+</details>
+</section>
+
+<section className="lesson-chunk">
+**Example 2: Grouped Frequency Table and Cumulative Frequency**
+
+Scores $x$ are grouped into the classes $2 \le x < 4$, $4 \le x < 6$ and $6 \le x < 8$, with frequencies $8$, $11$ and $1$.
+
+Find the total frequency, the cumulative frequencies, the modal class and the median class.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 2</summary>
+<Steps>
+1. Add the frequencies to find the total: $8 + 11 + 1 = 20$.
+2. Build the cumulative frequencies: $8$, then $8 + 11 = 19$, then $19 + 1 = 20$.
+3. The modal class is the class with the highest frequency, $11$, so the modal class is $4 \le x < 6$.
+4. The median position is the $20 \div 2 = 10$th value. The first $8$ values lie in $2 \le x < 4$, so the $10$th value lies in the next class: the median class is $4 \le x < 6$.
+</Steps>
+</details>
+</section>
+
+<Aside type="caution" title="Boundary Values">
+Classes such as $2 \le x < 4$ and $4 \le x < 6$ have no gaps. A score of exactly $4$ belongs to the second class, because the first class uses a strict inequality, $x < 4$.
+</Aside>
+
+<SteveTip title="Read the Histogram Heights">
+When the class intervals are all the same width, the height of each histogram bar is the frequency. If the widths differed, the height would represent frequency density instead — but for AI SL you only need equal intervals.
+</SteveTip>
+
 ---
 
 ## Practice Questions
@@ -620,6 +667,63 @@ The TI-Nspire will automatically calculate $1.5 \times \text{IQR}$ and mark any 
            * 3rd bar: $4 \le m < 6$
         3. The modal class interval is **$4 \le m < 6$**.
       </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 11: Five-Number Summary and an Outlier Check">
+    The five-number summary of a set of test scores is $12, 18, 26, 35, 44$.
+
+    **a)** State the median, the range and the IQR.
+
+    **b)** A further score of $61$ is recorded. Is $61$ an outlier? Justify your answer.
+  </TabItem>
+  <TabItem label="✅ Solution 11">
+    **a)**
+    <Steps>
+    1. The median is the middle value of the five-number summary: $26$.
+    2. Range: $44 - 12 = 32$.
+    3. IQR: $Q_3 - Q_1 = 35 - 18 = 17$.
+    </Steps>
+
+    **b)**
+    <Steps>
+    1. Upper fence: $Q_3 + 1.5(\text{IQR}) = 35 + 1.5(17) = 35 + 25.5 = 60.5$.
+    2. Since $61 > 60.5$, the score $61$ is an outlier.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 12: Cumulative Frequency from a Grouped Table">
+    The masses $x$ (in kg) of $32$ parcels are grouped as follows:
+
+    | Mass ($x$ kg) | Frequency |
+    | :--- | :--- |
+    | $0 \le x < 5$ | 6 |
+    | $5 \le x < 10$ | 14 |
+    | $10 \le x < 15$ | 9 |
+    | $15 \le x < 20$ | 3 |
+
+    **a)** Complete the cumulative frequency for each class.
+
+    **b)** State the modal class and the median class.
+  </TabItem>
+  <TabItem label="✅ Solution 12">
+    **a)**
+    <Steps>
+    1. First class: $6$.
+    2. Second class: $6 + 14 = 20$.
+    3. Third class: $20 + 9 = 29$.
+    4. Fourth class: $29 + 3 = 32$.
+    </Steps>
+
+    **b)**
+    <Steps>
+    1. The modal class has the highest frequency, $14$, so the modal class is $5 \le x < 10$.
+    2. The median position is $32 \div 2 = 16$th. The first $6$ parcels lie in $0 \le x < 5$, so the $16$th parcel lies in $5 \le x < 10$.
+    3. The median class is therefore $5 \le x < 10$.
+    </Steps>
   </TabItem>
 </Tabs>
 

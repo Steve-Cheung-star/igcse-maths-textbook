@@ -184,6 +184,58 @@ When a new site is added to an existing Voronoi diagram, the diagram dynamically
 
 * **The Manhattan Metric:** Standard Voronoi diagrams use "Euclidean" (straight-line) distance. In computer science and urban planning, we sometimes use "taxicab" or "Manhattan" geometry, where distance is measured strictly along a grid (like navigating city blocks).
 
+## Worked Examples
+
+<section className="lesson-chunk">
+**Example 1: The Voronoi Edge Between $(0, 0)$ and $(6, 0)$**
+
+Two sites are located at $(0, 0)$ and $(6, 0)$. Find the equation of the Voronoi edge between them.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 1</summary>
+<Steps>
+1. **Find the midpoint**
+   The midpoint of the segment joining the sites is $M = \left( \frac{0 + 6}{2}, \frac{0 + 0}{2} \right) = (3, 0)$.
+2. **Find the gradient of the segment**
+   The segment is horizontal, so its gradient is $m = \frac{0 - 0}{6 - 0} = 0$.
+3. **Form the perpendicular bisector**
+   The perpendicular bisector of a horizontal segment is a vertical line through the midpoint, so its equation is $x = 3$.
+4. **Interpret the result**
+   Every point on $x = 3$ is equidistant from $(0, 0)$ and $(6, 0)$. Points with $x < 3$ are closer to $(0, 0)$, and points with $x > 3$ are closer to $(6, 0)$, so the Voronoi edge between the two cells lies on the line $x = 3$.
+</Steps>
+</details>
+</section>
+
+<section className="lesson-chunk">
+**Example 2: Finding a Voronoi Vertex from Three Sites**
+
+Three sites are located at $(0, 0)$, $(6, 0)$ and $(0, 6)$. Find the Voronoi vertex where the three cells meet.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 2</summary>
+<Steps>
+1. **Bisect the side on the $x$-axis**
+   The side from $(0, 0)$ to $(6, 0)$ has midpoint $(3, 0)$ and is horizontal, so its perpendicular bisector is $x = 3$.
+2. **Bisect the side on the $y$-axis**
+   The side from $(0, 0)$ to $(0, 6)$ has midpoint $(0, 3)$ and is vertical, so its perpendicular bisector is $y = 3$.
+3. **Find the intersection**
+   The two bisectors meet at $(3, 3)$.
+4. **Check equidistance**
+   The distance from $(3, 3)$ to $(0, 0)$ is $\sqrt{3^2 + 3^2} = \sqrt{18} = 3\sqrt{2}$, and the same calculation gives $3\sqrt{2}$ to $(6, 0)$ and to $(0, 6)$.
+5. **Identify the vertex**
+   Since $(3, 3)$ is equidistant from all three sites, it is the circumcentre of the triangle formed by the sites and hence the Voronoi vertex where the three cells meet.
+</Steps>
+</details>
+</section>
+
+<Aside type="tip" title="Edges and Vertices, in One Sentence">
+An edge is a piece of a perpendicular bisector, and a vertex is where two such bisectors cross — so a Voronoi problem is always, at heart, a perpendicular-bisector problem.
+</Aside>
+
+<SteveTip title="Check the Vertex">
+A proposed vertex must be the same distance from every site whose cells meet there. If one distance differs, one of your bisectors is wrong — recheck its midpoint and gradient before going any further.
+</SteveTip>
+
 ---
 
 ## Practice Questions
@@ -594,6 +646,54 @@ When a new site is added to an existing Voronoi diagram, the diagram dynamically
     **Part d) Real-World Limitations**
     <Steps>
     1. While mathematically closer to $Q$, the signal might be blocked by physical barriers (e.g., a large hill, dense forest, or a tall concrete building) between the house and Mast $Q$. Alternatively, Mast $Q$ might be at maximum network capacity, forcing the phone to connect to Mast $P$. *(Any logical physical or technical barrier is an acceptable answer).*
+    </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 6: Horizontal Sites and Nearest Neighbour">
+    Two sites are located at $A(0, 0)$ and $B(8, 0)$.
+
+    **a)** Find the equation of the Voronoi edge separating the cells for $A$ and $B$.
+
+    **b)** Which site's cell contains the point $(3, 4)$? Justify your answer by calculating the two distances.
+  </TabItem>
+  <TabItem label="✅ Solution 6">
+    <Steps>
+    1. **Find the midpoint**
+       The midpoint of $AB$ is $\left( \frac{0 + 8}{2}, \frac{0 + 0}{2} \right) = (4, 0)$.
+    2. **Form the perpendicular bisector**
+       $AB$ is horizontal, so its perpendicular bisector is the vertical line through $(4, 0)$: $x = 4$.
+    3. **Distance to $A$**
+       The distance from $(3, 4)$ to $A(0, 0)$ is $\sqrt{(3 - 0)^2 + (4 - 0)^2} = \sqrt{9 + 16} = 5$.
+    4. **Distance to $B$**
+       The distance from $(3, 4)$ to $B(8, 0)$ is $\sqrt{(3 - 8)^2 + (4 - 0)^2} = \sqrt{25 + 16} = \sqrt{41} \approx 6.4$.
+    5. **Identify the cell**
+       Since $5 < \sqrt{41}$, the point $(3, 4)$ lies in the cell of site $A$.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 7: Vertex of Three Axis Sites">
+    Three sites are located at $A(0, 0)$, $B(4, 0)$ and $C(0, 4)$.
+
+    **a)** Find the equations of the perpendicular bisectors of $AB$ and $AC$.
+
+    **b)** Hence find the coordinates of the Voronoi vertex where the three cells meet, and the distance from the vertex to each site.
+  </TabItem>
+  <TabItem label="✅ Solution 7">
+    <Steps>
+    1. **Bisect $AB$**
+       $AB$ has midpoint $(2, 0)$ and is horizontal, so its perpendicular bisector is $x = 2$.
+    2. **Bisect $AC$**
+       $AC$ has midpoint $(0, 2)$ and is vertical, so its perpendicular bisector is $y = 2$.
+    3. **Find the vertex**
+       The bisectors meet at $(2, 2)$.
+    4. **Check the distance**
+       The distance from $(2, 2)$ to $A(0, 0)$ is $\sqrt{2^2 + 2^2} = \sqrt{8} = 2\sqrt{2}$, and the same distance is obtained to $B(4, 0)$ and to $C(0, 4)$.
+    5. **Conclude**
+       The Voronoi vertex is $(2, 2)$, at distance $2\sqrt{2}$ from each site.
     </Steps>
   </TabItem>
 </Tabs>

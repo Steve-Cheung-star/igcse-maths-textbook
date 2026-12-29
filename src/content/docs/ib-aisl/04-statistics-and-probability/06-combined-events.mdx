@@ -498,6 +498,54 @@ Notice how the denominators drop to 7 for the second draw. The numerators change
 
 ---
 
+## Worked Examples
+
+<section className="lesson-chunk">
+**Example 1: Independent Events**
+
+Events $A$ and $B$ are independent, with $\text{P}(A) = 0.5$ and $\text{P}(B) = 0.4$. Find $\text{P}(A \cap B)$ and $\text{P}(A \cup B)$.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 1</summary>
+<Steps>
+1. **Use the independence rule for the intersection**
+   Since $A$ and $B$ are independent, $\text{P}(A \cap B) = \text{P}(A) \times \text{P}(B) = 0.5 \times 0.4 = 0.2$.
+2. **Apply the addition rule for the union**
+   $\text{P}(A \cup B) = \text{P}(A) + \text{P}(B) - \text{P}(A \cap B) = 0.5 + 0.4 - 0.2 = 0.7$.
+3. **Check the result**
+   The union is less than $0.5 + 0.4 = 0.9$ because the overlap of $0.2$ would otherwise be counted twice. Both answers lie between $0$ and $1$.
+</Steps>
+</details>
+</section>
+
+<Aside type="caution" title="Independent Does Not Mean Disjoint">
+Independent events can both happen — here $\text{P}(A \cap B) = 0.2$, not $0$. Mutually exclusive events can never both happen, so their intersection is $0$. Do not mix up the two ideas.
+</Aside>
+
+<section className="lesson-chunk">
+**Example 2: Finding a Union and "Neither"**
+
+$\text{P}(A) = 0.7$, $\text{P}(B) = 0.75$ and $\text{P}(A \cap B) = 0.55$. Find $\text{P}(A \cup B)$ and $\text{P}(A' \cap B')$.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 2</summary>
+<Steps>
+1. **Apply the addition rule**
+   $\text{P}(A \cup B) = \text{P}(A) + \text{P}(B) - \text{P}(A \cap B) = 0.7 + 0.75 - 0.55 = 0.90$.
+2. **Interpret the complement of the union**
+   $A' \cap B'$ means neither $A$ nor $B$ occurs — exactly the outcomes outside $A \cup B$.
+3. **Use the complement rule**
+   $\text{P}(A' \cap B') = 1 - \text{P}(A \cup B) = 1 - 0.90 = 0.10$.
+</Steps>
+</details>
+</section>
+
+<SteveTip title="Neither Is the Complement of Either">
+Whenever you see "neither $A$ nor $B$", switch to $1 - \text{P}(A \cup B)$ first. Trying to build "neither" directly from the individual probabilities usually leads to double-counting the overlap.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -827,6 +875,77 @@ Notice how the denominators drop to 7 for the second draw. The numerators change
     P(M) \times P(N) = \frac{1}{6} \times \frac{1}{6} = \frac{1}{36}
     $$
     Since $P(M \cap N)$ exactly equals $P(M) \times P(N)$, the events **are independent**.
+  </TabItem>
+</Tabs>
+
+
+<Tabs>
+  <TabItem label="📝 Question 8: Independent Events">
+    Events $A$ and $B$ are independent. $\text{P}(A) = 0.6$ and $\text{P}(B) = 0.3$.
+
+    **a)** Find $\text{P}(A \cap B)$.
+
+    **b)** Find $\text{P}(A \cup B)$.
+
+    **c)** Find $\text{P}(A' \cap B')$, the probability that neither $A$ nor $B$ occurs.
+  </TabItem>
+  <TabItem label="✅ Solution 8">
+    **a)** Use the independence rule.
+
+    <Steps>
+      1. Multiply the individual probabilities: $\text{P}(A \cap B) = \text{P}(A) \times \text{P}(B)$.
+      2. Substitute: $\text{P}(A \cap B) = 0.6 \times 0.3 = 0.18$.
+    </Steps>
+
+    **b)** Apply the addition rule.
+
+    $$
+    \text{P}(A \cup B) = 0.6 + 0.3 - 0.18 = 0.72
+    $$
+
+    **c)** "Neither" is the complement of the union.
+
+    $$
+    \text{P}(A' \cap B') = 1 - \text{P}(A \cup B) = 1 - 0.72 = 0.28
+    $$
+  </TabItem>
+</Tabs>
+
+
+<Tabs>
+  <TabItem label="📝 Question 9: Union, Regions and Independence">
+    $\text{P}(A) = 0.8$, $\text{P}(B) = 0.6$ and $\text{P}(A \cap B) = 0.5$.
+
+    **a)** Find $\text{P}(A \cup B)$ and $\text{P}(A' \cap B')$.
+
+    **b)** Find the probability that $A$ occurs but $B$ does not.
+
+    **c)** Are events $A$ and $B$ independent? Justify your answer.
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    **a)** Apply the addition rule, then use the complement.
+
+    $$
+    \text{P}(A \cup B) = 0.8 + 0.6 - 0.5 = 0.90
+    $$
+
+    $$
+    \text{P}(A' \cap B') = 1 - 0.90 = 0.10
+    $$
+
+    **b)** Remove the overlap from $A$ alone.
+
+    $$
+    \text{P}(A \text{ only}) = \text{P}(A) - \text{P}(A \cap B) = 0.8 - 0.5 = 0.3
+    $$
+
+    **c)** Check the independence condition.
+
+    <Steps>
+      1. Calculate $\text{P}(A) \times \text{P}(B) = 0.8 \times 0.6 = 0.48$.
+      2. Compare with the given intersection: $\text{P}(A \cap B) = 0.5 \neq 0.48$.
+      3. Conclude the events are not independent.
+    </Steps>
   </TabItem>
 </Tabs>
 

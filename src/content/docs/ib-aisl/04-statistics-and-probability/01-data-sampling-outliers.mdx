@@ -270,6 +270,53 @@ If a survey records an age of 150 years, this is an **error in recording** and s
 However, if a survey of regional incomes includes one billionaire, this is a **valid part of the sample**. You must decide whether keeping or removing the outlier makes your statistical model more useful for your specific aim.
 </SteveTip>
 
+## Worked Examples
+
+<section className="lesson-chunk">
+**Example 1: Identifying an Outlier with the $1.5 \times \text{IQR}$ Rule**
+
+A data set is $3, 5, 6, 7, 8, 9, 40$.
+
+Find the median, $Q_1$, $Q_3$ and the IQR, and decide whether $40$ is an outlier.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 1</summary>
+<Steps>
+1. The data are already in ascending order and there are $7$ values, so the median is the $4$th value: the median is $7$.
+2. The lower half is $3, 5, 6$, whose middle value is $Q_1 = 5$. The upper half is $8, 9, 40$, whose middle value is $Q_3 = 9$.
+3. Calculate the IQR: $\text{IQR} = Q_3 - Q_1 = 9 - 5 = 4$.
+4. Calculate the upper fence: $Q_3 + 1.5(\text{IQR}) = 9 + 1.5(4) = 9 + 6 = 15$.
+5. Since $40 > 15$, the value $40$ lies above the upper fence and is an outlier.
+</Steps>
+</details>
+</section>
+
+<section className="lesson-chunk">
+**Example 2: Population, Sample and Random Sampling**
+
+A teacher wants to estimate the average time taken by all students in a school to complete a mathematics test. There are $850$ students in the school. She selects $30$ students at random from the full school roll and times each of them.
+
+Identify the population and the sample, and state whether the sample is random.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 2</summary>
+<Steps>
+1. The population is the whole group being investigated: all $850$ students in the school.
+2. The sample is the smaller group actually measured: the $30$ students selected and timed.
+3. The sample is random because every student on the school roll had an equal chance of being selected.
+4. The results from the $30$ students are then used to estimate the average time for all $850$ students.
+</Steps>
+</details>
+</section>
+
+<Aside type="tip" title="Name the Population First">
+In a question, first write down who or what the whole group is. The sample is always the part of that group you actually measure — if you cannot name the population, you cannot say whether the sample is representative.
+</Aside>
+
+<SteveTip title="Check Both Fences">
+An outlier can sit at either end. Always calculate the lower fence $Q_1 - 1.5(\text{IQR})$ as well as the upper fence, even when the suspect value looks large: a very small value can be an outlier too.
+</SteveTip>
+
 ---
 
 ## Practice Questions
@@ -549,6 +596,54 @@ However, if a survey of regional incomes includes one billionaire, this is a **v
     </Steps>
     
     **d)** It is a **valid part of the sample**. While extremely unhealthy and an outlier, it is a genuine measurement of a student's consumption, not a typo or error in recording.
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 10: Quartiles and Fences">
+    A data set is $2, 4, 5, 7, 9, 11, 13, 15, 17, 45$.
+
+    **a)** Find the median, $Q_1$ and $Q_3$.
+
+    **b)** Calculate the IQR and the upper and lower fences.
+
+    **c)** Is $45$ an outlier? Justify your answer.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    **a)**
+    <Steps>
+    1. There are $10$ values, so the median is the mean of the $5$th and $6$th values: $(9 + 11) \div 2 = 10$.
+    2. The lower half is $2, 4, 5, 7, 9$, whose middle value is $Q_1 = 5$.
+    3. The upper half is $11, 13, 15, 17, 45$, whose middle value is $Q_3 = 15$.
+    </Steps>
+
+    **b)**
+    <Steps>
+    1. Calculate the IQR: $\text{IQR} = 15 - 5 = 10$.
+    2. Lower fence: $Q_1 - 1.5(\text{IQR}) = 5 - 1.5(10) = 5 - 15 = -10$.
+    3. Upper fence: $Q_3 + 1.5(\text{IQR}) = 15 + 1.5(10) = 15 + 15 = 30$.
+    </Steps>
+
+    **c)** Yes. Since $45 > 30$, the value $45$ lies above the upper fence and is an outlier.
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 11: Population, Sample and Bias">
+    Mia wants to estimate the average height of all $180$ students in Year 12. She selects $25$ students at random from the Year 12 register and measures their heights.
+
+    **a)** State the population and the sample.
+
+    **b)** State the sampling technique used.
+
+    **c)** Mia later measures only the $12$ students on the school basketball team and uses their heights to estimate the Year 12 average. Explain why this second estimate is likely to be biased.
+  </TabItem>
+  <TabItem label="✅ Solution 11">
+    **a)** The population is all $180$ students in Year 12. The sample is the $25$ students selected and measured.
+
+    **b)** **Simple random sampling**: every student on the register had an equal chance of being selected.
+
+    **c)** Basketball players are likely to be taller than average, so the sample is not representative of all Year 12 students. Using only this group would overestimate the average height — this is selection bias.
   </TabItem>
 </Tabs>
 

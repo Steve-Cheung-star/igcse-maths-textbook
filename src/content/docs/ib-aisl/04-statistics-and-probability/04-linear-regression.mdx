@@ -231,6 +231,51 @@ Extrapolating is highly dangerous because we have no evidence that the linear tr
 You can plug an $x$-value into the $y = ax + b$ line to predict $y$. **However, you cannot rearrange this equation to reliably predict $x$ from $y$.** The IB syllabus explicitly states you cannot reliably make a prediction of $x$ from a value of $y$ using a $y$ on $x$ line (because mathematical distance is minimised vertically, not horizontally). If a question asks you to do this, write down that the estimate is unreliable.
 </SteveTip>
 
+## Worked Examples
+
+<section className="lesson-chunk">
+**Example 1: Predicting $y$ from the Regression Line**
+
+The regression line of $y$ on $x$ is $y = 2x + 1$.
+
+Predict $y$ when $x = 5$.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 1</summary>
+<Steps>
+1. Substitute $x = 5$ into the regression equation: $y = 2(5) + 1$.
+2. Calculate: $y = 10 + 1 = 11$.
+3. The predicted value is $y = 11$.
+</Steps>
+</details>
+</section>
+
+<section className="lesson-chunk">
+**Example 2: Writing a Regression Line from the Mean Point and Gradient**
+
+The mean point of a data set is $(\bar{x}, \bar{y}) = (4, 9)$, and the gradient of the regression line of $y$ on $x$ is $1.5$.
+
+Find the equation of the regression line in the form $y = ax + b$.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 2</summary>
+<Steps>
+1. The regression line passes through the mean point $(4, 9)$ with gradient $1.5$, so write it in point-gradient form: $y - 9 = 1.5(x - 4)$.
+2. Expand the right-hand side: $y - 9 = 1.5x - 6$.
+3. Add $9$ to both sides to isolate $y$: $y = 1.5x + 3$.
+4. Check that the line passes through the mean point: $1.5(4) + 3 = 6 + 3 = 9$, which matches $\bar{y}$.
+</Steps>
+</details>
+</section>
+
+<Aside type="tip" title="Always Check the Mean Point">
+A regression line of $y$ on $x$ must pass through $(\bar{x}, \bar{y})$. If a gradient and mean point are given, use $y - \bar{y} = a(x - \bar{x})$ and rearrange, then substitute $\bar{x}$ back in as a quick check.
+</Aside>
+
+<SteveTip title="Predict $y$ Only">
+Use a $y$ on $x$ line to predict $y$ from $x$. Do not rearrange it to predict $x$ from $y$ — that prediction is unreliable, because the line minimises vertical distances, not horizontal ones.
+</SteveTip>
+
 ---
 
 ## Practice Questions
@@ -498,6 +543,43 @@ You can plug an $x$-value into the $y = ax + b$ line to predict $y$. **However, 
     This method provides an **unreliable estimate**. 
     
     The equation given is a regression line of **$y$ on $x$**, which is specifically mathematically optimised to predict $y$ from known values of $x$. The IB syllabus states that you cannot reliably rearrange a $y$ on $x$ line to make a prediction of $x$ from a given value of $y$.
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 10: Predicting from a Regression Line">
+    The regression line of $y$ on $x$ for a data set is $y = 3x + 4$. The data were recorded for $x$ values from $1$ to $8$.
+
+    **a)** Predict $y$ when $x = 6$.
+
+    **b)** Interpret the gradient in context, where $x$ is hours of revision and $y$ is marks scored.
+
+    **c)** State whether a prediction for $x = 20$ would be reliable, giving a reason.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    <Steps>
+      1. Substitute $x = 6$ into the equation: $y = 3(6) + 4 = 18 + 4 = 22$. The predicted value is $y = 22$.
+      2. The gradient is $3$. For every additional hour of revision, the predicted mark increases by $3$.
+      3. A prediction for $x = 20$ would be unreliable, because $20$ lies well outside the original range of $x$ values ($1$ to $8$). This is extrapolation, and there is no evidence that the linear trend continues that far.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 11: Equation from the Mean Point and Gradient">
+    A data set has mean point $(\bar{x}, \bar{y}) = (5, 14)$ and the gradient of its regression line of $y$ on $x$ is $-2$.
+
+    **a)** Find the equation of the regression line in the form $y = ax + b$.
+
+    **b)** Predict $y$ when $x = 3$.
+  </TabItem>
+  <TabItem label="✅ Solution 11">
+    <Steps>
+      1. Write the line in point-gradient form using the mean point: $y - 14 = -2(x - 5)$.
+      2. Expand: $y - 14 = -2x + 10$.
+      3. Add $14$ to both sides: $y = -2x + 24$.
+      4. Substitute $x = 3$: $y = -2(3) + 24 = -6 + 24 = 18$. The predicted value is $y = 18$.
+    </Steps>
   </TabItem>
 </Tabs>
 

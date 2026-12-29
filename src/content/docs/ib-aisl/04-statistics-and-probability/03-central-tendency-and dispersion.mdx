@@ -161,6 +161,51 @@ If you multiply every data point by $k$, the data physically stretches outwards 
   </svg>
 </div>
 
+## Worked Examples
+
+<section className="lesson-chunk">
+**Example 1: Mean, Median and Range of Ungrouped Data**
+
+A data set consists of the values $2$, $4$, $6$, $8$ and $10$.
+
+Find the mean, the median and the range.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 1</summary>
+<Steps>
+1. Find the mean by adding all the values and dividing by the number of values: $\bar{x} = (2 + 4 + 6 + 8 + 10) / 5 = 30 / 5 = 6$.
+2. The data are already in ascending order, so the median is the middle value, the third of five: the median is $6$.
+3. Find the range by subtracting the smallest value from the largest: $10 - 2 = 8$.
+</Steps>
+</details>
+</section>
+
+<section className="lesson-chunk">
+**Example 2: How an Outlier Affects the Mean and the Median**
+
+A data set consists of the values $1$, $2$, $3$, $4$ and $20$.
+
+Find the mean and the median, and explain which measure is more representative of the typical value.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 2</summary>
+<Steps>
+1. Find the mean: $\bar{x} = (1 + 2 + 3 + 4 + 20) / 5 = 30 / 5 = 6$.
+2. The data are already in ascending order, so the median is the middle value, the third of five: the median is $3$.
+3. The value $20$ is an outlier. It pulls the mean up to $6$, even though four of the five values are $4$ or less. The median, which depends only on position, stays at $3$.
+4. The median is therefore the more representative measure of the typical value here.
+</Steps>
+</details>
+</section>
+
+<Aside type="tip" title="Choosing a Measure">
+Use the mean when the data are fairly evenly spread with no extreme values. Use the median when there is an outlier, or when the data are skewed, because the median resists it.
+</Aside>
+
+<SteveTip title="Range Is Not Robust">
+The range depends only on the two extreme values, so one outlier changes it completely. For the data in Example 2, the range is $20 - 1 = 19$, even though most values lie between $1$ and $4$. Mention this if a question asks which measures an outlier affects.
+</SteveTip>
+
 ---
 
 ## Practice Questions
@@ -594,6 +639,46 @@ If you multiply every data point by $k$, the data physically stretches outwards 
     **b) The Median:** Will **remain largely resistant** (it may shift slightly depending on the exact middle values, but it will not jump drastically). The median is only concerned with position, not the magnitude of extreme values.
     
     **c) The Standard Deviation:** Will **increase significantly**. Standard deviation measures distance from the mean; an extreme outlier of 100 introduces a massive deviation, greatly inflating the overall spread.
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 11: Mean, Median and an Outlier">
+    A data set consists of the values $4$, $5$, $6$, $7$, $8$, $9$ and $40$.
+
+    **a)** Calculate the mean and the median.
+
+    **b)** Calculate the range.
+
+    **c)** The value $40$ is removed. State the new mean, and explain what happens to the median.
+  </TabItem>
+  <TabItem label="✅ Solution 11">
+    <Steps>
+      1. Find the mean: $(4 + 5 + 6 + 7 + 8 + 9 + 40) / 7 = 79 / 7 = 11.3$ to 3 significant figures.
+      2. The values are in ascending order, so the median is the fourth of seven values: the median is $7$.
+      3. The range is $40 - 4 = 36$.
+      4. Without the $40$, the new mean is $(4 + 5 + 6 + 7 + 8 + 9) / 6 = 39 / 6 = 6.5$.
+      5. The new median is the average of the third and fourth values, $(6 + 7) / 2 = 6.5$. The median changes only slightly, while the mean drops sharply, showing that the median resists the outlier.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 12: Adding and Then Multiplying">
+    A data set has a mean of $12$ and a standard deviation of $3$.
+
+    Every value is first increased by $4$, and then the result is multiplied by $2$.
+
+    **a)** Calculate the new mean.
+
+    **b)** Calculate the new standard deviation and the new variance.
+  </TabItem>
+  <TabItem label="✅ Solution 12">
+    <Steps>
+      1. Adding $4$ increases the mean by $4$ and leaves the standard deviation unchanged: the mean becomes $16$ and the standard deviation stays at $3$.
+      2. Multiplying by $2$ multiplies both the mean and the standard deviation by $2$: the new mean is $2 \times 16 = 32$, and the new standard deviation is $2 \times 3 = 6$.
+      3. The new variance is the square of the new standard deviation: $6^2 = 36$.
+    </Steps>
   </TabItem>
 </Tabs>
 

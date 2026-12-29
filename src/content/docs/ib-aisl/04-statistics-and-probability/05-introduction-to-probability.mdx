@@ -188,6 +188,56 @@ Casinos and lotteries are built entirely on the mathematics of probability and e
 
 ---
 
+## Worked Examples
+
+<section className="lesson-chunk">
+**Example 1: Theoretical Probability and Complements**
+
+A bag contains 4 red balls and 6 blue balls. A ball is drawn at random. Find $\text{P}(\text{red})$ and $\text{P}(\text{not red})$.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 1</summary>
+<Steps>
+1. **Count the total number of balls**
+   There are $4 + 6 = 10$ balls in the bag, so $n(U) = 10$.
+2. **Find the probability of red**
+   There are 4 red balls, so $\text{P}(\text{red}) = \frac{4}{10} = 0.4$.
+3. **Use the complement rule**
+   "Not red" is the complement of "red", so $\text{P}(\text{not red}) = 1 - \text{P}(\text{red}) = 1 - 0.4 = 0.6$.
+4. **Check the answer**
+   The complement counts the 6 blue balls: $\frac{6}{10} = 0.6$, which agrees. The two probabilities add to $0.4 + 0.6 = 1$.
+</Steps>
+</details>
+</section>
+
+<Aside type="tip" title="Two Ways to Find a Complement">
+You can use $\text{P}(A') = 1 - \text{P}(A)$, or you can count the outcomes that are not in $A$ directly. Doing both is a quick check that the probabilities add up to $1$.
+</Aside>
+
+<section className="lesson-chunk">
+**Example 2: Expected Number of Occurrences**
+
+A fair six-sided die is rolled 60 times. How many sixes would you expect to roll?
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 2</summary>
+<Steps>
+1. **Find the probability of a six**
+   A fair die has six equally likely outcomes, one of which is a six, so $\text{P}(\text{six}) = \frac{1}{6}$.
+2. **Multiply by the number of rolls**
+   Expected number of sixes $= n \times \text{P}(\text{six}) = 60 \times \frac{1}{6} = 10$.
+3. **Interpret the result**
+   Over 60 rolls, you would expect about 10 sixes on average — not exactly 10 on every set of 60 rolls.
+</Steps>
+</details>
+</section>
+
+<SteveTip title="Expected Does Not Mean Guaranteed">
+An expected value is a long-run average. Rolling 60 times and getting 9 or 11 sixes would not contradict an expectation of 10, just as the expected number of absent students can be $12.8$ even though no day has half a person.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -403,6 +453,63 @@ Casinos and lotteries are built entirely on the mathematics of probability and e
     </Steps>
     
     **c)** $20$ beetles is a very small sample size. Short-term experimental probability often fluctuates widely from theoretical probability due to natural randomness.
+  </TabItem>
+</Tabs>
+
+
+<Tabs>
+  <TabItem label="📝 Question 7: Complements and Expected Occurrences">
+    A bag contains 3 red counters and 5 white counters. A counter is drawn at random.
+
+    **a)** Find $\text{P}(\text{red})$ and $\text{P}(\text{not red})$.
+
+    **b)** If a counter is drawn 160 times (with the counter replaced each time), calculate the expected number of times a red counter is drawn.
+  </TabItem>
+  <TabItem label="✅ Solution 7">
+    **a)** There are $3 + 5 = 8$ counters in total.
+
+    <Steps>
+      1. Find the probability of red: $\text{P}(\text{red}) = \frac{3}{8} = 0.375$.
+      2. Use the complement rule: $\text{P}(\text{not red}) = 1 - \frac{3}{8} = \frac{5}{8} = 0.625$.
+    </Steps>
+
+    **b)** Multiply the number of draws by the probability of red.
+
+    $$
+    \text{Expected red counters} = 160 \times \frac{3}{8} = 60
+    $$
+  </TabItem>
+</Tabs>
+
+
+<Tabs>
+  <TabItem label="📝 Question 8: Expected Occurrences with a Die">
+    A fair six-sided die is rolled 240 times.
+
+    **a)** Find $\text{P}(\text{score} > 4)$.
+
+    **b)** Find $\text{P}(\text{score} \leq 4)$.
+
+    **c)** Calculate the expected number of rolls that give a score greater than $4$.
+  </TabItem>
+  <TabItem label="✅ Solution 8">
+    **a)** The scores greater than $4$ are $5$ and $6$, so there are $2$ favourable outcomes out of $6$.
+
+    $$
+    \text{P}(\text{score} > 4) = \frac{2}{6} = \frac{1}{3}
+    $$
+
+    **b)** "Score $\leq 4$" is the complement of "score $> 4$".
+
+    $$
+    \text{P}(\text{score} \leq 4) = 1 - \frac{1}{3} = \frac{2}{3}
+    $$
+
+    **c)** Multiply the number of rolls by the probability from part a.
+
+    $$
+    \text{Expected number} = 240 \times \frac{1}{3} = 80
+    $$
   </TabItem>
 </Tabs>
 
