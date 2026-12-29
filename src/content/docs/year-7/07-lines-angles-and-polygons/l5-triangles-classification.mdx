@@ -1,0 +1,139 @@
+---
+title: "7.5 Triangles: Classify by Angle and Side"
+description: Sort triangles by both their angles and their sides, and settle the edge cases — right and equilateral, and whether equilateral counts as isosceles.
+---
+
+## 1. Two Ways to Sort a Triangle
+
+A triangle can be sorted in two independent ways. A triangle has **one** description by angle and **one** description by side — and the two choices combine.
+
+**By angles:**
+
+* **Acute:** all three angles are less than $90^{\circ}$.
+* **Right-angled:** one angle is exactly $90^{\circ}$.
+* **Obtuse:** one angle is greater than $90^{\circ}$.
+
+**By sides:**
+
+* **Equilateral:** all three sides are equal (and all three angles are $60^{\circ}$).
+* **Isosceles:** at least two sides are equal (the angles opposite the equal sides are equal).
+* **Scalene:** no sides are equal (and no angles are equal).
+
+That gives a $3 \times 3$ matrix — nine possible boxes. Not every box is possible. Filling the matrix is a Venn-style sorting job: start with sets (all triangles, then "acute" and "scalene" and so on), and put each triangle in exactly the boxes its properties demand. This is the same idea as sorting sets in Venn diagrams: a shape belongs to a circle if and only if it has that property.
+
+### The 12-triangle sort
+
+Take 12 drawn triangles and sort them into the matrix. Before you place one, check both questions: *What are the largest angles?* and *Which sides are equal?* A triangle with sides $4, 4, 5$ and angles $40^{\circ}, 40^{\circ}, 100^{\circ}$ goes in the **obtuse × isosceles** box. A triangle with angles $50^{\circ}, 60^{\circ}, 70^{\circ}$ and all sides different goes in **acute × scalene**.
+
+### Edge-case debates
+
+**Can a triangle be both right-angled and equilateral?** No. An equilateral triangle has all three angles equal to $60^{\circ}$ — none of them is $90^{\circ}$. (Reasoning, in short: if all three angles were equal and one were $90^{\circ}$, the other two would also be $90^{\circ}$, but then the angles would not add to $180^{\circ}$.) The right × equilateral box stays empty.
+
+**Is an equilateral triangle isosceles?** This one is a definition debate. Some definitions say isosceles means *exactly* two equal sides (exclusive), so an equilateral triangle is not isosceles. The inclusive definition says *at least* two equal sides — and then every equilateral triangle is also isosceles, and the equilateral circle sits **inside** the isosceles circle. This course uses the **inclusive** definition: isosceles means at least two equal sides. Check your textbook's wording and be ready to defend your choice with the definition, not with a picture.
+
+## Worked Examples
+
+### Worked Example 1: Placing a triangle in the 3 × 3 matrix
+
+A triangle has sides of lengths $5, 5, 6$ and angles of $50^{\circ}, 50^{\circ}, 80^{\circ}$. Classify it by angle and by side.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. By angles: the largest angle is $80^{\circ}$, which is less than $90^{\circ}$, so the triangle is **acute**.
+2. By sides: two sides are equal ($5$ and $5$) and the third is different, so the triangle is **isosceles**.
+3. **Answer:** Acute × isosceles.
+</Steps>
+</details>
+
+### Worked Example 2: Isosceles or equilateral?
+
+A triangle has three equal sides. Its angles are all $60^{\circ}$. Is it isosceles?
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Equilateral means all three sides are equal, so this triangle is equilateral.
+2. Isosceles (inclusive definition) means at least two sides are equal. Three equal sides certainly includes at least two.
+3. **Answer:** Yes — it is equilateral, and under the inclusive definition it is also isosceles.
+</Steps>
+</details>
+
+## Practice & Homework
+
+### Q1: The 3 × 3 matrix
+
+Classify each triangle by angle and by side:
+
+a) Angles $30^{\circ}, 60^{\circ}, 90^{\circ}$; sides all different.
+
+b) Angles $40^{\circ}, 40^{\circ}, 100^{\circ}$; two sides equal.
+
+c) Angles $60^{\circ}, 60^{\circ}, 60^{\circ}$; all sides equal.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Classify each triangle by angle and by side:
+
+    a) Angles $30^{\circ}, 60^{\circ}, 90^{\circ}$; sides all different.
+
+    b) Angles $40^{\circ}, 40^{\circ}, 100^{\circ}$; two sides equal.
+
+    c) Angles $60^{\circ}, 60^{\circ}, 60^{\circ}$; all sides equal.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) **Right-angled × scalene** — one angle is $90^{\circ}$, and no sides are equal.
+
+    b) **Obtuse × isosceles** — one angle exceeds $90^{\circ}$, and two sides are equal.
+
+    c) **Acute × equilateral** — all angles are $60^{\circ}$ (less than $90^{\circ}$), and all sides are equal.
+  </TabItem>
+</Tabs>
+
+### Q2: Empty boxes and the definition debate
+
+a) Why is the right-angled × equilateral box empty?
+
+b) Under the inclusive definition of isosceles, is an equilateral triangle isosceles? Give a one-sentence reason.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    a) Why is the right-angled × equilateral box empty?
+
+    b) Under the inclusive definition of isosceles, is an equilateral triangle isosceles? Give a one-sentence reason.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) An equilateral triangle has all angles equal to $60^{\circ}$, so none of its angles is $90^{\circ}$ — it cannot be right-angled.
+
+    b) Yes. Isosceles (inclusive) means *at least* two equal sides, and an equilateral triangle has three equal sides, which includes at least two.
+  </TabItem>
+</Tabs>
+
+### Q3: Spot the impossible triangle
+
+Which of these cannot exist? Explain.
+
+a) A right-angled scalene triangle.
+
+b) An obtuse equilateral triangle.
+
+c) An acute isosceles triangle.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Which of these cannot exist? Explain.
+
+    a) A right-angled scalene triangle.
+
+    b) An obtuse equilateral triangle.
+
+    c) An acute isosceles triangle.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) **Possible** — e.g. angles $30^{\circ}, 60^{\circ}, 90^{\circ}$ with all sides different.
+
+    b) **Impossible** — an equilateral triangle's angles are all $60^{\circ}$, so it has no obtuse angle.
+
+    c) **Possible** — e.g. angles $50^{\circ}, 50^{\circ}, 80^{\circ}$ with two equal sides.
+  </TabItem>
+</Tabs>

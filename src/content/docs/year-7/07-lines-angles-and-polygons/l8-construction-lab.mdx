@@ -1,0 +1,110 @@
+---
+title: "7.8 Construction Lab: Triangles with Criteria"
+description: Construct triangles from given sides and angles, feel why some triples of sides fail to close, and notice when exactly one triangle results.
+---
+
+## 1. Build It, Don't Just Draw It
+
+A construction is not a freehand sketch. You use a ruler and compasses, and the triangle either closes or it does not. That yes-or-no answer teaches more than any rule stated first.
+
+### Build 3-4-5
+
+Draw a base of $4$ cm. From each end, swing a compass arc of radius $3$ cm and $5$ cm. The arcs meet at exactly one point above the base — join it to the ends and the triangle closes. Measure its angles: one of them is $90^{\circ}$. A right angle appears from three lengths alone, with no angle given.
+
+### When a triangle fails to close: 2-3-6
+
+Try the same construction with sides $2$, $3$, and $6$ cm. The two compass arcs never meet: the $2$ cm and $3$ cm sides are too short to reach the ends of the $6$ cm base. The triangle fails because $2 + 3 < 6$. Feel why: the two short sides, laid end to end, cannot span the long side. For a triangle to close, any two sides must together be longer than the third side. This is the **triangle inequality** — you have felt it before you have named it.
+
+### Uniqueness: 4-5-6 vs 4-4-4
+
+Build a $4$-$5$-$6$ triangle and a $4$-$4$-$4$ triangle from three side lengths. In each case the arcs meet at exactly one point (on one side of the base) — the three lengths pin the triangle down completely. Two triangles built from the same three sides are the same shape. Three side lengths determine exactly one triangle.
+
+### Two angles and the included side
+
+Now fix two angles and the side between them, and construct. The two angles fix the directions of the two sides; the included side fixes their length. Again exactly one triangle results. Compare what you noticed with the side-only construction: in both cases, giving enough information leaves no freedom — the triangle is forced. The formal names for these criteria (SSS, ASA, and friends) come later; the experience of "exactly one triangle" is the point now.
+
+## Worked Examples
+
+### Worked Example 1: Will 2, 3, and 6 close?
+
+Can a triangle have side lengths $2$ cm, $3$ cm, and $6$ cm? Explain with the construction test.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Draw the longest side, $6$ cm, as the base.
+2. From one end swing an arc of radius $2$ cm; from the other end swing an arc of radius $3$ cm.
+3. The arcs do not meet, because $2 + 3 = 5 < 6$ — the two shorter sides cannot span the base.
+4. **Answer:** No. The triangle fails to close.
+</Steps>
+</details>
+
+### Worked Example 2: The triangle-inequality check
+
+Can a triangle have side lengths $4$ cm, $5$ cm, and $9$ cm? What about $4$ cm, $5$ cm, and $8$ cm?
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Check the two shorter sides against the longest: for $4, 5, 9$, we have $4 + 5 = 9$, which is not longer than $9$ — the arcs just touch at the base, giving a flat line, not a triangle.
+2. For $4, 5, 8$: $4 + 5 = 9 > 8$, so the arcs meet above the base and the triangle closes.
+3. **Answer:** $4, 5, 9$ fails; $4, 5, 8$ works.
+</Steps>
+</details>
+
+## Practice & Homework
+
+### Q1: Close or fail?
+
+For each triple of side lengths, decide whether a triangle can be constructed, and explain using the longest side:
+
+a) $3, 4, 5$
+
+b) $2, 3, 6$
+
+c) $4, 4, 4$
+
+<Tabs>
+  <TabItem label="📝 Question">
+    For each triple of side lengths, decide whether a triangle can be constructed, and explain using the longest side:
+
+    a) $3, 4, 5$
+
+    b) $2, 3, 6$
+
+    c) $4, 4, 4$
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) **Closes** — $3 + 4 = 7 > 5$.
+
+    b) **Fails** — $2 + 3 = 5 < 6$.
+
+    c) **Closes** — $4 + 4 = 8 > 4$.
+  </TabItem>
+</Tabs>
+
+### Q2: 3-4-5 and the right angle
+
+You construct a triangle with sides $3$ cm, $4$ cm, and $5$ cm and measure a right angle. What would you predict if you built a second triangle from the same three lengths?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    You construct a triangle with sides $3$ cm, $4$ cm, and $5$ cm and measure a right angle. What would you predict if you built a second triangle from the same three lengths?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    The second triangle would be identical in shape — same angles, including the $90^{\circ}$ angle. Three side lengths determine exactly one triangle (up to flipping it over), so the construction is forced.
+  </TabItem>
+</Tabs>
+
+### Q3: Two angles and the included side
+
+You are given two angles of $50^{\circ}$ and $70^{\circ}$ and the side between them. Exactly one triangle results. Why?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    You are given two angles of $50^{\circ}$ and $70^{\circ}$ and the side between them. Exactly one triangle results. Why?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    The two angles fix the directions of the two sides, and the included side fixes how far each side extends, so the third vertex is forced to one position. There is no freedom left — exactly one triangle can be built.
+  </TabItem>
+</Tabs>
