@@ -1,0 +1,132 @@
+---
+title: "8.31 General Term of Linear Patterns"
+description: Build the general term of a linear pattern from a table, using the common difference to find the coefficient and tuning the constant.
+---
+
+## 1. Inquiry: Building the Rule from a Table
+
+**Inquiry Questions:** *If a pattern goes up by 3 each time, why does its rule start with $3n$? And what do we do when $3n$ does not give the first term?*
+
+A linear pattern always changes by the same amount, called the **common difference**. That difference becomes the coefficient of $n$ in the general term, written $dn + c$.
+
+To build the rule from a table, use this two-step method:
+
+1. **Difference gives the $n$ part.** Find the common difference $d$, then write $dn$.
+2. **Tune the constant.** Compare $dn$ with the first term and adjust $c$ so the rule actually gives term 1.
+
+**Example: $5, 8, 11, 14, \dots$**
+
+1. The difference is $8 - 5 = 3$, so start with $3n$.
+2. For $n = 1$, $3n = 3$, but the first term is $5$. We are $2$ too low, so add $2$: $3n + 2$.
+3. Check: $3(2) + 2 = 8$ and $3(3) + 2 = 11$. The rule works.
+
+---
+
+## 2. Negative Differences and Far Terms
+
+The difference can be negative. For $7, 5, 3, 1, \dots$, the difference is $-2$, so start with $-2n$. For $n = 1$, $-2n = -2$, but the first term is $7$, which is $9$ more, giving the rule $-2n + 9$.
+
+Once the rule is found, any term is just substitution. The 100th term of $3n + 2$ is $3(100) + 2 = 302$ — no counting term by term needed.
+
+---
+
+## Worked Examples
+
+### Worked Example 1: Building the rule from a table
+
+Find the general term of $5, 8, 11, 14, \dots$, then find its 100th term.
+
+<details className="styled-details">
+<summary>View the calculation steps</summary>
+<Steps>
+1. Find the common difference: $8 - 5 = 3$, so the rule starts with $3n$.
+2. Tune the constant: for $n = 1$, $3n = 3$, but the first term is $5$, so add $2$. The rule is $3n + 2$.
+3. Find the 100th term: $3(100) + 2 = 300 + 2$.
+4. **Answer:** General term $3n + 2$; 100th term $302$.
+</Steps>
+</details>
+
+### Worked Example 2: A negative difference
+
+Find the general term of $7, 5, 3, 1, \dots$
+
+<details className="styled-details">
+<summary>View the calculation steps</summary>
+<Steps>
+1. Find the common difference: $5 - 7 = -2$, so the rule starts with $-2n$.
+2. Tune the constant: for $n = 1$, $-2n = -2$, but the first term is $7$, which is $9$ more. The rule is $-2n + 9$.
+3. Check: $-2(4) + 9 = -8 + 9 = 1$, which is the 4th term.
+4. **Answer:** $-2n + 9$.
+</Steps>
+</details>
+
+<Aside type="tip" title="The Difference Is the Coefficient">
+The common difference tells you the coefficient of $n$ immediately. Only the constant still needs tuning — compare $dn$ with the first term to find it.
+</Aside>
+
+<SteveTip title="Always Check Term 1 and Term 2">
+Tuning the constant is where sign errors hide. Substitute $n = 1$ and $n = 2$ before you trust the rule.
+</SteveTip>
+
+---
+
+## 4. Practice & Homework
+
+### Q1: Build the Rule
+
+Find the general term of each sequence:
+
+a) $2, 5, 8, 11, \dots$
+
+b) $9, 6, 3, 0, \dots$
+
+<Tabs>
+  <TabItem label="📝 Question">
+    a) $2, 5, 8, 11, \dots$
+
+    b) $9, 6, 3, 0, \dots$
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) Difference is $3$, so start with $3n$. For $n = 1$, $3n = 3$, but the first term is $2$, so subtract $1$: **$3n - 1$**.
+
+    b) Difference is $-3$, so start with $-3n$. For $n = 1$, $-3n = -3$, but the first term is $9$, which is $12$ more: **$-3n + 12$**.
+  </TabItem>
+</Tabs>
+
+### Q2: The 100th Term
+
+a) What is the 100th term of $2n - 1$?
+
+b) What is the 100th term of $-2n + 9$?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    a) What is the 100th term of $2n - 1$?
+
+    b) What is the 100th term of $-2n + 9$?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) $2(100) - 1 = 200 - 1 = \mathbf{199}$.
+
+    b) $-2(100) + 9 = -200 + 9 = \mathbf{-191}$.
+  </TabItem>
+</Tabs>
+
+### Q3: Build, Then Find a Term
+
+a) Find the general term of $1, 4, 7, 10, \dots$
+
+b) Use your rule to find the 25th term.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    a) Find the general term of $1, 4, 7, 10, \dots$
+
+    b) Use your rule to find the 25th term.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) Difference is $3$, so start with $3n$. For $n = 1$, $3n = 3$, but the first term is $1$, so subtract $2$: **$3n - 2$**.
+
+    b) $3(25) - 2 = 75 - 2 = \mathbf{73}$.
+  </TabItem>
+</Tabs>

@@ -1,0 +1,114 @@
+---
+title: "8.34 Geometric Teasers: Doubling Patterns"
+description: Explore doubling patterns by plotting them and comparing their shape with the straight lines of linear sequences.
+---
+
+## 1. Inquiry: Adding vs Doubling
+
+**Inquiry Questions:** *$1, 3, 5, 7, \dots$ grows by adding 2 each time. $1, 2, 4, 8, \dots$ grows by doubling. What happens to the shape of each pattern if we plot position against term?*
+
+So far, every rule we have built was additive: a constant difference gave a general term like $dn + c$. A **multiplicative** rule — multiply by the same number each time — behaves differently.
+
+Take $1, 2, 4, 8, 16, \dots$ and plot the points $(n, \text{term})$: $(1, 1)$, $(2, 2)$, $(3, 4)$, $(4, 8)$, $(5, 16)$. The points climb faster and faster, bending upward into a curve — not a straight line.
+
+Compare $1, 3, 5, 7, \dots$: the points $(1, 1)$, $(2, 3)$, $(3, 5)$, $(4, 7)$ climb at a steady rate and form a straight line. Adding gives a line; multiplying gives a curve.
+
+---
+
+## 2. The Term-10 Race
+
+The difference is small at first and huge later. Count both sequences out to term 10:
+
+- Doubling: $1, 2, 4, 8, 16, 32, 64, 128, 256, 512$ — term 10 is $512$.
+- Adding 2: $1, 3, 5, 7, 9, 11, 13, 15, 17, 19$ — term 10 is $19$.
+
+By term 10, the doubling pattern is far ahead, and the gap will only widen. We will give this kind of growth a proper name in Year 9 — for now, the point is the shape and the intuition.
+
+---
+
+## Worked Examples
+
+### Worked Example 1: Plotting a doubling pattern
+
+Plot $(n, \text{term})$ for $1, 2, 4, 8, 16, \dots$ for $n = 1$ to $5$ and describe the shape.
+
+<details className="styled-details">
+<summary>View the calculation steps</summary>
+<Steps>
+1. List the points: $(1, 1)$, $(2, 2)$, $(3, 4)$, $(4, 8)$, $(5, 16)$.
+2. Plot each point with $n$ along the horizontal axis and the term on the vertical axis.
+3. Join the points in order and observe the shape.
+4. **Answer:** The points bend upward into a climbing curve — each step rises further than the last, unlike a straight line.
+</Steps>
+</details>
+
+### Worked Example 2: The term-10 race
+
+Which grows faster by term 10: $1, 2, 4, 8, \dots$ (doubling) or $1, 3, 5, 7, \dots$ (adding 2)?
+
+<details className="styled-details">
+<summary>View the calculation steps</summary>
+<Steps>
+1. Continue the doubling pattern: $1, 2, 4, 8, 16, 32, 64, 128, 256, 512$. Term 10 is $512$.
+2. Continue the adding-2 pattern: $1, 3, 5, 7, 9, 11, 13, 15, 17, 19$. Term 10 is $19$.
+3. Compare: $512$ is much larger than $19$.
+4. **Answer:** The doubling pattern grows much faster by term 10.
+</Steps>
+</details>
+
+<Aside type="tip" title="Sketch First, Name Later">
+You do not need a formula for a doubling pattern yet. Plot it, describe the shape, and compare — the intuition comes before the vocabulary.
+</Aside>
+
+<SteveTip title="The Gaps Give It Away">
+On a line, the vertical gaps between consecutive points stay the same. On the doubling curve, the gaps double each time. That widening gap is the signature to look for.
+</SteveTip>
+
+---
+
+## 4. Practice & Homework
+
+### Q1: Plot and Compare
+
+a) List the points $(n, \text{term})$ for $1, 3, 5, 7, \dots$ for $n = 1$ to $5$.
+
+b) What shape do these points form?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    a) List the points $(n, \text{term})$ for $1, 3, 5, 7, \dots$ for $n = 1$ to $5$.
+
+    b) What shape do these points form?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) $(1, 1)$, $(2, 3)$, $(3, 5)$, $(4, 7)$, $(5, 9)$.
+
+    b) **A straight line** — the term grows by the same amount, $2$, each time, so the points climb steadily.
+  </TabItem>
+</Tabs>
+
+### Q2: Continue the Pattern
+
+Continue $1, 2, 4, 8, 16, \dots$ to term 10 and state term 10.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Continue $1, 2, 4, 8, 16, \dots$ to term 10 and state term 10.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    $1, 2, 4, 8, 16, 32, 64, 128, 256, 512$. Term 10 is $\mathbf{512}$.
+  </TabItem>
+</Tabs>
+
+### Q3: Describe the Difference
+
+In your own words, describe the shape difference between plotting $1, 3, 5, 7, \dots$ and plotting $1, 2, 4, 8, \dots$
+
+<Tabs>
+  <TabItem label="📝 Question">
+    In your own words, describe the shape difference between plotting $1, 3, 5, 7, \dots$ and plotting $1, 2, 4, 8, \dots$
+  </TabItem>
+  <TabItem label="✅ Solution">
+    The adding-2 sequence plots as a **straight line**, climbing by the same amount each step. The doubling sequence plots as an **upward-bending curve**, climbing faster and faster because each term is twice the previous one. By term 10 the doubling pattern ($512$) is far ahead of the linear one ($19$).
+  </TabItem>
+</Tabs>

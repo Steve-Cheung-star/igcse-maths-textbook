@@ -1,0 +1,124 @@
+---
+title: "8.33 Arithmetic Sequences: nth Term"
+description: Find the nth term of arithmetic sequences quickly and accurately, with the common difference as the coefficient.
+---
+
+## 1. Inquiry: The Common Difference Is the Coefficient
+
+**Inquiry Questions:** *In $5, 9, 13, \dots$, the sequence climbs by 4 each time. Why does the rule $4n + 1$ carry that 4 in front of $n$?*
+
+A sequence with a constant difference is an **arithmetic sequence**. Its $n^{th}$ term has the form $dn + c$, where $d$ is the common difference. The coefficient of $n$ **is** how fast the table climbs — one step forward in $n$ always adds $d$ to the term.
+
+To find the $n^{th}$ term:
+
+1. Find the common difference $d$ and write $dn$.
+2. Tune the constant $c$ so that $n = 1$ gives the first term.
+
+**Example: $5, 9, 13, \dots$**
+
+The difference is $9 - 5 = 4$, so start with $4n$. For $n = 1$, $4n = 4$, but the first term is $5$, so add $1$: $4n + 1$.
+
+---
+
+## 2. Fluency Practice
+
+The method is always the same, whether the sequence climbs or falls. For $2, 7, 12, 17, \dots$, the difference is $5$, giving $5n$; tuning to the first term ($5$ vs $2$) gives $5n - 3$. The 50th term is then $5(50) - 3 = 247$.
+
+For a decreasing sequence such as $20, 15, 10, \dots$, the difference is $-5$, giving $-5n$; tuning to the first term ($-5$ vs $20$) gives $-5n + 25$.
+
+---
+
+## Worked Examples
+
+### Worked Example 1: An increasing arithmetic sequence
+
+Find the $n^{th}$ term of $2, 7, 12, 17, \dots$, then find the 50th term.
+
+<details className="styled-details">
+<summary>View the calculation steps</summary>
+<Steps>
+1. Find the common difference: $7 - 2 = 5$, so the rule starts with $5n$.
+2. Tune the constant: for $n = 1$, $5n = 5$, but the first term is $2$, so subtract $3$. The rule is $5n - 3$.
+3. Find the 50th term: $5(50) - 3 = 250 - 3$.
+4. **Answer:** $n^{th}$ term $5n - 3$; 50th term $247$.
+</Steps>
+</details>
+
+### Worked Example 2: A decreasing arithmetic sequence
+
+Find the $n^{th}$ term of $20, 15, 10, \dots$
+
+<details className="styled-details">
+<summary>View the calculation steps</summary>
+<Steps>
+1. Find the common difference: $15 - 20 = -5$, so the rule starts with $-5n$.
+2. Tune the constant: for $n = 1$, $-5n = -5$, but the first term is $20$, which is $25$ more. The rule is $-5n + 25$.
+3. Check: $-5(3) + 25 = -15 + 25 = 10$, which is the 3rd term.
+4. **Answer:** $-5n + 25$.
+</Steps>
+</details>
+
+<Aside type="tip" title="The Coefficient Is the Climb Rate">
+Think of the coefficient as a speed: each step in position adds exactly that much to the term. Bigger coefficient, steeper climb.
+</Aside>
+
+<SteveTip title="Difference First, Constant Second">
+Never guess the constant first. The difference fixes the $n$ part completely; tuning then only needs one comparison with the first term.
+</SteveTip>
+
+---
+
+## 4. Practice & Homework
+
+### Q1: Find the nth Term
+
+Find the $n^{th}$ term of each arithmetic sequence:
+
+a) $5, 9, 13, 17, \dots$
+
+b) $11, 8, 5, 2, \dots$
+
+<Tabs>
+  <TabItem label="📝 Question">
+    a) $5, 9, 13, 17, \dots$
+
+    b) $11, 8, 5, 2, \dots$
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) Difference is $4$, so start with $4n$. For $n = 1$, $4n = 4$, but the first term is $5$, so add $1$: **$4n + 1$**.
+
+    b) Difference is $-3$, so start with $-3n$. For $n = 1$, $-3n = -3$, but the first term is $11$, which is $14$ more: **$-3n + 14$**.
+  </TabItem>
+</Tabs>
+
+### Q2: Find a Term
+
+The $n^{th}$ term of a sequence is $5n - 3$. Find the 50th term.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    The $n^{th}$ term of a sequence is $5n - 3$. Find the 50th term.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    $5(50) - 3 = 250 - 3 = \mathbf{247}$.
+  </TabItem>
+</Tabs>
+
+### Q3: Find the Rule, Then the Term
+
+a) Find the $n^{th}$ term of $3, 10, 17, 24, \dots$
+
+b) Find the 20th term.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    a) Find the $n^{th}$ term of $3, 10, 17, 24, \dots$
+
+    b) Find the 20th term.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) Difference is $7$, so start with $7n$. For $n = 1$, $7n = 7$, but the first term is $3$, so subtract $4$: **$7n - 4$**.
+
+    b) $7(20) - 4 = 140 - 4 = \mathbf{136}$.
+  </TabItem>
+</Tabs>

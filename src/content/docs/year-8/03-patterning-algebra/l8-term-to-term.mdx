@@ -1,0 +1,121 @@
+---
+title: "8.30 Term-to-Term vs Position-to-Term"
+description: One pattern, two viewpoints — the step between terms, and the rule that links position to term — checked against each other.
+---
+
+## 1. Inquiry: Two Ways to Describe One Pattern
+
+**Inquiry Questions:** *How does the term-to-term rule help, and when does it stop being enough? What does a position-to-term rule add?*
+
+Take the sequence $4, 7, 10, 13, \dots$
+
+- **Term-to-term:** each term is $3$ more than the one before. To get the 5th term you count steps: $4 \to 7 \to 10 \to 13 \to 16$.
+- **Position-to-term:** the rule $3n + 1$ links the position $n$ directly to the term. For the 5th term, substitute $n = 5$: $3(5) + 1 = 16$.
+
+Both give $16$. Term-to-term describes *how the pattern grows*; position-to-term describes *where each term sits*. The first is local, the second is global — and they must agree, which gives you a free check.
+
+Build the position-to-term rule from a table:
+
+| Position | 1 | 2 | 3 | 4 | 5 |
+|----------|---|---|---|---|---|
+| Term-to-term | — | $+3$ | $+3$ | $+3$ | $+3$ |
+| Term | 4 | 7 | 10 | 13 | 16 |
+
+The step is $3$, so the rule starts $3n$. For $n = 1$, $3n = 3$, but the first term is $4$ — one too low — so add $1$: $3n + 1$.
+
+---
+
+## 2. Revisit: Matchstick Squares
+
+In Year 7 you built squares from matchsticks: $3, 6, 9, \dots$ matchsticks for $1, 2, 3, \dots$ squares. Term-to-term, each extra square adds $3$ sticks. Position-to-term, the rule is $3n$ — check: $n = 4$ gives $12$, and counting $+3$ steps from $3$ also lands on $12$. The two viewpoints are just two descriptions of the same family.
+
+---
+
+## Worked Examples
+
+### Worked Example 1: Both ways — the 5th term of $4, 7, 10, 13, \dots$
+
+Find the 5th term using term-to-term and using position-to-term, and compare.
+
+<details className="styled-details">
+<summary>View the calculation steps</summary>
+<Steps>
+1. Term-to-term: the step is $+3$, so count from the first term: $4, 7, 10, 13, 16$.
+2. Position-to-term: the step is $3$, so start with $3n$. For $n = 1$, $3n = 3$, but the first term is $4$, so the rule is $3n + 1$.
+3. Substitute $n = 5$: $3(5) + 1 = 15 + 1 = 16$.
+4. Both methods give $16$ — they agree.
+5. **Answer:** the 5th term is $16$.
+</Steps>
+</details>
+
+### Worked Example 2: From a table to a rule, then the 12th term
+
+The sequence is $9, 12, 15, \dots$ Write its position-to-term rule and find the 12th term both ways.
+
+<details className="styled-details">
+<summary>View the calculation steps</summary>
+<Steps>
+1. Term-to-term: the step is $+3$ ($12 - 9 = 3$).
+2. Position-to-term: start with $3n$. For $n = 1$, $3n = 3$, but the first term is $9$, which is $6$ more, so the rule is $3n + 6$.
+3. Substitute $n = 12$: $3(12) + 6 = 36 + 6 = 42$.
+4. Both-ways check by counting: $9 + 3 \times 11 = 9 + 33 = 42$ (eleven steps from term 1 to term 12).
+5. **Answer:** rule $3n + 6$; 12th term $42$.
+</Steps>
+</details>
+
+<Aside type="tip" title="Two Jobs, One Pattern">
+Term-to-term answers "what comes next?"; position-to-term answers "what is term $n$?" Use the first to build the second, then use the first again to check the second.
+</Aside>
+
+<SteveTip title="Check Term 5 Both Ways">
+When you write a position-to-term rule, test it on a term you can also reach by counting steps — term 5 is a good size. If the two disagree, the constant is wrong.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: Both ways
+
+Find the 10th term of $2, 5, 8, 11, \dots$ by counting term-to-term, and by finding its position-to-term rule first.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Find the 10th term of $2, 5, 8, 11, \dots$ by counting term-to-term, and by finding its position-to-term rule first.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. Term-to-term: step $+3$, so $2 + 3 \times 9 = 29$.
+    2. Position-to-term: start with $3n$; for $n = 1$, $3n = 3$, but the first term is $2$, so the rule is $3n - 1$.
+    3. $3(10) - 1 = 30 - 1 = 29$. Both agree. **Answer:** $29$.
+  </TabItem>
+</Tabs>
+
+### Q2: Table to rule
+
+Complete the table for $9, 12, 15, \dots$ up to term 4, write the position-to-term rule, and find the 12th term.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Complete the table for $9, 12, 15, \dots$ up to term 4, write the position-to-term rule, and find the 12th term.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. Terms: $9, 12, 15, 18$ — step $+3$ each time.
+    2. Rule: $3n + 6$ (for $n = 1$, $3n = 3$; first term $9$ is $6$ more).
+    3. 12th term: $3(12) + 6 = 42$. **Answer:** $3n + 6$; 12th term $42$.
+  </TabItem>
+</Tabs>
+
+### Q3: Decreasing pattern
+
+For $5, 3, 1, \dots$, state the term-to-term rule, find the position-to-term rule, and find the 5th term both ways.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    For $5, 3, 1, \dots$, state the term-to-term rule, find the position-to-term rule, and find the 5th term both ways.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. Term-to-term: $-2$ each time.
+    2. Position-to-term: start with $-2n$; for $n = 1$, $-2n = -2$, but the first term is $5$, which is $7$ more, so the rule is $-2n + 7$.
+    3. Term-to-term: $5, 3, 1, -1, -3$. Position-to-term: $-2(5) + 7 = -10 + 7 = -3$. Both agree. **Answer:** $-3$.
+  </TabItem>
+</Tabs>
