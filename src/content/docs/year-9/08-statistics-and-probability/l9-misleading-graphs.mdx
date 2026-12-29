@@ -1,0 +1,105 @@
+---
+title: "9.81 Misleading-Graph Forensics"
+description: Audit newspaper charts for truncated axes, double scales, impossible pies and cherry-picked ranges — then rebuild the honest chart.
+---
+
+## 1. Inquiry: The Chart That Lies
+
+**Inquiry Question:** *Can a chart show true numbers and still lie?*
+
+Yes. The numbers can be correct while the picture exaggerates, hides, or invents. A forensic job has three steps: find the trick, diagnose why it misleads, and rebuild the honest chart.
+
+---
+
+## 2. The Four Classic Tricks
+
+* **Truncated axis:** the vertical axis starts above zero (for example, at $80$). Small differences look dramatic because the bars or line only show the slice above the cut.
+* **Double-scale bars:** two different scales are used on the two sides of a chart, so one side looks bigger than the other even when the values are similar.
+* **Invented categories / impossible pie:** percentages that add to more than $100\%$ cannot describe parts of one whole. The categories overlap or a slice has been invented.
+* **Cherry-picked range:** a time series is cut to start at a peak or end at a trough, hiding the full rise and fall.
+
+The honest rebuild always starts the axis at $0$ for bars, uses one scale, makes percentages total $100\%$, and shows the whole relevant period.
+
+---
+
+## Worked Examples
+
+### Worked Example 1: The Axis That Starts at 80
+
+Two schools scored $81$ and $84$ marks. A bar chart starts its vertical axis at $80$, so the visible bars are $1$ unit and $4$ units tall. Is the second school four times better?
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Read the actual values from the axis, not the bar heights: $81$ and $84$.
+2. Find the real difference: $84 - 81 = 3$ marks.
+3. Compare with the picture: the bars look like $1$ and $4$, suggesting a difference of $4$ times — but the true values differ by only $3$ out of about $80$.
+4. Diagnose: the axis is truncated at $80$, exaggerating a small difference.
+5. Rebuild: start the axis at $0$. The bars are then $81$ and $84$ tall, and the difference looks small — as it really is.
+</Steps>
+</details>
+
+<Aside type="caution" title="Read the Axis, Not the Height">
+A bar's height is measured from the axis baseline. If the baseline is not $0$, bar heights cannot be compared directly.
+</Aside>
+
+### Worked Example 2: The Pie That Adds to More Than 100%
+
+A pie chart claims: Sport $35\%$, Music $40\%$, Reading $30\%$. Find the dishonest choice and rebuild it.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Add the percentages: $35 + 40 + 30 = 105$.
+2. A pie chart shows parts of one whole, so the percentages must total $100\%$.
+3. Diagnose: $105\%$ is impossible — a category has been double-counted or invented.
+4. Rebuild: check the raw counts, keep only categories that do not overlap, and rescale so the total is $100\%$. Only then draw the pie.
+</Steps>
+</details>
+
+<SteveTip title="The 100% Check">
+Before trusting any pie, add the percentages. Not $100\%$ means the chart is wrong, however polished it looks.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: The Cherry-Picked Time Series
+
+A chart of shop sales shows only two months: $£100$ then $£70$, with the headline "Sales crash!". The previous six months were all around $£70$. What is the trick, and what should an honest chart show?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A chart of shop sales shows only two months: $£100$ then $£70$, with the headline "Sales crash!". The previous six months were all around $£70$. What is the trick, and what should an honest chart show?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    The range is cherry-picked: it starts at a one-off peak and ends at the normal level, hiding that $£70$ is typical. An honest chart shows the full period, so the single $£100$ month looks like the exception, not a crash.
+  </TabItem>
+</Tabs>
+
+### Q2: Double Scales
+
+A dual chart plots Year 9 scores on a $0$–$100$ scale on the left and Year 10 scores on a $50$–$100$ scale on the right. The Year 10 line looks much steeper. Why is this misleading, and how do you rebuild it?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A dual chart plots Year 9 scores on a $0$–$100$ scale on the left and Year 10 scores on a $50$–$100$ scale on the right. The Year 10 line looks much steeper. Why is this misleading, and how do you rebuild it?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Two different scales make equal changes look unequal — the Year 10 axis is stretched. Rebuild with one shared $0$–$100$ scale for both years, so steepness can be compared fairly.
+  </TabItem>
+</Tabs>
+
+### Q3: Diagnose and Rebuild
+
+A newspaper bar chart starts its axis at $95$ to show values of $96$ and $98$. Diagnose the trick and state the honest rebuild.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A newspaper bar chart starts its axis at $95$ to show values of $96$ and $98$. Diagnose the trick and state the honest rebuild.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    The axis is truncated at $95$, so bars of height $1$ and $3$ look threefold apart although the values differ by only $2$ out of about $97$. Rebuild with the axis starting at $0$.
+  </TabItem>
+</Tabs>

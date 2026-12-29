@@ -1,0 +1,115 @@
+---
+title: "9.73 Stem-and-Leaf: Build & Read"
+description: "Build a stem-and-leaf plot with a key, keep the leaves in order, read raw values back off it, and use a back-to-back plot to compare two groups at a glance."
+---
+
+## 1. A Plot That Keeps Every Value
+
+A **stem-and-leaf plot** squeezes a list of two-digit numbers into a compact table — but unlike a frequency table, it loses nothing. Every raw value can be read back off it.
+
+Split each number in two: the **stem** is the tens digit, the **leaf** is the units digit. Write the stems in a column and attach the leaves in order:
+
+| Stem | Leaves |
+| --- | --- |
+| 2 | 3 3 5 6 8 |
+| 3 | 1 |
+
+**Key: $2 \mid 3 = 23$.** The key is not decoration — without it, the plot is meaningless. Always write one.
+
+Two rules do all the work:
+
+1. **Leaves go in ascending order** on each stem. That is what makes the plot easy to read.
+2. **Keep every stem**, even an empty one, so the gaps in the data stay visible.
+
+## 2. Back-to-Back: Two Groups, One Stem
+
+To compare two groups, put the stems in the middle and grow the leaves in **both** directions. The shared stems line the groups up, so you can see at a glance which group tends to have the bigger values — and by roughly how much.
+
+---
+
+## Worked Examples
+
+### Example 1: Building a Stem-and-Leaf Plot
+
+Make a stem-and-leaf plot for the scores $23, 25, 28, 23, 26, 31$, with a key.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Split each number into tens (stem) and units (leaf): $23 \to 2 \mid 3$, $25 \to 2 \mid 5$, $28 \to 2 \mid 8$, $23 \to 2 \mid 3$, $26 \to 2 \mid 6$, $31 \to 3 \mid 1$.
+2. List the stems in order: $2$ and $3$.
+3. Attach the leaves to stem $2$ in ascending order: $3, 3, 5, 6, 8$. Attach the leaf $1$ to stem $3$.
+4. Write the key: $2 \mid 3 = 23$.
+5. The plot is complete: stem $2$ has leaves $3\ 3\ 5\ 6\ 8$, and stem $3$ has leaf $1$.
+</Steps>
+</details>
+
+### Example 2: Reading Values Off a Back-to-Back Plot
+
+Boys' and girls' heights (cm) are shown back-to-back on shared stems. Key: $1 \mid 5 = 15$ tens of cm, i.e. $155$ cm.
+
+| Boys | Stem | Girls |
+| --- | --- | --- |
+| 8 5 3 | 15 | 2 4 6 |
+| 7 5 3 | 16 | 1 3 5 8 |
+| 2 | 17 | 0 4 |
+
+Which group has the taller typical student, and what are the boys' heights?
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Read the boys' leaves from right to left (largest leaf nearest the stem): stem $15$ gives $153, 155, 158$; stem $16$ gives $163, 165, 167$; stem $17$ gives $172$.
+2. The boys' heights are $153, 155, 158, 163, 165, 167, 172$ cm.
+3. The girls' leaves run the other way: $152, 154, 156, 161, 163, 165, 168, 170, 174$ cm.
+4. The girls' leaves sit on the same stems but reach further up — more of them are on stem $16$ and $17$.
+5. So the girls in this group tend to be taller than the boys, by a few centimetres.
+</Steps>
+</details>
+
+<Aside type="tip" title="Leaves Read Towards the Stem">
+On a back-to-back plot the leaves grow away from the stem, so the leaf nearest the stem is the smallest on that row. Read carefully — a leaf on the wrong side is a different group entirely.
+</Aside>
+
+---
+
+## Practice & Homework (20 Minutes)
+
+### Q1: Build It
+
+Make a stem-and-leaf plot for $42, 47, 45, 49, 43, 52$, with a key. List the values in ascending order from your plot.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Stem-and-leaf plot for $42, 47, 45, 49, 43, 52$ with a key. Then list the values in order.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Stem $4$: leaves $2, 3, 5, 7, 9$. Stem $5$: leaf $2$. Key: $4 \mid 2 = 42$. In ascending order: $42, 43, 45, 47, 49, 52$.
+  </TabItem>
+</Tabs>
+
+### Q2: Read It Back
+
+A stem-and-leaf plot has stem $3$ with leaves $1, 4, 4, 8$ and stem $4$ with leaves $0, 2$. Key: $3 \mid 0 = 30$. List every data value, and give the largest value.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Stems $3$ (leaves $1, 4, 4, 8$) and $4$ (leaves $0, 2$), key $3 \mid 0 = 30$. List all values and the largest.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Values: $31, 34, 34, 38, 40, 42$. The largest value is $42$.
+  </TabItem>
+</Tabs>
+
+### Q3: Back-to-Back Comparison
+
+Two classes' test scores are plotted back-to-back on shared stems. Class A has leaves reaching stem $9$, while most of Class B's leaves sit on stems $5$–$7$. What can you say about the two classes' scores, and why is the shared stem useful?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Class A reaches stem $9$; most of Class B is on stems $5$–$7$. What can you say, and why use shared stems?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Class A generally scored higher than Class B. The shared stems put both classes on the same scale, so the difference is visible at a glance without calculating anything.
+  </TabItem>
+</Tabs>

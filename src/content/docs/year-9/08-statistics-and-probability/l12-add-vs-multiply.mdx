@@ -1,0 +1,113 @@
+---
+title: "9.84 Add vs Multiply: The Decision Lesson"
+description: "Decide by structure, not keywords: add for mutually exclusive OR on one event, multiply for AND across two independent events."
+---
+
+## 1. Inquiry: "Or" Does Not Always Mean Add
+
+**Inquiry Question:** *If a question says "or", do we always add?*
+
+No. The words "or" and "and" appear in both kinds of problem. Decide by the **structure**: how many events, and are they independent?
+
+---
+
+## 2. The Decision Rule
+
+* **One event, mutually exclusive OR → ADD.** A single die roll cannot be both $1$ and $2$, so $P(1 \text{ or } 2) = \frac{1}{6} + \frac{1}{6} = \frac{1}{3}$.
+* **Two events, AND, independent → MULTIPLY.** Two sixes: $P = \frac{1}{6} \times \frac{1}{6} = \frac{1}{36}$.
+* **Two events, AND, no replacement → MULTIPLY with an UPDATED second probability.** The first draw changes what is left, so the second fraction uses the new total.
+
+Ask, in order: *How many draws or events? Is it one event or two? Is the second event affected by the first?*
+
+---
+
+## Worked Examples
+
+### Worked Example 1: One Draw — Add; Two Draws — Multiply
+
+A bag has $4$ red, $3$ blue and $2$ green balls. Find $P(\text{red or blue})$ in one draw, and $P(\text{red then blue})$ with replacement.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. One draw: red and blue are mutually exclusive, so add. $P(\text{red or blue}) = \frac{4}{9} + \frac{3}{9} = \mathbf{\frac{7}{9}}$.
+2. Two draws with replacement: red then blue are independent, so multiply. The bag is restored, so both fractions use $9$ balls.
+3. $P(\text{red then blue}) = \frac{4}{9} \times \frac{3}{9} = \frac{12}{81} = \mathbf{\frac{4}{27}}$.
+</Steps>
+</details>
+
+<Aside type="caution" title="Same Words, Different Structure">
+"Red or blue" in one draw adds; "red then blue" in two draws multiplies. The structure — one event or two — decides, not the word.
+</Aside>
+
+### Worked Example 2: No Replacement — Update the Second Fraction
+
+A bag has $4$ red, $3$ blue and $2$ green balls. Find $P(\text{red then blue})$ **without** replacement.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. First draw: $P(\text{red}) = \frac{4}{9}$.
+2. The red ball is not replaced, so $8$ balls remain, still including all $3$ blue balls.
+3. Second draw: $P(\text{blue}) = \frac{3}{8}$ — updated denominator.
+4. Multiply: $P(\text{red then blue}) = \frac{4}{9} \times \frac{3}{8} = \frac{12}{72} = \mathbf{\frac{1}{6}}$.
+</Steps>
+</details>
+
+<SteveTip title="Build the Decision Rule">
+Before computing: one event or two? If two, does the first change the second? Answer those, then add or multiply.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: Add or Multiply?
+
+A fair die is rolled once. Find $P(1 \text{ or } 2)$.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A fair die is rolled once. Find $P(1 \text{ or } 2)$.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. One event, mutually exclusive OR, so add.
+    2. $P(1 \text{ or } 2) = \frac{1}{6} + \frac{1}{6} = \mathbf{\frac{1}{3}}$.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+### Q2: Two Sixes
+
+Two fair dice are rolled. Find $P(\text{two sixes})$.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Two fair dice are rolled. Find $P(\text{two sixes})$.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. Two independent events, AND, so multiply.
+    2. $P = \frac{1}{6} \times \frac{1}{6} = \mathbf{\frac{1}{36}}$.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+### Q3: No Replacement Trap
+
+A bag has $5$ red and $5$ blue balls. Find $P(\text{red then blue})$ without replacement, and explain why the second fraction is not $\frac{5}{10}$.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A bag has $5$ red and $5$ blue balls. Find $P(\text{red then blue})$ without replacement, and explain why the second fraction is not $\frac{5}{10}$.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. First draw: $P(\text{red}) = \frac{5}{10}$.
+    2. One red ball is gone, so $9$ balls remain and all $5$ blue balls are still there: $P(\text{blue}) = \frac{5}{9}$.
+    3. $P(\text{red then blue}) = \frac{5}{10} \times \frac{5}{9} = \frac{25}{90} = \mathbf{\frac{5}{18}}$.
+    4. The second fraction updates because the first draw removed a ball — the events are not independent.
+    </Steps>
+  </TabItem>
+</Tabs>

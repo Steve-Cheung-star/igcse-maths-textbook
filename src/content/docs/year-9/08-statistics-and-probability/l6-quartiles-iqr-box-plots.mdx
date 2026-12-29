@@ -1,0 +1,117 @@
+---
+title: "9.78 Quartiles, IQR, Box Plots & Grouped Mean"
+description: "Quartiles as medians of each half, IQR, box plots from the five-number summary, and the grouped mean — with cumulative frequencies for grouped heights."
+---
+
+## 1. Inquiry: Splitting the Data into Quarters
+
+**Inquiry Question:** *The median splits data into two halves. What splits each half in two again — and why would you want four quarters instead of one middle value?*
+
+Four quarters give you more than a centre: they show where the middle $50\%$ lives, and that spread is exactly what the IQR measures.
+
+## 2. Quartiles
+
+Order the data first — always. Then:
+
+- **Q2 (median):** the middle value, splitting the data into two halves.
+- **Q1:** the median of the **lower half** (the values below the median).
+- **Q3:** the median of the **upper half** (the values above the median).
+
+For $3, 5, 7, 9, 11, 13$: the median is $\frac{7 + 9}{2} = 8$. The lower half is $3, 5, 7$, whose median is $5$, so $Q_1 = 5$. The upper half is $9, 11, 13$, whose median is $11$, so $Q_3 = 11$. The **interquartile range** is $\text{IQR} = Q_3 - Q_1 = 11 - 5 = 6$ — the spread of the middle $50\%$, untouched by extremes (unlike the range from L5).
+
+## 3. Box Plots from the Five-Number Summary
+
+A **box plot** draws five numbers on a number line: minimum, $Q_1$, median ($Q_2$), $Q_3$, maximum. The box runs from $Q_1$ to $Q_3$ with a line inside at the median; whiskers run from the box edges to the minimum and maximum. A wide box means the middle $50\%$ is spread out; a median sitting off-centre inside the box hints at skew.
+
+## 4. Grouped Mean and Cumulative Frequency
+
+Grouped data loses the exact values, so estimate the mean with **midpoints**: midpoint $\times$ frequency, add, then divide by the total frequency. For heights $150\text{-}160$ (7 students), $160\text{-}170$ (12), $170\text{-}180$ (1):
+
+$\text{estimate} = \frac{155 \times 7 + 165 \times 12 + 175 \times 1}{20} = \frac{3240}{20} = 162$
+
+A **cumulative frequency** column runs totals down the table: $7$, then $7 + 12 = 19$, then $20$. It answers "how many below this boundary?" instantly — $19$ of $20$ are under $170$ cm.
+
+---
+
+## Worked Examples
+
+### Example 1: Quartiles of 3, 5, 7, 9, 11, 13
+
+Find $Q_1$, $Q_2$, $Q_3$ and the IQR.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. The data is already ordered: $3, 5, 7, 9, 11, 13$.
+2. Median: the middle two values are $7$ and $9$, so $Q_2 = \frac{7 + 9}{2} = 8$.
+3. Lower half $3, 5, 7$: its median is $5$, so $Q_1 = 5$.
+4. Upper half $9, 11, 13$: its median is $11$, so $Q_3 = 11$.
+5. $\text{IQR} = Q_3 - Q_1 = 11 - 5 = \mathbf{6}$.
+</Steps>
+</details>
+
+### Example 2: Grouped Mean and Cumulative Frequency
+
+Heights: $150\text{-}160$ cm, frequency $7$; $160\text{-}170$ cm, frequency $12$; $170\text{-}180$ cm, frequency $1$. Estimate the mean height, and state how many students are under $170$ cm.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Midpoints are $155$, $165$ and $175$.
+2. Multiply: $155 \times 7 = 1085$, $165 \times 12 = 1980$, $175 \times 1 = 175$.
+3. Add: $1085 + 1980 + 175 = 3240$. Total frequency $= 7 + 12 + 1 = 20$.
+4. Estimated mean $= \frac{3240}{20} = \mathbf{162}$ cm.
+5. Cumulative frequencies: $7$, then $7 + 12 = 19$, then $20$. So $19$ of the $20$ students are under $170$ cm.
+</Steps>
+</details>
+
+<Aside type="tip" title="Quartiles Are Just Medians of Halves">
+Do not hunt for a percentage position. Split at the median, then take the median of each half. The method never changes.
+</Aside>
+
+<SteveTip title="It Is an Estimate">
+Grouped data hides the exact values, so $162$ is an estimate built on midpoints — say "estimated mean" and you are being precise. If a group is wide, the estimate is rougher.
+</SteveTip>
+
+---
+
+## Practice & Homework (20 Minutes)
+
+### Q1: Quartiles of a Longer Set
+
+Find $Q_1$, the median and $Q_3$, then the IQR, for $2, 4, 6, 8, 10, 12, 14, 16$.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Data: $2, 4, 6, 8, 10, 12, 14, 16$. Find $Q_1$, median, $Q_3$ and IQR.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Median $= \frac{8 + 10}{2} = 9$. Lower half $2, 4, 6, 8$ → $Q_1 = \frac{4 + 6}{2} = 5$. Upper half $10, 12, 14, 16$ → $Q_3 = \frac{12 + 14}{2} = 13$. $\text{IQR} = 13 - 5 = \mathbf{8}$.
+  </TabItem>
+</Tabs>
+
+### Q2: Build a Box Plot
+
+The five-number summary is: minimum $3$, $Q_1 = 5$, median $8$, $Q_3 = 11$, maximum $13$. Describe the box plot you would draw, and state the IQR.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Five-number summary: $3, 5, 8, 11, 13$. Describe the box plot and find the IQR.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Draw a number line. Box from $Q_1 = 5$ to $Q_3 = 11$, with a line inside the box at the median $8$. Whisker from $5$ left to the minimum $3$, and from $11$ right to the maximum $13$. $\text{IQR} = 11 - 5 = \mathbf{6}$.
+  </TabItem>
+</Tabs>
+
+### Q3: Grouped Mean with a Cumulative Column
+
+Scores: $20\text{-}30$ (frequency $4$), $30\text{-}40$ (frequency $6$), $40\text{-}50$ (frequency $2$). Estimate the mean and state how many scores are under $40$.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    $20\text{-}30$: $4$ · $30\text{-}40$: $6$ · $40\text{-}50$: $2$. Estimate the mean; how many under $40$?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Midpoints $25, 35, 45$. Products: $25 \times 4 = 100$, $35 \times 6 = 210$, $45 \times 2 = 90$; total $400$, frequency $12$. Estimated mean $= \frac{400}{12} \approx \mathbf{33.3}$. Cumulative frequencies: $4$, then $4 + 6 = 10$, then $12$ — so $10$ scores are under $40$.
+  </TabItem>
+</Tabs>

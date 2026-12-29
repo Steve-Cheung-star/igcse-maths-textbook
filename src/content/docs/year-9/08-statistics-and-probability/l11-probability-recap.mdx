@@ -1,0 +1,111 @@
+---
+title: "9.83 Probability Recap: Listing and Mutually Exclusive Events"
+description: Systematic listing on two dice, probabilities summing to 1, complements, and mutually exclusive events.
+---
+
+## 1. Inquiry: List It, Then Count It
+
+**Inquiry Question:** *How do we know we have not missed an outcome?*
+
+List every outcome systematically — first die $1$ to $6$, for each one the second die $1$ to $6$ — then count. Guessing and hoping is how outcomes get missed.
+
+---
+
+## 2. Listing, Complements and Mutually Exclusive Events
+
+* Two fair dice give $6 \times 6 = 36$ equally likely pairs.
+* Probabilities of all mutually exclusive outcomes **sum to $1$**. Use this as a check.
+* **Complement:** $P(\text{not } A) = 1 - P(A)$. For one die, $P(\text{not even}) = 1 - \frac{1}{2} = \frac{1}{2}$.
+* **Mutually exclusive** events cannot happen together: a single die roll cannot be both $1$ and $2$.
+* **"At least one"** trick (introduced once, worth keeping): count the opposite — $P(\text{at least one}) = 1 - P(\text{none})$.
+
+---
+
+## Worked Examples
+
+### Worked Example 1: Two Dice — Sum of 7 and Doubles
+
+Two fair dice are rolled. Find $P(\text{sum of } 7)$ and $P(\text{double})$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. List all outcomes: $6 \times 6 = 36$ equally likely pairs.
+2. Pairs summing to $7$: $(1, 6), (2, 5), (3, 4), (4, 3), (5, 2), (6, 1)$ — $6$ outcomes.
+3. $P(\text{sum of } 7) = \frac{6}{36} = \mathbf{\frac{1}{6}}$.
+4. Doubles: $(1, 1), (2, 2), (3, 3), (4, 4), (5, 5), (6, 6)$ — $6$ outcomes, so $P(\text{double}) = \frac{6}{36} = \mathbf{\frac{1}{6}}$.
+</Steps>
+</details>
+
+<Aside type="tip" title="Order Matters">
+$(3, 4)$ and $(4, 3)$ are different outcomes: the first die shows a different number. Count both.
+</Aside>
+
+### Worked Example 2: "At Least One" via the Complement
+
+Two fair dice are rolled. Find $P(\text{at least one } 6)$ using the complement.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Work out the opposite: "no $6$s" means both dice show $1$–$5$, giving $5 \times 5 = 25$ outcomes.
+2. $P(\text{no } 6) = \frac{25}{36}$.
+3. Use the complement: $P(\text{at least one } 6) = 1 - \frac{25}{36} = \frac{11}{36}$.
+4. Check by listing: $11$ outcomes contain at least one $6$, and $\frac{11}{36} + \frac{25}{36} = 1$.
+</Steps>
+</details>
+
+<SteveTip title="Use the Complement When None Is Easier">
+"At least one" has many cases; "none" often has just one pattern. Count the easier one and subtract from $1$.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: Sum of 5 or More
+
+Two fair dice are rolled. Find $P(\text{sum} \geq 5)$ by systematic counting.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Two fair dice are rolled. Find $P(\text{sum} \geq 5)$ by systematic counting.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. Total outcomes: $36$.
+    2. Count sums below $5$: sum $2$ has $1$, sum $3$ has $2$, sum $4$ has $3$ — total $1 + 2 + 3 = 6$.
+    3. Favourable outcomes: $36 - 6 = 30$.
+    4. $P(\text{sum} \geq 5) = \frac{30}{36} = \mathbf{\frac{5}{6}}$.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+### Q2: Complement on One Die
+
+A fair die is rolled. Find $P(\text{not even})$ and $P(\text{not a } 6)$.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A fair die is rolled. Find $P(\text{not even})$ and $P(\text{not a } 6)$.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. $P(\text{even}) = \frac{3}{6} = \frac{1}{2}$, so $P(\text{not even}) = 1 - \frac{1}{2} = \mathbf{\frac{1}{2}}$.
+    2. $P(6) = \frac{1}{6}$, so $P(\text{not a } 6) = 1 - \frac{1}{6} = \mathbf{\frac{5}{6}}$.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+### Q3: Mutually Exclusive or Not?
+
+A spinner has sections Red, Blue and Green. Are "Red" and "Blue" mutually exclusive? Is "Red" and "not Red" mutually exclusive?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A spinner has sections Red, Blue and Green. Are "Red" and "Blue" mutually exclusive? Is "Red" and "not Red" mutually exclusive?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Yes to both. One spin lands on one section only, so Red and Blue cannot happen together; and a spin cannot be both Red and not Red. In both cases the probabilities sum to $1$ when all possibilities are included.
+  </TabItem>
+</Tabs>

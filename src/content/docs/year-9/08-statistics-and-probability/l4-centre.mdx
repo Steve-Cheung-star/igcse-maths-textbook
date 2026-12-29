@@ -1,0 +1,99 @@
+---
+title: "9.76 Centre: Mean, Median and Mode"
+description: "Find the mean, median and mode — including the even-count median — and choose the honest average when one extreme value drags the mean away."
+---
+
+## 1. Three Measures of Centre
+
+Each average answers a slightly different question:
+
+- **Mean** — add everything, divide by the count. Uses every value, so one extreme value can drag it.
+- **Median** — the middle value once the data is in order. With an **even** count, average the two middle values.
+- **Mode** — the most common value. There can be more than one (multi-modal), or none.
+
+## 2. When the Mean Lies
+
+If the data is **skewed** — pulled by one huge or tiny value — the mean is no longer typical. The **median is resistant**: it only cares about position, not size, so one billionaire among ordinary salaries barely moves it.
+
+The rule of thumb: if one value is wildly different from the rest, report the median and say why.
+
+---
+
+## Worked Examples
+
+### Example 1: All Three Averages
+
+Find the mean, median and mode of $6, 8, 8, 9, 10, 13$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. The data is already in ascending order: $6, 8, 8, 9, 10, 13$.
+2. Mean: add, then divide by the count: $6 + 8 + 8 + 9 + 10 + 13 = 54$, and $54 \div 6 = 9$.
+3. Median: there are $6$ values (even), so average the two middle values, $8$ and $9$: $\frac{8 + 9}{2} = 8.5$.
+4. Mode: $8$ appears twice, more than any other value, so the mode is $8$.
+5. Mean $9$, median $8.5$, mode $8$.
+</Steps>
+</details>
+
+### Example 2: The Billionaire Salary
+
+Six people earn $1000, 1200, 1300, 1400, 1500$ and $100{,}000{,}000$ (a billionaire). Which average describes a typical salary, and why?
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Sort the salaries: $1000, 1200, 1300, 1400, 1500, 100{,}000{,}000$.
+2. The median is the average of the two middle values: $\frac{1300 + 1400}{2} = 1350$.
+3. The mean is $\frac{1000 + 1200 + 1300 + 1400 + 1500 + 100{,}000{,}000}{6} = \frac{100{,}006{,}400}{6} \approx 16{,}667{,}733$ — far above every salary except the billionaire's.
+4. No one earns anywhere near the mean, so it is misleading here.
+5. Choose the **median, $1350$**, and justify: it is not dragged by the single extreme value, so it honestly describes a typical salary.
+</Steps>
+</details>
+
+<Aside type="tip" title="Even Count: Average the Middles">
+With an even number of values there is no single middle. Take the two central values and average them — $(8 + 9) \div 2 = 8.5$ in the example above.
+</Aside>
+
+---
+
+## Practice & Homework (20 Minutes)
+
+### Q1: Find All Three
+
+Find the mean, median and mode of $4, 6, 6, 8, 10$.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Mean, median and mode of $4, 6, 6, 8, 10$.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Mean: $4 + 6 + 6 + 8 + 10 = 34$, $34 \div 5 = 6.8$. Median: the middle (third) value is $6$. Mode: $6$ appears twice. Mean $6.8$, median $6$, mode $6$.
+  </TabItem>
+</Tabs>
+
+### Q2: Even-Count Median
+
+Find the median of $3, 7, 5, 11, 9, 1$.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Median of $3, 7, 5, 11, 9, 1$.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Order first: $1, 3, 5, 7, 9, 11$. Six values (even), so average the two middles: $\frac{5 + 7}{2} = 6$. The median is $6$.
+  </TabItem>
+</Tabs>
+
+### Q3: Choose and Justify
+
+A set of house prices is $150{,}000, 165{,}000, 170{,}000, 175{,}000, 180{,}000, 2{,}000{,}000$. Which average would you report as the "typical" price, and why?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    House prices: $150{,}000, 165{,}000, 170{,}000, 175{,}000, 180{,}000, 2{,}000{,}000$. Typical price — which average and why?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Report the **median**: $\frac{170{,}000 + 175{,}000}{2} = 172{,}500$. The mean would be dragged up by the $2{,}000{,}000$ house to about $473{,}333$, which describes almost no house in the set. The median is resistant to that outlier.
+  </TabItem>
+</Tabs>

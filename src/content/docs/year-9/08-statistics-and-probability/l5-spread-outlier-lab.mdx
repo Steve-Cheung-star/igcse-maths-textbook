@@ -1,0 +1,116 @@
+---
+title: "9.77 Spread & the Outlier Lab"
+description: "Range, outliers, and why one wild value drags the mean but leaves the median alone — the 2, 4, 6, 8 lab, and when the median finally breaks."
+---
+
+## 1. Inquiry: The Average That Lies
+
+**Inquiry Question:** *Take the data $2, 4, 6, 8$. The mean is $5$ and the median is $5$ — they agree. Now replace the $8$ with $80$. Which average moves, and which one still tells the truth?*
+
+Change one number and watch both averages react. That is the whole lesson: some averages are **fragile** — one extreme value drags them — and some are **resistant** — they barely notice. Choosing between them is a judgement, not a calculation.
+
+## 2. Range: The Simplest Measure of Spread
+
+The **range** is the gap between the largest and smallest values: $\text{range} = \text{largest} - \text{smallest}$.
+
+For $2, 4, 6, 8$ the range is $8 - 2 = 6$. It uses only two values, so it is honest about the extremes — and helpless against an outlier. Replace the $8$ with $80$ and the range explodes to $80 - 2 = 78$, even though three of the four values never changed.
+
+## 3. The Outlier Lab: Mean Fragile, Median Resistant
+
+An **outlier** is a value far from the rest of the data. In $2, 4, 6, 80$ the $80$ is an outlier. Recompute both averages:
+
+- **Mean:** $\frac{2 + 4 + 6 + 80}{4} = \frac{92}{4} = 23$. The mean has been dragged from $5$ to $23$ — a value larger than three of the four data points. It no longer describes the typical value at all.
+- **Median:** sort to $2, 4, 6, 80$; the middle two are $4$ and $6$, so the median is $\frac{4 + 6}{2} = 5$. It **stays exactly $5$**.
+
+The mean uses every value, so every value can move it. The median uses only position, so changing an extreme value changes nothing — as long as the outlier stays on the same side of the middle. That is resistance.
+
+**When does the median break?** Replace the $2$ with $200$ instead: $200, 4, 6, 8$ sorts to $4, 6, 8, 200$, and the middle two are now $6$ and $8$, so the median moves to $7$. The outlier crossed the middle and shifted which values sit in the centre. The median is resistant, not invincible: it breaks when an outlier changes the count or position of the middle values.
+
+## 4. Range vs IQR Preview
+
+The range depends on the two most extreme values, so an outlier wrecks it. Next lesson you meet the **interquartile range (IQR)**, which measures the spread of the middle $50\%$ only. Preview: IQR ignores the extremes, so it stays calm when the range panics. Standard deviation is *not* required in Year 9 — range plus qualitative judgement is the ceiling here.
+
+---
+
+## Worked Examples
+
+### Example 1: The Outlier Lab — 8 Becomes 80
+
+For the data $2, 4, 6, 8$, find the mean and median. Then replace the $8$ with $80$ and find both again. What happens to the range?
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Original mean: $\frac{2 + 4 + 6 + 8}{4} = \frac{20}{4} = 5$.
+2. Original median: the middle two values are $4$ and $6$, so $\frac{4 + 6}{2} = 5$. Original range: $8 - 2 = 6$.
+3. New mean: $\frac{2 + 4 + 6 + 80}{4} = \frac{92}{4} = 23$ — the mean is dragged up by $18$.
+4. New median: sorted $2, 4, 6, 80$, middle two still $4$ and $6$, so the median stays $5$. New range: $80 - 2 = 78$.
+5. The mean is fragile, the median is resistant, and the range is wrecked by the outlier.
+</Steps>
+</details>
+
+### Example 2: When the Median Breaks
+
+Replace the $2$ in $2, 4, 6, 8$ with $200$. Find the new mean, median and range. Why did the median move this time?
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. New mean: $\frac{200 + 4 + 6 + 8}{4} = \frac{218}{4} = 54.5$.
+2. Sort the data: $4, 6, 8, 200$. The middle two values are now $6$ and $8$.
+3. New median: $\frac{6 + 8}{2} = 7$ — it moved from $5$ to $7$.
+4. New range: $200 - 4 = 196$.
+5. The median moved because the outlier replaced the *smallest* value and crossed the middle, changing which values occupy the centre. Resistance only holds while the outlier stays on one side of the middle.
+</Steps>
+</details>
+
+<Aside type="tip" title="Fragile vs Resistant">
+Mean: every value counts, so one outlier drags it. Median: only position counts, so it holds — until an outlier crosses the middle. Range: only the extremes count, so it is the least resistant measure of all.
+</Aside>
+
+<SteveTip title="Defend, Don't Just Calculate">
+In exams, "the median is better" scores nothing on its own. Write *why*: "The $80$ is an outlier and drags the mean to $23$, while the median stays at $5$, so the median describes the typical value." That sentence is the mark.
+</SteveTip>
+
+---
+
+## Practice & Homework (20 Minutes)
+
+### Q1: Outlier, Range and Choice
+
+The scores are $10, 12, 14, 16, 90$. Find the mean, the median and the range. Which average describes a typical score, and why?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Scores: $10, 12, 14, 16, 90$. Find mean, median and range. Which average is typical, and why?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Mean $= \frac{10 + 12 + 14 + 16 + 90}{5} = \frac{142}{5} = 28.4$. Median $= 14$ (middle value). Range $= 90 - 10 = 80$. The **median** describes a typical score: the $90$ is an outlier that drags the mean to $28.4$, above four of the five scores, while the median stays at $14$.
+  </TabItem>
+</Tabs>
+
+### Q2: Replace the Middle Value
+
+Replace the $5$ in $3, 5, 7, 9$ with $50$. Find the original and new mean and median. Did the median stay put this time? Explain.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Replace $5$ with $50$ in $3, 5, 7, 9$. Original and new mean and median — did the median stay put?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Original mean $= \frac{3 + 5 + 7 + 9}{4} = 6$; original median $= \frac{5 + 7}{2} = 6$. New mean $= \frac{3 + 50 + 7 + 9}{4} = \frac{69}{4} = 17.25$. New median: sorted $3, 7, 9, 50$, middle two $7$ and $9$, so $\frac{7 + 9}{2} = 8$. The median **moved** to $8$ — the $50$ replaced a value that sat in the middle pair, so the centre shifted. The mean was dragged far more, to $17.25$.
+  </TabItem>
+</Tabs>
+
+### Q3: House Prices Defence
+
+House prices in a street are mostly around $300{,}000$ HKD, but one mansion sells for $5{,}000{,}000$ HKD. A newspaper reports the "average house price" using the mean. Write two sentences defending the median instead.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Most houses $\approx 300{,}000$ HKD, one mansion $5{,}000{,}000$ HKD. Defend using the median, not the mean.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    The mansion is an outlier and will drag the mean well above what most houses actually cost, so the mean misleads. The median is resistant to the mansion and stays near the typical house price, so it describes a house a real buyer would face.
+  </TabItem>
+</Tabs>

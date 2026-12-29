@@ -1,0 +1,125 @@
+---
+title: "9.85 Tree Diagrams & Experiments vs Theory"
+description: "Build two-stage trees, run the biased-coin lab (0.6 predicts 120 of 200), and explain why the actual count lands near — but not on — the prediction."
+---
+
+## 1. Inquiry: One Toss Is Easy. Two Tosses, Together?
+
+**Inquiry Question:** *A fair coin lands heads half the time. Toss it twice — what is the probability of heads both times? And if a spinner is biased, why does the real count never quite match the prediction?*
+
+A single event has one probability. Two events happening together need a map. That map is a **tree diagram**: the first stage branches once, then every branch branches again.
+
+## 2. Two-Stage Trees: Multiply Along, Add Down
+
+Draw the first event first, left to right. Label **every branch with its probability**, and make sure the branches leaving any point add to $1$.
+
+For two fair coins, the first coin gives heads or tails, each $\frac{1}{2}$. The second coin does the same from *each* branch. Four complete paths appear: HH, HT, TH and TT.
+
+To find the probability of a complete path, **multiply along** the branches. To find the probability of a feature (say, "at least one head"), **add down** the paths that have it.
+
+This is the L12 add-vs-multiply decision made visible: a path is an AND (multiply along), and collecting paths is an OR (add down).
+
+## 3. The Biased-Coin Lab: Prediction vs Reality
+
+Theory gives a prediction. For a biased coin with $P(\text{heads}) = 0.6$, spin or toss it $200$ times and theory predicts $200 \times 0.6 = 120$ heads.
+
+Run it — or watch the teacher's $200$-toss dataset — and the actual count might be $113$. Is $113$ "wrong"? No. It is **randomness**: each toss is independent, and short runs wander. The gap between theory and experiment is expected.
+
+What *does* shrink as you repeat the experiment is the *proportion's* wobble: with more spins, the fraction of heads settles closer to $0.6$. That is the Year 8 experimental-probability callback: relative frequency approaches the theoretical probability as trials increase. Theory tells you where the count should *hover*; it never promises the exact number on any one run.
+
+## 4. Three-Stage Trees
+
+A third stage just adds one more set of branches: coin, then die, then card. The rules do not change — multiply along each path, add down for a feature. The tree gets bushier, not harder. Keep the stages in a fixed order and label every branch, or the paths will tangle.
+
+---
+
+## Worked Examples
+
+### Example 1: Two Fair Coins
+
+Two fair coins are tossed. Draw the tree and find $P(\text{two heads})$ and $P(\text{exactly one head})$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. First coin: branches $H$ with probability $\frac{1}{2}$ and $T$ with probability $\frac{1}{2}$.
+2. From each first branch, draw the second coin the same way: $H$ with probability $\frac{1}{2}$ and $T$ with probability $\frac{1}{2}$.
+3. The four paths are HH, HT, TH and TT. Each path multiplies along: $\frac{1}{2} \times \frac{1}{2} = \frac{1}{4}$.
+4. $P(\text{two heads}) = P(\text{HH}) = \frac{1}{4}$.
+5. Exactly one head means HT or TH. Add down: $\frac{1}{4} + \frac{1}{4} = \frac{1}{2}$.
+</Steps>
+</details>
+
+### Example 2: The Biased Spinner — Theory vs Experiment
+
+A spinner has $P(\text{red}) = 0.6$. It is spun $200$ times and lands on red $113$ times. What did theory predict, and why is the gap not a mistake?
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Theory predicts $200 \times 0.6 = 120$ reds.
+2. The experiment gave $113$ reds, a gap of $120 - 113 = 7$.
+3. The gap is randomness: each spin is independent, so short runs drift from the prediction.
+4. The prediction is an *expectation* — the value the count hovers around — not a guarantee for one run of $200$.
+5. With many more spins, the *proportion* of reds would settle closer to $0.6$, even though any single run still differs from $120$.
+</Steps>
+</details>
+
+<Aside type="tip" title="Multiply Along, Add Down">
+If the question names one complete path, multiply along it. If it names a feature shared by several paths, add down those paths. That one sentence is the whole tree rule.
+</Aside>
+
+<SteveTip title="Label Every Branch">
+An unlabelled tree cannot be marked — or checked. Write the probability on every branch, even the obvious $\frac{1}{2}$s, and check each set of branches sums to $1$.
+</SteveTip>
+
+---
+
+## Practice & Homework (20 Minutes)
+
+### Q1: Two Stages — Spinner, Then Coin
+
+A spinner lands on red with probability $\frac{3}{5}$ and blue with probability $\frac{2}{5}$. It is spun once, then a fair coin is tossed. Draw the tree and find $P(\text{red, then heads})$ and $P(\text{blue or tails})$.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Spinner: red $\frac{3}{5}$, blue $\frac{2}{5}$; then fair coin. $P(\text{red, then heads})$? $P(\text{blue or tails})$?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Tree paths: red–heads $\frac{3}{5} \times \frac{1}{2} = \frac{3}{10}$; red–tails $\frac{3}{10}$; blue–heads $\frac{2}{5} \times \frac{1}{2} = \frac{1}{5}$; blue–tails $\frac{1}{5}$.
+    a) $P(\text{red, then heads}) = \mathbf{\frac{3}{10}}$.
+    b) Blue or tails means blue–heads, red–tails or blue–tails: $\frac{1}{5} + \frac{3}{10} + \frac{1}{5} = \frac{7}{10}$. (Check: the complement, red–heads, is $\frac{3}{10}$, and $\frac{7}{10} + \frac{3}{10} = 1$.) ✓
+  </TabItem>
+</Tabs>
+
+### Q2: The Biased-Coin Lab
+
+A biased coin has $P(\text{heads}) = 0.6$. It is tossed $200$ times and lands on heads $113$ times.
+
+a) What number of heads did theory predict?
+
+b) Explain, in one or two sentences, why $113$ is not evidence that $P(\text{heads})$ is really $0.565$.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    $P(\text{heads}) = 0.6$, $200$ tosses, $113$ heads. Predicted? Why is $113$ not a contradiction?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) Theory predicts $200 \times 0.6 = \mathbf{120}$ heads.
+    b) The gap is randomness: independent tosses drift from the expectation on any single run. $113$ is one run, not a new probability — over many more tosses the proportion of heads would settle closer to $0.6$.
+  </TabItem>
+</Tabs>
+
+### Q3: Three Stages — Coin, Die, Card
+
+A fair coin is tossed, then a fair die is rolled, then a card is drawn from a pack with half red cards and half black cards. Find $P(\text{heads, an odd number, and a red card})$.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Coin, then die, then red/black card (half each). $P(\text{heads, odd, red})$?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Multiply along the single path: $P(\text{heads}) = \frac{1}{2}$, $P(\text{odd on a die}) = \frac{3}{6} = \frac{1}{2}$, $P(\text{red}) = \frac{1}{2}$.
+    So $P = \frac{1}{2} \times \frac{1}{2} \times \frac{1}{2} = \mathbf{\frac{1}{8}}$.
+  </TabItem>
+</Tabs>

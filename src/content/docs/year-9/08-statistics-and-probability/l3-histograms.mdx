@@ -1,0 +1,103 @@
+---
+title: "9.75 Histograms vs Bar Charts"
+description: "Grouped continuous data goes on a histogram with touching bars — because there are no gaps in continuous data — while category data stays on a bar chart with gaps."
+---
+
+## 1. Continuous Data Has No Gaps
+
+Heights, weights, and times are **continuous**: a height can be $159.9$ cm or $160.1$ cm. There is no gap between the class $150$–$160$ and the class $160$–$170$ — the boundary $160$ belongs to the next class by convention, written $150 \le x < 160$.
+
+That is why a **histogram** draws its bars **touching**. The touching bars picture the fact that the classes run straight into each other. A gap would falsely suggest missing values between classes.
+
+## 2. Bar Charts Are for Categories
+
+Favourite colour, shoe size, and subject choice are **discrete categories** — there is no "between" red and blue. A **bar chart** for category data leaves gaps between bars, because the categories do not run into each other.
+
+## 3. A Teaser: Frequency Density
+
+When classes have **unequal widths**, bar heights cannot be raw frequencies — a wide class would look bigger just by being wide. The fix is **frequency density** $=$ frequency $\div$ class width, used as the bar height. You only need to *observe* this idea now; the full treatment comes later.
+
+---
+
+## Worked Examples
+
+### Example 1: Drawing a Histogram
+
+Heights (cm) are grouped: $150$–$160$: $7$ students; $160$–$170$: $12$ students; $170$–$180$: $1$ student. Describe the histogram.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Plot the classes $150$–$160$, $160$–$170$, $170$–$180$ along the horizontal axis, each $10$ units wide.
+2. Draw a bar over each class with height equal to its frequency: $7$, then $12$, then $1$.
+3. Draw the bars touching each other, with no gaps, because height is continuous and the classes run into each other at $160$ and $170$.
+4. The middle class is the tallest, so most students are between $160$ and $170$ cm.
+</Steps>
+</details>
+
+### Example 2: Histogram or Bar Chart?
+
+Decide which display fits each dataset, and justify your choice.
+
+a) Students' favourite colours. b) Heights grouped into $150$–$160$, $160$–$170$, $170$–$180$. c) Unequal classes $150$–$160$ (frequency $7$) and $160$–$185$ (frequency $12$).
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. a) Favourite colour is a category with no order between colours, so use a **bar chart** with gaps between bars.
+2. b) Heights are continuous and grouped into equal classes, so use a **histogram** with touching bars.
+3. c) These classes are unequal in width ($10$ and $25$), so raw frequencies would mislead. Observe the density: $7 \div 10 = 0.7$ for the first class and $12 \div 25 = 0.48$ for the second.
+4. The first class is actually denser even though its frequency is smaller — density, not raw frequency, is what the bar height should reflect.
+</Steps>
+</details>
+
+<Aside type="tip" title="Touching Means Continuous">
+If the bars touch, the data is continuous and grouped. If there are gaps, the data is categorical. The drawing itself tells you which kind of data you have.
+</Aside>
+
+---
+
+## Practice & Homework (20 Minutes)
+
+### Q1: Discriminate
+
+For each dataset, state **histogram** or **bar chart** and justify.
+
+a) Number of students choosing each subject.
+
+b) Reaction times grouped in $0$–$2$, $2$–$4$, $4$–$6$ seconds.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    a) Subject choices. b) Reaction times in $0$–$2$, $2$–$4$, $4$–$6$ seconds. Histogram or bar chart, with reasons.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) **Bar chart** — subjects are categories with gaps between them. b) **Histogram** — reaction time is continuous and grouped, so the bars touch.
+  </TabItem>
+</Tabs>
+
+### Q2: Build It
+
+Draw a histogram for: $120$–$130$: $4$; $130$–$140$: $9$; $140$–$150$: $3$. State the class boundaries and whether the bars touch, with a reason.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Histogram for $120$–$130$: $4$; $130$–$140$: $9$; $140$–$150$: $3$. Boundaries? Touching bars?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Classes $120$–$130$, $130$–$140$, $140$–$150$ with heights $4$, $9$, $3$. The boundaries are $130$ and $140$ (each class is $120 \le x < 130$, and so on). The bars touch, because the underlying data is continuous.
+  </TabItem>
+</Tabs>
+
+### Q3: Density Observation
+
+Two classes: $150$–$160$ has frequency $7$; $160$–$185$ has frequency $12$. Which class has the higher frequency density? Show your working.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    $150$–$160$: frequency $7$. $160$–$185$: frequency $12$. Which has higher frequency density?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    First class: $7 \div 10 = 0.7$. Second class: $12 \div 25 = 0.48$. The $150$–$160$ class has the higher density ($0.7 > 0.48$), even though its frequency is lower — the second class is much wider.
+  </TabItem>
+</Tabs>

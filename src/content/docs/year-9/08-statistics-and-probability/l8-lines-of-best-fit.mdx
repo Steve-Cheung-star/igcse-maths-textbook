@@ -1,0 +1,108 @@
+---
+title: "9.80 Lines of Best Fit"
+description: "Draw a line of best fit by eye through the middle of a scatter, demote outliers, read off predictions, and — as an extension — write the line as an equation."
+---
+
+## 1. Inquiry: A Line That Summarises the Cloud
+
+**Inquiry Question:** *Your class scatter of arm span vs height climbs, but no two points line up exactly. What single line best summarises the trend — and how do you read a prediction from it?*
+
+A **line of best fit (LoBF)** is a straight line drawn through the middle of the points to summarise a correlation. It is a **model** — a general trend — not a record of any actual measurements.
+
+## 2. Drawing by Eye
+
+- Draw the line so it passes through the **middle** of the cloud, roughly with **equal numbers of points above and below** it.
+- It should span most of the data — not hug one corner.
+- **Demote outliers:** a far-off point should not drag the line towards itself. The line follows the bulk of the data; an outlier is noted, not obeyed.
+- Never **connect-the-dots**: joining points in order makes a zigzag polyline, which claims the trend jumps between every pair of measurements. A LoBF is one straight model line.
+
+## 3. Reading Predictions
+
+Use the line to predict: find the given $x$ value on the horizontal axis, go up to the line, then across to the $y$ value. Predictions inside the range of your data are reasonable; predictions far **outside** the data cloud are extrapolations — the trend may not hold there, so treat them with caution.
+
+## 4. Extension: An Equation for the Line
+
+Pick two points on your LoBF and use the two-point method from Y9 Topic 5: gradient $m = \frac{\text{change in } y}{\text{change in } x}$, then write $y = mx + c$ using one of the points. Now the model can predict without the graph.
+
+---
+
+## Worked Examples
+
+### Example 1: Predict from the Arm-Span Line
+
+A LoBF drawn through the class arm-span vs height data passes through $(150, 155)$ and $(170, 175)$ — arm span in cm on $x$, height in cm on $y$. Predict the height of a student with an arm span of $160$ cm.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. The line passes through $(150, 155)$ and $(170, 175)$, so it rises steadily between them.
+2. An arm span of $160$ cm is halfway between $150$ and $170$.
+3. So the predicted height is halfway between $155$ and $175$: $\frac{155 + 175}{2} = 165$ cm.
+4. Predicted height: $\mathbf{165}$ cm. This is inside the data range, so the prediction is reasonable.
+</Steps>
+</details>
+
+### Example 2: Extension — Equation of the LoBF
+
+Write an equation for the line through $(150, 155)$ and $(170, 175)$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Gradient: $m = \frac{175 - 155}{170 - 150} = \frac{20}{20} = 1$.
+2. Use the point $(150, 155)$: $155 = 1 \times 150 + c$, so $c = 155 - 150 = 5$.
+3. Equation: $y = x + 5$.
+4. Check with the second point: $170 + 5 = 175$. ✓ Now $160$ cm span predicts $160 + 5 = 165$ cm, matching Example 1.
+</Steps>
+</details>
+
+<Aside type="tip" title="Equal Points Either Side">
+If most of your points sit above the line, shift it up; if most sit below, shift it down. The line belongs in the middle of the cloud, not through the top or bottom edge.
+</Aside>
+
+<SteveTip title="Model, Not Polyline">
+A LoBF smooths the data into a trend you can predict from. Joining dots instead would pretend every wiggle is real. Examiners want one straight line, roughly balanced, outliers ignored.
+</SteveTip>
+
+---
+
+## Practice & Homework (20 Minutes)
+
+### Q1: Drawing and Justifying
+
+On a scatter with a clear positive trend and one far outlier at the top right, describe how you would draw the LoBF and justify your line in one sentence.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Positive trend, one far top-right outlier. How do you draw and justify the LoBF?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Draw one straight line through the middle of the main cloud, with roughly equal numbers of points above and below, spanning most of the data. Justify: "The line follows the bulk of the points and ignores the single outlier, which should not drag the trend." Do not join the dots.
+  </TabItem>
+</Tabs>
+
+### Q2: Inside or Outside?
+
+The arm-span data run from $150$ to $170$ cm. The LoBF is $y = x + 5$. Predict the height for a span of $165$ cm, and comment on predicting for a span of $190$ cm.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    LoBF $y = x + 5$, data spans $150$–$170$ cm. Predict at $165$ cm; comment on $190$ cm.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    At $165$: $y = 165 + 5 = 170$ cm — inside the data range, so reasonable. At $190$: $y = 195$ cm, but $190$ is far outside the data cloud. This is an extrapolation: the trend may not hold that far, so the prediction is unreliable.
+  </TabItem>
+</Tabs>
+
+### Q3: Extension — Two Points, One Equation
+
+A LoBF passes through $(150, 150)$ and $(170, 170)$. Write its equation and predict the height for an arm span of $165$ cm.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    LoBF through $(150, 150)$ and $(170, 170)$. Equation? Predict at span $165$ cm.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Gradient $m = \frac{170 - 150}{170 - 150} = 1$. Using $(150, 150)$: $150 = 150 + c$, so $c = 0$. Equation: $y = x$. Prediction: $y = 165$ cm.
+  </TabItem>
+</Tabs>
