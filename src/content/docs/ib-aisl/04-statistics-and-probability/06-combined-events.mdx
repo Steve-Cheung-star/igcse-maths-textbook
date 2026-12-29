@@ -79,6 +79,8 @@ In a class of 40 students, 24 play football ($F$), 18 play basketball ($B$), and
 
 Notice how the 24 Football players are split into "16 who only play Football" and "8 who play both". If we just added 24 and 18, we would count the 8 overlapping students twice!
 
+<details className="styled-details">
+<summary>View Solution</summary>
 <Steps>
 
   1. **Identify the known probabilities:** $P(F) = \frac{24}{40}$
@@ -95,6 +97,7 @@ Notice how the 24 Football players are split into "16 who only play Football" an
      $$ P(F \cup B) = \frac{34}{40} = \frac{17}{20} $$
 
 </Steps>
+</details>
 
 ### Example 2: Solving for $x$ in a Venn Diagram
 
@@ -102,6 +105,8 @@ Sometimes the IB will give you the total but hide the intersection, forcing you 
 
 A group of 30 tourists were asked about their travel history. 15 have visited France ($F$) and 12 have visited Spain ($S$). 5 tourists have visited neither country. If $x$ tourists have visited **both** countries, find the value of $x$.
 
+<details className="styled-details">
+<summary>View Solution</summary>
 <Steps>
 
   1. **Set up expressions for the regions:** Let the intersection $F \cap S = x$.
@@ -120,6 +125,7 @@ A group of 30 tourists were asked about their travel history. 15 have visited Fr
   4. **Interpret the result:** 2 tourists have visited both France and Spain.
 
 </Steps>
+</details>
 
 ---
 
@@ -139,6 +145,8 @@ $$
 
 A single card is drawn from a standard deck of 52 cards. What is the probability of drawing a Heart or a Spade?
 
+<details className="styled-details">
+<summary>View Solution</summary>
 <Steps>
 
   1. **Check for mutual exclusivity:** A card cannot be both a Heart and a Spade simultaneously. Therefore, $P(\text{Heart} \cap \text{Spade}) = 0$.
@@ -154,6 +162,7 @@ A single card is drawn from a standard deck of 52 cards. What is the probability
      $$
 
 </Steps>
+</details>
 
 ---
 
@@ -221,6 +230,8 @@ Using our sports class from Example 1 (40 students total, 24 play football, 18 p
 
 Notice how the universe shrinks. We only care about the 18 students inside the Basketball circle now!
 
+<details className="styled-details">
+<summary>View Solution</summary>
 <Steps>
 
   1. **Identify the "given" condition (the new denominator):** We are *given* that the student plays basketball. 
@@ -238,6 +249,7 @@ Notice how the universe shrinks. We only care about the 18 students inside the B
      $$ P(F|B) = \frac{8}{18} = \frac{4}{9} $$
 
 </Steps>
+</details>
 
 <SteveTip title="Rearranging the Formula">
 The formula booklet provides the standard conditional probability formula above, but it can be extremely useful to rearrange it using algebraic multiplication to find intersections:
@@ -267,6 +279,8 @@ $$
 
 For two events $C$ and $D$, $P(C) = 0.4$, $P(D) = 0.5$, and $P(C \cup D) = 0.7$. Determine if events $C$ and $D$ are independent.
 
+<details className="styled-details">
+<summary>View Solution</summary>
 <Steps>
 
   1. **Find the intersection $P(C \cap D)$:** Use the addition rule backwards.
@@ -287,6 +301,7 @@ For two events $C$ and $D$, $P(C) = 0.4$, $P(D) = 0.5$, and $P(C \cup D) = 0.7$.
   3. **Conclude:** Since the equation holds true, events $C$ and $D$ **are independent**.
 
 </Steps>
+</details>
 
 ---
 
@@ -414,6 +429,8 @@ A bag contains 5 Red tokens and 3 Blue tokens. A token is chosen at random, **it
   </svg>
 </div>
 
+<details className="styled-details">
+<summary>View Solution</summary>
 **a) Find the probability of drawing two Red tokens.**
 Multiply along the branches to find the probability of (Red AND Red).
 $$ P(R, R) = \frac{5}{8} \times \frac{5}{8} = \frac{25}{64} $$
@@ -446,6 +463,7 @@ P(B, B \mid \text{Same}) &= \frac{\frac{9}{64}}{\frac{34}{64}} = \frac{9}{34}
 \end{aligned}
 $$
 
+</details>
 ### Example 7: "Without Replacement" (Dependent)
 
 Using the same bag (5 Red, 3 Blue). This time, two tokens are drawn at random **without replacement**. Find the probability of drawing two tokens of the **same colour**.
@@ -480,6 +498,8 @@ Using the same bag (5 Red, 3 Blue). This time, two tokens are drawn at random **
 
 Notice how the denominators drop to 7 for the second draw. The numerators change based on what was picked first!
 
+<details className="styled-details">
+<summary>View Solution</summary>
 <Steps>
 
   1. **Identify the target paths:** "Same colour" means (Red AND Red) **OR** (Blue AND Blue).
@@ -495,6 +515,7 @@ Notice how the denominators drop to 7 for the second draw. The numerators change
      $$
 
 </Steps>
+</details>
 
 ---
 
