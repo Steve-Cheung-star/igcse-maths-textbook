@@ -1,0 +1,118 @@
+---
+title: "9.8 Surds Doorway: √ as Factor-Out"
+description: Simplify surds by factoring out perfect squares, and rationalise a denominator by removing the surd from underneath the line.
+---
+
+## 1. Inquiry: Leaving the Root in
+
+**Inquiry Question:** *Why do we sometimes leave $\sqrt{48}$ unsimplified — and then, in the next breath, simplify it to $4\sqrt{3}$?*
+
+$\sqrt{48}$ is an exact number, but it is not very useful in its raw form. We can do better by splitting 48 into factors and pulling out the perfect squares. What remains under the root is a **surd**: an exact, unsimplified root. Surds are not "unfinished decimals" — they are exact answers, and they often make later work easier.
+
+---
+
+## 2. Prime-Factor Trees and Pairs Out
+
+Factor the number into primes. Every **pair** of equal primes under the root comes out as one copy of that prime, because $\sqrt{p \times p} = p$.
+
+For 48: the prime-factor tree gives $48 = 2 \times 2 \times 2 \times 2 \times 3$. There are two pairs of 2s, so two 2s come out, giving $2 \times 2 = 4$, and the leftover 3 stays under the root:
+
+$$\sqrt{48} = \sqrt{16 \times 3} = 4\sqrt{3}$$
+
+The rule is: **pairs out, singles stay in**.
+
+---
+
+## 3. Rationalising a Denominator
+
+A surd under the line — in a denominator — is awkward. The goal is: **no surd under the line**.
+
+To rationalise $\frac{1}{\sqrt{3}}$, multiply the top and bottom by $\sqrt{3}$. This does not change the value, because $\frac{\sqrt{3}}{\sqrt{3}} = 1$:
+
+$$\frac{1}{\sqrt{3}} \times \frac{\sqrt{3}}{\sqrt{3}} = \frac{\sqrt{3}}{3}$$
+
+Why bother? $\frac{\sqrt{3}}{3}$ is easy to estimate (about $\frac{1.7}{3} \approx 0.58$), while $\frac{1}{\sqrt{3}}$ is hard to estimate directly. Same number, much friendlier form.
+
+---
+
+## Worked Examples
+
+### Example 1: Simplifying $\sqrt{48}$
+
+Simplify $\sqrt{48}$ using a prime-factor tree.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Factor 48 into primes: $48 = 2 \times 2 \times 2 \times 2 \times 3$.
+2. Group the primes into pairs: $(2 \times 2) \times (2 \times 2) \times 3$.
+3. Each pair of 2s comes out of the root as a single 2: $2 \times 2 = 4$.
+4. The unpaired 3 stays under the root.
+5. So $\sqrt{48} = \mathbf{4\sqrt{3}}$.
+</Steps>
+</details>
+
+### Example 2: Rationalising $\frac{1}{\sqrt{3}}$
+
+Rationalise $\frac{1}{\sqrt{3}}$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Multiply the top and bottom by $\sqrt{3}$, which does not change the value: $\frac{1}{\sqrt{3}} \times \frac{\sqrt{3}}{\sqrt{3}}$.
+2. The denominator becomes $\sqrt{3} \times \sqrt{3} = 3$.
+3. The numerator becomes $\sqrt{3}$.
+4. So $\frac{1}{\sqrt{3}} = \mathbf{\frac{\sqrt{3}}{3}}$, with no surd under the line.
+</Steps>
+</details>
+
+<Aside type="tip" title="Pairs Out, Singles Stay In">
+Before simplifying a surd, ask: is there a perfect square hiding inside? If the number is a product of a square and something else, pull the square out. $\sqrt{72} = \sqrt{36 \times 2} = 6\sqrt{2}$ and $\sqrt{50} = \sqrt{25 \times 2} = 5\sqrt{2}$.
+</Aside>
+
+---
+
+## Practice & Homework (20 Minutes)
+
+### Q1: Simplify the Surds
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Simplify each surd by factoring out perfect squares:
+    a) $\sqrt{72}$
+    b) $\sqrt{50}$
+    c) $\sqrt{18}$
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) $\sqrt{72} = \sqrt{36 \times 2} = \mathbf{6\sqrt{2}}$.
+    b) $\sqrt{50} = \sqrt{25 \times 2} = \mathbf{5\sqrt{2}}$.
+    c) $\sqrt{18} = \sqrt{9 \times 2} = \mathbf{3\sqrt{2}}$.
+  </TabItem>
+</Tabs>
+
+### Q2: Rationalise the Denominators
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Rationalise each denominator so that no surd is left under the line:
+    a) $\frac{1}{\sqrt{2}}$
+    b) $\frac{2}{\sqrt{5}}$
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) $\frac{1}{\sqrt{2}} \times \frac{\sqrt{2}}{\sqrt{2}} = \frac{\sqrt{2}}{2}$.
+    b) $\frac{2}{\sqrt{5}} \times \frac{\sqrt{5}}{\sqrt{5}} = \frac{2\sqrt{5}}{5}$.
+  </TabItem>
+</Tabs>
+
+### Q3: Same Number, Friendlier Form
+
+<Tabs>
+  <TabItem label="📝 Question">
+    a) Show that $\frac{\sqrt{3}}{3}$ and $\frac{1}{\sqrt{3}}$ are the same number by calculating both to 3 decimal places.
+    b) Which form is easier to estimate, and why?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) $\frac{\sqrt{3}}{3} \approx \frac{1.732}{3} \approx \mathbf{0.577}$ and $\frac{1}{\sqrt{3}} \approx \frac{1}{1.732} \approx \mathbf{0.577}$. They agree.
+    b) $\frac{\sqrt{3}}{3}$ is easier to estimate: the surd is in the numerator, so you only need $\sqrt{3} \approx 1.7$ and one ordinary division, whereas $\frac{1}{\sqrt{3}}$ needs a division by a root.
+  </TabItem>
+</Tabs>

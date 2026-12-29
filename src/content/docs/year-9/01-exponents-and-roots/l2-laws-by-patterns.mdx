@@ -1,0 +1,129 @@
+---
+title: "9.2 Deriving the multiplication and division laws"
+description: Discover the × and ÷ index laws by computing both ways, then apply them — and test the wrong law against the pattern.
+---
+
+## 1. Compute Both Ways
+
+A law is worth trusting only when two different routes give the same answer. Take $2^3 \times 2^4$:
+
+* **Route 1 — evaluate:** $2^3 \times 2^4 = 8 \times 16 = 128$.
+* **Route 2 — expand:** $2^3 \times 2^4 = (2 \times 2 \times 2) \times (2 \times 2 \times 2 \times 2) = 2 \times 2 \times 2 \times 2 \times 2 \times 2 \times 2 = 2^7 = 128$.
+
+Seven factors of 2 in total: $3 + 4 = 7$. The exponents **add**.
+
+## 2. The Multiplication Law
+
+$$a^m \times a^n = a^{m+n}$$
+
+Same base, multiplying: add the exponents. The base stays the same.
+
+## 3. The Division Law
+
+Take $5^6 \div 5^2$:
+
+* **Route 1 — evaluate:** $5^6 \div 5^2 = 15\,625 \div 25 = 625$.
+* **Route 2 — expand:** six factors of 5 divided by two factors of 5 leaves four factors: $5^4 = 625$.
+
+The exponents **subtract**: $6 - 2 = 4$.
+
+$$a^m \div a^n = a^{m-n}$$
+
+## 4. Test the Wrong Law
+
+A common guess is $a^3 \cdot a^4 = a^{12}$ (multiplying the exponents). Run the pattern test: $a^3 \cdot a^4$ has $3 + 4 = 7$ factors, not 12. The wrong law collapses under expansion — the number proof tells the letter proof.
+
+---
+
+## Worked Examples
+
+### Example 1: Deriving and Applying the Multiplication Law
+
+Find $2^3 \times 2^4$ both ways, state the law, then simplify $x^3 \cdot x^4$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Evaluate directly: $2^3 \times 2^4 = 8 \times 16 = 128$.
+2. Expand: $(2 \times 2 \times 2) \times (2 \times 2 \times 2 \times 2)$ has seven factors of 2, so it is $2^{3+4} = 2^7 = 128$.
+3. Both routes agree, so the law is: same base, multiplying — add the exponents.
+4. Apply it: $x^3 \cdot x^4 = x^{3+4} = x^7$.
+</Steps>
+</details>
+
+### Example 2: Deriving and Applying the Division Law
+
+Find $5^6 \div 5^2$ both ways, state the law, then simplify $a^8 \div a^2$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Evaluate directly: $5^6 \div 5^2 = 15\,625 \div 25 = 625$.
+2. Expand: six factors of 5 divided by two factors of 5 leaves $5^{6-2} = 5^4 = 625$.
+3. Both routes agree, so the law is: same base, dividing — subtract the exponents.
+4. Apply it: $a^8 \div a^2 = a^{8-2} = a^6$.
+</Steps>
+</details>
+
+<Aside type="tip" title="Same Base First">
+The laws only apply when the bases are identical. Check the base before you touch the exponents.
+</Aside>
+
+<SteveTip title="Name the Law Before You Use It">
+Say "multiplying, so add" or "dividing, so subtract" out loud. The wrong law $a^3 \cdot a^4 = a^{12}$ survives only until you expand it.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: Multiplication Law
+
+Simplify:
+a) $3^2 \times 3^3$
+b) $2^7 \times 2^3$
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Simplify:
+    a) $3^2 \times 3^3$
+    b) $2^7 \times 2^3$
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. a) Same base, multiplying — add: $3^{2+3} = 3^5 = 243$.
+    2. b) Same base, multiplying — add: $2^{7+3} = 2^{10} = 1024$.
+  </TabItem>
+</Tabs>
+
+### Q2: Division Law
+
+Simplify:
+a) $4^5 \div 4^2$
+b) $7^6 \div 7^3$
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Simplify:
+    a) $4^5 \div 4^2$
+    b) $7^6 \div 7^3$
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. a) Same base, dividing — subtract: $4^{5-2} = 4^3 = 64$.
+    2. b) Same base, dividing — subtract: $7^{6-3} = 7^3 = 343$.
+  </TabItem>
+</Tabs>
+
+### Q3: Wrong-Law Autopsy
+
+A student wrote $x^3 \cdot x^4 = x^{12}$. Is this correct? Use expansion to diagnose and repair it.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A student wrote $x^3 \cdot x^4 = x^{12}$. Is this correct? Use expansion to diagnose and repair it.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. Expand: $x^3 \cdot x^4$ has $3 + 4 = 7$ factors of $x$.
+    2. So the correct answer is $x^7$, not $x^{12}$.
+    3. The student multiplied the exponents. Multiplying powers adds exponents; multiplying exponents belongs to a different law.
+  </TabItem>
+</Tabs>

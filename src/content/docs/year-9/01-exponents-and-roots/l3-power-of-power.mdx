@@ -1,0 +1,121 @@
+---
+title: "9.3 Power of a power and a⁰ = 1"
+description: Derive (aᵐ)ⁿ = aᵐⁿ by expansion, prove a⁰ = 1 from the division law, and meet negative indices as a teaser.
+---
+
+## 1. A Power Raised to a Power
+
+What is $(2^2)^3$? The outer power repeats the whole bracket three times:
+
+$$(2^2)^3 = 2^2 \cdot 2^2 \cdot 2^2$$
+
+Each $2^2$ contributes two factors of 2, so there are $2 \times 3 = 6$ factors in total: $(2^2)^3 = 2^6 = 64$. The exponents **multiply**.
+
+$$(a^m)^n = a^{mn}$$
+
+## 2. Why a⁰ = 1
+
+Use the division law, $a^m \div a^n = a^{m-n}$, and let the exponents cancel:
+
+$$5^3 \div 5^3 = 1 \quad \text{and} \quad 5^3 \div 5^3 = 5^{3-3} = 5^0$$
+
+Both routes describe the same calculation, so $5^0 = 1$. The same argument works for any non-zero base: $a^0 = 1$.
+
+## 3. Negative-Index Teaser
+
+If the division law keeps working one step further, $2^1 \div 2^2 = 2^{-1}$, and $2 \div 4 = \frac{1}{2}$. So $2^{-1} = \frac{1}{2}$ — a negative index means "reciprocal". This is a teaser only: negative indices are formalised later, so observe the pattern for now.
+
+## 4. The 0⁰ Party Trick
+
+Is $0^0$ defined? The $a^0 = 1$ argument breaks because $0^3 \div 0^3$ divides by zero. $0^0$ is **undefined** — a party trick, not graded.
+
+---
+
+## Worked Examples
+
+### Example 1: Power of a Power by Expansion
+
+Verify $(2^2)^3 = 64$ by expansion, then simplify $(x^2)^5$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Expand the outer power: $(2^2)^3 = 2^2 \cdot 2^2 \cdot 2^2$.
+2. Count the factors: each $2^2$ has two factors of 2, giving $2 \times 3 = 6$ factors, so $(2^2)^3 = 2^6$.
+3. Evaluate: $2^6 = 64$.
+4. Apply the law to letters: $(x^2)^5 = x^{2 \times 5} = x^{10}$.
+</Steps>
+</details>
+
+### Example 2: Proving a⁰ = 1
+
+Show that $5^0 = 1$ using the division law.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Evaluate directly: $5^3 \div 5^3 = 125 \div 125 = 1$.
+2. Apply the division law: $5^3 \div 5^3 = 5^{3-3} = 5^0$.
+3. Both routes give the same value, so $5^0 = 1$.
+</Steps>
+</details>
+
+<Aside type="tip" title="Multiply, Don't Add">
+A power of a power multiplies exponents: $(a^m)^n = a^{mn}$. Adding them is the multiplication law — a different law for a different situation.
+</Aside>
+
+<SteveTip title="Follow the Law One Step Too Far">
+$a^0 = 1$ is not a new rule to memorise. It is the division law doing what it always does, when the exponents cancel.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: Power of a Power
+
+Simplify:
+a) $(3^2)^3$
+b) $(2^3)^2$
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Simplify:
+    a) $(3^2)^3$
+    b) $(2^3)^2$
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. a) Multiply the exponents: $(3^2)^3 = 3^{2 \times 3} = 3^6 = 729$.
+    2. b) Multiply the exponents: $(2^3)^2 = 2^{3 \times 2} = 2^6 = 64$.
+  </TabItem>
+</Tabs>
+
+### Q2: Zero Exponent
+
+Explain why $7^0 = 1$ using the division law, and state the general rule.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Explain why $7^0 = 1$ using the division law, and state the general rule.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. Evaluate directly: $7^3 \div 7^3 = 343 \div 343 = 1$.
+    2. Apply the division law: $7^3 \div 7^3 = 7^{3-3} = 7^0$.
+    3. Both routes agree, so $7^0 = 1$. In general, $a^0 = 1$ for any non-zero base $a$.
+  </TabItem>
+</Tabs>
+
+### Q3: Negative-Index Teaser
+
+Using the pattern $2^2 \div 2^1 = 2^1$ and $2^1 \div 2^2 = 2^{-1}$, write $2^{-1}$ as a fraction. Observe only — do not use negative indices yet.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Using the pattern $2^2 \div 2^1 = 2^1$ and $2^1 \div 2^2 = 2^{-1}$, write $2^{-1}$ as a fraction. Observe only — do not use negative indices yet.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. $2^1 \div 2^2 = 2 \div 4 = \frac{1}{2}$.
+    2. So $2^{-1} = \frac{1}{2}$.
+    3. A negative index of $-1$ means the reciprocal of the base. Formalising negative indices comes later.
+  </TabItem>
+</Tabs>

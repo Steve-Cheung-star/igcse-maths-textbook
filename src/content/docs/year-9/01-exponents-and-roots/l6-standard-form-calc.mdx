@@ -1,0 +1,124 @@
+---
+title: "9.6 Estimates & Calculating in Standard Form"
+description: Multiply and divide in standard form, and use estimates to check that an answer is reasonable.
+---
+
+## 1. Inquiry: Trust, but Check
+
+**Inquiry Question:** *How do we calculate with very large and very small numbers without losing track — and how do we know the answer is sensible before we trust it?*
+
+Standard form makes huge and tiny numbers manageable, but it only helps if we can calculate with it. Multiplying and dividing in standard form uses the same two ideas as ordinary calculation: deal with the front numbers, then deal with the powers of 10. And before you reach for a calculator, make a rough estimate. An estimate will not give the exact answer, but it will catch the most common disaster — a power of 10 that has slipped by one place.
+
+---
+
+## 2. Multiplying in Standard Form
+
+Multiply the front numbers together, then **add** the indices:
+
+$$(A \times 10^m) \times (B \times 10^n) = (A \times B) \times 10^{m+n}$$
+
+Then fix the front number. The front number must satisfy $1 \le A < 10$. If $A \times B$ is 10 or more, move the decimal point one place to the left and add 1 to the index. If $A \times B$ is less than 1, move the decimal point one place to the right and subtract 1 from the index.
+
+---
+
+## 3. Dividing in Standard Form
+
+Divide the front numbers, then **subtract** the indices:
+
+$$(A \times 10^m) \div (B \times 10^n) = (A \div B) \times 10^{m-n}$$
+
+Again, check the front number: it must satisfy $1 \le A < 10$. Adjust by moving the decimal point and shifting the index if needed.
+
+---
+
+## 4. Estimate First
+
+**Estimate-first protocol:**
+
+1. Round each number to 1 significant figure, keeping it in standard form.
+2. Calculate the estimate using only powers of 10.
+3. Calculate exactly (calculator), then compare: the exact answer should be close to the estimate — the same order of magnitude, roughly.
+
+If the exact answer is ten times, or one tenth, of your estimate, you have almost certainly made an index slip.
+
+---
+
+## Worked Examples
+
+### Example 1: Multiplying in Standard Form
+
+Calculate $(2.4 \times 10^7) \times (5 \times 10^3)$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Multiply the front numbers: $2.4 \times 5 = 12$.
+2. Add the indices: $7 + 3 = 10$.
+3. This gives $12 \times 10^{10}$, but the front number must be less than 10.
+4. Move the decimal point one place left in 12, giving 1.2, and add 1 to the index: $10 + 1 = 11$.
+5. So $(2.4 \times 10^7) \times (5 \times 10^3) = \mathbf{1.2 \times 10^{11}}$.
+</Steps>
+</details>
+
+### Example 2: Estimating, Then Checking
+
+Estimate $0.00049 \times 203\,000$, then calculate exactly and compare.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Write each number in standard form, rounded to 1 significant figure: $0.00049 \approx 5 \times 10^{-4}$ and $203\,000 \approx 2 \times 10^5$.
+2. Estimate: $(5 \times 10^{-4}) \times (2 \times 10^5) = 10 \times 10^{-4+5} = 10 \times 10^1 = 100$.
+3. Calculate exactly: $0.00049 \times 203\,000 = 99.47$.
+4. The exact answer, 99.47, is very close to the estimate of 100, so the calculation is reasonable.
+</Steps>
+</details>
+
+<Aside type="tip" title="Front-Number Discipline">
+After multiplying or dividing, always ask: is the front number between 1 and 10? If not, move the decimal point and shift the index. A correct front number with a slipped index is still a wrong answer.
+</Aside>
+
+---
+
+## Practice & Homework (20 Minutes)
+
+### Q1: Multiplying in Standard Form
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Calculate, giving your answers in standard form:
+    a) $(3 \times 10^4) \times (2 \times 10^5)$
+    b) $(1.6 \times 10^5) \times (3.5 \times 10^{-2})$
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) $3 \times 2 = 6$ and $4 + 5 = 9$, so $\mathbf{6 \times 10^9}$.
+    b) $1.6 \times 3.5 = 5.6$ and $5 + (-2) = 3$, so $\mathbf{5.6 \times 10^3}$.
+  </TabItem>
+</Tabs>
+
+### Q2: Dividing in Standard Form
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Calculate, giving your answers in standard form:
+    a) $(8 \times 10^6) \div (2 \times 10^2)$
+    b) $(9 \times 10^4) \div (3 \times 10^2)$
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) $8 \div 2 = 4$ and $6 - 2 = 4$, so $\mathbf{4 \times 10^4}$.
+    b) $9 \div 3 = 3$ and $4 - 2 = 2$, so $\mathbf{3 \times 10^2}$.
+  </TabItem>
+</Tabs>
+
+### Q3: Estimate First, Then Check
+
+<Tabs>
+  <TabItem label="📝 Question">
+    a) Estimate $0.0032 \times 400\,000$ by rounding to 1 significant figure and using standard form.
+    b) Calculate exactly, and say whether your estimate was reasonable.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) $0.0032 \approx 3 \times 10^{-3}$ and $400\,000 \approx 4 \times 10^5$, so the estimate is $(3 \times 10^{-3}) \times (4 \times 10^5) = 12 \times 10^2 = \mathbf{1.2 \times 10^3}$, i.e. about 1200.
+    b) Exactly, $0.0032 \times 400\,000 = \mathbf{1280}$. This is close to the estimate, so it is reasonable.
+  </TabItem>
+</Tabs>
