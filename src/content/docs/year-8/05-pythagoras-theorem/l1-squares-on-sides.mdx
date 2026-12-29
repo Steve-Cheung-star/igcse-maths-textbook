@@ -1,0 +1,120 @@
+---
+title: "8.47 Squares on the Sides: Dissection Discovery"
+description: Draw squares on each side of a right-angled triangle and discover why the areas fit together exactly.
+---
+
+## 1. Inquiry: Squares on the Sides
+
+**Inquiry Questions:** *What happens if you build a square on each side of a right-angled triangle? Does the size of one square tell you anything about the other two?*
+
+Draw a right-angled triangle and build a square on each of its three sides. The square on the longest side — the side opposite the right angle — looks bigger than either of the other two squares. But how much bigger? Exactly how much?
+
+Cut out the two smaller squares. Can you tile them, piece by piece, to cover the big square exactly? Try it with a triangle whose legs are $3$ cm and $4$ cm. The two smaller squares have areas $3^2 = 9$ cm$^2$ and $4^2 = 16$ cm$^2$. Together that is $9 + 16 = 25$ cm$^2$ — exactly the area of the square on the longest side, since $5^2 = 25$ cm$^2$. Nothing is left over. Nothing overlaps.
+
+That is not a coincidence. For every right-angled triangle, the areas of the squares on the two shorter sides add up exactly to the area of the square on the longest side. In symbols, if the shorter sides are $a$ and $b$ and the longest side is $c$, then
+
+$$a^2 + b^2 = c^2$$
+
+This relationship is what you will meet again and again in this topic. For now, notice where it came from: not from a formula handed down, but from pieces that fit together.
+
+## 2. Testing the Pattern
+
+Try the same tiling idea with other triangles. A triangle with legs $5$ and $12$ gives squares of areas $25$ and $144$, totalling $169 = 13^2$. A triangle with legs $6$ and $8$ gives $36 + 64 = 100 = 10^2$.
+
+The $6$-$8$-$10$ triangle is the $3$-$4$-$5$ triangle with every side doubled. Doubling each side makes each square four times as large ($36$ is four times $9$, $64$ is four times $16$, $100$ is four times $25$), so the pieces still fit. Scaling all three sides by the same factor keeps the relationship working — the squares grow together.
+
+But does the pattern work for *every* triangle? Test a triangle with sides $2$, $3$ and $4$. The squares on the two shorter sides have areas $4$ and $9$, which total $13$. The square on the longest side has area $16$. $13 \ne 16$ — the pieces do not cover the big square. This triangle is not right-angled, and the square test exposes it. A triangle passes the test only when it is right-angled.
+
+<Aside type="tip" title="The Square Test">
+Build squares on the two shorter sides and add their areas. If the total equals the square on the longest side, the triangle is right-angled. If it does not, it is not.
+</Aside>
+
+---
+
+## Worked Examples
+
+### Example 1: The $3$-$4$-$5$ Triangle
+
+A right-angled triangle has legs of $3$ cm and $4$ cm. Build a square on each side and compare the areas.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Square the first leg: $3^2 = 9$, so its square has area $9$ cm$^2$.
+2. Square the second leg: $4^2 = 16$, so its square has area $16$ cm$^2$.
+3. Add the two areas: $9 + 16 = 25$.
+4. The longest side must therefore have a square of area $25$, and $5^2 = 25$, so the longest side is $5$ cm.
+5. The pieces fit exactly, confirming the relationship $a^2 + b^2 = c^2$.
+</Steps>
+</details>
+
+### Example 2: A Triangle That Fails the Test
+
+A triangle has sides $2$ cm, $3$ cm and $4$ cm. Is it right-angled?
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Square the two shorter sides: $2^2 = 4$ and $3^2 = 9$.
+2. Add the areas: $4 + 9 = 13$.
+3. Square the longest side: $4^2 = 16$.
+4. Compare: $13 \ne 16$. The squares on the shorter sides do not add up to the square on the longest side.
+5. So this triangle is not right-angled.
+</Steps>
+</details>
+
+<SteveTip title="Notice the Pattern">
+The working triples you have met so far — $3$-$4$-$5$, $5$-$12$-$13$ and $6$-$8$-$10$ — all pass the square test. Keep an eye out for them: they will return as shortcuts later in the topic.
+</SteveTip>
+
+---
+
+## Practice & Homework (20 Minutes)
+
+### Q1: Squares on the Sides
+
+A right-angled triangle has legs of $5$ cm and $12$ cm. Find the length of the longest side by comparing square areas.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A right-angled triangle has legs of $5$ cm and $12$ cm. Find the length of the longest side by comparing square areas.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. Square the legs: $5^2 = 25$ and $12^2 = 144$.
+    2. Add the areas: $25 + 144 = 169$.
+    3. The longest side has a square of area $169$, and $13^2 = 169$.
+    4. The longest side is $13$ cm.
+  </TabItem>
+</Tabs>
+
+### Q2: Scaling
+
+A triangle has legs $9$ cm and $12$ cm. Show that the square test works, and explain why it had to work.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A triangle has legs $9$ cm and $12$ cm. Show that the square test works, and explain why it had to work.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. Square the legs: $9^2 = 81$ and $12^2 = 144$.
+    2. Add the areas: $81 + 144 = 225$.
+    3. The longest side has a square of area $225$, and $15^2 = 225$, so the longest side is $15$ cm.
+    4. This is the $3$-$4$-$5$ triangle with every side multiplied by $3$. Each square is $9$ times as large as before, so the pieces still fit exactly.
+  </TabItem>
+</Tabs>
+
+### Q3: The Square Test
+
+A triangle has sides $1$ cm, $2$ cm and $3$ cm. Is it right-angled? Show your working.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A triangle has sides $1$ cm, $2$ cm and $3$ cm. Is it right-angled? Show your working.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. Square the two shorter sides: $1^2 = 1$ and $2^2 = 4$.
+    2. Add the areas: $1 + 4 = 5$.
+    3. Square the longest side: $3^2 = 9$.
+    4. $5 \ne 9$, so the square test fails and the triangle is not right-angled.
+  </TabItem>
+</Tabs>

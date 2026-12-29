@@ -1,0 +1,121 @@
+---
+title: "8.50 Triples hunt"
+description: Hunt Pythagorean triples in a 1–30 table, scale them into infinite families, and spot them on sight.
+---
+
+## 1. The Hunt
+
+So far you have checked triples one at a time: square two sides, add, and see whether the result is the square of the third side. Today we do it in bulk. Make a table of numbers $1$ to $30$, pick any three numbers $a$, $b$ and $c$ with $c$ the largest, and test $a^2 + b^2 = c^2$. Record every triple that passes.
+
+Four triples turn up again and again:
+
+- $3$-$4$-$5$: $3^2 + 4^2 = 9 + 16 = 25 = 5^2$
+- $5$-$12$-$13$: $25 + 144 = 169 = 13^2$
+- $8$-$15$-$17$: $64 + 225 = 289 = 17^2$
+- $7$-$24$-$25$: $49 + 576 = 625 = 25^2$
+
+A triple is not a coincidence — it is a right triangle with whole-number sides, and whole numbers are exactly what examiners love. That is why triples save exam time: if you recognise one, you skip the squaring, adding and square-rooting entirely and just read off the answer.
+
+---
+
+## 2. Scaling: One Triple Becomes a Family
+
+Take a triple and multiply **every** side by the same number. The triangle grows, but it stays the same shape — still right-angled — so the new triple still works:
+
+- $(3, 4, 5) \times 2 = (6, 8, 10)$: $36 + 64 = 100 = 10^2$
+- $(3, 4, 5) \times 3 = (9, 12, 15)$: $81 + 144 = 225 = 15^2$
+
+Do this for $4$, $5$, $6$, $\dots$ and a single base triple produces an **infinite family**. Every multiple of $3$-$4$-$5$ is a triple. The same works for $5$-$12$-$13$, $8$-$15$-$17$ and $7$-$24$-$25$ — so the hunt finds far more than four triples once scaling is allowed.
+
+**Near-miss warning.** Looking plausible is not enough. $(4, 5, 6)$ *looks* like it could work, but $4^2 + 5^2 = 16 + 25 = 41$, and $41 \ne 36 = 6^2$. It fails. Always test — or recognise a genuine triple or a genuine scaling of one.
+
+---
+
+## Worked Examples
+
+### Example 1: Scaling the $7$-$24$-$25$ Triple
+
+A right-angled triangle has sides in the ratio $7 : 24 : 25$, and its longest side is $50$ cm. Find the other two sides, without squaring anything large.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. The longest side has doubled: $25 \times 2 = 50$, so this is the $7$-$24$-$25$ triple scaled by $2$.
+2. Scale every side by $2$: $7 \times 2 = 14$, $24 \times 2 = 48$, $25 \times 2 = 50$.
+3. The other sides are $14$ cm and $48$ cm.
+4. Check: $14^2 + 48^2 = 196 + 2304 = 2500 = 50^2$. It works.
+</Steps>
+</details>
+
+### Example 2: A Near-Miss — Is $(9, 12, 14)$ a Triple?
+
+Test whether $9$, $12$ and $14$ form a Pythagorean triple.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Square the two shorter sides: $9^2 = 81$ and $12^2 = 144$.
+2. Add them: $81 + 144 = 225$.
+3. Square the longest side: $14^2 = 196$.
+4. $225 \ne 196$, so $(9, 12, 14)$ is **not** a triple — the triangle with these sides is not right-angled.
+</Steps>
+</details>
+
+<SteveTip title="Spot It Before You Compute It">
+If the sides are a triple you know, or a multiple of one, write the answer straight away. If they are not, do the full test — near-misses like $(4, 5, 6)$ and $(9, 12, 14)$ are set as traps.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: Test Three Triples
+
+Test each set. Which are Pythagorean triples?
+
+a) $(5, 12, 13)$  b) $(6, 8, 9)$  c) $(8, 15, 17)$
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Test each set. Which are Pythagorean triples? a) $(5, 12, 13)$ b) $(6, 8, 9)$ c) $(8, 15, 17)$
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. a) $5^2 + 12^2 = 25 + 144 = 169 = 13^2$ — **yes**.
+    2. b) $6^2 + 8^2 = 36 + 64 = 100 \ne 81 = 9^2$ — **no**.
+    3. c) $8^2 + 15^2 = 64 + 225 = 289 = 17^2$ — **yes**.
+  </TabItem>
+</Tabs>
+
+### Q2: Build Two Families
+
+Scale $(5, 12, 13)$ by $2$ and by $4$, and scale $(3, 4, 5)$ by $5$. Check one of them.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Scale $(5, 12, 13)$ by $2$ and by $4$, and scale $(3, 4, 5)$ by $5$. Check one of them.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. $(5, 12, 13) \times 2 = (10, 24, 26)$.
+    2. $(5, 12, 13) \times 4 = (20, 48, 52)$.
+    3. $(3, 4, 5) \times 5 = (15, 20, 25)$.
+    4. Check $(15, 20, 25)$: $15^2 + 20^2 = 225 + 400 = 625 = 25^2$. It works.
+  </TabItem>
+</Tabs>
+
+### Q3: Sight-Recognition Drill
+
+Triple or not? No full calculation — divide out any common factor first and compare with the four base triples.
+
+a) $(14, 48, 50)$  b) $(10, 24, 26)$  c) $(12, 16, 20)$  d) $(9, 12, 14)$
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Triple or not? a) $(14, 48, 50)$ b) $(10, 24, 26)$ c) $(12, 16, 20)$ d) $(9, 12, 14)$
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. a) Divide by $2$: $(7, 24, 25)$ — **triple**.
+    2. b) Divide by $2$: $(5, 12, 13)$ — **triple**.
+    3. c) Divide by $4$: $(3, 4, 5)$ — **triple**.
+    4. d) No common factor reduces it to a base triple (it is the near-miss from Example 2) — **not a triple**.
+  </TabItem>
+</Tabs>

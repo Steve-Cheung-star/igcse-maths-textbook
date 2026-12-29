@@ -1,0 +1,118 @@
+---
+title: "8.51 Real-world right triangles"
+description: Ladders, ramps, TV sizes and guy-lines — draw the triangle first, then use Pythagoras.
+---
+
+## 1. Draw the Triangle First
+
+Real-world problems do not arrive as $a^2 + b^2 = c^2$. They arrive as a ladder against a wall, a ramp up a step, a television in a box. The first job is always the same:
+
+1. **Draw** the picture.
+2. **Label** the right angle, the hypotenuse and the side you want.
+3. **Then** write the equation.
+
+Skipping the drawing is how a ladder becomes a leg and a wall becomes the hypotenuse. Draw-then-solve, every time, before any arithmetic.
+
+---
+
+## 2. Ladders, Ramps and TVs
+
+**Ladders.** The ladder is the hypotenuse (it leans), the wall and the ground are the legs. A $13$ m ladder with its foot $5$ m from the wall reaches $12$ m up — a scaled $5$-$12$-$13$ triple, spotted on sight.
+
+**Ramps.** A ramp is the hypotenuse of a right triangle: the rise is one leg, the horizontal run is the other, and the ramp itself is the slant. A $1$ m rise over a $6$ m run gives a ramp of $\sqrt{1^2 + 6^2} = \sqrt{37} \approx 6.1$ m. Sanity-check: the ramp must be longer than the $6$ m run, and only slightly longer — $6.1$ m is plausible.
+
+**TV sizes.** A television is sold by its **diagonal** — the hypotenuse of the screen rectangle. A $55$-inch TV in $16 : 9$ format has width and height in the ratio $16 : 9$, so the screen is about $48$ inches wide and $27$ inches high. Pythagoras confirms the proportions: $48^2 + 27^2 \approx 3025 = 55^2$.
+
+**Guy-lines.** A tent pole held by a rope to a peg on the ground is the same shape again: pole, ground and rope form a right triangle, with the rope as hypotenuse.
+
+---
+
+## Worked Examples
+
+### Example 1: The $13$ m Ladder
+
+A $13$ m ladder leans against a wall, its foot $5$ m from the wall. How high up the wall does it reach?
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Draw the triangle: ladder $13$ m (hypotenuse), foot $5$ m from the wall (leg), height up the wall unknown (other leg).
+2. Recognise the triple: $5$-$12$-$13$ fits, so the height is $12$ m.
+3. Check: $5^2 + 12^2 = 25 + 144 = 169 = 13^2$. Correct.
+4. The ladder reaches $12$ m up the wall.
+</Steps>
+</details>
+
+### Example 2: A Ramp of Rise $1$ m, Run $6$ m
+
+A ramp rises $1$ m over a horizontal run of $6$ m. How long is the ramp?
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Draw the triangle: rise $1$ m and run $6$ m are the legs; the ramp is the hypotenuse.
+2. Write the equation: $1^2 + 6^2 = L^2$.
+3. Square and add: $1 + 36 = 37$, so $L^2 = 37$ and $L = \sqrt{37}$.
+4. $\sqrt{37} \approx 6.1$ m (to $1$ decimal place) — just over the $6$ m run, as expected.
+</Steps>
+</details>
+
+<Aside type="tip" title="Draw, Label, Then Solve">
+If you cannot point at the right angle and the hypotenuse on your drawing, you are not ready to calculate. Redraw first.
+</Aside>
+
+<SteveTip title="Check the Answer Makes Sense">
+A ladder cannot reach higher than its own length, a ramp must be longer than its run, and a TV diagonal must exceed its width. If your answer breaks one of these, you added when you should have subtracted.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: A Guy-Line
+
+A tent pole is $4$ m tall. A guy-line runs from the top of the pole to a peg $3$ m away from the foot of the pole. How long is the guy-line?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A tent pole is $4$ m tall. A guy-line runs from the top of the pole to a peg $3$ m away from the foot of the pole. How long is the guy-line?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. Draw the triangle: pole $4$ m and ground $3$ m are the legs; the guy-line is the hypotenuse.
+    2. $L^2 = 4^2 + 3^2 = 16 + 9 = 25$.
+    3. $L = \sqrt{25} = 5$ m.
+  </TabItem>
+</Tabs>
+
+### Q2: A Ramp and a Ladder
+
+a) A ramp rises $2$ m over a run of $6$ m. How long is the ramp? Give your answer to $1$ decimal place.
+
+b) A $10$ m ladder stands with its foot $6$ m from a wall. How high does it reach?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    a) A ramp rises $2$ m over a run of $6$ m. How long is the ramp? Give your answer to $1$ decimal place. b) A $10$ m ladder stands with its foot $6$ m from a wall. How high does it reach?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. a) Draw the triangle: $L^2 = 2^2 + 6^2 = 4 + 36 = 40$, so $L = \sqrt{40} \approx 6.3$ m.
+    2. b) Draw the triangle: ladder $10$ m is the hypotenuse, $6$ m is a leg.
+    3. $h^2 = 10^2 - 6^2 = 100 - 36 = 64$, so $h = \sqrt{64} = 8$ m.
+  </TabItem>
+</Tabs>
+
+### Q3: The $55$-inch TV (Stretch)
+
+A $55$-inch TV has a $16 : 9$ screen. Use Pythagoras to check that a screen about $48$ inches wide and $27$ inches high really does have a diagonal of about $55$ inches.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A $55$-inch TV has a $16 : 9$ screen. Use Pythagoras to check that a screen about $48$ inches wide and $27$ inches high really does have a diagonal of about $55$ inches.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. Draw the screen as a rectangle and the diagonal as the hypotenuse.
+    2. $d^2 = 48^2 + 27^2 = 2304 + 729 = 3033$.
+    3. $d = \sqrt{3033} \approx 55.1$ inches — about $55$ inches, as advertised.
+    4. The proportions are consistent: $48 : 27$ is very close to $16 : 9$ ($16 \times 3 = 48$, $9 \times 3 = 27$).
+  </TabItem>
+</Tabs>
