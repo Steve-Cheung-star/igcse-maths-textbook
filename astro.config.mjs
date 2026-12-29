@@ -135,7 +135,7 @@ export default defineConfig({
           ],
         },
         {
-          label: 'IB Mathematics AI SL',
+          label: 'IB Mathematics Applications and Interpretations SL',
           collapsed: true,
           items: [
             { label: '⭐ My Revision', link: '/ib-aisl/my-revision/' },

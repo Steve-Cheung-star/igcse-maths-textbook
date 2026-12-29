@@ -1,6 +1,6 @@
 ---
 title: 4.9 Normal Distribution
-description: Understand the properties of the normal distribution curve, apply the 68-95-99.7 rule, and perform probability and inverse normal calculations using technology for IB Maths AI SL.
+description: Understand the properties of the normal distribution curve, apply the 68-95-99.7 rule, and perform probability and inverse normal calculations using technology for IB Maths Applications and Interpretations SL.
 ---
 
 import NormalLab from '../../../../components/NormalLab.jsx';
@@ -130,10 +130,10 @@ Because the curve is symmetrical, we can split these percentages in half to find
 
 ## 3. Normal Probability Calculations
 
-While the empirical rule is useful for exact standard deviations, we need technology to find probabilities for any other value. In the IB AI SL course, you are **not required** to standardise values to the $Z$-distribution formula ($z = \frac{x - \mu}{\sigma}$). You will find all probabilities directly using your GDC.
+While the empirical rule is useful for exact standard deviations, we need technology to find probabilities for any other value. In the IB Applications and Interpretations SL course, you are **not required** to standardise values to the $Z$-distribution formula ($z = \frac{x - \mu}{\sigma}$). You will find all probabilities directly using your GDC.
 
 <Aside type="caution" title="Never Use normPdf!">
-In the IB AI SL course, we deal with continuous normal variables. The probability of getting exactly one specific value on a continuous curve (like exactly $50.00000... \text{ kg}$) is technically $0$. We are only ever interested in the **area** between two values (ranges). 
+In the IB Applications and Interpretations SL course, we deal with continuous normal variables. The probability of getting exactly one specific value on a continuous curve (like exactly $50.00000... \text{ kg}$) is technically $0$. We are only ever interested in the **area** between two values (ranges). 
 
 Therefore, **you will NEVER use `normPdf`**. Always use `normCdf`!
 </Aside>
@@ -632,7 +632,7 @@ For any percentile, always enter the percentile as a proportion into `invNorm` a
     $$
     
     <SteveTip title="Using nSolve for Unknown Parameters">
-    In the AI SL course, you do not need to standardise to $Z$-scores to find a missing mean or standard deviation. You can type the entire `normCdf` expression into `nSolve` on your GDC!
+    In the Applications and Interpretations SL course, you do not need to standardise to $Z$-scores to find a missing mean or standard deviation. You can type the entire `normCdf` expression into `nSolve` on your GDC!
     
     `nSolve(normCdf(2500, 9E99, x, 300) = 0.15, x)`
     </SteveTip>
