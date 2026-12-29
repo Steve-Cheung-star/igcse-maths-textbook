@@ -1,0 +1,114 @@
+---
+title: "3.3 Counting Through Zero: Integer Sequences"
+description: "Continue integer sequences backwards through zero into the negatives, and find predecessors and successors of any integer."
+---
+
+## Counting Back Through Zero
+
+Sequences that count backwards do not stop at zero. The number line keeps going: after $0$ comes $-1$, then $-2$, then $-3$, and so on. A sequence just keeps taking its usual step, even when that step crosses zero.
+
+First, work out the **step** — the amount subtracted at each move. In $3, 1, -1, -3, \dots$ each term is $2$ less than the one before, so the step is $-2$. Then keep applying it: $-3 - 2 = -5$, and $-5 - 2 = -7$. The pattern does not change just because the terms have gone negative.
+
+Two related words help with single steps:
+
+- The **predecessor** of a number is one less than it. The predecessor of $5$ is $4$; the predecessor of $0$ is $-1$; the predecessor of $-4$ is $-5$.
+- The **successor** of a number is one more than it. The successor of $5$ is $6$; the successor of $-1$ is $0$; the successor of $-4$ is $-3$.
+
+Every integer — positive, negative or zero — has a predecessor and a successor. Crossing zero changes nothing about the rule.
+
+---
+
+## Worked Examples
+
+### Worked Example 1: Counting Back by 2 Through Zero
+
+The sequence is $3, 1, -1, -3, \dots$ What are the next two terms?
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Find the step: $3 \to 1$ is $-2$, and $1 \to -1$ is also $-2$ (the step already crosses zero here).
+2. Keep applying the step of $-2$: $-1 - 2 = -3$, which matches the given term — good check.
+3. Next term: $-3 - 2 = -5$.
+4. Following term: $-5 - 2 = -7$.
+5. The next two terms are $-5$ and $-7$.
+</Steps>
+</details>
+
+<Aside type="tip" title="Do Not Stop at Zero">
+A common slip is to think $0$ is the end of the sequence. It is not: the step continues. In $3, 1, -1, \dots$ the step from $1$ to $-1$ passes straight through $0$ without landing on it.
+</Aside>
+
+### Worked Example 2: Counting Back by 3, and Integers Between Two Bounds
+
+a) Count back from $5$ in $3$s. Write the first six terms.  
+b) List all integers $x$ with $-2 < x < 2$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. For part a), the step is $-3$. Starting at $5$: $5 - 3 = 2$.
+2. Continue: $2 - 3 = -1$, then $-1 - 3 = -4$, then $-4 - 3 = -7$.
+3. Continue once more: $-7 - 3 = -10$. The first six terms are $5, 2, -1, -4, -7, -10$.
+4. For part b), the inequality is strict: $x$ must be **greater than** $-2$ and **less than** $2$, so $-2$ and $2$ themselves are excluded.
+5. The integers strictly between $-2$ and $2$ are $-1$, $0$ and $1$.
+</Steps>
+</details>
+
+<SteveTip title="Check the First Step">
+If your step does not reproduce the given terms, stop and re-check the step before continuing. The step is the whole sequence.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: Continue the Sequences
+<Tabs>
+  <TabItem label="📝 Question">
+    Write the next two terms in each sequence:
+
+    a) $4, 2, 0, -2, \dots$  
+    b) $6, 3, 0, -3, \dots$  
+    c) $7, 4, 1, -2, \dots$  
+    d) $-1, -3, -5, \dots$
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) Step $-2$: $-4$, $-6$  
+    b) Step $-3$: $-6$, $-9$  
+    c) Step $-3$: $-5$, $-8$  
+    d) Step $-2$: $-7$, $-9$
+  </TabItem>
+</Tabs>
+
+### Q2: Between, Predecessor and Successor
+<Tabs>
+  <TabItem label="📝 Question">
+    a) List all integers strictly between $-3$ and $1$.  
+    b) Give the predecessor of $-4$ and the successor of $-4$.  
+    c) Give the predecessor of $0$ and the successor of $-1$.  
+    d) List all integers $x$ with $-5 < x < -1$.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) $-2$, $-1$, $0$ (excluding the bounds $-3$ and $1$)  
+    b) Predecessor of $-4$ is $-5$; successor of $-4$ is $-3$  
+    c) Predecessor of $0$ is $-1$; successor of $-1$ is $0$  
+    d) $-4$, $-3$, $-2$ (excluding $-5$ and $-1$)
+  </TabItem>
+</Tabs>
+
+### Q3: Counting Back in Different Steps
+<Tabs>
+  <TabItem label="📝 Question">
+    a) Count back from $4$ in $2$s. Write six terms.  
+    b) Count back from $8$ in $4$s. Write five terms.  
+    c) The sequence $5, \ ?, -3, -7, \dots$ has a constant step. Find the missing term and the step.  
+    d) Write a sequence of five terms counting back from $-1$ in $2$s.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) $4, 2, 0, -2, -4, -6$  
+    b) $8, 4, 0, -4, -8$  
+    c) Step: $-3 \to -7$ is $-4$, so the step is $-4$. Missing term: $5 - 4 = 1$.  
+    d) $-1, -3, -5, -7, -9$
+  </TabItem>
+</Tabs>

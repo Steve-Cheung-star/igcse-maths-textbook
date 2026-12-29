@@ -1,0 +1,144 @@
+---
+title: "3.10 Multi-step contexts: money, temperatures and depth"
+description: Choose the right operation in multi-step money, temperature and depth problems, and interpret the final position.
+---
+
+## Multi-step contexts: money, temperatures and depth
+
+Real problems rarely stop after one step. A bank balance changes several times, a submarine rises and then dives, and a temperature moves up and down through the day. The numbers are not the hard part — deciding what each change does to the position is.
+
+### 1. Give every change a sign
+
+Before you calculate, label each change:
+
+* **Money:** deposit or pay-in is $+$. Withdrawal, spending, or a standing order is $-$.
+* **Temperature:** rising is $+$. Falling is $-$.
+* **Depth and height:** rising or moving up is $+$. Diving, sinking, or moving down is $-$.
+
+The starting value is your first position. Then update the position after each change, in the order the events happen.
+
+### 2. Interpret the final position
+
+A final answer is not finished until you can say what it means:
+
+* $-12$ in the bank means an overdraft of $£12$; $+3$ means $£3$ in credit.
+* $-53$ m means $53$ m below sea level.
+* $-6^{\circ}\text{C}$ means $6$ degrees below freezing.
+
+Watch out: a change can cross zero. Starting at $-4^{\circ}\text{C}$ and rising by $9^{\circ}\text{C}$ gives $-4 + 9 = 5^{\circ}\text{C}$ — the temperature ends up above zero, not at $-13^{\circ}\text{C}$.
+
+<Aside type="caution" title="Choose the Operation First">
+Do not start calculating until you can point to each event and say "that adds" or "that subtracts". Most multi-step errors are wrong operations, not wrong arithmetic.
+</Aside>
+
+---
+
+## Worked Examples
+
+### Example 1: Bank Account — Overdraft, Deposit, Standing Order
+
+A bank balance is $£12$ overdraft. A deposit of $£45$ is made, then a standing order of $-£30$ is paid. What is the final balance?
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Write the starting position as a negative: $-12$. An overdraft means owing money.
+2. A deposit adds money: $-12 + 45 = 33$.
+3. A standing order of $-£30$ subtracts money: $33 - 30 = 3$.
+4. The final balance is $£3$ — in credit, not in overdraft.
+</Steps>
+</details>
+
+### Example 2: Submarine — Rising, Then Diving
+
+A submarine is at $-40$ m. It rises $15$ m, then dives $28$ m. What is its final depth?
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Start at $-40$ m. Rises means moving up, so add: $-40 + 15 = -25$.
+2. Dives means moving down, so subtract: $-25 - 28 = -53$.
+3. The submarine is at $-53$ m, $53$ m below sea level.
+</Steps>
+</details>
+
+<SteveTip title="Update After Every Event">
+Keep a running position: $-40 \rightarrow -25 \rightarrow -53$. If one step is wrong, you can find it immediately instead of untangling a single long calculation.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: Temperature Through the Day
+
+Find the final temperature in each case. State what the answer means.
+
+a) At 6 a.m. the temperature is $-4^{\circ}\text{C}$. It rises by $9^{\circ}\text{C}$ by noon, then falls by $11^{\circ}\text{C}$ by midnight.
+
+b) At 6 a.m. the temperature is $-6^{\circ}\text{C}$. It rises by $12^{\circ}\text{C}$ by noon, then falls by $8^{\circ}\text{C}$ by midnight.
+
+c) At 6 a.m. the temperature is $3^{\circ}\text{C}$. It falls by $7^{\circ}\text{C}$ by noon, then rises by $5^{\circ}\text{C}$ by midnight.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Find the final temperature in each case. State what the answer means.
+
+    a) At 6 a.m. the temperature is $-4^{\circ}\text{C}$. It rises by $9^{\circ}\text{C}$ by noon, then falls by $11^{\circ}\text{C}$ by midnight.
+
+    b) At 6 a.m. the temperature is $-6^{\circ}\text{C}$. It rises by $12^{\circ}\text{C}$ by noon, then falls by $8^{\circ}\text{C}$ by midnight.
+
+    c) At 6 a.m. the temperature is $3^{\circ}\text{C}$. It falls by $7^{\circ}\text{C}$ by noon, then rises by $5^{\circ}\text{C}$ by midnight.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) $-4 + 9 = 5$, then $5 - 11 = -6$. Final temperature: $-6^{\circ}\text{C}$, below freezing.
+
+    b) $-6 + 12 = 6$, then $6 - 8 = -2$. Final temperature: $-2^{\circ}\text{C}$, below freezing.
+
+    c) $3 - 7 = -4$, then $-4 + 5 = 1$. Final temperature: $1^{\circ}\text{C}$, just above freezing.
+  </TabItem>
+</Tabs>
+
+### Q2: Money and Depth
+
+a) A bank balance is $-18$. A deposit of $60$ is made, then a standing order of $-25$ is paid. What is the final balance?
+
+b) A submarine is at $-25$ m. It rises $18$ m, then dives $22$ m. What is its final depth?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    a) A bank balance is $-18$. A deposit of $60$ is made, then a standing order of $-25$ is paid. What is the final balance?
+
+    b) A submarine is at $-25$ m. It rises $18$ m, then dives $22$ m. What is its final depth?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) $-18 + 60 = 42$, then $42 - 25 = 17$. Final balance: $17$, in credit.
+
+    b) $-25 + 18 = -7$, then $-7 - 22 = -29$. Final depth: $-29$ m, $29$ m below sea level.
+  </TabItem>
+</Tabs>
+
+### Q3: Three Changes, One Final Position
+
+a) A shop is $£40$ in debt, gains $£75$, then spends $£20$. What is its final amount?
+
+b) A diver is at $-10$ m, dives $6$ m further, then rises $9$ m. What is the diver's final depth?
+
+c) A temperature starts at $-2^{\circ}\text{C}$, rises by $7^{\circ}\text{C}$, then falls by $10^{\circ}\text{C}$. What is the final temperature?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    a) A shop is $£40$ in debt, gains $£75$, then spends $£20$. What is its final amount?
+
+    b) A diver is at $-10$ m, dives $6$ m further, then rises $9$ m. What is the diver's final depth?
+
+    c) A temperature starts at $-2^{\circ}\text{C}$, rises by $7^{\circ}\text{C}$, then falls by $10^{\circ}\text{C}$. What is the final temperature?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. a) $-40 + 75 = 35$, then $35 - 20 = 15$. Final amount: $£15$.
+    2. b) $-10 - 6 = -16$, then $-16 + 9 = -7$. Final depth: $-7$ m.
+    3. c) $-2 + 7 = 5$, then $5 - 10 = -5$. Final temperature: $-5^{\circ}\text{C}$.
+    </Steps>
+  </TabItem>
+</Tabs>
