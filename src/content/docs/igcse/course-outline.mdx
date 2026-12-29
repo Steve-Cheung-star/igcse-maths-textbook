@@ -97,7 +97,7 @@ import { Card, CardGrid } from '@astrojs/starlight/components';
     }
   `}</style>
 
-  <svg viewBox="0 0 240 2760" class="w-full h-auto font-sans overflow-visible">
+  <svg className="fig" viewBox="0 0 240 2760">
     {/* Background tracks (Rendered dynamically by JS) */}
     {Array.from({ length: 22 }).map((_, i) => <g key={`bg-${i}`} id={`track-bg-${i}`}></g>)}
     {Array.from({ length: 22 }).map((_, i) => <g key={`prog-${i}`} id={`track-prog-${i}`}></g>)}

@@ -19,7 +19,7 @@ To find the distance between two points, we don't need a ruler—we need **Pytha
 If you draw a right-angled triangle between your two points, the horizontal distance is your "run", the vertical distance is your "rise", and the line segment itself is the **hypotenuse**.
 
 <div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0', verticalAlign: 'middle' }}>
-  <svg viewBox="0 0 400 350" width="100%" maxWidth="450px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', overflow: 'hidden' }}>
+  <svg className="fig" viewBox="0 0 400 350">
     <g stroke="#e2e8f0" stroke-width="1">
       {Array.from({ length: 9 }, (_, i) => (
         <g key={i}>
@@ -208,7 +208,7 @@ A common exam question gives you one endpoint and the midpoint, and asks you to 
 **Question:** The midpoint of a segment $AB$ is $M(4, 3)$. If $A$ is $(1, 7)$, find the coordinates of $B$.
 
 <div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0', verticalAlign: 'middle' }}>
-  <svg viewBox="0 0 400 300" width="100%" maxWidth="450px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', overflow: 'hidden' }}>
+  <svg className="fig" viewBox="0 0 400 300">
     <rect width="400" height="300" fill="#f8fafc" />
     <line x1="80" y1="50" x2="320" y2="250" stroke="#3b82f6" stroke-width="4" />
     <path d="M 80 50 L 200 50 L 200 150" fill="none" stroke="#10b981" stroke-width="2" stroke-dasharray="6 6" marker-end="url(#arrow)" />
@@ -269,7 +269,7 @@ If you prefer formulas, set up the midpoint formula with point $B$ as unknown $(
 Sometimes you need to find a specific point $P$ that divides a line segment $AB$ into a specific ratio, like $2:3$, rather than just splitting it exactly in half ($1:1$). 
 
 <div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0', verticalAlign: 'middle' }}>
-  <svg viewBox="0 0 400 200" width="100%" maxWidth="450px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', overflow: 'hidden' }}>
+  <svg className="fig" viewBox="0 0 400 200">
     <line x1="50" y1="150" x2="350" y2="50" stroke="#94a3b8" stroke-width="4" />
     <line x1="50" y1="150" x2="170" y2="110" stroke="#ef4444" stroke-width="4" />
     <line x1="170" y1="110" x2="350" y2="50" stroke="#3b82f6" stroke-width="4" />

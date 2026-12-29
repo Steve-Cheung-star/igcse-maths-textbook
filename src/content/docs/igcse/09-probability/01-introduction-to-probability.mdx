@@ -16,8 +16,8 @@ Probabilities always exist on a scale from **0 to 1**.
 * **0.5** means there is an **even chance** (a 50/50 probability).
 </Aside>
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 400 120" width="100%" maxWidth="500px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 400 120">
     {/* Main Line */}
     <line x1="40" y1="50" x2="360" y2="50" stroke="#1e293b" stroke-width="3" />
     
@@ -105,8 +105,8 @@ Information for these calculations can be presented to you in plain text, in **f
 ### Using Venn Diagrams for Probability
 When using a Venn diagram, the "total number of possible outcomes" is the sum of all the numbers (or frequencies) inside the entire Universal Set ($U$).
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 300 200" width="100%" maxWidth="400px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 300 200">
     {/* Universal Set Rectangle */}
     <rect x="10" y="10" width="280" height="180" fill="none" stroke="#1e293b" stroke-width="2" />
     <text x="20" y="30" font-weight="bold" fill="#1e293b" font-size="16">U</text>
@@ -211,8 +211,8 @@ Probability questions often use frequency tables to summarize data. You must fir
 
 Visualizing identical objects in a container is a classic probability scenario.
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 200 250" style={{ width: '100%', maxWidth: '400px', background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', padding: '1rem' }}>    {/* Bag Outline */}
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 200 250">    {/* Bag Outline */}
     <path d="M 40 50 Q 100 80 160 50 L 180 220 Q 100 250 20 220 Z" fill="none" stroke="#64748b" stroke-width="4" stroke-linejoin="round"/>
     <ellipse cx="100" cy="50" rx="60" ry="15" fill="none" stroke="#64748b" stroke-width="4"/>
     
@@ -354,8 +354,8 @@ Visualizing identical objects in a container is a classic probability scenario.
   <TabItem label="📝 Question 4: Spinner Probabilities">
     A fair spinner is divided into 8 equal sections. The sections are coloured Red, Blue, Green, and Yellow as shown.
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-      <svg viewBox="-100 -100 200 200" width="100%" maxWidth="250px" style={{ background: '#f8fafc', borderRadius: '50%', border: '2px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="-100 -100 200 200">
         {/* 8 Sections of the Spinner */}
         <path d="M 0 0 L 0 -100 A 100 100 0 0 1 70.7 -70.7 Z" fill="#ef4444" stroke="#1e293b" stroke-width="2" />
         <path d="M 0 0 L 70.7 -70.7 A 100 100 0 0 1 100 0 Z" fill="#3b82f6" stroke="#1e293b" stroke-width="2" />

@@ -45,8 +45,8 @@ Vectors can be written in three ways:
 
 
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="-20 -20 240 240" width="100%" maxWidth="400px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="-20 -20 240 240">
     <g stroke="#e2e8f0" stroke-width="1">
       {/* Horizontal grid lines */}
       {Array.from({length: 13}).map((_, i) => <line key={`x-${i}`} x1="-20" y1={-20 + i*20} x2="220" y2={-20 + i*20} />)}
@@ -113,8 +113,8 @@ $$
 
 </details>
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="-100 -60 260 180" width="100%" maxWidth="500px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="-100 -60 260 180">
     <g stroke="#e2e8f0" stroke-width="1">
        {/* Horizontal grid lines */}
        {Array.from({length: 10}).map((_, i) => <line key={`x-${i}`} x1="-100" y1={-60 + i*20} x2="160" y2={-60 + i*20} />)}
@@ -210,8 +210,8 @@ To subtract a vector, you add its negative. So, $\mathbf{p} - \mathbf{q}$ is ide
 
 [Image illustrating the head-to-tail method for geometric vector addition and subtraction]
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="-20 -20 300 180" width="100%" maxWidth="500px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="-20 -20 300 180">
     <g stroke="#e2e8f0" stroke-width="1">
        {/* Horizontal grid lines */}
        {Array.from({length: 10}).map((_, i) => <line key={`x-${i}`} x1="-20" y1={-20 + i*20} x2="280" y2={-20 + i*20} />)}
@@ -280,8 +280,8 @@ To subtract a vector, you add its negative. So, $\mathbf{p} - \mathbf{q}$ is ide
   <TabItem label="📝 Question 1: Extracting Vectors">
     Points $A$ and $B$ are shown on a grid. $A$ is at $(1, 2)$ and $B$ is at $(7, 10)$.
     
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-      <svg viewBox="-20 -20 220 240" width="100%" maxWidth="300px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="-20 -20 220 240">
         <g stroke="#e2e8f0" stroke-width="1">
           {Array.from({length: 12}).map((_, i) => <line key={`x-${i}`} x1="-20" y1={-20 + i*20} x2="200" y2={-20 + i*20} />)}
           {Array.from({length: 11}).map((_, i) => <line key={`y-${i}`} x1={-20 + i*20} y1="-20" x2={-20 + i*20} y2="220" />)}
@@ -401,8 +401,8 @@ To subtract a vector, you add its negative. So, $\mathbf{p} - \mathbf{q}$ is ide
   <TabItem label="📝 Question 4: Geometric Vector Addition">
     Two vectors, $\mathbf{m}$ and $\mathbf{n}$, are drawn on a grid.
     
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-      <svg viewBox="-20 -20 220 180" width="100%" maxWidth="350px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="-20 -20 220 180">
         <g stroke="#e2e8f0" stroke-width="1">
           {Array.from({length: 10}).map((_, i) => <line key={`x-${i}`} x1="-20" y1={-20 + i*20} x2="200" y2={-20 + i*20} />)}
           {Array.from({length: 12}).map((_, i) => <line key={`y-${i}`} x1={-20 + i*20} y1="-20" x2={-20 + i*20} y2="160" />)}

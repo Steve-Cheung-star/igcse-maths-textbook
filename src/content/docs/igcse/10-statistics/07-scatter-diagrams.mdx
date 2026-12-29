@@ -18,8 +18,8 @@ When we want to see if there is a relationship between two different variables (
 
 **Correlation** describes the type of relationship between the two variables. When you plot your points, the overall pattern they make tells you the correlation.
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 600 200" width="100%" max-width="600px" style={{ background: 'transparent', borderRadius: '8px', border: '1px solid #e2e8f0', fontFamily: 'sans-serif' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 600 200">
     {/* Panel 1: Positive */}
     <g transform="translate(10, 10)">
       <rect x="0" y="0" width="180" height="150" fill="transparent" stroke="#cbd5e1" stroke-width="1" />
@@ -98,8 +98,8 @@ A teacher plots the Maths and Physics test scores (out of 100) for 5 students. L
 * There are $10$ small squares between them.
 * Therefore, **1 small square = 2 units**.
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 350 320" width="100%" max-width="400px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', fontFamily: 'sans-serif' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 350 320">
     <defs>
       <pattern id="smallGrid_before" width="5" height="5" patternUnits="userSpaceOnUse" x="50" y="10">
         <path d="M 5 0 L 0 0 0 5" fill="none" stroke="#e2e8f0" stroke-width="0.75" />
@@ -147,8 +147,8 @@ Two students were absent and took the tests at a later date. Their scores were:
 
   Here is the updated diagram with the two new points plotted perfectly in red:
 
-  <div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-    <svg viewBox="0 0 350 320" width="100%" max-width="400px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', fontFamily: 'sans-serif' }}>
+  <div className="fig-wrap">
+    <svg className="fig" viewBox="0 0 350 320">
       <defs>
         <pattern id="smallGrid_after" width="5" height="5" patternUnits="userSpaceOnUse" x="50" y="10">
           <path d="M 5 0 L 0 0 0 5" fill="none" stroke="#e2e8f0" stroke-width="0.75" />
@@ -289,8 +289,8 @@ d) Is this prediction valid? Explain your reasoning.
     
     Explain how you would locate the exact positions for Tree G and Tree H on the grid provided below, noting that some points fall perfectly between the grid lines.
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-      <svg viewBox="0 0 380 320" width="100%" maxWidth="450px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', fontFamily: 'sans-serif' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 380 320">
         <defs>
           <pattern id="q1_smallGrid" width="5" height="5" patternUnits="userSpaceOnUse" x="50" y="20">
             <path d="M 5 0 L 0 0 0 5" fill="none" stroke="#e2e8f0" stroke-width="0.75" />
@@ -342,8 +342,8 @@ d) Is this prediction valid? Explain your reasoning.
          * Divide the Y-value by the Y-scale: $142.5 \div 5 = 28.5$. Move **28 and a half squares up**. This point sits perfectly on the halfway line between two small grid lines!
     </Steps>
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-      <svg viewBox="0 0 380 320" width="100%" maxWidth="450px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', fontFamily: 'sans-serif' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 380 320">
         <defs>
           <pattern id="q1_sol_smallGrid" width="5" height="5" patternUnits="userSpaceOnUse" x="50" y="20">
             <path d="M 5 0 L 0 0 0 5" fill="none" stroke="#e2e8f0" stroke-width="0.75" />
@@ -405,8 +405,8 @@ d) Is this prediction valid? Explain your reasoning.
        
        Explain how you would plot Apt M and Apt N on the grid.
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-      <svg viewBox="0 0 380 320" width="100%" maxWidth="450px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', fontFamily: 'sans-serif' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 380 320">
         <defs>
           <pattern id="q2_smallGrid" width="5" height="5" patternUnits="userSpaceOnUse" x="50" y="20">
             <path d="M 5 0 L 0 0 0 5" fill="none" stroke="#e2e8f0" stroke-width="0.75" />
@@ -478,8 +478,8 @@ d) Is this prediction valid? Explain your reasoning.
     
     c) Draw a single, straight line of best fit by eye, ensuring it follows the strict rules for the exam.
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-      <svg viewBox="0 0 380 320" width="100%" maxWidth="450px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', fontFamily: 'sans-serif' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 380 320">
         <defs>
           <pattern id="q3_smallGrid" width="10" height="10" patternUnits="userSpaceOnUse" x="50" y="20">
             <path d="M 10 0 L 0 0 0 10" fill="none" stroke="#e2e8f0" stroke-width="0.75" />
@@ -533,8 +533,8 @@ d) Is this prediction valid? Explain your reasoning.
       2. Draw a ruled line of best fit that directly intersects the mean point and balances the other points around it.
     </Steps>
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-      <svg viewBox="0 0 380 320" width="100%" maxWidth="450px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', fontFamily: 'sans-serif' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 380 320">
         <defs>
           <pattern id="q3_sol_smallGrid" width="10" height="10" patternUnits="userSpaceOnUse" x="50" y="20">
             <path d="M 10 0 L 0 0 0 10" fill="none" stroke="#e2e8f0" stroke-width="0.75" />
@@ -648,8 +648,8 @@ d) Is this prediction valid? Explain your reasoning.
     
     c) Suggest a real-world reason why this specific point might be an outlier.
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-      <svg viewBox="0 0 380 320" width="100%" maxWidth="450px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', fontFamily: 'sans-serif' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 380 320">
         <defs>
           <pattern id="q6_smallGrid" width="5" height="5" patternUnits="userSpaceOnUse" x="50" y="20">
             <path d="M 5 0 L 0 0 0 5" fill="none" stroke="#e2e8f0" stroke-width="0.75" />
@@ -718,8 +718,8 @@ d) Is this prediction valid? Explain your reasoning.
     
     Use the line of best fit to estimate their Chemistry score. Read the graph carefully.
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-      <svg viewBox="0 0 380 320" width="100%" maxWidth="450px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', fontFamily: 'sans-serif' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 380 320">
         <defs>
           <pattern id="q7_smallGrid" width="10" height="10" patternUnits="userSpaceOnUse" x="50" y="20">
             <path d="M 10 0 L 0 0 0 10" fill="none" stroke="#e2e8f0" stroke-width="0.75" />
@@ -821,8 +821,8 @@ d) Is this prediction valid? Explain your reasoning.
     
     e) Is your estimate in part (d) reliable? Justify your answer.
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-      <svg viewBox="0 0 380 420" width="100%" maxWidth="450px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', fontFamily: 'sans-serif' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 380 420">
         <defs>
           <pattern id="q11_smallGrid" width="5" height="5" patternUnits="userSpaceOnUse" x="50" y="50">
             <path d="M 5 0 L 0 0 0 5" fill="none" stroke="#e2e8f0" stroke-width="0.75" />
@@ -902,8 +902,8 @@ d) Is this prediction valid? Explain your reasoning.
       2. **Reason:** The heating time $x = 2.1$ falls comfortably within our collected data range ($0.3$ to $2.925$). This is an example of **interpolation**.
     </Steps>
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-      <svg viewBox="0 0 380 420" width="100%" maxWidth="450px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', fontFamily: 'sans-serif' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 380 420">
         <defs>
           <pattern id="q11_sol_smallGrid" width="5" height="5" patternUnits="userSpaceOnUse" x="50" y="50">
             <path d="M 5 0 L 0 0 0 5" fill="none" stroke="#e2e8f0" stroke-width="0.75" />

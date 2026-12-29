@@ -35,8 +35,8 @@ In IGCSE exams, similar triangles usually appear in one of two formats: the **Ne
 #### Configuration A: The Nested Triangle
 Here, a smaller triangle is drawn inside a larger one by drawing a line parallel to the base. 
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 400 300" style={{ width: '100%', maxWidth: '400px', background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 400 300">
     {/* Large Triangle ABC */}
     <polygon points="200,40 50,250 350,250" fill="none" stroke="#1e293b" stroke-width="2" />
     
@@ -71,8 +71,8 @@ Triangle $ADE$ is similar to triangle $ABC$ (AA Similarity) because:
 #### Configuration B: The Hourglass (Bowtie)
 Here, two parallel lines form the bases, and the sides cross over each other, creating vertically opposite triangles. 
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 400 350" style={{ width: '100%', maxWidth: '400px', background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 400 350">
     {/* Triangle Top */}
     <polygon points="100,50 300,50 200,150" fill="none" stroke="#1e293b" stroke-width="2" />
     {/* Triangle Bottom */}
@@ -188,8 +188,8 @@ When two solids are mathematically similar, their measurements scale based on th
 
 If you double the sides of a square (LSF = 2), the area does not just double; it becomes 4 times larger! Let's visualize an LSF of 3.
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 350 160" style={{ width: '100%', maxWidth: '400px', background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 350 160">
     {/* Small Square */}
     <rect x="40" y="60" width="40" height="40" fill="#bfdbfe" stroke="#3b82f6" stroke-width="2" />
     <text x="60" y="50" font-size="14" font-weight="bold" text-anchor="middle" fill="#1e293b">1 × 1</text>
@@ -274,7 +274,7 @@ In Extended math, similarity problems often intersect with solving quadratics an
 
 <div style={{ display: 'flex', gap: '2rem', justifyContent: 'center', margin: '2rem 0', flexWrap: 'wrap', alignItems: 'flex-end' }}>
   {/* Small Jelly */}
-  <svg viewBox="0 0 200 200" style={{ width: '100%', maxWidth: '150px', background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', padding: '1rem' }}>
+  <svg className="fig" viewBox="0 0 200 200">
     <path d="M 50 140 Q 50 80 100 80 Q 150 80 150 140 C 150 160 130 170 100 170 C 70 170 50 160 50 140 Z" fill="#f472b6" stroke="#db2777" stroke-width="4" />
     <circle cx="85" cy="115" r="6" fill="#fff" />
     <circle cx="115" cy="115" r="6" fill="#fff" />
@@ -286,7 +286,7 @@ In Extended math, similarity problems often intersect with solving quadratics an
   </svg>
   
   {/* Large Jelly */}
-  <svg viewBox="0 0 200 200" style={{ width: '100%', maxWidth: '220px', background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', padding: '1rem' }}>
+  <svg className="fig" viewBox="0 0 200 200">
     <path d="M 30 140 Q 30 50 100 50 Q 170 50 170 140 C 170 170 140 180 100 180 C 60 180 30 170 30 140 Z" fill="#f472b6" stroke="#db2777" stroke-width="4" />
     <circle cx="75" cy="105" r="10" fill="#fff" />
     <circle cx="125" cy="105" r="10" fill="#fff" />
@@ -378,8 +378,8 @@ Try these practice questions on your own before checking the solutions. Use the 
   <TabItem label="📝 Question 1: Scale Factor Foundations">
     Two mathematically similar rectangles, Shape A and Shape B, are drawn on a grid.
     
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1.5rem 0' }}>
-      <svg viewBox="0 0 300 200" style={{ width: '100%', maxWidth: '350px', background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 300 200">
         {/* Grid Loop */}
         {Array.from({ length: 16 }).map((_, i) => (
           <line key={`v-${i}`} x1={i * 20} y1="0" x2={i * 20} y2="200" stroke="#e2e8f0" strokeWidth="1" />
@@ -437,8 +437,8 @@ Try these practice questions on your own before checking the solutions. Use the 
     In triangle $PQR$, a line $ST$ is drawn parallel to the base $QR$, creating a smaller triangle $PST$.
     The length of $PS$ is $6$ cm and $SQ$ is $3$ cm. The length of $ST$ is $8$ cm.
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1.5rem 0' }}>
-      <svg viewBox="0 0 350 250" style={{ width: '100%', maxWidth: '400px', background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 350 250">
         <g>
           {/* Main Triangle */}
           <polygon points="175,30 70,210 280,210" fill="none" stroke="#1e293b" strokeWidth="2" />
@@ -507,8 +507,8 @@ Try these practice questions on your own before checking the solutions. Use the 
     $AB = 5$ cm and $CD = 15$ cm.   
     The side $AE = x + 1$ corresponds to the side $CE = 4x - 1$.
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1.5rem 0' }}>
-      <svg viewBox="0 0 400 350" style={{ width: '100%', maxWidth: '350px', background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 400 350">
         <g>
           {/* Top Triangle ABE */}
           <polygon points="150,100 250,100 200,150" fill="none" stroke="#1e293b" strokeWidth="2" />
@@ -703,14 +703,14 @@ Try these practice questions on your own before checking the solutions. Use the 
     Two mathematically similar cylinders have radii of $3$ cm and $12$ cm.
 
     <div style={{ display: 'flex', justifyContent: 'center', gap: '2rem', margin: '1.5rem 0', alignItems: 'flex-end' }}>
-      <svg viewBox="0 0 100 150" style={{ width: '100%', maxWidth: '100px', background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', padding: '1rem' }}>
+      <svg className="fig" viewBox="0 0 100 150">
         {/* Small Cylinder */}
         <ellipse cx="50" cy="30" rx="30" ry="10" fill="#bfdbfe" stroke="#3b82f6" strokeWidth="2" />
         <path d="M 20 30 L 20 120 A 30 10 0 0 0 80 120 L 80 30" fill="#bfdbfe" stroke="#3b82f6" strokeWidth="2" />
         <line x1="50" y1="30" x2="80" y2="30" stroke="#1e293b" strokeWidth="1.5" strokeDasharray="3,3" />
         <text x="65" y="25" fontSize="12" fill="#1e293b" textAnchor="middle">3</text>
       </svg>
-      <svg viewBox="0 0 200 250" style={{ width: '100%', maxWidth: '200px', background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', padding: '1rem' }}>
+      <svg className="fig" viewBox="0 0 200 250">
         {/* Large Cylinder */}
         <ellipse cx="100" cy="50" rx="80" ry="20" fill="#bbf7d0" stroke="#22c55e" strokeWidth="2" />
         <path d="M 20 50 L 20 200 A 80 20 0 0 0 180 200 L 180 50" fill="#bbf7d0" stroke="#22c55e" strokeWidth="2" />

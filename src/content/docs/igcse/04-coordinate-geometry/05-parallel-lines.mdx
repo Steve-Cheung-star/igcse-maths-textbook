@@ -11,7 +11,7 @@ import PerpendicularLab from '../../../../components/PerpendicularLab.jsx';
 When two straight lines are **parallel**, they travel in the exact same direction and will never intersect, no matter how far you extend them. 
 
 <div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0', verticalAlign: 'middle' }}>
-  <svg viewBox="0 0 400 300" width="100%" maxWidth="450px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', overflow: 'hidden' }}>
+  <svg className="fig" viewBox="0 0 400 300">
     {/* Grid Lines */}
     <g stroke="#e2e8f0" stroke-width="1">
       {Array.from({ length: 16 }, (_, i) => (
@@ -391,8 +391,8 @@ If you remember the **point-gradient formula** ($y - y_1 = m(x - x_1)$), finding
   <TabItem label="📝 Question 6: Visualizing Parallel Lines">
     The graph below displays a solid blue line $L_1$ with the equation $y = 2x + 1$. We want to find the equation of a new dashed line $L_2$ that is parallel to $L_1$ and passes through the point $P(1, -2)$.
     
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1.5rem 0' }}>
-      <svg viewBox="0 0 300 300" width="100%" maxWidth="400px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 300 300">
         {/* Grid */}
         <g stroke="#e2e8f0" stroke-width="1">
           {Array.from({ length: 15 }, (_, i) => (

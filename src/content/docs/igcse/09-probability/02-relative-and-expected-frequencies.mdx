@@ -38,8 +38,8 @@ If you flip a coin 10 times, you might get 8 Heads. The relative frequency (0.8)
 In exams, if you are asked how to make an experimental estimate more reliable, the answer is always: **"Perform more trials"** or **"Repeat the experiment more times."**
 </SteveTip>
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="-60 -30 520 290" width="100%" maxWidth="500px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="-60 -30 520 290">
     <g stroke="#e2e8f0" stroke-width="1">
       {/* Horizontal grid lines */}
       {Array.from({length: 11}).map((_, i) => <line key={`x-${i}`} x1="0" y1={i*20} x2="360" y2={i*20} />)}
@@ -99,8 +99,8 @@ How do we test for bias? We use relative frequency! If we roll a dice 600 times,
 
 
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 400 200" width="100%" maxWidth="500px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 400 200">
     {/* Fair Spinner */}
     <g transform="translate(100, 100)">
       <circle cx="0" cy="0" r="70" fill="#fff" stroke="#1e293b" stroke-width="3" />

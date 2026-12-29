@@ -55,7 +55,7 @@ When comparing two different groups (e.g., Boys and Girls), we use more advanced
 * **Composite (Stacked) Bar Chart:** Stacks the bars on top of each other. Excellent for showing the *total* frequency while still showing the breakdown.
 
 <div style={{ display: 'flex', justifyContent: 'center', gap: '2rem', flexWrap: 'wrap', margin: '2rem 0' }}>
-  <svg viewBox="0 0 500 300" width="100%" maxWidth="450px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+  <svg className="fig" viewBox="0 0 500 300">
     {/* Simple Bar Chart */}
     <g stroke="#e2e8f0" stroke-width="1">
       {Array.from({ length: 6 }, (_, i) => (
@@ -93,7 +93,7 @@ When comparing two different groups (e.g., Boys and Girls), we use more advanced
     <text x="250" y="25" font-size="14" font-weight="bold" fill="#334155" font-family="sans-serif" text-anchor="middle">Simple Bar Chart</text>
   </svg>
 
-  <svg viewBox="0 0 500 300" width="100%" maxWidth="450px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+  <svg className="fig" viewBox="0 0 500 300">
     {/* Stacked Bar Chart */}
     <g stroke="#e2e8f0" stroke-width="1">
       {Array.from({ length: 6 }, (_, i) => (
@@ -171,8 +171,8 @@ $$
 
   *(Always check that your angles add up to exactly **360°**!)*
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 400 400" width="100%" maxWidth="400px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', fontFamily: 'sans-serif' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 400 400">
     {/* Background Circle */}
     <circle cx="200" cy="200" r="150" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2" />
     
@@ -224,8 +224,8 @@ If a full symbol represents 4 units, then half a symbol represents 2 units, and 
 <details className="styled-details">
   <summary><strong>View Pictogram</strong></summary>
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 500 230" width="100%" maxWidth="500px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', fontFamily: 'sans-serif' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 500 230">
     <defs>
       {/* Quarter clip (Top-left quadrant) */}
       <clipPath id="c1"><rect x="0" y="0" width="10" height="10" /></clipPath>
@@ -566,8 +566,8 @@ When asked for the mode, students often just write down the leaf. If the most co
   <TabItem label="📝 Q8: Dual Bar Chart Interpretation">
     A survey asked students in Year 10 and Year 11 about their preferred mode of transport to school. The dual bar chart below shows the results.
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1.5rem 0' }}>
-      <svg viewBox="0 0 400 250" width="100%" maxWidth="400px" style={{ background: '#ffffff', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 400 250">
         <g stroke="#e2e8f0" stroke-width="1">
           {Array.from({ length: 6 }, (_, i) => (
             <line key={'grid'+i} x1="40" y1={200 - i*30} x2="380" y2={200 - i*30} />

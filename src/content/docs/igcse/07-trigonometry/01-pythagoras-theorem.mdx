@@ -31,8 +31,8 @@ Before moving to complex shapes or coordinate grids, you must master the two bas
 ### Example 1a: Finding the Hypotenuse
 If you know the two shorter sides, you square them, add them together, and then square root the result to find the hypotenuse.
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 250 200" width="100%" maxWidth="250px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 250 200">
     {/* Fill */}
     <polygon points="50,150 170,150 50,50" fill="#dbeafe" />
     
@@ -73,8 +73,8 @@ If you know the two shorter sides, you square them, add them together, and then 
 ### Example 1b: Finding a Shorter Side (A Leg)
 If you already know the hypotenuse and one shorter side, you must **subtract** the squares instead of adding them.
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 250 200" width="100%" maxWidth="250px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 250 200">
     {/* Fill */}
     <polygon points="50,150 200,150 200,30" fill="#fef3c7" />
     
@@ -146,8 +146,8 @@ However, in multi-step questions with triangles that share an edge, **never roun
 ### Example 2: Triangles with a Shared Edge
 Calculate the exact length of $x$, and give your final answer to 3 significant figures.
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 350 200" width="100%" maxWidth="350px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 350 200">
     {/* Fills */}
     <polygon points="150,160 50,160 150,60" fill="#e0e7ff" />
     <polygon points="150,160 320,160 150,60" fill="#fce7f3" />
@@ -220,8 +220,8 @@ You can use Pythagoras' theorem to find the straight-line distance between any t
 ### Example 3: Distance on a Coordinate Grid
 Find the distance between point $A(2, 3)$ and point $B(8, 11)$.
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 350 300" width="100%" maxWidth="350px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 350 300">
     {/* Grid lines (faint) */}
     <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse">
       <path d="M 25 0 L 0 0 0 25" fill="none" stroke="#e2e8f0" stroke-width="1"/>
@@ -301,8 +301,8 @@ A perpendicular line drawn from the **centre** of a circle to a **chord** will a
 ### Example 4: Finding the Length of a Chord
 A circle has a radius of **13 cm**. A chord is located at a perpendicular distance of **5 cm** from the centre of the circle. Calculate the exact length of the chord.
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 300 300" width="100%" maxWidth="300px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 300 300">
     {/* Circle Fill */}
     <circle cx="150" cy="150" r="120" fill="#dbeafe" />
     
@@ -437,8 +437,8 @@ By calculating the distances between three coordinate points, we can determine t
 ### Example 6: Classifying by Coordinates
 The points $A(2, 2)$, $B(5, 6)$, and $C(8, 2)$ form a triangle. Find the exact lengths of the three sides and classify the triangle.
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 350 250" width="100%" maxWidth="350px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 350 250">
     {/* Grid lines (faint) */}
     <pattern id="grid2" width="30" height="30" patternUnits="userSpaceOnUse">
       <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#e2e8f0" stroke-width="1"/>
@@ -642,8 +642,8 @@ The points $A(2, 2)$, $B(5, 6)$, and $C(8, 2)$ form a triangle. Find the exact l
 
   <TabItem label="📝 Question 4: Multi-step with Surds (Extended)">
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 300 250" width="100%" maxWidth="300px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 300 250">
         {/* Triangle ABC Fill */}
         <polygon points="50,50 50,190 130,190" fill="#dbeafe" />
         {/* Triangle ACD Fill */}
@@ -778,8 +778,8 @@ The points $A(2, 2)$, $B(5, 6)$, and $C(8, 2)$ form a triangle. Find the exact l
 
   <TabItem label="📝 Question 6: Circle Chord Length (Extended)">
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 300 300" width="100%" maxWidth="250px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 300 300">
         {/* Circle Fill */}
         <circle cx="150" cy="150" r="120" fill="#dbeafe" />
         
@@ -986,8 +986,8 @@ The points $A(2, 2)$, $B(5, 6)$, and $C(8, 2)$ form a triangle. Find the exact l
 
   <TabItem label="📝 Question 10: Compound Shapes (Extended)">
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 250 200" width="100%" maxWidth="250px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 250 200">
         {/* Fill */}
         <polygon points="50,160 170,160 170,90 50,40" fill="#dbeafe" />
         

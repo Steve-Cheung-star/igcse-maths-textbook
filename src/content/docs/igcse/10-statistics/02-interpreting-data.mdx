@@ -22,8 +22,8 @@ When given a table, bar chart, pie chart, or scatter graph, you need to go beyon
 </section>
 
 <section className="lesson-chunk">
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 700 300" width="100%" maxWidth="700px" style={{ background: '#ffffff', borderRadius: '8px', border: '1px solid #e2e8f0', overflow: 'hidden' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 700 300">
     {/* Left Graph: Misleading Truncated Y-Axis */}
     <g transform="translate(50, 40)">
       <text x="120" y="-15" font-size="14" font-weight="bold" fill="#ef4444" text-anchor="middle" font-family="sans-serif">Misleading (Truncated Axis)</text>
@@ -114,8 +114,8 @@ Here are the summary statistics for a maths test taken by two different classes 
 </section>
 
 <section className="lesson-chunk">
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 600 250" width="100%" maxWidth="600px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', overflow: 'hidden' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 600 250">
     {/* Base Axis (10 pixels = 1 Mark) */}
     <line x1="50" y1="180" x2="550" y2="180" stroke="#94a3b8" stroke-width="2" />
     <path d="M 540 175 L 550 180 L 540 185 Z" fill="#94a3b8" />
@@ -170,8 +170,8 @@ Here are the most common restrictions and flaws to look out for:
 </section>
 
 <section className="lesson-chunk">
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 600 250" width="100%" maxWidth="600px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', overflow: 'hidden' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 600 250">
     {/* Hidden Variable (The Sun/Summer) */}
     <g transform="translate(300, 50)">
       <circle cx="0" cy="0" r="30" fill="rgba(245, 158, 11, 0.2)" stroke="#f59e0b" stroke-width="2" />
@@ -335,8 +335,8 @@ The IQR only uses the quartiles. The minimum and maximum tell you the range, not
   <TabItem label="📝 Question 3: Correlation vs Causation">
     A beachside shop records the number of ice creams sold and the number of sunglasses sold over several days. The results are plotted on the scatter graph below.
     
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-      <svg viewBox="0 0 500 350" width="100%" maxWidth="500px" style={{ background: '#ffffff', borderRadius: '8px', border: '1px solid #e2e8f0', overflow: 'hidden' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 500 350">
         {/* Axes */}
         <line x1="60" y1="280" x2="460" y2="280" stroke="#94a3b8" stroke-width="2" />
         <line x1="60" y1="280" x2="60" y2="40" stroke="#94a3b8" stroke-width="2" />
@@ -390,8 +390,8 @@ The IQR only uses the quartiles. The minimum and maximum tell you the range, not
   <TabItem label="📝 Question 4: Misleading Graphs">
     A marketing firm publishes a bar chart comparing their client's social media followers in 2023 versus 2024.
     
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-      <svg viewBox="0 0 450 350" width="100%" maxWidth="450px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', overflow: 'hidden' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 450 350">
         {/* Title */}
         <text x="225" y="30" font-size="16" font-weight="bold" fill="#1e293b" text-anchor="middle" font-family="sans-serif">Follower Growth (2023 - 2024)</text>
 

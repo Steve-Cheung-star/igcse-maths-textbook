@@ -47,8 +47,8 @@ $$
 
 
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="-20 -20 260 200" width="100%" maxWidth="400px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="-20 -20 260 200">
     <g stroke="#e2e8f0" stroke-width="1">
       {/* Horizontal grid lines */}
       {Array.from({length: 11}).map((_, i) => <line key={`x-${i}`} x1="-20" y1={-20 + i*20} x2="240" y2={-20 + i*20} />)}
@@ -315,8 +315,8 @@ The answer is $3\sqrt{10}$.
   <TabItem label="📝 Question 6: Problem Solving with Distance">
     The points $P(2, 5)$ and $Q(8, y)$ are separated by a distance of $10$ units.
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1.5rem 0' }}>
-      <svg viewBox="0 0 200 160" width="100%" maxWidth="300px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 200 160">
         <g stroke="#e2e8f0" stroke-width="1">
           {Array.from({length: 9}).map((_, i) => <line key={`gx-${i}`} x1="0" y1={i*20} x2="200" y2={i*20} />)}
           {Array.from({length: 11}).map((_, i) => <line key={`gy-${i}`} x1={i*20} y1="0" x2={i*20} y2="160" />)}

@@ -36,8 +36,8 @@ To find a probability from a two-way table, you usually take the number in a spe
 
 **Example:** A group of 100 students were asked whether they prefer Maths or Science, and their responses were recorded by gender.
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 500 200" width="100%" maxWidth="500px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 500 200">
     <g stroke="#e2e8f0" stroke-width="2">
       {/* Horizontal Lines */}
       {[0, 1, 2, 3].map((i) => <line key={`h-${i}`} x1="50" y1={40 + i*40} x2="450" y2={40 + i*40} />)}
@@ -84,8 +84,8 @@ A **sample space diagram** is a 2D grid used to show all the possible outcomes o
 
 **Example:** Two fair 4-sided spinners, each numbered 1 to 4, are spun. The two numbers landed on are **added together**. Find the probability of scoring exactly 6.
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 300 300" width="100%" maxWidth="400px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 300 300">
     <g stroke="#e2e8f0" stroke-width="1">
       {/* Grid lines */}
       {Array.from({length: 6}).map((_, i) => <line key={`h-${i}`} x1="50" y1={50 + i*40} x2="250" y2={50 + i*40} />)}
@@ -169,8 +169,8 @@ Tree diagrams map out sequential events (one thing happening after another).
 
 Below is a visual comparison of picking two balls from a bag containing **3 Red balls and 2 Blue balls** (Total 5).
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 600 300" width="100%" maxWidth="600px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 600 300">
     {/* With Replacement Group */}
     <g transform="translate(0, 0)">
       <text x="150" y="30" font-weight="bold" fill="#1e293b" text-anchor="middle">With Replacement</text>
@@ -375,8 +375,8 @@ $$
 
     a) Construct a two-way table to represent this information, then find the probability that a randomly chosen person had a Hot Meal.
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-      <svg viewBox="0 0 500 240" width="100%" maxWidth="500px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 500 240">
         <g stroke="#e2e8f0" stroke-width="2">
           {/* Horizontal Lines */}
           {[0, 1, 2, 3, 4].map((i) => <line key={`qh-${i}`} x1="50" y1={40 + i*40} x2="450" y2={40 + i*40} />)}
@@ -418,8 +418,8 @@ $$
       1. First, complete the missing values. Staff Sandwiches = 20 - 15 = 5. Student Hot Meals = 80 - 35 = 45. Total Hot Meals = 15 + 45 = 60.
     </Steps>
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-      <svg viewBox="0 0 500 240" width="100%" maxWidth="500px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 500 240">
         <g stroke="#e2e8f0" stroke-width="2">
           {/* Horizontal Lines */}
           {[0, 1, 2, 3, 4].map((i) => <line key={`sh-${i}`} x1="50" y1={40 + i*40} x2="450" y2={40 + i*40} />)}
@@ -507,8 +507,8 @@ $$
       2. The total number of outcomes is $2 \times 3 = 6$.
     </Steps>
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-      <svg viewBox="0 0 300 200" width="100%" maxWidth="300px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 300 200">
         <g stroke="#e2e8f0" stroke-width="1">
           {[0, 1, 2].map((i) => <line key={`h-${i}`} x1="50" y1={50 + i*50} x2="250" y2={50 + i*50} />)}
           {[0, 1, 2, 3].map((i) => <line key={`v-${i}`} x1={50 + i*60} y1="50" x2={50 + i*60} y2="150" />)}
@@ -555,8 +555,8 @@ $$
     
     A tourist is chosen at random. Find $P(S \cap F)$.
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 300 200" width="100%" maxWidth="300px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 300 200">
         <rect x="10" y="10" width="280" height="180" fill="none" stroke="#1e293b" stroke-width="2" />
         <text x="20" y="30" font-weight="bold" fill="#1e293b" font-size="16">U = 40</text>
         <circle cx="110" cy="100" r="60" fill="none" stroke="#3b82f6" stroke-width="2" />
@@ -584,8 +584,8 @@ $$
          $$
     </Steps>
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 300 200" width="100%" maxWidth="300px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 300 200">
         <rect x="10" y="10" width="280" height="180" fill="none" stroke="#1e293b" stroke-width="2" />
         <circle cx="110" cy="100" r="60" fill="#3b82f6" fill-opacity="0.1" stroke="#3b82f6" stroke-width="2" />
         <circle cx="190" cy="100" r="60" fill="#10b981" fill-opacity="0.1" stroke="#10b981" stroke-width="2" />
@@ -609,8 +609,8 @@ $$
     
     *Use the blank tree diagram below to map out the probabilities before answering the questions.*
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 350 250" width="100%" maxWidth="350px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 350 250">
         {/* 1st Pick */}
         <text x="90" y="30" font-weight="bold" fill="#1e293b" text-anchor="middle">1st Apple</text>
         <line x1="20" y1="125" x2="80" y2="70" stroke="#94a3b8" stroke-width="2" />
@@ -654,8 +654,8 @@ $$
       3. The probability of the second apple being green is $\frac{4}{8} = \frac{1}{2}$.
     </Steps>
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 350 250" width="100%" maxWidth="350px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 350 250">
         {/* 1st Pick */}
         <text x="90" y="30" font-weight="bold" fill="#1e293b" text-anchor="middle">1st Apple</text>
         <line x1="20" y1="125" x2="80" y2="70" stroke="#94a3b8" stroke-width="2" />
@@ -723,8 +723,8 @@ $$
     
     *Complete the blank tree diagram to map out the probabilities before attempting the questions.*
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 350 250" width="100%" maxWidth="350px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 350 250">
         {/* 1st Pick */}
         <text x="90" y="30" font-weight="bold" fill="#1e293b" text-anchor="middle">Bus</text>
         <line x1="20" y1="125" x2="80" y2="70" stroke="#94a3b8" stroke-width="2" />
@@ -768,8 +768,8 @@ $$
       3. $P(\text{Train on time}) = 1 - 0.2 = 0.8$.
     </Steps>
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 350 250" width="100%" maxWidth="350px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 350 250">
         {/* 1st Pick */}
         <text x="90" y="30" font-weight="bold" fill="#1e293b" text-anchor="middle">Bus</text>
         <line x1="20" y1="125" x2="80" y2="70" stroke="#94a3b8" stroke-width="2" />

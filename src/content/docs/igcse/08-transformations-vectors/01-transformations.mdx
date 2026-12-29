@@ -153,8 +153,8 @@ A translation is a straight slide. The shape is not rotated, flipped, or resized
   <TabItem label="📝 Q1: Identifying Diagonal Reflection">
     Describe fully the single transformation that maps Triangle $A$ onto Triangle $A'$.
     
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="-100 -100 200 200" width="100%" maxWidth="300px" style={{ background: '#f8fafc', borderRadius: '8px' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="-100 -100 200 200">
         <g stroke="#e2e8f0" stroke-width="1">
           {Array.from({length: 11}).map((_, i) => <line key={`x-${i}`} x1="-100" y1={-100 + i*20} x2="100" y2={-100 + i*20} />)}
           {Array.from({length: 11}).map((_, i) => <line key={`y-${i}`} x1={-100 + i*20} y1="-100" x2={-100 + i*20} y2="100" />)}
@@ -181,8 +181,8 @@ A translation is a straight slide. The shape is not rotated, flipped, or resized
   </TabItem>
 
   <TabItem label="✅ Solution 1">
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="-100 -100 200 200" width="100%" maxWidth="300px" style={{ background: '#f8fafc', borderRadius: '8px' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="-100 -100 200 200">
         <g stroke="#e2e8f0" stroke-width="1">
           {Array.from({length: 11}).map((_, i) => <line key={`x-${i}`} x1="-100" y1={-100 + i*20} x2="100" y2={-100 + i*20} />)}
           {Array.from({length: 11}).map((_, i) => <line key={`y-${i}`} x1={-100 + i*20} y1="-100" x2={-100 + i*20} y2="100" />)}
@@ -216,8 +216,8 @@ A translation is a straight slide. The shape is not rotated, flipped, or resized
   <TabItem label="📝 Q2: Rotation around a specific point">
     Rotate Triangle $B$ $90^\circ$ clockwise about the centre $(-1, 1)$.
     
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="-100 -100 200 200" width="100%" maxWidth="300px" style={{ background: '#f8fafc', borderRadius: '8px' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="-100 -100 200 200">
         <g stroke="#e2e8f0" stroke-width="1">
           {Array.from({length: 11}).map((_, i) => <line key={`x-${i}`} x1="-100" y1={-100 + i*20} x2="100" y2={-100 + i*20} />)}
           {Array.from({length: 11}).map((_, i) => <line key={`y-${i}`} x1={-100 + i*20} y1="-100" x2={-100 + i*20} y2="100" />)}
@@ -243,8 +243,8 @@ A translation is a straight slide. The shape is not rotated, flipped, or resized
   </TabItem>
 
   <TabItem label="✅ Solution 2">
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="-100 -100 200 200" width="100%" maxWidth="300px" style={{ background: '#f8fafc', borderRadius: '8px' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="-100 -100 200 200">
         <g stroke="#e2e8f0" stroke-width="1">
           {Array.from({length: 11}).map((_, i) => <line key={`x-${i}`} x1="-100" y1={-100 + i*20} x2="100" y2={-100 + i*20} />)}
           {Array.from({length: 11}).map((_, i) => <line key={`y-${i}`} x1={-100 + i*20} y1="-100" x2={-100 + i*20} y2="100" />)}
@@ -288,8 +288,8 @@ A translation is a straight slide. The shape is not rotated, flipped, or resized
   <TabItem label="📝 Q3: Negative & Fractional Enlargement">
     Enlarge Rectangle $C$ by a Scale Factor of $-\frac{1}{2}$, with Centre $(0,1)$.
     
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="-100 -100 200 200" width="100%" maxWidth="300px" style={{ background: '#f8fafc', borderRadius: '8px' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="-100 -100 200 200">
         <g stroke="#e2e8f0" stroke-width="1">
           {Array.from({length: 11}).map((_, i) => <line key={`x-${i}`} x1="-100" y1={-100 + i*20} x2="100" y2={-100 + i*20} />)}
           {Array.from({length: 11}).map((_, i) => <line key={`y-${i}`} x1={-100 + i*20} y1="-100" x2={-100 + i*20} y2="100" />)}
@@ -315,8 +315,8 @@ A translation is a straight slide. The shape is not rotated, flipped, or resized
   </TabItem>
 
   <TabItem label="✅ Solution 3">
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="-100 -100 200 200" width="100%" maxWidth="300px" style={{ background: '#f8fafc', borderRadius: '8px' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="-100 -100 200 200">
         <g stroke="#e2e8f0" stroke-width="1">
           {Array.from({length: 11}).map((_, i) => <line key={`x-${i}`} x1="-100" y1={-100 + i*20} x2="100" y2={-100 + i*20} />)}
           {Array.from({length: 11}).map((_, i) => <line key={`y-${i}`} x1={-100 + i*20} y1="-100" x2={-100 + i*20} y2="100" />)}
@@ -380,8 +380,8 @@ A translation is a straight slide. The shape is not rotated, flipped, or resized
   <TabItem label="📝 Q5: Applying a Vector Translation">
     Translate Triangle $D$ by the column vector $\begin{pmatrix} 5 \\ -4 \end{pmatrix}$.
     
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="-100 -100 200 200" width="100%" maxWidth="300px" style={{ background: '#f8fafc', borderRadius: '8px' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="-100 -100 200 200">
         <g stroke="#e2e8f0" stroke-width="1">
           {Array.from({length: 11}).map((_, i) => <line key={`x-${i}`} x1="-100" y1={-100 + i*20} x2="100" y2={-100 + i*20} />)}
           {Array.from({length: 11}).map((_, i) => <line key={`y-${i}`} x1={-100 + i*20} y1="-100" x2={-100 + i*20} y2="100" />)}
@@ -404,8 +404,8 @@ A translation is a straight slide. The shape is not rotated, flipped, or resized
   </TabItem>
 
   <TabItem label="✅ Solution 5">
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="-100 -100 200 200" width="100%" maxWidth="300px" style={{ background: '#f8fafc', borderRadius: '8px' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="-100 -100 200 200">
         <g stroke="#e2e8f0" stroke-width="1">
           {Array.from({length: 11}).map((_, i) => <line key={`x-${i}`} x1="-100" y1={-100 + i*20} x2="100" y2={-100 + i*20} />)}
           {Array.from({length: 11}).map((_, i) => <line key={`y-${i}`} x1={-100 + i*20} y1="-100" x2={-100 + i*20} y2="100" />)}
@@ -439,8 +439,8 @@ A translation is a straight slide. The shape is not rotated, flipped, or resized
   <TabItem label="📝 Q6: Identifying an Enlargement">
     Rectangle $E$ has been mapped onto Rectangle $E'$.
     
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="-100 -100 200 200" width="100%" maxWidth="300px" style={{ background: '#f8fafc', borderRadius: '8px' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="-100 -100 200 200">
         <g stroke="#e2e8f0" stroke-width="1">
           {Array.from({length: 11}).map((_, i) => <line key={`x-${i}`} x1="-100" y1={-100 + i*20} x2="100" y2={-100 + i*20} />)}
           {Array.from({length: 11}).map((_, i) => <line key={`y-${i}`} x1={-100 + i*20} y1="-100" x2={-100 + i*20} y2="100" />)}
@@ -467,8 +467,8 @@ A translation is a straight slide. The shape is not rotated, flipped, or resized
   </TabItem>
 
   <TabItem label="✅ Solution 6">
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="-100 -100 200 200" width="100%" maxWidth="300px" style={{ background: '#f8fafc', borderRadius: '8px' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="-100 -100 200 200">
         <g stroke="#e2e8f0" stroke-width="1">
           {Array.from({length: 11}).map((_, i) => <line key={`x-${i}`} x1="-100" y1={-100 + i*20} x2="100" y2={-100 + i*20} />)}
           {Array.from({length: 11}).map((_, i) => <line key={`y-${i}`} x1={-100 + i*20} y1="-100" x2={-100 + i*20} y2="100" />)}
@@ -503,8 +503,8 @@ A translation is a straight slide. The shape is not rotated, flipped, or resized
   <TabItem label="📝 Q7: Identifying Rotation Parameters">
     Triangle $F$ maps onto Triangle $F'$.
     
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="-100 -100 200 200" width="100%" maxWidth="300px" style={{ background: '#f8fafc', borderRadius: '8px' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="-100 -100 200 200">
         <g stroke="#e2e8f0" stroke-width="1">
           {Array.from({length: 11}).map((_, i) => <line key={`x-${i}`} x1="-100" y1={-100 + i*20} x2="100" y2={-100 + i*20} />)}
           {Array.from({length: 11}).map((_, i) => <line key={`y-${i}`} x1={-100 + i*20} y1="-100" x2={-100 + i*20} y2="100" />)}

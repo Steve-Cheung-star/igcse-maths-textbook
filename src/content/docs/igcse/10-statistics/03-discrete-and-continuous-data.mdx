@@ -26,8 +26,8 @@ In statistics, quantitative (numerical) data is split into two very distinct cat
 * The number of goals scored in a football match (0, 1, 2, 3).
 * Shoe sizes (6, 6.5, 7, 7.5 — notice these include decimals, but you still cannot have a shoe size of 6.234).
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 600 150" width="100%" maxWidth="600px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', overflow: 'hidden' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 600 150">
     <line x1="50" y1="100" x2="550" y2="100" stroke="#94a3b8" stroke-width="2" />
     
     {[1, 2, 3].map((val, i) => (
@@ -59,8 +59,8 @@ In statistics, quantitative (numerical) data is split into two very distinct cat
 * **Time:** The time it takes to run a race (10.45 seconds).
 * **Temperature:** The temperature outside (22.4°C).
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 600 150" width="100%" maxWidth="600px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', overflow: 'hidden' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 600 150">
     <line x1="50" y1="100" x2="550" y2="100" stroke="#94a3b8" stroke-width="2" />
     
     {/* Continuous range shaded */}
@@ -124,8 +124,8 @@ Later in the syllabus, you will learn to graph these. Remember this strict pairi
 **Continuous data** is graphed using a **Histogram** (where the bars touch, because the data is seamlessly continuous).
 </SteveTip>
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 600 250" width="100%" maxWidth="600px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', overflow: 'hidden' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 600 250">
     {/* Left: Bar Chart */}
     <text x="150" y="30" text-anchor="middle" font-family="sans-serif" font-weight="bold" fill="#1e293b">Bar Chart (Discrete)</text>
     <line x1="40" y1="200" x2="260" y2="200" stroke="#333" stroke-width="2" />
@@ -342,8 +342,8 @@ A value can be discrete even when it is written as a decimal, such as shoe sizes
     * $10 - 20 \text{ years}$
     * $20 - 30 \text{ years}$
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-      <svg viewBox="0 0 400 120" width="100%" maxWidth="400px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', overflow: 'hidden' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 400 120">
         <line x1="50" y1="80" x2="350" y2="80" stroke="#94a3b8" stroke-width="2" />
         
         {/* Plotting overlapping intervals */}

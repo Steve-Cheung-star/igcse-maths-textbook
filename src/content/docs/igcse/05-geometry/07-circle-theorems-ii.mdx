@@ -35,8 +35,8 @@ A chord is a straight line drawn between any two points on the circumference. Be
   Conversely, if two chords are the same distance from the centre, they must be equal in length.
 </Aside>
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 300 300" width="100%" maxWidth="350px" style={{background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 300 300">
     <circle cx="150" cy="150" r="110" fill="#f1f5f9" stroke="#1e293b" stroke-width="2" />
     
     {/* Right Angle Markers BOTTOM layer plotted mathematically */}
@@ -68,8 +68,8 @@ A chord is a straight line drawn between any two points on the circumference. Be
 
 If you draw a line from the centre of a circle so that it hits a chord at exactly 90° (perpendicular), it will always cut that chord perfectly in half (bisect it). 
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 300 250" width="100%" maxWidth="350px" style={{background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 300 250">
     {/* Circle Base */}
     <circle cx="150" cy="125" r="100" fill="#f1f5f9" stroke="#1e293b" stroke-width="2" />
     
@@ -111,8 +111,8 @@ If you draw a line from the centre of a circle so that it hits a chord at exactl
   This theorem is almost *always* paired with **Pythagoras' Theorem** in exams. The radius, half the chord, and the perpendicular distance to the centre form a perfect right-angled triangle.
 </SteveTip>
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 300 250" width="100%" maxWidth="350px" style={{background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 300 250">
     <circle cx="150" cy="110" r="90" fill="#f1f5f9" stroke="#1e293b" stroke-width="2" />
     
     {/* Right angle marker BOTTOM layer */}
@@ -161,8 +161,8 @@ If you pick a random point anywhere outside a circle and draw straight lines to 
   * A line drawn from the centre to the external point slices the kite into **two identical right-angled triangles**.
 </Aside>
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 350 300" width="100%" maxWidth="525px" style={{background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 350 300">
     <g transform="translate(40, 0)">
       {/* Circle Centre O(80, 150) r=90 */}
       <circle cx="80" cy="150" r="90" fill="#f1f5f9" stroke="#1e293b" stroke-width="2" />
@@ -206,8 +206,8 @@ If you pick a random point anywhere outside a circle and draw straight lines to 
 
 Examiners will consistently blend these symmetry theorems with Pythagoras' Theorem, trigonometry (SOH CAH TOA), and basic lengths.
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 300 220" width="100%" maxWidth="350px" style={{background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 300 220">
     <circle cx="150" cy="110" r="85" fill="#f1f5f9" stroke="#1e293b" stroke-width="2" />
     
     <polygon points="150,150 150,140 160,140 160,150" fill="#e2e8f0" stroke="#1e293b" stroke-width="2" stroke-linejoin="round" />
@@ -250,8 +250,8 @@ Examiners will consistently blend these symmetry theorems with Pythagoras' Theor
 
 <Tabs>
   <TabItem label="📝 Question 1: Pythagoras and Chords (Core)">
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 300 300" width="100%" maxWidth="350px" style={{background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 300 300">
         <circle cx="150" cy="150" r="130" fill="none" stroke="#1e293b" stroke-width="2" />
         
         {/* Chord rotated by 30 degrees. Center (150, 150). Distance=50, Half-chord=120 */}
@@ -309,8 +309,8 @@ Examiners will consistently blend these symmetry theorems with Pythagoras' Theor
 
 <Tabs>
   <TabItem label="📝 Question 2: Tangents and Trigonometry (Extended)">
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 300 300" width="100%" maxWidth="350px" style={{background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 300 300">
         <circle cx="150" cy="220" r="42" fill="none" stroke="#1e293b" stroke-width="2" />
         
         {/* Right Angle Markers calculated meticulously */}
@@ -385,8 +385,8 @@ Examiners will consistently blend these symmetry theorems with Pythagoras' Theor
 
 <Tabs>
   <TabItem label="📝 Question 3: Two Parallel Chords (Extended)">
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 300 300" width="100%" maxWidth="350px" style={{background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 300 300">
         <circle cx="150" cy="150" r="130" fill="none" stroke="#1e293b" stroke-width="2" />
         
         {/* Left Chord AB (x=100, half=120) */}
@@ -457,8 +457,8 @@ Examiners will consistently blend these symmetry theorems with Pythagoras' Theor
 
 <Tabs>
   <TabItem label="📝 Question 4: Intersecting Diameter and Chord">
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 300 300" width="100%" maxWidth="350px" style={{background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 300 300">
         <circle cx="150" cy="150" r="100" fill="none" stroke="#1e293b" stroke-width="2" />
         
         {/* Horizontal Diameter */}
@@ -521,8 +521,8 @@ Examiners will consistently blend these symmetry theorems with Pythagoras' Theor
 
 <Tabs>
   <TabItem label="📝 Question 5: Isosceles Triangle inside a Circle">
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 300 250" width="100%" maxWidth="350px" style={{background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 300 250">
         <circle cx="150" cy="150" r="100" fill="none" stroke="#1e293b" stroke-width="2" />
         
         {/* Horizontal Chord at Top A(90, 70), B(210, 70) */}
@@ -593,8 +593,8 @@ Examiners will consistently blend these symmetry theorems with Pythagoras' Theor
   <Tabs>
   <TabItem label="📝 Question 6: Tangent and Chord Angles Combo">
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 300 300" width="100%" maxWidth="350px" style={{background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 300 300">
         <circle cx="150" cy="150" r="100" fill="#f1f5f9" stroke="#1e293b" stroke-width="2" />
         
         {/* Vertical Chord CD (x=230, y=90 to 210) exactly mapped to 12cm dist / 15cm radius scale */}
@@ -668,8 +668,8 @@ Examiners will consistently blend these symmetry theorems with Pythagoras' Theor
 
 <Tabs>
   <TabItem label="📝 Question 7: Equal Chords and Radii (Extended)">
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 300 300" width="50%" maxWidth="350px" style={{background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 300 300">
         <circle cx="150" cy="150" r="130" fill="none" stroke="#1e293b" stroke-width="2" />
         
         {/* Horizontal Chord EF */}
@@ -726,8 +726,8 @@ Examiners will consistently blend these symmetry theorems with Pythagoras' Theor
 <Tabs>
   <TabItem label="📝 Question 8: Tangent Perimeter & Distance">
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 300 250" width="100%" maxWidth="350px" style={{background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 300 250">
         <circle cx="150" cy="150" r="45" fill="#f1f5f9" stroke="#1e293b" stroke-width="2" />
         
         {/* Tangents from X(150, 18.4) with Half Angle = 20 degrees exactly mapped */}

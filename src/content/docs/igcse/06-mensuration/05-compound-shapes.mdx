@@ -36,8 +36,8 @@ To find the area, either:
 ### Example 1: A Shape with a Cut-out
 A rectangular metal plate measures **10 cm** by **8 cm**. A semi-circle with a diameter of **6 cm** is cut out from one of the longer sides. Calculate the exact area and perimeter of the remaining plate.
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 300 200" width="100%" maxWidth="350px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 300 200">
     {/* Base Shape Fill */}
     <path d="M 50 160 L 250 160 L 250 40 L 190 40 A 40 40 0 0 1 110 40 L 50 40 Z" fill="#dbeafe" />
     
@@ -99,8 +99,8 @@ If a cone is sitting on top of a cylinder, the flat circular base of the cone an
 ### Example 2: Compound Solid Surface Area
 A solid is made by attaching a hemisphere of radius **5 cm** to one end of a cylinder of radius **5 cm** and height **12 cm**. Calculate the exact total surface area.
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 250 320" width="100%" maxWidth="250px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 250 320">
     {/* FILLS */}
     <ellipse cx="125" cy="100" rx="75" ry="25" fill="#f3e8ff" />
     
@@ -168,8 +168,8 @@ Often, the exam question will not give you the dimensions of the small removed t
 ### Example 3: Volume of a Frustum
 A large cone has a base radius of **8 cm** and a total height of **20 cm**. A smaller cone is cut from the top parallel to the base, at a height of **10 cm** from the bottom. Find the exact volume of the resulting frustum.
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 350 280" width="100%" maxWidth="350px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 350 280">
     {/* FILLS */}
     {/* Frustum Body Fill */}
     <path d="M 70 200 L 110 120 A 40 10 0 0 1 190 120 L 230 200 A 80 20 0 0 1 70 200 Z" fill="#6ee7b7" fill-opacity="0.3" />
@@ -314,8 +314,8 @@ A large cone has a base radius of **8 cm** and a total height of **20 cm**. A sm
 
   <TabItem label="📝 Question 2: Volume of a Cone Frustum (Extended)">
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 350 280" width="100%" maxWidth="350px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 350 280">
         {/* FILLS */}
         <path d="M 60 200 L 120 100 A 30 8 0 0 1 180 100 L 240 200 A 90 20 0 0 1 60 200 Z" fill="#fca5a5" fill-opacity="0.2" />
         <ellipse cx="150" cy="100" rx="30" ry="8" fill="#fecaca" />
@@ -402,8 +402,8 @@ A large cone has a base radius of **8 cm** and a total height of **20 cm**. A sm
 
   <TabItem label="📝 Question 3: Volume of a Pyramid Frustum (Extended)">
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 350 300" width="100%" maxWidth="350px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 350 300">
         {/* FILLS */}
         <polygon points="143.75,77.5 188.75,77.5 206.25,62.5 161.25,62.5" fill="#6ee7b7" /> {/* Top Face */}
         <polygon points="50,220 230,220 188.75,77.5 143.75,77.5" fill="#a7f3d0" fill-opacity="0.5" /> {/* Front Face */}
@@ -517,8 +517,8 @@ A large cone has a base radius of **8 cm** and a total height of **20 cm**. A sm
 
   <TabItem label="📝 Question 4: Drilling Holes - Parts of a Solid (Extended)">
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 350 250" width="100%" maxWidth="350px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 350 250">
         {/* FILLS */}
         <path d="M 80 40 L 260 40 A 20 80 0 0 1 260 200 L 80 200 A 20 80 0 0 1 80 40 Z" fill="#fcd34d" fill-opacity="0.2" />
         <ellipse cx="260" cy="120" rx="20" ry="80" fill="#fcd34d" fill-opacity="0.5" />
@@ -617,8 +617,8 @@ A large cone has a base radius of **8 cm** and a total height of **20 cm**. A sm
 
   <TabItem label="📝 Question 5: 2D Running Track (Core/Extended)">
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 400 200" width="100%" maxWidth="400px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 400 200">
         {/* FILLS */}
         <path d="M 100 50 L 300 50 A 50 50 0 0 1 300 150 L 100 150 A 50 50 0 0 1 100 50 Z" fill="#dbeafe" />
         
@@ -713,8 +713,8 @@ A large cone has a base radius of **8 cm** and a total height of **20 cm**. A sm
 
   <TabItem label="📝 Question 6: 3D Spinning Toy Compound Volume (Extended)">
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 300 320" width="100%" maxWidth="300px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 300 320">
         {/* FILLS */}
         <path d="M 90 160 L 150 260 L 210 160 Z" fill="#facc15" />
         <path d="M 90 60 L 90 160 A 60 15 0 0 0 210 160 L 210 60 Z" fill="#fde047" />
@@ -808,8 +808,8 @@ A large cone has a base radius of **8 cm** and a total height of **20 cm**. A sm
 
   <TabItem label="📝 Question 7: Cost of Coating a Compound Shape (Extended)">
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 300 350" width="100%" maxWidth="250px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 300 350">
         {/* FILLS */}
         <path d="M 75 100 A 75 75 0 0 1 225 100 Z" fill="#bfdbfe" fill-opacity="0.3" />
         <path d="M 75 100 L 75 280 A 75 20 0 0 0 225 280 L 225 100 Z" fill="#bfdbfe" fill-opacity="0.2" />
@@ -901,8 +901,8 @@ A large cone has a base radius of **8 cm** and a total height of **20 cm**. A sm
 
   <TabItem label="📝 Question 8: Concentric Layered Volumes (Advanced)">
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 350 300" width="100%" maxWidth="350px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 350 300">
         {/* Draw from bottom tier (i=3) to top tier (i=0) */}
         <g>
           {[3, 2, 1, 0].map(i => {

@@ -47,8 +47,8 @@ A shape has rotational symmetry if it still looks exactly the same after a rotat
   Every shape fits onto itself after a full 360-degree turn. If a shape ONLY fits onto itself once during a full rotation, we say it has an **order of rotational symmetry of 1**. This effectively means it has NO rotational symmetry.
 </Aside>
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 500 200" width="100%" maxWidth="550px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', overflow: 'hidden' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 500 200">
     <defs>
       <radialGradient id="subtleDomeShadow" cx="50%" cy="50%" r="60%" fx="50%" fy="50%">
         <stop offset="0%" stop-color="#ffffff" stop-opacity="0" /> 
@@ -132,8 +132,8 @@ It is crucial to memorise the symmetries of special quadrilaterals, as these def
 
 
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 500 220" width="100%" maxWidth="550px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', overflow: 'hidden' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 500 220">
     <rect x="50" y="50" width="140" height="100" fill="#e0f2fe" stroke="#0284c7" stroke-width="2" />
     <line x1="120" y1="30" x2="120" y2="170" stroke="#ef4444" stroke-width="2" stroke-dasharray="5 5" />
     <line x1="30" y1="100" x2="210" y2="100" stroke="#ef4444" stroke-width="2" stroke-dasharray="5 5" />
@@ -165,8 +165,8 @@ Here are all 9 planes of symmetry for a perfect cube. Notice how 3 of the planes
 
 
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 450 480" width="100%" maxWidth="600px" style={{ background: 'transparent', borderRadius: '8px', border: '1px solid #e2e8f0', overflow: 'hidden' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 450 480">
     <defs>
       {/* Original Base Cube */}
       <g id="base-cube">
@@ -434,8 +434,8 @@ How many lines of symmetry does a regular pentagon have, and what is its order o
   <TabItem label="📝 Question 5: Reflection on a Grid">
     A triangle is plotted on a coordinate grid.
     
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1.5rem 0' }}>
-      <svg viewBox="0 0 200 200" width="100%" maxWidth="300px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 200 200">
         <g stroke="#e2e8f0" stroke-width="1">
           {Array.from({ length: 11 }).map((_, i) => (
             <line key={`grid-h-${i}`} x1="0" y1={i*20} x2="200" y2={i*20} />

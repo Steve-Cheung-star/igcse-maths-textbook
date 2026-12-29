@@ -33,7 +33,7 @@ These are your foundational shapes. All other area formulas are effectively deri
   $$
 
 <div style={{ display: 'flex', justifyContent: 'center', flexWrap: 'wrap', gap: '2rem', margin: '2rem 0' }}>
-  <svg viewBox="-50 0 500 300" width="100%" maxWidth="400px" style={{background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+  <svg className="fig" viewBox="-50 0 500 300">
     <rect x="80" y="60" width="280" height="160" fill="#f1f5f9" stroke="#1e293b" stroke-width="4.5" />
     <polygon points="80,220 80,205 95,205 95,220" fill="#e2e8f0" stroke="#ef4444" stroke-width="3" />
     <text x="220" y="255" font-size="21" font-weight="bold" fill="#3b82f6" text-anchor="middle" font-family="sans-serif">base (b)</text>
@@ -52,7 +52,7 @@ Every triangle is exactly half of a rectangle (or half of a parallelogram).
   $$
 
 <div style={{ display: 'flex', justifyContent: 'center', flexWrap: 'wrap', gap: '2rem', margin: '2rem 0' }}>
-  <svg viewBox="-50 0 450 300" width="100%" maxWidth="400px" style={{background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+  <svg className="fig" viewBox="-50 0 450 300">
     <polygon points="70,230 350,230 170,80" fill="#f1f5f9" stroke="#1e293b" stroke-width="4.5" stroke-linejoin="round" />
     <line x1="170" y1="80" x2="170" y2="230" stroke="#ef4444" stroke-width="3" stroke-dasharray="6 6" />
     <polygon points="170,230 170,215 185,215 185,230" fill="#e2e8f0" stroke="#ef4444" stroke-width="3" />
@@ -77,8 +77,8 @@ Because of this, the area formula is exactly the same as a rectangle, provided y
   \text{Area} = \text{base} \times \text{perpendicular height}
   $$
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="-150 0 800 300" width="100%" maxWidth="600px" style={{background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="-150 0 800 300">
     {/* Base parallelogram */}
     <polygon points="120,240 450,240 510,90 180,90" fill="#f1f5f9" stroke="#1e293b" stroke-width="4.5" stroke-linejoin="round" />
     
@@ -112,8 +112,8 @@ To find the area, we take the **average of the two parallel sides** and multiply
   $$
   *(where $h$ is the perpendicular height).*
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 600 300" width="100%" maxWidth="525px" style={{background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 600 300">
     {/* Trapezium */}
     <polygon points="100,230 500,230 350,80 200,80" fill="#f1f5f9" stroke="#1e293b" stroke-width="4.5" stroke-linejoin="round" />
     
@@ -142,8 +142,8 @@ To find the area, we take the **average of the two parallel sides** and multiply
 
 A rectangular playing field has a length of $120 \text{ m}$ and a width of $50 \text{ m}$.
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-  <svg viewBox="-20 0 320 150" width="100%" maxWidth="300px">
+<div className="fig-wrap">
+  <svg className="fig" viewBox="-20 0 320 150">
     <rect x="30" y="30" width="240" height="90" fill="#f8fafc" stroke="#1e293b" stroke-width="2" />
     <text x="150" y="20" font-size="14" fill="#1e293b" text-anchor="middle" font-family="sans-serif">120 m</text>
     <text x="20" y="80" font-size="14" fill="#1e293b" text-anchor="end" font-family="sans-serif">50 m</text>
@@ -170,8 +170,8 @@ b) Calculate the area of the field.
 
 A triangular sail has a base of $8 \text{ m}$, a perpendicular height of $6 \text{ m}$, and slant edges of $7 \text{ m}$ and $9 \text{ m}$.
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-  <svg viewBox="-10 0 320 200" width="100%" maxWidth="300px">
+<div className="fig-wrap">
+  <svg className="fig" viewBox="-10 0 320 200">
     <polygon points="50,160 250,160 110,40" fill="#f8fafc" stroke="#1e293b" stroke-width="2" />
     <line x1="110" y1="40" x2="110" y2="160" stroke="#ef4444" stroke-width="2" stroke-dasharray="4 4" />
     <polygon points="110,160 110,150 120,150 120,160" fill="none" stroke="#ef4444" stroke-width="2" />
@@ -203,8 +203,8 @@ b) Calculate the area of the sail.
 
 A piece of land is shaped like a parallelogram. It has a base of $15 \text{ km}$, a perpendicular height of $10 \text{ km}$, and a slant edge of $12 \text{ km}$.
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-  <svg viewBox="-20 0 380 150" width="100%" maxWidth="350px">
+<div className="fig-wrap">
+  <svg className="fig" viewBox="-20 0 380 150">
     <polygon points="60,120 280,120 320,40 100,40" fill="#f8fafc" stroke="#1e293b" stroke-width="2" />
     <line x1="100" y1="40" x2="100" y2="120" stroke="#ef4444" stroke-width="2" stroke-dasharray="4 4" />
     <polygon points="100,120 100,110 110,110 110,120" fill="none" stroke="#ef4444" stroke-width="2" />
@@ -235,8 +235,8 @@ b) Calculate the area of the land.
 
 A car window is in the shape of a trapezium. The parallel sides are $40 \text{ cm}$ and $60 \text{ cm}$. The perpendicular height between them is $30 \text{ cm}$. The two non-parallel slanted sides are $32 \text{ cm}$ and $35 \text{ cm}$.
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-  <svg viewBox="-10 0 350 180" width="100%" maxWidth="350px">
+<div className="fig-wrap">
+  <svg className="fig" viewBox="-10 0 350 180">
     <polygon points="40,140 300,140 240,40 100,40" fill="#f8fafc" stroke="#1e293b" stroke-width="2" />
     <line x1="100" y1="40" x2="100" y2="140" stroke="#ef4444" stroke-width="2" stroke-dasharray="4 4" />
     <polygon points="100,140 100,130 110,130 110,140" fill="none" stroke="#ef4444" stroke-width="2" />
@@ -324,8 +324,8 @@ b) Calculate the area of the window.
 <Tabs>
   <TabItem label="📝 Question 2: The Parallelogram Trap">
     
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 350 180" width="100%" maxWidth="350px" style={{background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 350 180">
         <polygon points="50,140 250,140 290,40 90,40" fill="#f1f5f9" stroke="#1e293b" stroke-width="3" stroke-linejoin="round" />
         <line x1="90" y1="40" x2="90" y2="140" stroke="#ef4444" stroke-width="2" stroke-dasharray="4 4" />
         <polygon points="90,140 90,130 100,130 100,140" fill="#e2e8f0" stroke="#ef4444" stroke-width="2" />
@@ -390,8 +390,8 @@ b) Calculate the area of the window.
 <Tabs>
   <TabItem label="📝 Question 3: Trapezium Operations">
     
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 450 250" width="100%" maxWidth="450px" style={{background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 450 250">
         <polygon points="105,165 345,165 300,60 150,60" fill="#f1f5f9" stroke="#1e293b" stroke-width="3" stroke-linejoin="round" />
         <line x1="150" y1="60" x2="150" y2="165" stroke="#ef4444" stroke-width="2" stroke-dasharray="4 4" />
         <polygon points="150,165 150,155 160,155 160,165" fill="#e2e8f0" stroke="#ef4444" stroke-width="2" />
@@ -437,8 +437,8 @@ b) Calculate the area of the window.
 <Tabs>
   <TabItem label="📝 Question 4: Compound Shed Profile">
     
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 300 200" width="100%" maxWidth="300px" style={{background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 300 200">
         <polygon points="50,150 250,150 250,90 150,30 50,90" fill="#f1f5f9" stroke="#1e293b" stroke-width="3" stroke-linejoin="round" />
         <line x1="50" y1="90" x2="250" y2="90" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4 4" />
         <line x1="150" y1="30" x2="150" y2="90" stroke="#ef4444" stroke-width="2" stroke-dasharray="4 4" />
@@ -491,8 +491,8 @@ b) Calculate the area of the window.
 <Tabs>
   <TabItem label="📝 Question 5: Building a Base (Thematic Estimation)">
     
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 400 250" width="100%" maxWidth="400px" style={{background: '#87CEEB', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 400 250">
         {/* Sky/Background Base */}
         <rect x="0" y="0" width="400" height="250" fill="#87CEEB" />
         
@@ -615,8 +615,8 @@ b) Calculate the area of the window.
 <Tabs>
   <TabItem label="📝 Question 7: Grid Based Plotting">
     
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="-30 -30 420 300" width="100%" maxWidth="450px" style={{background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="-30 -30 420 300">
         {/* Dynamic Grid using Array map */}
         <g stroke="#cbd5e1" stroke-width="1">
           {Array.from({ length: 13 }).map((_, i) => (

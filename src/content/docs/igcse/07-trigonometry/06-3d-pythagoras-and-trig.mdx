@@ -31,8 +31,8 @@ While there is a shortcut formula, the best way to master 3D geometry is to brea
 1. **Step 1 (The Base):** Find the 2D diagonal across the flat floor.
 2. **Step 2 (The Vertical Slice):** Use that flat floor diagonal and the height of the room to create a new vertical right-angled triangle that cuts through the empty space.
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 350 280" width="100%" maxWidth="400px" style={{ background: '#f8fafc', borderRadius: '12px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 350 280">
     {/* Base Triangle Shading (Blue) */}
     <polygon points="70,230 220,230 270,180" fill="rgba(59, 130, 246, 0.2)" stroke="#3b82f6" stroke-width="1" />
     
@@ -90,8 +90,8 @@ To find the angle between a sloped 3D line and a flat plane, you must find the l
 
 The angle between a line and a plane is **always** the angle tucked between the sloping line and its flat shadow.
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 400 250" width="100%" maxWidth="450px" style={{ background: '#f8fafc', borderRadius: '12px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 400 250">
     {/* The Plane Background */}
     <polygon points="40,200 280,200 360,120 120,120" fill="rgba(59, 130, 246, 0.1)" stroke="#3b82f6" stroke-width="2" />
     <text x="60" y="190" fill="#3b82f6" font-weight="bold">The Plane</text>
@@ -150,8 +150,8 @@ The angle between a line and a plane is **always** the angle tucked between the 
 ### Example 1: Cuboid Space Diagonal
 A cuboid has a length of $8\text{ cm}$, a width of $5\text{ cm}$, and a height of $6\text{ cm}$. Calculate the length of its space diagonal $d$. Give your answer to two decimal places.
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 350 280" width="100%" maxWidth="400px" style={{ background: '#f8fafc', borderRadius: '12px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 350 280">
     <polygon points="70,230 220,230 270,180" fill="rgba(59, 130, 246, 0.2)" />
     <polygon points="70,230 270,180 270,80" fill="rgba(239, 68, 68, 0.2)" />
     <line x1="120" y1="180" x2="270" y2="180" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4,4" />
@@ -189,8 +189,8 @@ A cuboid has a length of $8\text{ cm}$, a width of $5\text{ cm}$, and a height o
 ### Example 2: Triangular Prism (Working Backwards)
 A right-angled triangular prism has a base of $4\text{ cm}$ and a height of $3\text{ cm}$ on its triangular face. A diagonal distance cutting through the inside space of the prism measures $13\text{ cm}$. Find the length of the prism.
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 350 280" width="100%" maxWidth="400px" style={{ background: '#f8fafc', borderRadius: '12px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 350 280">
     {/* Shaded Triangular Planes */}
     <polygon points="100,230 200,230 100,130" fill="rgba(16, 185, 129, 0.2)" stroke="#10b981" stroke-width="2" />
     
@@ -244,8 +244,8 @@ A right-angled triangular prism has a base of $4\text{ cm}$ and a height of $3\t
 ### Example 3: Square-Based Pyramid (Finding Base Length)
 A right square-based pyramid has a vertical height of $12\text{ cm}$. The length of one of its sloped edges (from a base corner to the apex) is $15\text{ cm}$. Calculate the length of one side of the square base, giving your answer to two decimal places.
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 350 280" width="100%" maxWidth="400px" style={{ background: '#f8fafc', borderRadius: '12px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 350 280">
     {/* Base Triangle Shading (Blue) */}
     <polygon points="70,220 210,220 270,160" fill="rgba(59, 130, 246, 0.2)" />
     
@@ -301,8 +301,8 @@ A right square-based pyramid has a vertical height of $12\text{ cm}$. The length
 ### Example 4: Cylinder (Angle Between Diagonal and Base)
 A cylinder has a radius of $4\text{ cm}$ and a height of $10\text{ cm}$. A straight line is drawn from the bottom edge of the cylinder's base directly to the opposite top edge. Calculate the angle this line makes with the circular base to one decimal place.
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 350 280" width="100%" maxWidth="400px" style={{ background: '#f8fafc', borderRadius: '12px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 350 280">
     {/* Base Ellipse Shading */}
     <ellipse cx="175" cy="220" rx="100" ry="30" fill="rgba(59, 130, 246, 0.2)" stroke="#3b82f6" stroke-width="2" />
     
@@ -348,8 +348,8 @@ A cylinder has a radius of $4\text{ cm}$ and a height of $10\text{ cm}$. A strai
 ### Example 5: Angle with a Vertical Plane (Not on the Base)
 A rectangular room has a length of $12\text{ m}$, a width of $5\text{ m}$, and a height of $4\text{ m}$. A string is stretched taut from the bottom-front-left corner to the top-back-right corner. Calculate the angle between this string and the **right-hand vertical wall**. Give your answer to one decimal place.
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 350 280" width="100%" maxWidth="400px" style={{ background: '#f8fafc', borderRadius: '12px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 350 280">
     {/* The Right Wall (Plane) Shading (Blue) */}
     <polygon points="220,230 270,180 270,80 220,130" fill="rgba(59, 130, 246, 0.2)" stroke="#3b82f6" stroke-width="2" />
     
@@ -409,8 +409,8 @@ Practice using your "x-ray vision" to extract hidden right-angled triangles from
 <Tabs>
 
   <TabItem label="📝 Question 1: Cuboid Diagnostics">
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 350 250" width="100%" maxWidth="350px" style={{ background: '#f8fafc', borderRadius: '8px' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 350 250">
         {/* Solid polygons rendered first */}
         <polygon points="50,220 200,220 200,120 50,120" fill="none" stroke="#1e293b" stroke-width="2" />
         <polygon points="200,220 250,170 250,70 200,120" fill="none" stroke="#1e293b" stroke-width="2" />
@@ -443,8 +443,8 @@ Practice using your "x-ray vision" to extract hidden right-angled triangles from
   </TabItem>
 
   <TabItem label="✅ Solution 1">
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 350 250" width="100%" maxWidth="350px" style={{ background: '#f8fafc', borderRadius: '8px' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 350 250">
         {/* Solid polygons rendered first */}
         <polygon points="50,220 200,220 200,120 50,120" fill="none" stroke="#1e293b" stroke-width="2" />
         <polygon points="200,220 250,170 250,70 200,120" fill="none" stroke="#1e293b" stroke-width="2" />
@@ -508,8 +508,8 @@ Practice using your "x-ray vision" to extract hidden right-angled triangles from
 <Tabs>
 
   <TabItem label="📝 Question 2: The Square-Based Pyramid">
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 350 280" width="100%" maxWidth="350px" style={{ background: '#f8fafc', borderRadius: '8px' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 350 280">
         <polygon points="50,220 220,220 270,170 100,170" fill="none" stroke="#1e293b" stroke-width="2" />
         <line x1="50" y1="220" x2="270" y2="170" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6,6" />
         <line x1="220" y1="220" x2="100" y2="170" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6,6" />
@@ -542,8 +542,8 @@ Practice using your "x-ray vision" to extract hidden right-angled triangles from
   </TabItem>
 
   <TabItem label="✅ Solution 2">
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 350 280" width="100%" maxWidth="350px" style={{ background: '#f8fafc', borderRadius: '8px' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 350 280">
         <polygon points="50,220 220,220 270,170 100,170" fill="none" stroke="#1e293b" stroke-width="2" />
         <line x1="50" y1="220" x2="270" y2="170" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6,6" />
         <line x1="220" y1="220" x2="100" y2="170" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6,6" />
@@ -611,8 +611,8 @@ Practice using your "x-ray vision" to extract hidden right-angled triangles from
 <Tabs>
 
   <TabItem label="📝 Question 3: Square Pyramid (Working Backwards)">
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 350 280" width="100%" maxWidth="350px" style={{ background: '#f8fafc', borderRadius: '8px' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 350 280">
         <polygon points="50,220 220,220 270,170 100,170" fill="none" stroke="#1e293b" stroke-width="2" />
         <line x1="50" y1="220" x2="270" y2="170" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6,6" />
         <line x1="220" y1="220" x2="100" y2="170" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6,6" />
@@ -642,8 +642,8 @@ Practice using your "x-ray vision" to extract hidden right-angled triangles from
   </TabItem>
 
   <TabItem label="✅ Solution 3">
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 350 280" width="100%" maxWidth="350px" style={{ background: '#f8fafc', borderRadius: '8px' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 350 280">
         <polygon points="50,220 220,220 270,170 100,170" fill="none" stroke="#1e293b" stroke-width="2" />
         <line x1="50" y1="220" x2="270" y2="170" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6,6" />
         <line x1="220" y1="220" x2="100" y2="170" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6,6" />
@@ -709,8 +709,8 @@ Practice using your "x-ray vision" to extract hidden right-angled triangles from
 <Tabs>
 
   <TabItem label="📝 Question 4: Triangular Prism">
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 350 250" width="100%" maxWidth="350px" style={{ background: '#f8fafc', borderRadius: '8px' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 350 250">
         <polygon points="50,200 250,200 300,130 100,130" fill="none" stroke="#1e293b" stroke-width="2" />
         <line x1="100" y1="130" x2="300" y2="130" stroke="#94a3b8" stroke-width="4" stroke-dasharray="8,6" />
         <line x1="50" y1="200" x2="100" y2="130" stroke="#94a3b8" stroke-width="4" stroke-dasharray="8,6" />
@@ -744,8 +744,8 @@ Practice using your "x-ray vision" to extract hidden right-angled triangles from
   </TabItem>
 
   <TabItem label="✅ Solution 4">
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 350 250" width="100%" maxWidth="350px" style={{ background: '#f8fafc', borderRadius: '8px' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 350 250">
         <polygon points="50,200 250,200 300,130 100,130" fill="none" stroke="#1e293b" stroke-width="2" />
         <line x1="100" y1="130" x2="300" y2="130" stroke="#94a3b8" stroke-width="4" stroke-dasharray="8,6" />
         <line x1="50" y1="200" x2="100" y2="130" stroke="#94a3b8" stroke-width="4" stroke-dasharray="8,6" />
@@ -809,8 +809,8 @@ Practice using your "x-ray vision" to extract hidden right-angled triangles from
 <Tabs>
 
   <TabItem label="📝 Question 5: Cylinder Internal Diagonal">
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 350 250" width="100%" maxWidth="300px" style={{ background: '#f8fafc', borderRadius: '8px' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 350 250">
         <ellipse cx="175" cy="200" rx="80" ry="25" fill="none" stroke="#1e293b" stroke-width="2" />
         <ellipse cx="175" cy="50" rx="80" ry="25" fill="none" stroke="#1e293b" stroke-width="2" />
         <line x1="95" y1="50" x2="95" y2="200" stroke="#1e293b" stroke-width="2" />
@@ -831,8 +831,8 @@ Practice using your "x-ray vision" to extract hidden right-angled triangles from
   </TabItem>
 
   <TabItem label="✅ Solution 5">
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 350 250" width="100%" maxWidth="300px" style={{ background: '#f8fafc', borderRadius: '8px' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 350 250">
         <ellipse cx="175" cy="200" rx="80" ry="25" fill="none" stroke="#1e293b" stroke-width="2" />
         <ellipse cx="175" cy="50" rx="80" ry="25" fill="none" stroke="#1e293b" stroke-width="2" />
         <line x1="95" y1="50" x2="95" y2="200" stroke="#1e293b" stroke-width="2" />
@@ -883,8 +883,8 @@ Practice using your "x-ray vision" to extract hidden right-angled triangles from
 <Tabs>
 
   <TabItem label="📝 Question 6: Cone Geometry">
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 350 250" width="100%" maxWidth="300px" style={{ background: '#f8fafc', borderRadius: '8px' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 350 250">
         <ellipse cx="175" cy="200" rx="80" ry="25" fill="none" stroke="#1e293b" stroke-width="2" />
         <line x1="175" y1="40" x2="95" y2="200" stroke="#1e293b" stroke-width="2" />
         <line x1="175" y1="40" x2="255" y2="200" stroke="#ef4444" stroke-width="3" />
@@ -903,8 +903,8 @@ Practice using your "x-ray vision" to extract hidden right-angled triangles from
   </TabItem>
 
   <TabItem label="✅ Solution 6">
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 350 250" width="100%" maxWidth="300px" style={{ background: '#f8fafc', borderRadius: '8px' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 350 250">
         <ellipse cx="175" cy="200" rx="80" ry="25" fill="none" stroke="#1e293b" stroke-width="2" />
         <line x1="175" y1="40" x2="95" y2="200" stroke="#1e293b" stroke-width="2" />
         
@@ -955,8 +955,8 @@ Practice using your "x-ray vision" to extract hidden right-angled triangles from
 <Tabs>
 
   <TabItem label="📝 Question 7: Rectangular Pyramid">
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 350 280" width="100%" maxWidth="350px" style={{ background: '#f8fafc', borderRadius: '8px' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 350 280">
         <polygon points="50,220 220,220 270,170 100,170" fill="none" stroke="#1e293b" stroke-width="2" />
         <line x1="50" y1="220" x2="270" y2="170" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6,6" />
         <line x1="220" y1="220" x2="100" y2="170" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6,6" />
@@ -988,8 +988,8 @@ Practice using your "x-ray vision" to extract hidden right-angled triangles from
   </TabItem>
 
   <TabItem label="✅ Solution 7">
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 350 280" width="100%" maxWidth="350px" style={{ background: '#f8fafc', borderRadius: '8px' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 350 280">
         <polygon points="50,220 220,220 270,170 100,170" fill="none" stroke="#1e293b" stroke-width="2" />
         <line x1="50" y1="220" x2="270" y2="170" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6,6" />
         <line x1="220" y1="220" x2="100" y2="170" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6,6" />
@@ -1045,8 +1045,8 @@ Practice using your "x-ray vision" to extract hidden right-angled triangles from
 <Tabs>
 
   <TabItem label="📝 Question 8: Sloping Face vs Base">
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 350 280" width="100%" maxWidth="350px" style={{ background: '#f8fafc', borderRadius: '8px' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 350 280">
         <polygon points="50,220 220,220 270,170 100,170" fill="none" stroke="#1e293b" stroke-width="2" />
         <line x1="160" y1="40" x2="50" y2="220" stroke="#1e293b" stroke-width="2" />
         <line x1="160" y1="40" x2="220" y2="220" stroke="#1e293b" stroke-width="2" />
@@ -1072,8 +1072,8 @@ Practice using your "x-ray vision" to extract hidden right-angled triangles from
   </TabItem>
 
   <TabItem label="✅ Solution 8">
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 350 280" width="100%" maxWidth="350px" style={{ background: '#f8fafc', borderRadius: '8px' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 350 280">
         <polygon points="50,220 220,220 270,170 100,170" fill="none" stroke="#1e293b" stroke-width="2" />
         <line x1="160" y1="40" x2="50" y2="220" stroke="#1e293b" stroke-width="1" />
         <line x1="160" y1="40" x2="220" y2="220" stroke="#1e293b" stroke-width="1" />

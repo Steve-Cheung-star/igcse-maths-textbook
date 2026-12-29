@@ -29,8 +29,8 @@ Even though the formulas for the area and circumference of a circle are often gi
 * **Area:**
   $$A = \pi r^2$$
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 350 200" width="100%" maxWidth="350px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 350 200">
     {/* Circle 1: Circumference */}
     <circle cx="100" cy="100" r="70" fill="#f1f5f9" stroke="#3b82f6" stroke-width="4" stroke-dasharray="6 6" />
     <line x1="30" y1="100" x2="170" y2="100" stroke="#1e293b" stroke-width="2" />
@@ -64,8 +64,8 @@ When you slice a circle using two radii, you don't just create one sector—you 
 * **Minor Sector/Arc:** The smaller slice (subtended by an angle less than $180^\circ$).
 * **Major Sector/Arc:** The larger remaining slice (subtended by a reflex angle greater than $180^\circ$).
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 470 300" width="100%" maxWidth="470px" style={{ background: 'transparent', borderRadius: '12px', border: '1px solid #1e293b' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 470 300">
     {/* Global Translation Group */}
     <g transform="translate(30, 0)">
       
@@ -175,8 +175,8 @@ $$\text{Perimeter of Sector} = \text{Arc Length} + 2r$$
 
 Let's see this in action. Consider a minor sector with a radius of $8 \text{ cm}$ and an angle of $45^\circ$.
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 300 200" width="100%" maxWidth="300px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 300 200">
     {/* Sector shape */}
     <path d="M 100 150 L 220 150 A 120 120 0 0 0 184.85 65.15 Z" fill="#eff6ff" stroke="#3b82f6" stroke-width="3" />
     
@@ -266,8 +266,8 @@ Let's see this in action. Consider a minor sector with a radius of $8 \text{ cm}
 
   <TabItem label="📝 Question 2: Arc Length and Area (Extended)">
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 300 200" width="100%" maxWidth="300px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 300 200">
         <path d="M 100 150 L 220 150 A 120 120 0 0 0 184.85 65.15 Z" fill="#eff6ff" stroke="#3b82f6" stroke-width="3" />
         <path d="M 130 150 A 30 30 0 0 0 121.21 128.79" fill="none" stroke="#ef4444" stroke-width="2" />
         <text x="145" y="140" font-size="14" font-weight="bold" fill="#ef4444" text-anchor="middle" font-family="sans-serif">45°</text>
@@ -323,8 +323,8 @@ Let's see this in action. Consider a minor sector with a radius of $8 \text{ cm}
 
   <TabItem label="📝 Question 3: Sector Perimeter (Extended)">
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 250 250" width="100%" maxWidth="250px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 250 250">
         <path d="M 125 125 L 225 125 A 100 100 0 1 1 125 25 Z" fill="#f1f5f9" stroke="#1e293b" stroke-width="3" />
         <path d="M 145 125 A 20 20 0 1 1 125 105" fill="none" stroke="#10b981" stroke-width="3" />
         <text x="90" y="150" font-size="14" font-weight="bold" fill="#10b981" text-anchor="middle" font-family="sans-serif">270°</text>
@@ -380,8 +380,8 @@ Let's see this in action. Consider a minor sector with a radius of $8 \text{ cm}
 
   <TabItem label="📝 Question 4: Working Backwards (Extended)">
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 300 200" width="100%" maxWidth="300px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 300 200">
         {/* Sector shape with unknown angle */}
         <path d="M 100 150 L 220 150 A 120 120 0 0 0 137.08 35.84 Z" fill="#fdf2f8" stroke="#db2777" stroke-width="3" />
         {/* Angle Arc */}
@@ -448,8 +448,8 @@ Let's see this in action. Consider a minor sector with a radius of $8 \text{ cm}
 
   <TabItem label="📝 Question 5: Shaded Region Area">
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 250 200" width="100%" maxWidth="250px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 250 200">
         {/* Sector */}
         <path d="M 125 150 L 225 150 A 100 100 0 0 0 54.29 79.29 Z" fill="#eff6ff" stroke="#3b82f6" stroke-width="2" />
         {/* Triangle */}
@@ -521,8 +521,8 @@ Let's see this in action. Consider a minor sector with a radius of $8 \text{ cm}
 
   <TabItem label="📝 Question 6: Using Array Loop for Concentric Circles">
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 200 200" width="100%" maxWidth="200px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 200 200">
         <g stroke="#3b82f6" stroke-width="2" fill="none">
           {Array.from({ length: 4 }, (_, i) => (
             <circle key={i} cx="100" cy="100" r={(i + 1) * 20} />
@@ -629,8 +629,8 @@ Let's see this in action. Consider a minor sector with a radius of $8 \text{ cm}
 
   <TabItem label="📝 Question 8: Compound Shape Area">
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 200 250" width="100%" maxWidth="200px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 200 250">
         {/* Square */}
         <rect x="50" y="100" width="100" height="100" fill="#fef08a" stroke="#ca8a04" stroke-width="2" />
         {/* Semicircle */}

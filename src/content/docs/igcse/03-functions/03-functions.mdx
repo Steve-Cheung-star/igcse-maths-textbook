@@ -30,7 +30,7 @@ Every function has a set of allowed inputs and a set of possible outputs.
 * **Range:** The complete set of all possible **output values** (the $f(x)$ or $y$-values) that the machine can produce.
 
 <div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0', verticalAlign: 'middle' }}>
-  <svg viewBox="0 0 450 220" width="100%" maxWidth="500px" style={{ background: 'transparent', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+  <svg className="fig" viewBox="0 0 450 220">
     <defs>
       <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
         <polygon points="0 0, 10 3.5, 0 7" fill="#64748b" />
@@ -70,8 +70,8 @@ When looking at the graph of a function on a Cartesian plane:
 * The **Domain** maps directly to the horizontal x-axis (bounded by the furthest left and right points).
 * The **Range** maps directly to the vertical y-axis (bounded by the absolute highest and lowest points).
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 550 380" width="100%" maxWidth="600px" style={{ background: 'transparent', borderRadius: '8px', border: '1px solid #e2e8f0', overflow: 'hidden' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 550 380">
     {/* Axes */}
     <g stroke="#cbd5e1" stroke-width="2">
       <line x1="30" y1="340" x2="520" y2="340" /> {/* x-axis */}
@@ -139,8 +139,8 @@ A very common misconception is thinking that $f^{-1}(x)$ means $\dfrac{1}{f(x)}$
 ### The Geometry of an Inverse Function
 Visually, the graph of an inverse function $f^{-1}(x)$ is a perfect reflection of the original function $f(x)$ across the diagonal line $y = x$. If a point $(a, b)$ is on the graph of $f(x)$, then the point $(b, a)$ will be on the graph of $f^{-1}(x)$.
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 400 300" width="100%" maxWidth="500px" style={{ background: 'transparent', borderRadius: '8px', border: '1px solid #e2e8f0', overflow: 'hidden' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 400 300">
     {/* Grid & Axes */}
     <g stroke="#e2e8f0" stroke-width="1">
       {Array.from({length: 17}).map((_, i) => <line key={`v${i}`} x1={i*25} y1="0" x2={i*25} y2="300" />)}
@@ -223,7 +223,7 @@ The notation $gf(x)$ means exactly the same thing as $g(f(x))$. You must work fr
 2. Take that result, and process it through the $g$ machine.
 
 <div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0', verticalAlign: 'middle' }}>
-  <svg viewBox="0 0 500 120" width="100%" maxWidth="600px" style={{ background: 'transparent', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+  <svg className="fig" viewBox="0 0 500 120">
     <defs>
       <marker id="arrow-comp" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
         <polygon points="0 0, 10 3.5, 0 7" fill="#334155" />

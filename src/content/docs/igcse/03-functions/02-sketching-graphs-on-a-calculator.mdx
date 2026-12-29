@@ -70,8 +70,8 @@ You must be able to instruct your TI-Nspire to locate specific coordinates on a 
 
 Let's look at the graph of the cubic function $f(x) = x^3 - 3x + 1$:
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 400 250" width="100%" maxWidth="600px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', overflow: 'hidden' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 400 250">
     <g stroke="#cbd5e1" stroke-width="2">
       <line x1="0" y1="125" x2="400" y2="125" />
       <polygon points="392,121 400,125 392,129" fill="#cbd5e1" stroke-width="0" />
@@ -119,8 +119,8 @@ To solve simultaneous equations graphically, or to find where two lines meet, gr
 
 Let's look at the intersection between the quadratic $f(x) = -x^2 + 4$ and the linear graph $g(x) = x + 2$.
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 400 250" width="100%" maxWidth="600px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', overflow: 'hidden' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 400 250">
     <g stroke="#cbd5e1" stroke-width="2">
       <line x1="0" y1="180" x2="400" y2="180" />
       <polygon points="392,176 400,180 392,184" fill="#cbd5e1" stroke-width="0" />
@@ -163,8 +163,8 @@ You can only find **one intersection at a time**. You must do the "Lower Bound /
 
 The **vertex** of a quadratic is simply its turning point. You do not need a special "vertex" button. Just use the `Minimum` function if the quadratic is positive (a 'U' shape), or the `Maximum` function if the quadratic is negative (an 'n' shape).
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 400 250" width="100%" maxWidth="600px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', overflow: 'hidden' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 400 250">
     <g stroke="#cbd5e1" stroke-width="2">
       <line x1="0" y1="100" x2="400" y2="100" />
       <polygon points="392,96 400,100 392,104" fill="#cbd5e1" stroke-width="0" />
@@ -206,8 +206,8 @@ When an exam asks you to solve an inequality like $f(x) > g(x)$, you are looking
 
 Let's look at a visual representation of $f(x) > g(x)$ where $f(x) = -x^2 + 4$ (the red parabola) and $g(x) = x + 2$ (the purple line):
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 400 250" width="100%" maxWidth="600px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', overflow: 'hidden' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 400 250">
     {/* Highlighted Region: Between x=-2 (pixel 150) and x=1 (pixel 225) */}
     <rect x="150" y="0" width="75" height="250" fill="#22c55e" opacity="0.15" />
     <g stroke="#cbd5e1" stroke-width="2">
@@ -245,8 +245,8 @@ If the inequality has an "or equal to" sign ($\leq$ or $\geq$), it means the int
 
 Using the exact same functions, let's find $f(x) \leq g(x)$. The red parabola is *below* the purple line on the outer "tails" of the graph. Because it is $\leq$, we include the intersection boundaries with solid lines and closed dots.
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 400 250" width="100%" maxWidth="600px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', overflow: 'hidden' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 400 250">
     {/* Highlighted Outer Regions */}
     <rect x="0" y="0" width="150" height="250" fill="#3b82f6" opacity="0.15" />
     <rect x="225" y="0" width="175" height="250" fill="#3b82f6" opacity="0.15" />
@@ -285,8 +285,8 @@ Using the exact same functions, let's find $f(x) \leq g(x)$. The red parabola is
 Questions often ask: *"Find the number of solutions to $f(x) = k$"* or *"Find the range of $k$ such that the equation has exactly 3 solutions."*
 Treat $y = k$ as a horizontal line. By imagining sliding this horizontal line up and down over your function, you can count how many times it intersects the curve.
 
-<div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0' }}>
-  <svg viewBox="0 0 400 250" width="100%" maxWidth="600px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', overflow: 'hidden' }}>
+<div className="fig-wrap">
+  <svg className="fig" viewBox="0 0 400 250">
     <g stroke="#cbd5e1" stroke-width="2">
       <line x1="0" y1="125" x2="400" y2="125" />
       <polygon points="392,121 400,125 392,129" fill="#cbd5e1" stroke-width="0" />

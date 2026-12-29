@@ -30,7 +30,7 @@ $$
 To find the equation of a line when looking at its graph, you need to identify $c$ and calculate $m$.
 
 <div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0', verticalAlign: 'middle' }}>
-  <svg viewBox="0 0 400 350" width="100%" maxWidth="450px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', overflow: 'hidden' }}>
+  <svg className="fig" viewBox="0 0 400 350">
     {/* Grid Lines */}
     <g stroke="#e2e8f0" stroke-width="1">
       {Array.from({ length: 9 }, (_, i) => (
@@ -123,7 +123,7 @@ If the given point has an $x$-coordinate of 0, it **is** the $y$-intercept. You 
 If the point is anywhere else, you must use algebra to solve for $c$. This is the absolute most important method to master for your exams!
 
 <div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0', verticalAlign: 'middle' }}>
-  <svg viewBox="0 0 400 300" width="100%" maxWidth="450px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', overflow: 'hidden' }}>
+  <svg className="fig" viewBox="0 0 400 300">
     <defs>
       <pattern id="grid2" width="40" height="40" patternUnits="userSpaceOnUse">
         <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#e2e8f0" stroke-width="1"/>
@@ -211,7 +211,7 @@ Once you find your final equation, plug the original $x$-coordinate back in. In 
 Lines that are perfectly flat or perfectly upright have special, very simple equations. They do not have an $x$ and a $y$ in the same equation.
 
 <div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0', verticalAlign: 'middle' }}>
-  <svg viewBox="0 0 400 250" width="100%" maxWidth="450px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', overflow: 'hidden' }}>
+  <svg className="fig" viewBox="0 0 400 250">
     {/* Axes (Origin at 200, 125) */}
     <g stroke="#94a3b8" stroke-width="2">
       <line x1="20" y1="125" x2="380" y2="125" />
@@ -337,7 +337,7 @@ Rewrite the equation $y = \frac{2}{3}x - 4$ in the form $ax + by = c$, where $a,
 If you aren't given a graph, but instead are given two coordinate points, you can calculate the equation entirely algebraically by first finding the gradient, and then using Concept 2 (Case B).
 
 <div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0', verticalAlign: 'middle' }}>
-  <svg viewBox="0 0 400 250" width="100%" maxWidth="450px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', overflow: 'hidden' }}>
+  <svg className="fig" viewBox="0 0 400 250">
     <g stroke="#cbd5e1" stroke-width="1">
        <line x1="0" y1="180" x2="400" y2="180" stroke="#94a3b8" stroke-width="2"/>
        <line x1="50" y1="0" x2="50" y2="250" stroke="#94a3b8" stroke-width="2"/>
@@ -450,8 +450,8 @@ Let's look at how this single formula can easily transform into the other two ma
   <TabItem label="📝 Question 1: Extracting from a Graph">
     A straight line is shown in the graph below. It passes through the $y$-axis at $(0, -3)$ and crosses the $x$-axis at $(6, 0)$. 
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1.5rem 0' }}>
-      <svg viewBox="0 0 300 220" width="100%" maxWidth="400px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 300 220">
         {/* Grid */}
         <g stroke="#e2e8f0" stroke-width="1">
           {Array.from({ length: 11 }, (_, i) => (
@@ -526,8 +526,8 @@ Let's look at how this single formula can easily transform into the other two ma
   <TabItem label="📝 Question 2: Point and Gradient">
     The graph below shows a straight line with a gradient of $-\frac{1}{2}$ that passes through the coordinate point $P(4, 1)$.
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1.5rem 0' }}>
-      <svg viewBox="0 0 300 220" width="100%" maxWidth="400px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 300 220">
         {/* Grid */}
         <g stroke="#e2e8f0" stroke-width="1">
           {Array.from({ length: 11 }, (_, i) => (

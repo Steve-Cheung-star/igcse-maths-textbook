@@ -29,7 +29,7 @@ Length and mass are straightforward 1-dimensional measurements.
 ### Length Conversions
 
 <div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0', overflowX: 'auto' }}>
-  <svg viewBox="0 0 500 120" width="100%" maxWidth="600px" style={{background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+  <svg className="fig" viewBox="0 0 500 120">
     <rect x="30" y="40" width="70" height="40" rx="8" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
     <text x="65" y="65" font-size="16" font-weight="bold" fill="#1e293b" text-anchor="middle" font-family="sans-serif">km</text>
 
@@ -73,7 +73,7 @@ Length and mass are straightforward 1-dimensional measurements.
 ### Mass Conversions
 
 <div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0', overflowX: 'auto' }}>
-  <svg viewBox="0 0 300 120" width="100%" maxWidth="300px" style={{background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+  <svg className="fig" viewBox="0 0 300 120">
     <rect x="50" y="40" width="70" height="40" rx="8" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
     <text x="85" y="65" font-size="16" font-weight="bold" fill="#1e293b" text-anchor="middle" font-family="sans-serif">kg</text>
 
@@ -117,7 +117,7 @@ $$
 **Rule:** When converting area, you must **square** the conversion factor.
 
 <div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0', overflowX: 'auto' }}>
-  <svg viewBox="0 0 500 120" width="100%" maxWidth="600px" style={{background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+  <svg className="fig" viewBox="0 0 500 120">
     <rect x="30" y="40" width="70" height="40" rx="8" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
     <text x="65" y="65" font-size="16" font-weight="bold" fill="#1e293b" text-anchor="middle" font-family="sans-serif">km²</text>
 
@@ -169,7 +169,7 @@ For example, a cube that is $1 \text{ m}$ on each side has a volume of $1 \text{
 
 
 <div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0', overflowX: 'auto' }}>
-  <svg viewBox="0 0 360 120" width="100%" maxWidth="400px" style={{background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+  <svg className="fig" viewBox="0 0 360 120">
     <g transform="translate(-14 0)">
       <rect x="30" y="40" width="70" height="40" rx="8" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
       <text x="65" y="65" font-size="16" font-weight="bold" fill="#1e293b" text-anchor="middle" font-family="sans-serif">m³</text>
@@ -214,7 +214,7 @@ You must know how to build the "bridge" between them. Memorise these key connect
 
 
 <div style={{ display: 'flex', justifyContent: 'center', margin: '2rem 0', overflowX: 'auto' }}>
-  <svg viewBox="0 0 500 160" width="100%" maxWidth="500px" style={{background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+  <svg className="fig" viewBox="0 0 500 160">
     {/* Volume Row */}
     <rect x="80" y="30" width="80" height="40" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
     <text x="120" y="55" font-size="16" font-weight="bold" fill="#1e293b" text-anchor="middle" font-family="sans-serif">m³</text>
@@ -383,8 +383,8 @@ c) Calculate how many litres of water the tank can hold.
 <Tabs>
   <TabItem label="📝 Question 2: 2D Area and Tiling">
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 400 250" width="100%" maxWidth="400px" style={{background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 400 250">
         {/* Room Floor Outline */}
         <rect x="50" y="40" width="300" height="150" fill="#ffffff" stroke="#1e293b" stroke-width="2" />
         
@@ -457,8 +457,8 @@ c) Calculate how many litres of water the tank can hold.
 <Tabs>
   <TabItem label="📝 Question 3: 3D Volume to Capacity">
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 300 200" width="100%" maxWidth="400px" style={{background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 300 200">
         {/* Isometric Pool Design */}
         {/* Back and bottom lines */}
         <polygon points="100,50 250,50 250,90 100,90" fill="#e0f2fe" stroke="#38bdf8" stroke-width="1"/>
@@ -520,8 +520,8 @@ c) Calculate how many litres of water the tank can hold.
 <Tabs>
   <TabItem label="📝 Question 4: Rate of Flow & Volume">
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 300 200" width="100%" maxWidth="350px" style={{background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 300 200">
         {/* Tank */}
         <rect x="80" y="80" width="140" height="90" fill="#ffffff" stroke="#1e293b" stroke-width="3" rx="4" />
         
@@ -638,8 +638,8 @@ c) Calculate how many litres of water the tank can hold.
 <Tabs>
   <TabItem label="📝 Question 6: Compound Area Conversions">
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 350 280" width="100%" maxWidth="350px" style={{background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 350 280">
         {/* L-Shape Outline */}
         <polygon points="50,50 250,50 250,125 125,125 125,225 50,225" fill="#f1f5f9" stroke="#1e293b" stroke-width="3" stroke-linejoin="round" />
         
@@ -740,8 +740,8 @@ c) Calculate how many litres of water the tank can hold.
 <Tabs>
   <TabItem label="📝 Question 8: Complex Rates and Conversions Graph">
 
-    <div style={{ display: 'flex', justifyContent: 'center', margin: '1rem 0' }}>
-      <svg viewBox="0 0 400 250" width="100%" maxWidth="450px" style={{background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
+    <div className="fig-wrap">
+      <svg className="fig" viewBox="0 0 400 250">
         {/* Axes */}
         <line x1="50" y1="200" x2="350" y2="200" stroke="#1e293b" stroke-width="2" />
         <line x1="50" y1="200" x2="50" y2="30" stroke="#1e293b" stroke-width="2" />
