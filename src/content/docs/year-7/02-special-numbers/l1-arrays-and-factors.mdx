@@ -1,0 +1,131 @@
+---
+title: "2.1 Arrays and the Language of Factors"
+description: "Use arrays to find factors and factor pairs, and sort numbers as prime, composite or neither."
+---
+
+<section className="lesson-chunk">
+## 1. Arrays: Making Rectangles from Tiles
+
+If you lay tiles in a rectangle, the number of rows and the number of tiles in each row are both **factors** of the total number of tiles. A **factor pair** is a pair of factors that multiply to make the total.
+
+Take $12$ tiles. The distinct rectangles you can make are:
+
+- $1 \times 12$
+- $2 \times 6$
+- $3 \times 4$
+
+So the factors of $12$ are $1, 2, 3, 4, 6, 12$. Notice that the pairs run in opposite directions: the first factor goes up ($1, 2, 3$) and the second goes down ($12, 6, 4$). When the two factors meet — as in $6 \times 6$ for $36$ — you know you have found every pair.
+
+A **multiple** of a number is the result of multiplying it by a whole number. The multiples of $3$ are $3, 6, 9, 12, \dots$
+
+### Prime, Composite — and Neither
+
+- A **prime number** has **exactly two** factors: $1$ and itself. For example, $7$ makes only the $1 \times 7$ rectangle, so its only factors are $1$ and $7$. It is prime.
+- A **composite number** has **three or more** factors. For example, $12$ has six factors, so it is composite.
+- **$1$ is neither prime nor composite**, because it has only one factor: itself. It fails both tests — it does not have exactly two factors, and it does not have three or more.
+
+Try a card sort: put each card in the prime, composite, or neither pile, and be ready to defend your call by naming the factors. "It looks odd" is not a defence — only the factor count decides.
+</section>
+
+---
+
+<section className="lesson-chunk">
+## Worked Examples
+
+### Worked Example 1: Every Rectangle from 12 Tiles
+
+List the distinct rectangles that can be made from $12$ tiles, and hence list all the factors of $12$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Start with the thinnest rectangle: $1 \times 12$. This uses all $12$ tiles.
+2. Next try $2$ rows: $2 \times 6 = 12$. This is a different rectangle.
+3. Next try $3$ rows: $3 \times 4 = 12$. This is another different rectangle.
+4. The next try, $4$ rows, gives $4 \times 3$, which is the $3 \times 4$ rectangle turned on its side — already counted. Stop here.
+5. The distinct rectangles are $1 \times 12$, $2 \times 6$ and $3 \times 4$, so the factors of $12$ are $1, 2, 3, 4, 6, 12$.
+6. Since $12$ has more than two factors, $12$ is composite.
+</Steps>
+</details>
+
+<Aside type="tip" title="Pairs, Not Just Numbers">
+Listing factors in pairs stops you missing one: the pairs $1 \times 12$, $2 \times 6$ and $3 \times 4$ contain every factor exactly once.
+</Aside>
+
+### Worked Example 2: Three Factors of 36 — and Why 7 Is Prime
+
+a) Give three factors of $36$.  
+b) List all the factors of $7$ and say what kind of number $7$ is.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Work through the factor pairs of $36$: $1 \times 36$, $2 \times 18$, $3 \times 12$, $4 \times 9$ and $6 \times 6$.
+2. Any three of these numbers work for part a) — for example, $3$, $4$ and $9$, since $3 \times 12 = 36$, $4 \times 9 = 36$ and $9 \times 4 = 36$.
+3. The factors of $7$ are only $1$ and $7$, because no whole number between $1$ and $7$ divides $7$ exactly. The only rectangle is $1 \times 7$.
+4. Since $7$ has exactly two factors, $7$ is prime.
+5. By contrast, $36$ has nine factors, so $36$ is composite.
+</Steps>
+</details>
+
+<SteveTip title="Defend the Call">
+For any number, say its factor count out loud: "exactly two, so prime", "more than two, so composite", or "$1$ has only one factor, so neither". The count is the whole argument.
+</SteveTip>
+</section>
+
+---
+
+<section className="lesson-chunk">
+## Practice & Homework
+
+Work through these, starting with the arrays and moving up to the defended card sort.
+
+### Q1: Rectangles and Factors
+<Tabs>
+  <TabItem label="📝 Question">
+    a) List every distinct rectangle that can be made from $24$ tiles.  
+    b) List all the factors of $24$.  
+    c) List every distinct rectangle that can be made from $30$ tiles, and all the factors of $30$.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) $1 \times 24$, $2 \times 12$, $3 \times 8$ and $4 \times 6$.  
+    b) $1, 2, 3, 4, 6, 8, 12, 24$.  
+    c) Rectangles: $1 \times 30$, $2 \times 15$, $3 \times 10$ and $5 \times 6$. Factors: $1, 2, 3, 5, 6, 10, 15, 30$.
+  </TabItem>
+</Tabs>
+</section>
+
+### Q2: Prime, Composite or Neither?
+<Tabs>
+  <TabItem label="📝 Question">
+    State whether each number is prime, composite or neither, and give the reason in terms of its factors:  
+    a) $2$  b) $9$  c) $15$  d) $23$  e) $31$  f) $39$  g) $41$  h) $51$  i) $1$
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) Prime — factors are $1$ and $2$ only.  
+    b) Composite — factors are $1, 3$ and $9$, three factors in total.
+    c) Composite — $3 \times 5$; factors $1, 3, 5, 15$.  
+    d) Prime — factors are $1$ and $23$ only.  
+    e) Prime — factors are $1$ and $31$ only.  
+    f) Composite — $3 \times 13$; factors $1, 3, 13, 39$.  
+    g) Prime — factors are $1$ and $41$ only.  
+    h) Composite — $3 \times 17$; factors $1, 3, 17, 51$.  
+    i) Neither — $1$ has only one factor, itself.
+  </TabItem>
+</Tabs>
+
+### Q3: Exit Ticket
+<Tabs>
+  <TabItem label="📝 Question">
+    a) Give three factors of $36$.  
+    b) Give a prime number between $20$ and $30$.  
+    c) Why is $1$ neither prime nor composite?  
+    d) Is $49$ prime or composite? Prove your answer by writing down a factor pair.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) Any three of $1, 2, 3, 4, 6, 9, 12, 18, 36$ — for example, $2$, $3$ and $6$.  
+    b) $23$ or $29$.
+    c) $1$ has only one factor, itself. A prime needs exactly two factors and a composite needs three or more, so $1$ fits neither definition.  
+    d) Composite: $49 = 7 \times 7$, so its factors are $1, 7$ and $49$ — three factors.
+  </TabItem>
+</Tabs>

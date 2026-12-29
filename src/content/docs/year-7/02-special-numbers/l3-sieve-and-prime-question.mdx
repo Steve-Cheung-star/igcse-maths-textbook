@@ -1,0 +1,140 @@
+---
+title: "2.3 The Sieve and the Prime Question"
+description: "Build the sieve of Eratosthenes up to 100, hunt twin primes, and test whether every even number is a sum of two primes."
+---
+
+<section className="lesson-chunk">
+## 1. The Sieve of Eratosthenes
+
+The ancient Greek mathematician Eratosthenes had a simple way to find all the primes up to $100$. Write out the numbers $1$ to $100$ in a grid, then cross out every number that is **not** prime:
+
+1. Circle $2$, then cross out every multiple of $2$: $4, 6, 8, 10, \dots$
+2. Circle $3$, then cross out every multiple of $3$: $6, 9, 12, \dots$ (skip the ones already crossed out).
+3. Circle $5$, then cross out every multiple of $5$: $10, 15, 20, \dots$
+4. Circle $7$, then cross out every multiple of $7$: $14, 21, 28, \dots$
+
+You only need to go up to $7$, because $11 \times 11 = 121$ is already bigger than $100$ — every composite number up to $100$ has a factor of $2, 3, 5$ or $7$. What is left uncrossed, apart from $1$, is prime. There are $25$ primes up to $100$.
+
+**Why is $1$ excluded?** $1$ is never circled, because it is not a multiple of any prime — it has only one factor, itself. It is neither prime nor composite, so it is not a survivor of the sieve.
+
+### Twin Primes and a Big Question
+
+Two primes that differ by $2$ are called **twin primes**: $11$ and $13$, and $17$ and $19$, are twin pairs. How many twin pairs are there up to $100$?
+
+And what about the primes themselves — is there a biggest prime? Euclid, writing about $2{,}300$ years ago, had a clever idea. Suppose you listed *all* the primes, however long the list, and multiplied them all together and added $1$. That new number is not divisible by any prime on your list (each one leaves a remainder of $1$), so some prime *not* on the list must divide it. The story tells us the list can never be complete — there is always another prime beyond it. We will not prove this formally here; the point is that the primes do not run out.
+
+That leads to a famous open question, called **Goldbach's conjecture**: *is every even number greater than or equal to $4$ a sum of two primes?* Nobody knows for certain, but it has been checked for enormous even numbers. Test it yourself for the evens up to $30$.
+</section>
+
+---
+
+<section className="lesson-chunk">
+## Worked Examples
+
+### Worked Example 1: Running the Sieve to 100
+
+Use the sieve to list the primes up to $100$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Write out $1$ to $100$ and circle $2$. Cross out $4, 6, 8, \dots, 100$ — every even number above $2$.
+2. The next uncrossed number is $3$. Circle it and cross out $6, 9, 12, 15, \dots$ — every multiple of $3$ (the even ones are already crossed out).
+3. The next uncrossed number is $5$. Circle it and cross out $10, 15, 20, 25, \dots$ — every multiple of $5$.
+4. The next uncrossed number is $7$. Circle it and cross out $14, 21, 28, \dots$ — every multiple of $7$.
+5. Stop: the next prime is $11$, and $11 \times 11 = 121$ exceeds $100$, so no composite up to $100$ can hide a factor bigger than $7$.
+6. The survivors are the primes: $2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97$.
+7. Leave $1$ uncircled: it has only one factor, so it is neither prime nor composite.
+</Steps>
+</details>
+
+<Aside type="tip" title="Stop at the Square Root">
+You only need to cross out multiples of primes up to $\sqrt{100} = 10$. Going further wastes time, because any number you might miss would already have been crossed out by a smaller prime factor.
+</Aside>
+
+### Worked Example 2: Twin Primes and Testing Goldbach
+
+a) From the sieve, find the twin-prime pairs up to $30$.  
+b) Write each even number from $4$ to $30$ as a sum of two primes.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. The primes up to $30$ are $2, 3, 5, 7, 11, 13, 17, 19, 23, 29$.
+2. Pairs differing by $2$ up to $30$ are $3$ and $5$, $5$ and $7$, $11$ and $13$, $17$ and $19$, and $29$ and $31$ (the last one needs the next prime, $31$).
+3. For Goldbach, try small primes first: $4 = 2 + 2$, $6 = 3 + 3$, $8 = 3 + 5$, $10 = 3 + 7$, $12 = 5 + 7$.
+4. Continue: $14 = 3 + 11$, $16 = 3 + 13$, $18 = 5 + 13$, $20 = 3 + 17$, $22 = 3 + 19$.
+5. Finish: $24 = 5 + 19$, $26 = 3 + 23$, $28 = 5 + 23$, $30 = 13 + 17$.
+6. Every even number from $4$ to $30$ works — but a pattern up to $30$ is evidence, not a proof. Goldbach's conjecture is still unproven.
+</Steps>
+</details>
+
+<SteveTip title="Evidence Is Not a Proof">
+Checking $4$ to $30$ shows the pattern holds *so far*. A conjecture becomes a theorem only when there is a proof covering every case. Goldbach's conjecture has been checked up to very large numbers, but no proof exists yet.
+</SteveTip>
+</section>
+
+---
+
+<section className="lesson-chunk">
+## Practice & Homework
+
+Bring your sieve grid — most of these questions come straight off it.
+</section>
+
+### Q1: Primes from the Sieve
+
+a) List the primes up to $50$.  
+b) How many primes are there up to $50$?  
+c) How many primes are there between $50$ and $100$?  
+d) Explain why you do not need to cross out multiples of $11$ or larger when sieving to $100$.
+<Tabs>
+  <TabItem label="📝 Question">
+    a) List the primes up to $50$.  
+    b) How many primes are there up to $50$?  
+    c) How many primes are there between $50$ and $100$?  
+    d) Explain why you do not need to cross out multiples of $11$ or larger when sieving to $100$.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) $2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47$.  
+    b) $15$ primes.  
+    c) $25 - 15 = 10$ primes: $53, 59, 61, 67, 71, 73, 79, 83, 89, 97$.  
+    d) Any composite number up to $100$ has a factor no bigger than $\sqrt{100} = 10$, so it is already crossed out when crossing multiples of $2, 3, 5$ or $7$. Since $11 \times 11 = 121$ exceeds $100$, multiples of $11$ and above need no separate pass.
+  </TabItem>
+</Tabs>
+
+### Q2: Twin-Prime Hunt
+
+a) List all the twin-prime pairs up to $100$.  
+b) Is $89$ part of a twin pair? Explain.  
+c) Why can $2$ and $3$ never be a twin pair, even though they are consecutive primes?
+<Tabs>
+  <TabItem label="📝 Question">
+    a) List all the twin-prime pairs up to $100$.  
+    b) Is $89$ part of a twin pair? Explain.  
+    c) Why can $2$ and $3$ never be a twin pair, even though they are consecutive primes?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) $(3, 5)$, $(5, 7)$, $(11, 13)$, $(17, 19)$, $(29, 31)$, $(41, 43)$, $(59, 61)$ and $(71, 73)$ — eight pairs.  
+    b) No. The numbers two away from $89$ are $87 = 3 \times 29$ and $91 = 7 \times 13$, both composite.  
+    c) Twin primes differ by $2$, but $3 - 2 = 1$. Every other prime is odd, and two odd numbers differ by an even number, so $2$ (the only even prime) cannot be in a twin pair.
+  </TabItem>
+</Tabs>
+
+### Q3: The Prime Question
+
+a) Write each even number from $32$ to $44$ as a sum of two primes.  
+b) Is there a biggest prime? Use Euclid's idea, in words, to explain why not.  
+c) Why is $1$ left over by the sieve, rather than circled as a prime?
+<Tabs>
+  <TabItem label="📝 Question">
+    a) Write each even number from $32$ to $44$ as a sum of two primes.  
+    b) Is there a biggest prime? Use Euclid's idea, in words, to explain why not.  
+    c) Why is $1$ left over by the sieve, rather than circled as a prime?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) For example: $32 = 3 + 29$, $34 = 3 + 31$, $36 = 5 + 31$, $38 = 7 + 31$, $40 = 3 + 37$, $42 = 5 + 37$, $44 = 3 + 41$.  
+    b) No. However long a list of primes you make, multiply them all together and add $1$: the new number is not divisible by any prime on the list, so some prime outside the list must divide it. The list can always be extended, so there is no biggest prime.  
+    c) $1$ has only one factor — itself — so it is neither prime (exactly two factors) nor composite (three or more). It is never crossed out as a multiple of a prime, because it is not a multiple of any of them.
+  </TabItem>
+</Tabs>

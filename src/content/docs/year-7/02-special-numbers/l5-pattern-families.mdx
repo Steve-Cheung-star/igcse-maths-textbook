@@ -1,0 +1,150 @@
+---
+title: "2.5 Pattern Families: Triangular Numbers and Friends"
+description: Grow triangular numbers, meet other pattern families, and compare adding along a pattern with using a formula.
+---
+
+## Triangular Numbers
+
+A **triangular number** is made by building a triangle of dots, adding one row at a time. Each new term adds the next whole-number row:
+
+* $1$
+* $1 + 2 = 3$
+* $1 + 2 + 3 = 6$
+* $1 + 2 + 3 + 4 = 10$
+* $1 + 2 + 3 + 4 + 5 = 15$
+
+The first five triangular numbers are $1, 3, 6, 10, 15 \dots$ The 6th is $15 + 6 = 21$, the 7th is $21 + 7 = 28$, and the 8th is $28 + 8 = 36$ — that is, $1 + 2 + \dots + 8 = 36$.
+
+To find any term by **adding along**, start from the last term you know and add only the new row. Do not rebuild the whole triangle from $1$ every time.
+
+## Pattern Families
+
+A **pattern family** is a sequence built by one rule. Triangular numbers are one family; here are three friends:
+
+* **Squares:** $1, 4, 9, 16, 25, 36 \dots$ — each term is a number squared.
+* **Doubling:** $1, 2, 4, 8, 16, 32 \dots$ — each term is double the one before.
+* **Fibonacci-start:** $1, 1, 2, 3, 5, 8, 13 \dots$ — each term is the sum of the two terms before it.
+
+Each family grows in its own way. Squares and triangular numbers grow by adding bigger and bigger amounts; doubling grows by multiplying; the Fibonacci-start family grows by adding the last two terms.
+
+## Two Ways to Find a Later Term
+
+For the 20th triangular number, **adding along** means adding $1 + 2 + \dots + 20$ — twenty additions. There is a shortcut: the **formula**
+
+$$T_n = \frac{n(n+1)}{2}$$
+
+where $n$ is the term number. For term 20: $T_{20} = \frac{20 \times 21}{2} = 210$. One multiplication and one halving, instead of twenty additions. Not every family has such a neat formula — which families do, and which do not, is a question to keep in mind as you invent families of your own.
+
+---
+
+## Worked Examples
+
+### Example 1: The 8th Triangular Number
+
+Find the 8th triangular number.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. List the terms, adding the next row each time: $1$, $3$, $6$, $10$, $15$, $21$, $28$.
+2. The 8th term adds the row of $8$ dots to the 7th term: $28 + 8 = 36$.
+3. Check by adding from the start: $1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 = 36$.
+</Steps>
+</details>
+
+### Example 2: Term 20 — Adding Along vs. Formula
+
+Find the 20th triangular number, comparing the two methods.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Adding along means working out $1 + 2 + 3 + \dots + 20$: twenty additions, with plenty of chances to slip.
+2. Use the formula instead: $T_{20} = \frac{20 \times 21}{2}$.
+3. Multiply first: $20 \times 21 = 420$, then halve: $420 \div 2 = 210$.
+4. The 20th triangular number is $210$ — and the formula reached it in two steps.
+</Steps>
+</details>
+
+---
+
+## Practice & Homework
+
+### Q1: Triangular Numbers
+
+a) Write the next three triangular numbers after $15$.
+
+b) Find the 12th triangular number, adding along from the term you know.
+
+c) Use the formula $T_n = \frac{n(n+1)}{2}$ to find the 12th triangular number again. Do the two methods agree?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    a) Write the next three triangular numbers after $15$.
+
+    b) Find the 12th triangular number, adding along from the term you know.
+
+    c) Use the formula $T_n = \frac{n(n+1)}{2}$ to find the 12th triangular number again. Do the two methods agree?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) $15 + 6 = 21$, $21 + 7 = 28$, $28 + 8 = 36$.
+
+    b) Continue adding: $36 + 9 = 45$, $45 + 10 = 55$, $55 + 11 = 66$, $66 + 12 = 78$. The 12th triangular number is $78$.
+
+    c) $T_{12} = \frac{12 \times 13}{2} = \frac{156}{2} = 78$. Yes, the methods agree.
+  </TabItem>
+</Tabs>
+
+### Q2: Three Pattern Families
+
+For each family, predict the term asked for, and say how you found it:
+
+a) **Squares:** $1, 4, 9, 16, 25 \dots$ — find term 12.
+
+b) **Doubling:** $1, 2, 4, 8 \dots$ — find term 8.
+
+c) **Fibonacci-start:** $1, 1, 2, 3, 5 \dots$ — find term 10.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    For each family, predict the term asked for, and say how you found it:
+
+    a) **Squares:** $1, 4, 9, 16, 25 \dots$ — find term 12.
+
+    b) **Doubling:** $1, 2, 4, 8 \dots$ — find term 8.
+
+    c) **Fibonacci-start:** $1, 1, 2, 3, 5 \dots$ — find term 10.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) Term 12 is $12^2 = 144$.
+
+    b) Keep doubling: $8, 16, 32, 64, 128$. Term 8 is $128$.
+
+    c) Add the last two terms each time: $5 + 3 = 8$, $8 + 5 = 13$, $13 + 8 = 21$, $21 + 13 = 34$, $34 + 21 = 55$. Term 10 is $55$.
+  </TabItem>
+</Tabs>
+
+### Q3: Invent a Family and Quiz Your Partner
+
+Work in pairs. Invent a new pattern family of your own (for example, start with $2$ and add $3$ more each time, or start with $1$ and multiply by $3$ each time).
+
+a) Write down the first six terms of your family.
+
+b) Write three questions for your partner, such as "What is term 8?" or "Which term is 40?" — include at least one question that needs more than adding one step.
+
+c) Answer your partner's three questions. Which families do you think have a formula like $T_n = \frac{n(n+1)}{2}$ — and which do not? Write down your guess.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Work in pairs. Invent a new pattern family of your own (for example, start with $2$ and add $3$ more each time, or start with $1$ and multiply by $3$ each time).
+
+    a) Write down the first six terms of your family.
+
+    b) Write three questions for your partner, such as "What is term 8?" or "Which term is 40?" — include at least one question that needs more than adding one step.
+
+    c) Answer your partner's three questions. Which families do you think have a formula like $T_n = \frac{n(n+1)}{2}$ — and which do not? Write down your guess.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    This is an invention task — there is no single answer. For example, "start with $2$, add $3$ each time" gives $2, 5, 8, 11, 14, 17 \dots$, so term 8 is $2 + 7 \times 3 = 23$. Check that your first six terms follow your rule exactly, that your questions can be answered from the rule alone, and that you have recorded your guess about formulas for your teacher.
+  </TabItem>
+</Tabs>

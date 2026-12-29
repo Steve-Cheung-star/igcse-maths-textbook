@@ -1,0 +1,138 @@
+---
+title: "2.6 Factor Trees and Prime Factorisation"
+description: Break numbers down into prime factors using factor trees and repeated division, then write the result in shorthand.
+---
+
+## 1. Inquiry: Two Routes, One Answer
+
+**Inquiry Question:** *Does it matter which factors you start with when breaking a number down into primes?*
+
+Every number greater than $1$ can be written as a product of prime factors. There are two main routes to find them — a **factor tree** and **repeated division** — and both routes always end at the same primes.
+
+### The Factor Tree Method
+
+Write the number at the top. Split it into two factors, then split any composite factor again. Keep branching until every leaf is prime.
+
+### The Repeated Division Method
+
+Divide by a prime, write the quotient below, and keep dividing by primes until you reach $1$. Collect the divisors on the side.
+
+### Shorthand
+
+Repeated primes are written with an index: $2 \times 2 \times 3 = 2^2 \times 3$. The index counts how many times the prime appears.
+
+<Aside type="caution" title="Error Autopsy: Two Classic Stops">
+* **Missed composite branch:** stopping at $2 \times 30$ for $60$. But $30$ is composite — it must be split again.
+* **Non-prime left in:** writing $2 \times 2 \times 15$. But $15$ is composite ($3 \times 5$) — it is not a prime factor.
+</Aside>
+
+---
+
+## Worked Examples
+
+### Example 1: Find the Prime Factorisation of $60$ by Both Routes
+
+Find the prime factorisation of $60$, first with a factor tree, then by repeated division.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Factor tree: split $60$ into $2 \times 30$. The $2$ is prime, so circle it.
+2. Split $30$ into $2 \times 15$. Circle the second $2$, and split $15$ into $3 \times 5$.
+3. Circle $3$ and $5$ — all leaves are now prime. Read them off in order: $60 = 2 \times 2 \times 3 \times 5 = 2^2 \times 3 \times 5$.
+4. Repeated division: $60 \div 2 = 30$, then $30 \div 2 = 15$, then $15 \div 3 = 5$, then $5 \div 5 = 1$.
+5. The divisors collected are $2, 2, 3, 5$ — the same primes. So $60 = 2^2 \times 3 \times 5$ by both routes.
+</Steps>
+</details>
+
+### Example 2: Find the Prime Factorisation of $120$ by Repeated Division
+
+Write $120$ as a product of its prime factors, using index notation.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Divide by $2$: $120 \div 2 = 60$. Divide by $2$ again: $60 \div 2 = 30$.
+2. Divide by $2$ a third time: $30 \div 2 = 15$. Now $15$ is odd, so try the next prime, $3$: $15 \div 3 = 5$.
+3. Divide by $5$: $5 \div 5 = 1$. Stop — the quotient is $1$.
+4. The divisors collected are $2, 2, 2, 3, 5$.
+5. Write in shorthand, grouping the three $2$s: $120 = 2 \times 2 \times 2 \times 3 \times 5 = 2^3 \times 3 \times 5$.
+</Steps>
+</details>
+
+<SteveTip title="Check by Multiplying Back">
+After writing the shorthand, multiply it out. If you do not get the original number, a prime is missing or a composite has been left in.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: Prime Factorisation by a Factor Tree
+
+Write each number as a product of prime factors, using index notation where possible:
+
+a) $84$  
+b) $90$  
+c) $100$
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Write each number as a product of prime factors, using index notation where possible:
+
+    a) $84$  
+    b) $90$  
+    c) $100$
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. a) $84 = 2 \times 42 = 2 \times 2 \times 21 = 2 \times 2 \times 3 \times 7$, so $84 = 2^2 \times 3 \times 7$.
+    2. b) $90 = 2 \times 45 = 2 \times 3 \times 15 = 2 \times 3 \times 3 \times 5$, so $90 = 2 \times 3^2 \times 5$.
+    3. c) $100 = 2 \times 50 = 2 \times 2 \times 25 = 2 \times 2 \times 5 \times 5$, so $100 = 2^2 \times 5^2$.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+### Q2: Prime Factorisation by Repeated Division
+
+Use repeated division to write each number as a product of prime factors, using index notation:
+
+a) $72$  
+b) $96$
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Use repeated division to write each number as a product of prime factors, using index notation:
+
+    a) $72$  
+    b) $96$
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. a) $72 \div 2 = 36$, $36 \div 2 = 18$, $18 \div 2 = 9$, $9 \div 3 = 3$, $3 \div 3 = 1$. The divisors are $2, 2, 2, 3, 3$, so $72 = 2^3 \times 3^2$.
+    2. b) $96 \div 2 = 48$, $48 \div 2 = 24$, $24 \div 2 = 12$, $12 \div 2 = 6$, $6 \div 2 = 3$, $3 \div 3 = 1$. The divisors are $2, 2, 2, 2, 2, 3$, so $96 = 2^5 \times 3$.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+### Q3: Error Autopsy
+
+Two students prime-factorise numbers. Each leaves a composite number in the answer. Find the error in each case and write the correct factorisation:
+
+a) Sam writes $90 = 2 \times 3 \times 15$.  
+b) Amy writes $100 = 2 \times 2 \times 25$.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Two students prime-factorise numbers. Each leaves a composite number in the answer. Find the error in each case and write the correct factorisation:
+
+    a) Sam writes $90 = 2 \times 3 \times 15$.  
+    b) Amy writes $100 = 2 \times 2 \times 25$.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. a) Sam stopped too early: $15$ is composite, since $15 = 3 \times 5$. Correct: $90 = 2 \times 3 \times 3 \times 5 = 2 \times 3^2 \times 5$.
+    2. b) Amy stopped too early: $25$ is composite, since $25 = 5 \times 5$. Correct: $100 = 2 \times 2 \times 5 \times 5 = 2^2 \times 5^2$.
+    </Steps>
+  </TabItem>
+</Tabs>
