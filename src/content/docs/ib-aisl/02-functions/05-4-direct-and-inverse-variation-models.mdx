@@ -76,6 +76,56 @@ Press **[Menu] > 3: Algebra > 1: Numerical Solve (nSolve)**.
 For example, if you know that $y=12$ when $x=2$ for the model $y = a/x^2$, just type `nSolve(12 = a / 2^2, a)` to instantly find the constant.
 </SteveTip>
 
+## Worked Examples
+
+<section className="lesson-chunk">
+**Example 1: Direct Variation — Finding the Equation**
+
+$y$ varies directly as $x$, and $y = 12$ when $x = 4$. Find $y$ when $x = 7$.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 1</summary>
+<Steps>
+1. **Write the direct variation model**
+   Direct variation means $y = ax$ for some constant $a$.
+2. **Find the constant using the known pair**
+   Substitute $y = 12$ and $x = 4$: $12 = 4a$, so $a = 3$.
+3. **Write the full equation**
+   The model is $y = 3x$.
+4. **Substitute the new value**
+   When $x = 7$, $y = 3 \times 7 = 21$.
+</Steps>
+</details>
+</section>
+
+<section className="lesson-chunk">
+**Example 2: Inverse Variation — Finding the Equation**
+
+$y$ varies inversely as $x$, and $y = 5$ when $x = 6$. Find $y$ when $x = 2$.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 2</summary>
+<Steps>
+1. **Write the inverse variation model**
+   Inverse variation means $xy = k$ for some constant $k$, or $y = k / x$.
+2. **Find the constant using the known pair**
+   Substitute $x = 6$ and $y = 5$: $6 \times 5 = k$, so $k = 30$.
+3. **Write the full equation**
+   The model is $xy = 30$, or $y = 30 / x$.
+4. **Substitute the new value**
+   When $x = 2$, $y = 30 / 2 = 15$.
+</Steps>
+</details>
+</section>
+
+<Aside type="tip" title="One Known Pair Fixes the Constant">
+For $y = ax$, divide the known $y$ by the known $x$. For inverse variation, multiply the known $x$ and $y$ to get $xy = k$. Once the constant is known, substitute the new value.
+</Aside>
+
+<SteveTip title="Check the Direction Before You Calculate">
+If $x$ increases and $y$ also increases, suspect direct variation. If $x$ increases and $y$ decreases, suspect inverse variation. Checking the direction first stops you applying the wrong model.
+</SteveTip>
+
 ---
 
 ## Practice Questions
@@ -590,3 +640,69 @@ For example, if you know that $y=12$ when $x=2$ for the model $y = a/x^2$, just 
   </TabItem>
 </Tabs>
 
+<Tabs>
+  <TabItem label="📝 Question 11: Direct Variation">
+    $y$ varies directly as $x$, and $y = 16$ when $x = 4$.
+
+    a) Find the equation connecting $y$ and $x$.  
+    b) Find $y$ when $x = 6$.  
+    c) Find $x$ when $y = 18$.
+  </TabItem>
+  <TabItem label="✅ Solution 11">
+    **a)** Write the model as $y = ax$. Substitute $y = 16$ and $x = 4$:
+
+    $$
+    16 = 4a
+    $$
+
+    So $a = 4$ and the equation is **$y = 4x$**.
+
+    **b)** Substitute $x = 6$:
+
+    $$
+    y = 4 \times 6 = 24
+    $$
+
+    **c)** Substitute $y = 18$:
+
+    $$
+    18 = 4x
+    $$
+
+    So $x = 18 / 4 = \mathbf{4.5}$.
+  </TabItem>
+</Tabs>
+
+
+<Tabs>
+  <TabItem label="📝 Question 12: Inverse Variation">
+    $y$ varies inversely as $x$, and $y = 12$ when $x = 6$.
+
+    a) Find the equation connecting $y$ and $x$.  
+    b) Find $y$ when $x = 9$.  
+    c) Find $x$ when $y = 18$.
+  </TabItem>
+  <TabItem label="✅ Solution 12">
+    **a)** Write the model as $xy = k$. Substitute $x = 6$ and $y = 12$:
+
+    $$
+    6 \times 12 = k
+    $$
+
+    So $k = 72$ and the equation is **$xy = 72$** (or $y = 72 / x$).
+
+    **b)** Substitute $x = 9$:
+
+    $$
+    y = 72 / 9 = 8
+    $$
+
+    **c)** Substitute $y = 18$:
+
+    $$
+    18x = 72
+    $$
+
+    So $x = 72 / 18 = \mathbf{4}$.
+  </TabItem>
+</Tabs>

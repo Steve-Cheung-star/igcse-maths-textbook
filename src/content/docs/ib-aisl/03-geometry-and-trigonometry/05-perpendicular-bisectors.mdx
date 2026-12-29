@@ -19,14 +19,14 @@ A perpendicular bisector must satisfy two strict geometric conditions:
   <svg viewBox="0 0 400 300" width="100%" maxWidth="400px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
     <g transform="translate(200, 150) rotate(-26.565)">
       <line x1="-111.8" y1="0" x2="111.8" y2="0" stroke="#94a3b8" stroke-width="3" />
-      
+
       <line x1="0" y1="-120" x2="0" y2="120" stroke="#3b82f6" stroke-width="3" />
-      
+
       <polyline points="0,-15 15,-15 15,0" fill="none" stroke="#3b82f6" stroke-width="2" />
-      
+
       <line x1="-58" y1="-8" x2="-58" y2="8" stroke="#1e293b" stroke-width="2" />
       <line x1="-54" y1="-8" x2="-54" y2="8" stroke="#1e293b" stroke-width="2" />
-      
+
       <line x1="54" y1="-8" x2="54" y2="8" stroke="#1e293b" stroke-width="2" />
       <line x1="58" y1="-8" x2="58" y2="8" stroke="#1e293b" stroke-width="2" />
 
@@ -66,7 +66,7 @@ A classic exam mistake when finding the perpendicular bisector is to use one of 
 </SteveTip>
 
 <Aside type="caution" title="Parallel and Perpendicular Gradients">
-Recall from Section 2.1: 
+Recall from Section 2.1:
 * If two lines are parallel, $m_1 = m_2$.
 * If two lines are perpendicular, $m_1 \times m_2 = -1$.
 </Aside>
@@ -78,6 +78,60 @@ Recall from Section 2.1:
 <Aside type="note" title="Theory of Knowledge (TOK)">
 **Does personal experience play a role in the formation of knowledge claims in mathematics?** When we construct a perpendicular bisector using a compass and a straightedge, we are using physical experience to verify a geometric truth. However, in coordinate geometry, we use algebra to prove the same truth. Is the "knowledge" gained through the physical construction different from the "knowledge" gained through the algebraic proof? One relies on our senses and the accuracy of our tools, while the other relies on the internal consistency of logic.
 </Aside>
+
+---
+
+## Worked Examples
+
+<section className="lesson-chunk">
+**Example 1: Perpendicular Bisector of $A(1, 2)$ and $B(5, 6)$**
+
+Find the equation of the perpendicular bisector of the segment $AB$.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 1</summary>
+<Steps>
+1. **Find the midpoint**
+   $M = \left( \frac{1 + 5}{2}, \frac{2 + 6}{2} \right) = (3, 4)$.
+2. **Find the gradient of $AB$**
+   $m = \frac{6 - 2}{5 - 1} = \frac{4}{4} = 1$.
+3. **Find the perpendicular gradient**
+   The perpendicular gradient is $m_\perp = -\frac{1}{m} = -1$.
+4. **Form the equation**
+   Using the midpoint $(3, 4)$ and gradient $-1$: $y - 4 = -(x - 3)$.
+5. **Rearrange**
+   $y - 4 = -x + 3$, so $x + y = 7$.
+</Steps>
+</details>
+</section>
+
+<section className="lesson-chunk">
+**Example 2: Circumcentre of a Triangle**
+
+Find the circumcentre and circumradius of the triangle with vertices $(0, 0)$, $(4, 0)$ and $(0, 3)$. The circumcentre is the point equidistant from all three vertices, so it is the intersection of the perpendicular bisectors of the sides.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 2</summary>
+<Steps>
+1. **Bisect the side on the $x$-axis**
+   The side from $(0, 0)$ to $(4, 0)$ has midpoint $(2, 0)$ and gradient $0$, so its perpendicular bisector is the vertical line $x = 2$.
+2. **Bisect the side on the $y$-axis**
+   The side from $(0, 0)$ to $(0, 3)$ has midpoint $(0, 1.5)$ and is vertical, so its perpendicular bisector is the horizontal line $y = 1.5$.
+3. **Find the circumcentre**
+   The bisectors meet at $(2, 1.5)$.
+4. **Find the circumradius**
+   The radius is the distance from $(2, 1.5)$ to $(0, 0)$: $\sqrt{2^2 + 1.5^2} = \sqrt{4 + 2.25} = \sqrt{6.25} = 2.5$.
+</Steps>
+</details>
+</section>
+
+<Aside type="tip" title="The Circumcentre Trick">
+If two sides of a triangle lie on the axes, their perpendicular bisectors are simply $x = \frac{a}{2}$ and $y = \frac{b}{2}$, where $a$ and $b$ are the lengths of those sides. The circumcentre is then read straight off as $\left( \frac{a}{2}, \frac{b}{2} \right)$.
+</Aside>
+
+<SteveTip title="Check Equidistance">
+A circumcentre must be the same distance from every vertex. Here the distance from $(2, 1.5)$ to $(4, 0)$ is also $\sqrt{2^2 + 1.5^2} = 2.5$, so the answer checks out. If the distances differ, one of the bisectors is wrong.
+</SteveTip>
 
 ---
 
@@ -139,7 +193,7 @@ Recall from Section 2.1:
       <svg viewBox="0 0 400 300" width="100%" maxWidth="400px" style={{ background: '#ffffff', border: '1px solid #e2e8f0', borderRadius: '8px' }}>
         <path d="M 40 0 V 300 M 80 0 V 300 M 120 0 V 300 M 160 0 V 300 M 200 0 V 300 M 240 0 V 300 M 280 0 V 300 M 320 0 V 300 M 360 0 V 300" stroke="#f1f5f9" stroke-width="1" />
         <path d="M 0 20 H 400 M 0 60 H 400 M 0 100 H 400 M 0 140 H 400 M 0 180 H 400 M 0 220 H 400 M 0 260 H 400" stroke="#f1f5f9" stroke-width="1" />
-        
+
         <line x1="40" y1="260" x2="380" y2="260" stroke="#94a3b8" stroke-width="2" />
         <line x1="40" y1="20" x2="40" y2="260" stroke="#94a3b8" stroke-width="2" />
         <text x="385" y="255" font-family="sans-serif" font-size="12" fill="#64748b">x</text>
@@ -194,9 +248,9 @@ Recall from Section 2.1:
       </svg>
     </div>
     Two cell towers are located at $T_1(0, 0)$ and $T_2(6, 4)$ on a coordinate map where units are in kilometres. A boundary line is to be drawn such that any point on the line is equidistant from both towers.
-    
+
     a) Find the equation of this boundary line.
-    
+
     b) A road follows the line $y = x + 1$. Find the coordinates of the point on the road that is equidistant from both towers.
   </TabItem>
   <TabItem label="✅ Solution 3">
@@ -204,7 +258,7 @@ Recall from Section 2.1:
       <svg viewBox="0 0 400 300" width="100%" maxWidth="400px" style={{ background: '#ffffff', border: '1px solid #e2e8f0', borderRadius: '8px' }}>
         <path d="M 40 0 V 300 M 80 0 V 300 M 120 0 V 300 M 160 0 V 300 M 200 0 V 300 M 240 0 V 300 M 280 0 V 300 M 320 0 V 300 M 360 0 V 300" stroke="#f1f5f9" stroke-width="1" />
         <path d="M 0 20 H 400 M 0 60 H 400 M 0 100 H 400 M 0 140 H 400 M 0 180 H 400 M 0 220 H 400 M 0 260 H 400" stroke="#f1f5f9" stroke-width="1" />
-        
+
         <line x1="40" y1="260" x2="380" y2="260" stroke="#94a3b8" stroke-width="2" />
         <line x1="40" y1="20" x2="40" y2="260" stroke="#94a3b8" stroke-width="2" />
         <text x="385" y="255" font-family="sans-serif" font-size="12" fill="#64748b">x</text>
@@ -276,3 +330,61 @@ Recall from Section 2.1:
   </TabItem>
 </Tabs>
 
+<Tabs>
+  <TabItem label="📝 Question 4: Perpendicular Bisector, Integer Form">
+    Points $A$ and $B$ have coordinates $(-1, 2)$ and $(5, 4)$ respectively.
+    Find the equation of the perpendicular bisector of the line segment $AB$. Give your answer in the form $ax + by + d = 0$ where $a, b, d \in \mathbb{Z}$.
+  </TabItem>
+  <TabItem label="✅ Solution 4">
+    Find the midpoint:
+
+    $$
+    M = \left( \frac{-1 + 5}{2}, \frac{2 + 4}{2} \right) = (2, 3)
+    $$
+
+    Find the gradient of $AB$:
+
+    $$
+    m = \frac{4 - 2}{5 - (-1)} = \frac{2}{6} = \frac{1}{3}
+    $$
+
+    So the perpendicular gradient is $m_\perp = -3$. Using $(2, 3)$:
+
+    $$
+    y - 3 = -3(x - 2)
+    $$
+
+    $$
+    y - 3 = -3x + 6
+    $$
+
+    $$
+    3x + y - 9 = 0
+    $$
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 5: Circumcentre and Circumradius">
+    A triangle has vertices $(0, 0)$, $(6, 0)$ and $(0, 4)$.
+
+    a) Find the circumcentre of the triangle.
+
+    b) Find the circumradius.
+  </TabItem>
+  <TabItem label="✅ Solution 5">
+    **Part a)**
+
+    The perpendicular bisector of the side from $(0, 0)$ to $(6, 0)$ is $x = 3$, and the perpendicular bisector of the side from $(0, 0)$ to $(0, 4)$ is $y = 2$.
+
+    These meet at the circumcentre $(3, 2)$.
+
+    **Part b)**
+
+    $$
+    r = \sqrt{3^2 + 2^2} = \sqrt{13}
+    $$
+
+    The circumradius is $\sqrt{13}$ units (approximately $3.61$ to 3 s.f.).
+  </TabItem>
+</Tabs>

@@ -196,6 +196,54 @@ While the theorem linking the sides of a right-angled triangle bears Pythagoras'
 
 ---
 
+## Worked Examples
+
+<section className="lesson-chunk">
+**Example 1: Finding Both Sides from the Hypotenuse and an Angle**
+
+A right-angled triangle has hypotenuse $10$ and one acute angle of $40^\circ$. Find the opposite and adjacent sides.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 1</summary>
+<Steps>
+1. **Label the sides relative to the $40^\circ$ angle**
+   The side across from the angle is the Opposite, and the side next to the angle (not the hypotenuse) is the Adjacent.
+2. **Find the opposite side with sine**
+   Using $\sin(40^\circ) = \frac{\text{Opposite}}{10}$, the opposite side is $10 \sin 40^\circ \approx 6.43$.
+3. **Find the adjacent side with cosine**
+   Using $\cos(40^\circ) = \frac{\text{Adjacent}}{10}$, the adjacent side is $10 \cos 40^\circ \approx 7.66$.
+</Steps>
+</details>
+</section>
+
+<section className="lesson-chunk">
+**Example 2: Finding an Angle from Opposite and Hypotenuse**
+
+A right-angled triangle has opposite side $5$ and hypotenuse $8$. Find the acute angle.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 2</summary>
+<Steps>
+1. **Choose the ratio for the known sides**
+   Opposite and Hypotenuse give sine, so $\sin(\theta) = \frac{5}{8}$.
+2. **Undo sine with the inverse function**
+   Apply $\sin^{-1}$ to both sides: $\theta = \sin^{-1}\left(\frac{5}{8}\right)$.
+3. **Evaluate in degree mode**
+   $\theta = \sin^{-1}(0.625) \approx 38.7^\circ$.
+</Steps>
+</details>
+</section>
+
+<Aside type="tip" title="One Ratio per Pair of Sides">
+Pick the ratio from the pair of sides you actually know — SOH for Opposite and Hypotenuse, CAH for Adjacent and Hypotenuse, TOA for Opposite and Adjacent — then rearrange before touching the calculator.
+</Aside>
+
+<SteveTip title="Keep Full Precision Until the End">
+Do not round $6.427\ldots$ or $7.660\ldots$ part-way through a multi-part question. Keep extra digits on the calculator and only round the final answer to the number of significant figures requested.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -475,6 +523,38 @@ While the theorem linking the sides of a right-angled triangle bears Pythagoras'
        $$
        A = \sin^{-1}\left(\frac{20}{27}\right) \approx 47.8^\circ
        $$
+    </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 8: Finding a Side (Right-Angled)">
+    A right-angled triangle has hypotenuse $12$ and one acute angle of $55^\circ$. Calculate the length of the side opposite the $55^\circ$ angle. Give your answer to 3 significant figures.
+  </TabItem>
+  <TabItem label="✅ Solution 8">
+    <Steps>
+    1. **Identify the known sides**
+       The hypotenuse is $12$ and the angle is $55^\circ$, so use sine (SOH).
+    2. **Set up the ratio**
+       $\sin(55^\circ) = \frac{\text{Opposite}}{12}$.
+    3. **Rearrange and evaluate**
+       Opposite $= 12 \sin 55^\circ \approx 9.83$.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 9: Finding an Angle (Tangent)">
+    A right-angled triangle has opposite side $9$ cm and adjacent side $14$ cm. Calculate the size of the angle between them. Give your answer in degrees to 1 decimal place.
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    <Steps>
+    1. **Identify the known sides**
+       Opposite and Adjacent give tangent (TOA), so $\tan(\theta) = \frac{9}{14}$.
+    2. **Use the inverse tangent**
+       $\theta = \tan^{-1}\left(\frac{9}{14}\right)$.
+    3. **Evaluate in degree mode**
+       $\theta \approx 32.7^\circ$.
     </Steps>
   </TabItem>
 </Tabs>

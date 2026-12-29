@@ -83,6 +83,58 @@ Once a model is built, you will often use it to estimate values. The reliability
 
 ---
 
+## Worked Examples
+
+<section className="lesson-chunk">
+**Example 1: Choosing an Exponential Model**
+
+The data $(1, 2)$, $(2, 4)$, $(3, 8)$ and $(4, 16)$ is collected. Should it be modelled by $y = 2^x$, and why would a linear model be inappropriate?
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 1</summary>
+<Steps>
+1. **Check the exponential model against every point**
+   When $x = 1$: $2^1 = 2$. When $x = 2$: $2^2 = 4$. When $x = 3$: $2^3 = 8$. When $x = 4$: $2^4 = 16$. The model $y = 2^x$ fits all four points exactly.
+2. **Look at the successive differences**
+   The $y$-values increase by $2$, then $4$, then $8$. The differences are not constant, so the data does not lie on a straight line.
+3. **Look at the successive ratios instead**
+   Each $y$-value is twice the previous one: $4 \div 2 = 2$, $8 \div 4 = 2$ and $16 \div 8 = 2$. A constant ratio is the signature of exponential growth, with growth factor $2$.
+4. **Conclude**
+   Use the exponential model $y = 2^x$. A linear model would predict equal increases for equal increases in $x$, which contradicts the data.
+</Steps>
+</details>
+</section>
+
+<section className="lesson-chunk">
+**Example 2: Evaluating a Model — Interpolation and Extrapolation**
+
+A quadratic model $y = 0.5x^2 + 1$ was fitted to data for $0 \le x \le 3$. Predict $y$ when $x = 4$, and comment on how reliable the prediction is.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 2</summary>
+<Steps>
+1. **Substitute into the model**
+   When $x = 4$: $y = 0.5(4)^2 + 1 = 0.5(16) + 1 = 8 + 1 = 9$.
+2. **Compare with the data range**
+   The value $x = 4$ lies outside the range $0 \le x \le 3$ covered by the original data, so this is extrapolation, not interpolation.
+3. **Contrast with an interpolation**
+   By comparison, $x = 2$ lies inside the data range, and $y = 0.5(2)^2 + 1 = 3$ is an interpolation and is generally considered more reliable.
+4. **Evaluate the prediction**
+   The value $y = 9$ is plausible only if the quadratic pattern continues beyond $x = 3$. Real situations often change once they leave the observed range, so state the prediction with caution.
+</Steps>
+</details>
+</section>
+
+<Aside type="tip" title="Constant Differences, Constant Ratios">
+Constant first differences point to a linear model; constant ratios point to an exponential model. Checking these two patterns first often settles the choice of model before you fit any parameters.
+</Aside>
+
+<SteveTip title="Say Interpolation or Extrapolation">
+In evaluations, always name whether each prediction lies inside or outside the original data range. A correct number with no reliability comment often misses the justification mark.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -354,6 +406,61 @@ Once a model is built, you will often use it to estimate values. The reliability
     Model D is correct because it grows rapidly at first (exponentially) but the negative exponent creates a horizontal asymptote (a "ceiling"), matching the physical limit of the target demographic.
 
     **b)** In the model $D(t) = c - ka^{-t}$, the parameter $c$ represents the horizontal asymptote. Since the downloads level off at the maximum demographic limit, **$c = 2,000,000$**.
+  </TabItem>
+</Tabs>
+
+
+<Tabs>
+  <TabItem label="📝 Question 7: Choosing an Exponential Model">
+    The following data is recorded:
+
+    * $(1, 3)$
+    * $(2, 9)$
+    * $(3, 27)$
+    * $(4, 81)$
+
+    a) State whether a linear model or an exponential model fits the data, giving a justification from the successive differences or ratios.  
+    b) Write down an exponential model of the form $y = k^x$ that fits the data, and use it to predict $y$ when $x = 5$.  
+    c) State whether the prediction in part (b) is interpolation or extrapolation, and comment on its reliability.
+  </TabItem>
+  <TabItem label="✅ Solution 7">
+    **a)** The successive differences are $9 - 3 = 6$, $27 - 9 = 18$ and $81 - 27 = 54$, which are not constant, so a linear model does not fit. The successive ratios are $9 \div 3 = 3$, $27 \div 9 = 3$ and $81 \div 27 = 3$, which are constant, so an exponential model fits.
+
+    **b)** Since each $y$-value is three times the previous one and $y = 3$ when $x = 1$, the model is:
+
+    $$y = 3^x$$
+
+    Predicting at $x = 5$:
+
+    $$y = 3^5 = 243$$
+
+    **c)** Because $x = 5$ lies outside the original data range $1 \le x \le 4$, this is extrapolation. The prediction of $243$ is reliable only if the constant ratio of $3$ continues beyond the observed data.
+  </TabItem>
+</Tabs>
+
+
+<Tabs>
+  <TabItem label="📝 Question 8: Interpolation and Extrapolation with a Quadratic Model">
+    A model $y = 0.25x^2 + 2$ was fitted to data for $1 \le x \le 4$.
+
+    a) Use the model to estimate $y$ when $x = 3$. State whether this is interpolation or extrapolation.  
+    b) Use the model to estimate $y$ when $x = 10$. State whether this is interpolation or extrapolation.  
+    c) Comment on the reliability of the two estimates in parts (a) and (b).
+  </TabItem>
+  <TabItem label="✅ Solution 8">
+    **a)** Substitute $x = 3$:
+
+    $$y = 0.25(3)^2 + 2 = 0.25(9) + 2 = 2.25 + 2 = 4.25$$
+
+    Since $x = 3$ lies inside the data range $1 \le x \le 4$, this is interpolation.
+
+    **b)** Substitute $x = 10$:
+
+    $$y = 0.25(10)^2 + 2 = 0.25(100) + 2 = 25 + 2 = 27$$
+
+    Since $x = 10$ lies outside the data range, this is extrapolation.
+
+    **c)** The estimate $y = 4.25$ is generally more reliable because it lies between observed data points. The estimate $y = 27$ is much less reliable: it assumes the quadratic pattern continues far beyond the range where the model was fitted, and the real quantity may level off or behave differently at large $x$.
   </TabItem>
 </Tabs>
 

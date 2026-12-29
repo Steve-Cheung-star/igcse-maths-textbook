@@ -84,6 +84,46 @@ Press **[Menu] > 6: Analyze Graph > 4: Intersection** to instantly find the poin
 
 ---
 
+## Worked Examples
+
+**Example 1: Vertex and Roots of a Quadratic Model**
+
+A quadratic model is given by $y = x^2 - 4x + 3$. Find the vertex and the roots.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 1</summary>
+<Steps>
+1. **Find the $x$-coordinate of the vertex:** The axis of symmetry is halfway between the roots, and its $x$-coordinate is given by $x = -b/(2a)$. Here $a = 1$ and $b = -4$, so $x = -(-4)/(2(1)) = 4/2 = 2$.
+2. **Find the $y$-coordinate of the vertex:** Substitute $x = 2$ into the model, giving $y = 2^2 - 4(2) + 3 = 4 - 8 + 3 = -1$. The vertex is $(2, -1)$.
+3. **Find the roots:** Set $y = 0$, giving $x^2 - 4x + 3 = 0$. This factorises as $(x - 1)(x - 3) = 0$, so $x = 1$ or $x = 3$.
+4. **Check:** Both $x = 1$ and $x = 3$ give $y = 0$, and the vertex $x$-coordinate $2$ is halfway between them, as symmetry requires.
+</Steps>
+</details>
+
+**Example 2: Maximising the Area of a Rectangle**
+
+A rectangle has perimeter $20$. If its width is $w$, express its area as a quadratic function of $w$, and find the maximum possible area.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 2</summary>
+<Steps>
+1. **Find the length in terms of $w$:** The perimeter is $2(w + \text{length}) = 20$, so $w + \text{length} = 10$ and the length is $10 - w$.
+2. **Write the area model:** Area is width times length, so $A = w(10 - w) = 10w - w^2 = -w^2 + 10w$.
+3. **Find the $w$-coordinate of the vertex:** Since $a = -1$ and $b = 10$, the vertex occurs at $w = -10/(2(-1)) = -10/(-2) = 5$.
+4. **Find the maximum area:** Substitute $w = 5$ into the area model, giving $A = 5(10 - 5) = 5(5) = 25$. The maximum area is $25$.
+</Steps>
+</details>
+
+<Aside type="caution" title="The Vertex Is the Turning Point, Not Always a Maximum">
+Because $a < 0$ in Example 2, the parabola opens downwards and the vertex is a maximum. If $a > 0$, the same vertex calculation gives a minimum instead — always check the sign of $a$ before calling a vertex a maximum.
+</Aside>
+
+<SteveTip title="Halfway Between the Roots">
+For a quadratic, the vertex lies on the axis of symmetry, exactly halfway between the two roots. In Example 1 the roots are $1$ and $3$, so the vertex must have $x$-coordinate $2$ — a quick check that needs no calculation at all.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -385,6 +425,75 @@ Press **[Menu] > 6: Analyze Graph > 4: Intersection** to instantly find the poin
         <text x="238" y="105" font-size="10" font-weight="bold" fill="#d97706" text-anchor="middle" font-family="sans-serif">v = 21.4</text>
       </svg>
     </div>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 6: Vertex, Roots and Intercept">
+    A quadratic model is given by $y = x^2 - 6x + 8$.
+
+    a) Find the $y$-intercept.  
+    b) Find the vertex.  
+    c) Find the roots.
+  </TabItem>
+  <TabItem label="✅ Solution 6">
+    **a)** The $y$-intercept is the constant term, $c = 8$, so the point is $(0, 8)$.
+
+    **b)** The $x$-coordinate of the vertex is:
+
+    $$
+    x = -\frac{-6}{2(1)} = 3
+    $$
+
+    Substituting $x = 3$:
+
+    $$
+    y = 3^2 - 6(3) + 8 = 9 - 18 + 8 = -1
+    $$
+
+    The vertex is $(3, -1)$.
+
+    **c)** Set $y = 0$:
+
+    $$
+    x^2 - 6x + 8 = 0
+    $$
+
+    $$
+    (x - 2)(x - 4) = 0
+    $$
+
+    The roots are $x = 2$ and $x = 4$.
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 7: Maximising Area with Perimeter 30">
+    A rectangle has perimeter $30$. Its width is $w$.
+
+    a) Show that the area, $A$, can be modelled by $A = -w^2 + 15w$.  
+    b) Find the width that maximises the area, and state the maximum area.
+  </TabItem>
+  <TabItem label="✅ Solution 7">
+    **a)** The perimeter gives $2(w + \text{length}) = 30$, so the length is $15 - w$. Hence:
+
+    $$
+    A = w(15 - w) = 15w - w^2 = -w^2 + 15w
+    $$
+
+    **b)** The maximum occurs at the vertex. With $a = -1$ and $b = 15$:
+
+    $$
+    w = -\frac{15}{2(-1)} = 7.5
+    $$
+
+    Substituting $w = 7.5$:
+
+    $$
+    A = -7.5^2 + 15(7.5) = -56.25 + 112.5 = 56.25
+    $$
+
+    The area is maximised when $w = 7.5$, giving a maximum area of $56.25$.
   </TabItem>
 </Tabs>
 

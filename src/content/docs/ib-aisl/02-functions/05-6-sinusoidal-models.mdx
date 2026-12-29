@@ -94,6 +94,56 @@ Press **[Doc] > 7: Settings & Status > 2: Document Settings** and change the Ang
 
 ---
 
+## Worked Examples
+
+<section className="lesson-chunk">
+**Example 1: Reading a Sine Model**
+
+For $y = 4\sin(2x) + 1$, where $x$ is in radians, find the amplitude, the period, the midline and the range.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 1</summary>
+<Steps>
+1. **Find the amplitude**
+   The amplitude is the modulus of the coefficient of $\sin(2x)$, so the amplitude is $4$.
+2. **Find the midline**
+   The constant term shifts the wave vertically, so the midline (principal axis) is $y = 1$.
+3. **Find the period**
+   With $x$ in radians, the period is $\frac{2\pi}{b} = \frac{2\pi}{2} = \pi$.
+4. **Find the range**
+   The sine function oscillates between $-1$ and $1$, so $y$ oscillates between $1 - 4 = -3$ and $1 + 4 = 5$. The range is $-3 \leqslant y \leqslant 5$.
+</Steps>
+</details>
+</section>
+
+<section className="lesson-chunk">
+**Example 2: A Cosine Depth Model**
+
+The depth of water, in metres, at a harbour is modelled by $d(t) = 3\cos\left(\frac{\pi}{6}t\right) + 5$, where $t$ is the time in hours after midnight. Find the maximum depth, the minimum depth and the period.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 2</summary>
+<Steps>
+1. **Find the amplitude and midline**
+   The amplitude is $3$ and the midline is $d = 5$, since the cosine term oscillates by $3$ metres either side of $5$.
+2. **Find the maximum and minimum depths**
+   The maximum depth is $5 + 3 = 8$ metres and the minimum depth is $5 - 3 = 2$ metres.
+3. **Find the period**
+   With $t$ in hours and the angle in radians, the period is $\frac{2\pi}{\frac{\pi}{6}} = 12$ hours. The depth therefore completes one full tidal cycle every $12$ hours.
+</Steps>
+</details>
+</section>
+
+<Aside type="tip" title="Match the Period Formula to the Angle Unit">
+In this lesson the models above use radians, so the period is $\frac{2\pi}{b}$. The degree version, $\frac{360^\circ}{b}$, applies only when your GDC is in degree mode. Read the units in the question before you choose a formula — the two formulas give completely different answers.
+</Aside>
+
+<SteveTip title="Start at the Midline, Not at Zero">
+For a sine model the graph starts on the midline, and for a cosine model it starts at a peak or a trough. Sketch the midline first, then mark the maximum and minimum one amplitude above and below it — the shape follows from those three lines.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -357,6 +407,62 @@ Press **[Doc] > 7: Settings & Status > 2: Document Settings** and change the Ang
     $$
     
     The first time the pedal reaches this height is at **$0.0833 \text{ seconds}$** (to 3 s.f.).
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 6: Interpreting a Sine Model (Degrees)">
+    A signal is modelled by $y = 3\sin(45x) + 2$, where $x$ is in degrees.
+
+    a) State the principal axis and the amplitude.  
+    b) Find the maximum and minimum values of $y$.  
+    c) Find the period.  
+    d) Find the value of $y$ when $x = 1$.
+  </TabItem>
+  <TabItem label="✅ Solution 6">
+    **a)** The constant term gives the principal axis $y = 2$, and the coefficient of the sine term gives an amplitude of $3$.
+
+    **b)** The maximum value is $2 + 3 = 5$ and the minimum value is $2 - 3 = -1$.
+
+    **c)** With $x$ in degrees, the period is $\frac{360}{45} = 8$.
+
+    **d)** Substitute $x = 1$:
+
+    $$
+    y = 3\sin(45^\circ) + 2 = 3\left(\frac{\sqrt{2}}{2}\right) + 2 \approx 4.12
+    $$
+
+    The value of $y$ is approximately **$4.12$** (to 3 s.f.).
+  </TabItem>
+</Tabs>
+
+
+<Tabs>
+  <TabItem label="📝 Question 7: Constructing a Cosine Model">
+    The height of a buoy above a reference level, $h$, in metres, oscillates. Its maximum height is $12$ metres, its minimum height is $4$ metres, and one full oscillation takes $6$ hours.
+
+    The height can be modelled by $h(t) = a\cos(bt) + d$, where $a > 0$, $b > 0$ and $t$ is in hours.
+
+    a) Find the values of $a$ and $d$.  
+    b) Find the value of $b$.  
+    c) Find the height of the buoy when $t = 1$ hour.
+  </TabItem>
+  <TabItem label="✅ Solution 7">
+    **a)** $d$ is the average of the maximum and minimum, and $a$ is half their difference:
+
+    $$
+    d = \frac{12 + 4}{2} = 8, \qquad a = \frac{12 - 4}{2} = 4
+    $$
+
+    **b)** The period is $6$ hours, so with $t$ in hours and angles in degrees, $b = \frac{360}{6} = 60$. The model is $h(t) = 4\cos(60t) + 8$.
+
+    **c)** Substitute $t = 1$:
+
+    $$
+    h(1) = 4\cos(60^\circ) + 8 = 4(0.5) + 8 = 10
+    $$
+
+    The height is **$10$ metres**.
   </TabItem>
 </Tabs>
 

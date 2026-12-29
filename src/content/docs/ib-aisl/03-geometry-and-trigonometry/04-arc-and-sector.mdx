@@ -3,7 +3,7 @@ title: 3.4 Arc and Sector
 description: Understand the geometry of circles, including how to calculate the length of an arc and the area of a sector using degree measure.
 ---
 
-The circle is one of the most fundamental shapes in geometry, appearing everywhere from ancient architectural designs to modern mechanical gears and satellite orbits. While you may already be familiar with calculating the perimeter (circumference) and area of a full circle, real-world problems often require us to analyse portions of a circle. 
+The circle is one of the most fundamental shapes in geometry, appearing everywhere from ancient architectural designs to modern mechanical gears and satellite orbits. While you may already be familiar with calculating the perimeter (circumference) and area of a full circle, real-world problems often require us to analyse portions of a circle.
 
 In this section, you will learn how to calculate the length of a curved arc and the area of a "slice" (sector) of a circle.
 
@@ -26,30 +26,30 @@ Before calculating arcs and sectors, we must define the specific terminology use
   <svg viewBox="0 0 400 250" width="100%" maxWidth="400px" style={{ background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0', overflow: 'hidden' }}>
     {/* Full Circle */}
     <circle cx="150" cy="125" r="100" fill="none" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="4 4" />
-    
+
     {/* Sector (45 degrees) */}
     {/* 100 * cos(45) = 70.7, 100 * sin(45) = 70.7. So (150+70.7, 125-70.7) = (220.7, 54.3) */}
     <path d="M 150 125 L 250 125 A 100 100 0 0 0 220.7 54.3 Z" fill="rgba(59, 130, 246, 0.1)" stroke="none" />
-    
+
     {/* Radii for Sector */}
     <line x1="150" y1="125" x2="250" y2="125" stroke="#1e293b" stroke-width="2" />
     <line x1="150" y1="125" x2="220.7" y2="54.3" stroke="#1e293b" stroke-width="2" />
-    
+
     {/* Arc Line */}
     <path d="M 250 125 A 100 100 0 0 0 220.7 54.3" fill="none" stroke="#ef4444" stroke-width="3" />
-    
+
     {/* Angle Arc */}
     <path d="M 180 125 A 30 30 0 0 0 171.2 103.8" fill="none" stroke="#64748b" stroke-width="2" />
     <text x="195" y="115" font-family="sans-serif" font-size="16" fill="#1e293b">θ</text>
-    
+
     {/* Centre Dot */}
     <circle cx="150" cy="125" r="4" fill="#1e293b" />
-    
+
     {/* Labels */}
     <text x="190" y="145" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">Radius (r)</text>
     <text x="260" y="90" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ef4444">Arc Length</text>
     <text x="210" y="190" font-family="sans-serif" font-size="14" font-weight="bold" fill="#3b82f6">Sector Area</text>
-    
+
     {/* Arrow pointing to Sector */}
     <line x1="205" y1="175" x2="190" y2="110" stroke="#3b82f6" stroke-width="2" stroke-dasharray="2 2" />
   </svg>
@@ -95,8 +95,56 @@ Exam questions will often ask you to "leave your answer in terms of $\pi$". This
 
 <Aside type="note" title="Theory of Knowledge (TOK)">
 **Does personal experience play a role in the formation of knowledge claims in mathematics? Does it play a different role in mathematics compared to other areas of knowledge?**
-In sciences or the arts, personal observation and physical experience are central to discovering truths. In mathematics, you can "experience" geometry by cutting out paper circles or measuring arcs, but a mathematical proof claims absolute, universal truth entirely independently of human experience. Do we need physical circles to understand $\pi$, or is the circle purely a logical construct existing in the mind? 
+In sciences or the arts, personal observation and physical experience are central to discovering truths. In mathematics, you can "experience" geometry by cutting out paper circles or measuring arcs, but a mathematical proof claims absolute, universal truth entirely independently of human experience. Do we need physical circles to understand $\pi$, or is the circle purely a logical construct existing in the mind?
 </Aside>
+
+---
+
+## Worked Examples
+
+<section className="lesson-chunk">
+**Example 1: Arc Length and Sector Area in Radians**
+
+A sector has radius $5$ cm and central angle $1.2$ rad. Find the arc length and the area of the sector.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 1</summary>
+<Steps>
+1. **Find the arc length**
+   When the angle is in radians, the arc length is $l = r\theta$, so $l = 5 \times 1.2 = 6$ cm.
+2. **Find the sector area**
+   When the angle is in radians, the sector area is $A = \frac{1}{2}r^2\theta$, so $A = \frac{1}{2} \times 25 \times 1.2 = 15$ cm².
+3. **Check the units**
+   The arc length is a distance, so it is in cm, while the area is in cm².
+</Steps>
+</details>
+</section>
+
+<section className="lesson-chunk">
+**Example 2: Converting Degrees to Radians**
+
+Convert $150^\circ$ to radians.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 2</summary>
+<Steps>
+1. **Use the conversion factor**
+   To change degrees into radians, multiply by $\frac{\pi}{180}$.
+2. **Substitute the angle**
+   $150^\circ$ becomes $150 \times \frac{\pi}{180}$ rad.
+3. **Simplify the fraction**
+   $150 \times \frac{\pi}{180} = \frac{5\pi}{6}$ rad.
+</Steps>
+</details>
+</section>
+
+<Aside type="tip" title="Degrees to Radians">
+A full turn is $360^\circ$, which is $2\pi$ rad. So one degree is $\frac{\pi}{180}$ rad, and the conversion in Example 2 is just multiplying by that factor.
+</Aside>
+
+<SteveTip title="Radians Drop the $360$">
+With degrees you need the fraction $\frac{\theta}{360}$ of the whole circle. With radians, $l = r\theta$ and $A = \frac{1}{2}r^2\theta$ already do that job, so do not put $\frac{\theta}{360}$ in when $\theta$ is in radians.
+</SteveTip>
 
 ---
 
@@ -195,7 +243,7 @@ In sciences or the arts, personal observation and physical experience are centra
         <circle cx="100" cy="150" r="3" fill="#1e293b" />
       </svg>
     </div>
-    A sector of a circle with a radius of $15 \text{ cm}$ has an area of $45\pi \text{ cm}^2$. 
+    A sector of a circle with a radius of $15 \text{ cm}$ has an area of $45\pi \text{ cm}^2$.
     Calculate the size of the central angle $\theta$.
   </TabItem>
   <TabItem label="✅ Solution 3">
@@ -238,7 +286,7 @@ In sciences or the arts, personal observation and physical experience are centra
         <line x1="100" y1="160" x2="200" y2="160" stroke="#1e293b" stroke-width="2" />
         <line x1="100" y1="160" x2="130.9" y2="64.9" stroke="#1e293b" stroke-width="2" />
         <path d="M 200 160 A 100 100 0 0 0 130.9 64.9" fill="none" stroke="#ef4444" stroke-width="3" />
-        
+
         {/* Arc R=30 touches the exact 72 degree arm */}
         <path d="M 130 160 A 30 30 0 0 0 109.3 131.5" fill="none" stroke="#3b82f6" stroke-width="2" />
         <text x="145" y="145" font-family="sans-serif" font-size="14" fill="#3b82f6">72°</text>
@@ -291,9 +339,9 @@ In sciences or the arts, personal observation and physical experience are centra
       </svg>
     </div>
     A sheep is tethered to a corner post of a fenced square field. The tether allows the sheep to graze in a quarter-circle shape (a sector with an angle of $90^\circ$). The radius of the grazing area is $14 \text{ m}$.
-    
+
     a) Calculate the length of the curved boundary (the arc) of the grazing area.
-    
+
     b) Calculate the total perimeter of the grazing area.
   </TabItem>
   <TabItem label="✅ Solution 5">
@@ -331,3 +379,54 @@ In sciences or the arts, personal observation and physical experience are centra
   </TabItem>
 </Tabs>
 
+<Tabs>
+  <TabItem label="📝 Question 6: Arc and Sector in Radians">
+    A sector has radius $4$ cm and central angle $1.5$ rad.
+
+    a) Calculate the length of the arc.
+
+    b) Calculate the area of the sector.
+  </TabItem>
+  <TabItem label="✅ Solution 6">
+    **Part a)**
+
+    $$
+    l = r\theta
+    $$
+
+    $$
+    l = 4 \times 1.5 = 6 \text{ cm}
+    $$
+
+    **Part b)**
+
+    $$
+    A = \frac{1}{2}r^2\theta
+    $$
+
+    $$
+    A = \frac{1}{2} \times 16 \times 1.5 = 12 \text{ cm}^2
+    $$
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 7: Converting Between Degrees and Radians">
+    a) Convert $240^\circ$ to radians, giving your answer in terms of $\pi$.
+
+    b) Convert $\frac{2\pi}{3}$ rad to degrees.
+  </TabItem>
+  <TabItem label="✅ Solution 7">
+    **Part a)**
+
+    $$
+    240 \times \frac{\pi}{180} = \frac{4\pi}{3} \text{ rad}
+    $$
+
+    **Part b)**
+
+    $$
+    \frac{2\pi}{3} \times \frac{180}{\pi} = 120^\circ
+    $$
+  </TabItem>
+</Tabs>

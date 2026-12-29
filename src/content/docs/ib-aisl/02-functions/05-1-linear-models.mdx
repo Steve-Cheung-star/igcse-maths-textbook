@@ -63,6 +63,45 @@ The calculator will instantly cut off the line outside of that region!
 
 ---
 
+## Worked Examples
+
+**Example 1: Building a Linear Model from Two Points**
+
+A quantity is recorded as $3$ when $x = 1$ and as $15$ when $x = 4$. Find the gradient and write down the linear model in the form $y = mx + c$.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 1</summary>
+<Steps>
+1. **Calculate the gradient:** Use $m = (y_2 - y_1)/(x_2 - x_1)$ with $(x_1, y_1) = (1, 3)$ and $(x_2, y_2) = (4, 15)$, giving $m = \frac{15 - 3}{4 - 1} = \frac{12}{3} = 4$.
+2. **Use one point to find $c$:** Substitute $m = 4$ and the point $(1, 3)$ into $y = mx + c$, giving $3 = 4(1) + c$, so $c = 3 - 4 = -1$.
+3. **Write the model:** The linear model is $y = 4x - 1$.
+4. **Check:** Substituting $x = 4$ gives $y = 4(4) - 1 = 15$, as required.
+</Steps>
+</details>
+
+**Example 2: Predicting with a Linear Model**
+
+A model is given by $y = 2.5x + 10$. Predict the value of $y$ when $x = 6$.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 2</summary>
+<Steps>
+1. **Substitute $x = 6$:** Replace $x$ by $6$ in the model, giving $y = 2.5(6) + 10$.
+2. **Evaluate the product first:** $2.5(6) = 15$, so $y = 15 + 10$.
+3. **Predict:** Therefore $y = 25$.
+</Steps>
+</details>
+
+<Aside type="tip" title="Gradient First, Then Intercept">
+When two points are given, find the gradient before hunting for $c$. Once $m$ is known, substitute one point into $y = mx + c$ and solve for $c$ — trying to find $c$ first from two general points is much harder.
+</Aside>
+
+<SteveTip title="Check with the Second Point">
+After building a model from two points, substitute the point you did *not* use to find $c$. If it does not come out exactly, the error is in the gradient or in $c$ — fix it before moving on.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -369,6 +408,84 @@ The calculator will instantly cut off the line outside of that region!
     $$
     
     It is physically impossible for a water tank to hold a negative volume of water. The model is invalid at $t = 60$ because the tank is already empty.
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 8: Building a Model from Two Points">
+    A linear model is built from the points $(2, 9)$ and $(5, 21)$.
+
+    a) Calculate the gradient.  
+    b) Write down the linear model in the form $y = mx + c$.  
+    c) Predict the value of $y$ when $x = 8$.
+  </TabItem>
+  <TabItem label="✅ Solution 8">
+    **a)** The gradient is:
+
+    $$
+    m = \frac{21 - 9}{5 - 2} = \frac{12}{3} = 4
+    $$
+
+    **b)** Substitute $m = 4$ and the point $(2, 9)$ into $y = mx + c$:
+
+    $$
+    9 = 4(2) + c
+    $$
+
+    $$
+    c = 9 - 8 = 1
+    $$
+
+    The model is $y = 4x + 1$.
+
+    **c)** Substitute $x = 8$:
+
+    $$
+    y = 4(8) + 1 = 33
+    $$
+
+    The predicted value is $33$.
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 9: Working Backwards with a Fare Model">
+    A taxi charges a fixed flag-fall fee of $4$ plus $2$ per kilometre travelled. The fare, $F$, in dollars, for a journey of $d$ kilometres is modelled by:
+
+    $$
+    F(d) = 2d + 4
+    $$
+
+    a) Calculate the fare for a journey of $12$ km.  
+    b) Find the distance travelled on a journey whose fare was $22$.  
+    c) Explain what the $y$-intercept of $4$ represents in this context.
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    **a)** Substitute $d = 12$:
+
+    $$
+    F(12) = 2(12) + 4 = 24 + 4 = 28
+    $$
+
+    The fare is $28$.
+
+    **b)** Set $F(d) = 22$ and solve for $d$:
+
+    $$
+    22 = 2d + 4
+    $$
+
+    $$
+    18 = 2d
+    $$
+
+    $$
+    d = 9
+    $$
+
+    The journey was $9$ km.
+
+    **c)** The $y$-intercept occurs when $d = 0$, i.e. before any distance has been travelled. It represents the fixed flag-fall fee of $4$ charged just for starting the journey.
   </TabItem>
 </Tabs>
 

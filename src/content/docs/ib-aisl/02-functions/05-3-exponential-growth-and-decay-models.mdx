@@ -78,6 +78,56 @@ Whether you use the standard base $a$ or the continuous base $e$ (Euler's number
 **Spotting the Asymptote:** If you are unsure what the horizontal asymptote is, press **[Menu] > 7: Table > 1: Split-screen Table**. Scroll down to very large values of $x$ (e.g., $x = 100$) and see what number the $y$-values are levelling out at!
 </SteveTip>
 
+## Worked Examples
+
+<section className="lesson-chunk">
+**Example 1: Exponential Growth — Evaluating a Population Model**
+
+A population is modelled by $P(t) = 100 \times 1.05^t$, where $t$ is the time in years. Find the population after 4 years.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 1</summary>
+<Steps>
+1. **Identify the type of change**
+   The multiplier is $1.05$, which is greater than $1$, so the population is growing by $5\%$ each year.
+2. **Substitute $t = 4$**
+   $P(4) = 100 \times 1.05^4$.
+3. **Evaluate the power first**
+   $1.05^4 = 1.21550625\ldots$, so $P(4) = 100 \times 1.2155 = 121.55\ldots$.
+4. **Round sensibly**
+   The population is approximately $121.6$ after 4 years (to 3 significant figures).
+</Steps>
+</details>
+</section>
+
+<section className="lesson-chunk">
+**Example 2: Exponential Decay — Evaluating a Dying Quantity**
+
+A quantity decays according to $A(t) = 500 \times 0.9^t$, where $t$ is the time in years. Find the quantity remaining after 3 years.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 2</summary>
+<Steps>
+1. **Identify the type of change**
+   The multiplier is $0.9$, which is less than $1$, so the quantity is decaying by $10\%$ each year.
+2. **Substitute $t = 3$**
+   $A(3) = 500 \times 0.9^3$.
+3. **Evaluate the power first**
+   $0.9^3 = 0.729$, so $A(3) = 500 \times 0.729$.
+4. **State the result**
+   The quantity remaining after 3 years is $364.5$.
+</Steps>
+</details>
+</section>
+
+<Aside type="tip" title="Read the Multiplier First">
+If the multiplier is greater than $1$, the model grows; if it is less than $1$, the model decays. A multiplier of $1.05$ means growth by $5\%$, while a multiplier of $0.9$ means decay by $10\%$.
+</Aside>
+
+<SteveTip title="Do Not Round Too Early">
+Evaluate the power, such as $1.05^4$, before rounding. Rounding the multiplier or the power first can shift a population, mass or money answer enough to lose the mark.
+</SteveTip>
+
 ---
 
 ## Practice Questions
@@ -484,6 +534,64 @@ Whether you use the standard base $a$ or the continuous base $e$ (Euler's number
     $$
     
     It will take **58.7 minutes** for the metal to heat up to $390^\circ\text{C}$.
+  </TabItem>
+</Tabs>
+
+
+<Tabs>
+  <TabItem label="📝 Question 9: Growth and Doubling Time">
+    A bacterial culture starts with 200 bacteria and grows according to the model:
+
+    $$
+    P(t) = 200(1.08)^t
+    $$
+
+    where $t$ is the time in hours.
+
+    a) Find the number of bacteria after **5 hours**.  
+    b) Using your GDC, find the time taken for the culture to double in size.
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    **a)** Substitute $t = 5$:
+
+    $$
+    P(5) = 200(1.08)^5 = 200(1.4693\ldots) = 293.87\ldots
+    $$
+
+    There are **294 bacteria** after 5 hours (to the nearest whole number).
+
+    **b)** Doubling means the population reaches $200 \times 2 = 400$. Solve $200(1.08)^t = 400$ on your GDC by graphing $f_1(x) = 200(1.08)^x$ and $f_2(x) = 400$ and finding their intersection, or by using `nSolve(200*(1.08)^t = 400, t)`. The intersection is at $t = 9.01\ldots$ hours.
+
+    It takes **9.01 hours** for the culture to double.
+  </TabItem>
+</Tabs>
+
+
+<Tabs>
+  <TabItem label="📝 Question 10: Decay Towards a Target Value">
+    A medicine is cleared from the body according to the model:
+
+    $$
+    A(t) = 800(0.85)^t
+    $$
+
+    where $A$ is the amount of medicine in milligrams and $t$ is the time in hours.
+
+    a) Find the amount of medicine remaining after **3 hours**.  
+    b) Using your GDC, find the time at which the amount remaining is **500 mg**.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    **a)** Substitute $t = 3$:
+
+    $$
+    A(3) = 800(0.85)^3 = 800(0.614125) = 491.3
+    $$
+
+    The amount remaining after 3 hours is **491.3 mg**.
+
+    **b)** We need to solve $800(0.85)^t = 500$. Graph $f_1(x) = 800(0.85)^x$ and $f_2(x) = 500$ on your GDC and find their intersection, or use `nSolve(800*(0.85)^t = 500, t)`. The intersection is at $t = 2.89\ldots$ hours.
+
+    The amount falls to 500 mg after **2.89 hours**.
   </TabItem>
 </Tabs>
 

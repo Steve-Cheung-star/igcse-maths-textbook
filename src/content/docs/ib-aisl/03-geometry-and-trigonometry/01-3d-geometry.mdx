@@ -222,6 +222,56 @@ Never try to perform calculations directly on the 3D diagram! The most effective
 
 ---
 
+## Worked Examples
+
+<section className="lesson-chunk">
+**Example 1: The Space Diagonal of a Cuboid**
+
+A cuboid has edge lengths $3$ cm, $4$ cm and $12$ cm. Find the length of its space diagonal.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 1</summary>
+<Steps>
+1. **Find the diagonal of the base**
+   The base is a $3$ cm by $4$ cm rectangle, so its diagonal is $\sqrt{3^2 + 4^2} = \sqrt{9 + 16} = \sqrt{25} = 5$ cm.
+2. **Use the base diagonal and the height**
+   The space diagonal, the base diagonal and the vertical edge of length $12$ cm form a right-angled triangle, so the space diagonal is $\sqrt{5^2 + 12^2} = \sqrt{25 + 144} = \sqrt{169} = 13$ cm.
+3. **Check with the three-dimensional formula**
+   Combining all three edges at once gives the same result: $\sqrt{3^2 + 4^2 + 12^2} = \sqrt{9 + 16 + 144} = \sqrt{169} = 13$ cm.
+</Steps>
+</details>
+</section>
+
+<section className="lesson-chunk">
+**Example 2: Angle Between a Space Diagonal and the Base**
+
+For the cuboid in Example 1, find the angle between the space diagonal and the base.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 2</summary>
+<Steps>
+1. **Identify the right-angled triangle**
+   The space diagonal, the base diagonal and the vertical edge of length $12$ cm form a right-angled triangle, with the right angle at the base corner.
+2. **Name the sides relative to the required angle**
+   The angle is between the space diagonal and the base, so the side opposite the angle is the vertical edge, $12$ cm, and the side adjacent to the angle is the base diagonal, $5$ cm.
+3. **Use the tangent ratio**
+   $\tan\theta = \dfrac{12}{5}$, where $\theta$ is the angle between the space diagonal and the base.
+4. **Find the angle**
+   $\theta = \tan^{-1}\left(\dfrac{12}{5}\right) \approx 67.4^\circ$.
+</Steps>
+</details>
+</section>
+
+<Aside type="tip" title="Base Diagonal First">
+For angles with a space diagonal, first find the diagonal of the face containing the base. That diagonal becomes the adjacent side in the triangle you need.
+</Aside>
+
+<SteveTip title="Draw the 2D Triangle">
+Sketch only the space diagonal, the base diagonal and the vertical edge, labelled. If the sketch is right, the SOH CAH TOA calculation is straightforward; if it is wrong, no amount of calculation will rescue it.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -612,6 +662,48 @@ Never try to perform calculations directly on the 3D diagram! The most effective
     $$
     
     The length of one side of the square base is $10 \text{ cm}$.
+  </TabItem>
+</Tabs>
+
+
+<Tabs>
+  <TabItem label="📝 Question 9: Space Diagonal of a Cuboid">
+    A cuboid has edge lengths $2$ cm, $3$ cm and $6$ cm.
+    Calculate the length of its space diagonal.
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    Find the diagonal of the $2$ cm by $3$ cm base first:
+
+    $$\text{Base diagonal} = \sqrt{2^2 + 3^2} = \sqrt{4 + 9} = \sqrt{13} \text{ cm}$$
+
+    The space diagonal, the base diagonal and the vertical edge of length $6$ cm form a right-angled triangle:
+
+    $$\text{Space diagonal} = \sqrt{13 + 6^2} = \sqrt{13 + 36} = \sqrt{49} = 7 \text{ cm}$$
+
+    Alternatively, combine all three edges at once: $\sqrt{2^2 + 3^2 + 6^2} = \sqrt{49} = 7$ cm.
+  </TabItem>
+</Tabs>
+
+
+<Tabs>
+  <TabItem label="📝 Question 10: Angle Between a Space Diagonal and the Base">
+    A cuboid has base dimensions $3$ cm by $4$ cm and height $6$ cm.
+    Calculate the angle between its space diagonal and the base, giving your answer to 3 significant figures.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    **Step 1: Find the diagonal of the base**
+
+    $$\text{Base diagonal} = \sqrt{3^2 + 4^2} = \sqrt{9 + 16} = \sqrt{25} = 5 \text{ cm}$$
+
+    **Step 2: Set up the right-angled triangle**
+
+    The space diagonal, the base diagonal and the vertical edge of length $6$ cm form a right-angled triangle. The angle is between the space diagonal and the base, so the opposite side is $6$ cm and the adjacent side is $5$ cm.
+
+    $$\tan\theta = \frac{6}{5}$$
+
+    **Step 3: Find the angle**
+
+    $$\theta = \tan^{-1}\left(\frac{6}{5}\right) \approx 50.2^\circ$$
   </TabItem>
 </Tabs>
 
