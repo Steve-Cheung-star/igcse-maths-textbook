@@ -132,6 +132,58 @@ You have multiple ways to find these values on a TI-Nspire:
 
 ---
 
+## Worked Examples
+
+<section className="lesson-chunk">
+**Example 1: Classifying Turning Points with the Second Derivative**
+
+Find the coordinates of the local maximum and local minimum points of $f(x) = x^3 - 3x^2$, and state the type of each turning point.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 1</summary>
+<Steps>
+1. **Differentiate**
+   The power rule gives $f'(x) = 3x^2 - 6x$ and $f''(x) = 6x - 6$.
+2. **Find the turning points**
+   Set $f'(x) = 0$: $3x^2 - 6x = 3x(x - 2) = 0$, so $x = 0$ or $x = 2$.
+3. **Find the $y$-coordinates**
+   $f(0) = 0$ and $f(2) = 8 - 12 = -4$, giving the points $(0, 0)$ and $(2, -4)$.
+4. **Classify with $f''(x)$**
+   $f''(0) = -6 < 0$, so $(0, 0)$ is a local maximum, while $f''(2) = 6 > 0$, so $(2, -4)$ is a local minimum.
+</Steps>
+</details>
+</section>
+
+<section className="lesson-chunk">
+**Example 2: A Cubic with a Maximum Before a Minimum**
+
+Find the local maximum and local minimum points of $f(x) = -x^3 + 6x^2 - 9x + 1$.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 2</summary>
+<Steps>
+1. **Differentiate twice**
+   $f'(x) = -3x^2 + 12x - 9$ and $f''(x) = -6x + 12$.
+2. **Set $f'(x) = 0$**
+   $-3x^2 + 12x - 9 = -3(x - 1)(x - 3) = 0$, so $x = 1$ or $x = 3$.
+3. **Find the $y$-coordinates**
+   $f(1) = -1 + 6 - 9 + 1 = -3$ and $f(3) = -27 + 54 - 27 + 1 = 1$, giving $(1, -3)$ and $(3, 1)$.
+4. **Classify with $f''(x)$**
+   $f''(1) = 6 > 0$, so $(1, -3)$ is a local minimum; $f''(3) = -6 < 0$, so $(3, 1)$ is a local maximum.
+</Steps>
+</details>
+</section>
+
+<Aside type="caution" title="Second Derivative Test">
+If $f''(x) < 0$ at a turning point, the curve is concave down there and the point is a local maximum. If $f''(x) > 0$, the curve is concave up and the point is a local minimum. If $f''(x) = 0$, the test is inconclusive.
+</Aside>
+
+<SteveTip title="Write Both Derivatives Down">
+In the exam, showing both $f'(x)$ and $f''(x)$ before you substitute is what earns the method marks for classification — do not jump straight from $f'(x) = 0$ to calling a point a maximum or a minimum.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -355,6 +407,68 @@ You have multiple ways to find these values on a TI-Nspire:
     
     The $x$-coordinates of the turning points (to 3 s.f. where needed) are:
     **$x = 0$**, **$x = 0.500$**, and **$x = 5.13$**.
+</TabItem>
+</Tabs>
+
+
+<Tabs>
+  <TabItem label="📝 Question 6: Classifying Both Turning Points">
+    Consider $f(x) = x^3 - 6x^2 + 9x$.
+
+    a) Find $f'(x)$ and $f''(x)$.  
+    b) Find the two values of $x$ for which $f'(x) = 0$.  
+    c) For each value of $x$, state whether the turning point is a local maximum or a local minimum, giving the coordinates of each point.
+  </TabItem>
+  <TabItem label="✅ Solution 6">
+    **Part a)**
+
+    $$
+    f'(x) = 3x^2 - 12x + 9
+    $$
+
+    $$
+    f''(x) = 6x - 12
+    $$
+
+    **Part b)**
+
+    $$
+    3x^2 - 12x + 9 = 0 \implies x^2 - 4x + 3 = 0 \implies (x - 1)(x - 3) = 0
+    $$
+
+    So $x = 1$ or $x = 3$.
+
+    **Part c)**
+    At $x = 1$: $f''(1) = -6 < 0$, so this is a local maximum, and $f(1) = 1 - 6 + 9 = 4$, giving $(1, 4)$.
+    At $x = 3$: $f''(3) = 6 > 0$, so this is a local minimum, and $f(3) = 27 - 54 + 27 = 0$, giving $(3, 0)$.
+  </TabItem>
+</Tabs>
+
+
+<Tabs>
+  <TabItem label="📝 Question 7: Greatest and Least Values in a Domain">
+    A curve is given by $g(x) = x^3 - 3x + 2$ for $-1 \le x \le 2$.
+
+    a) Find all values of $x$ in this domain where $g'(x) = 0$.  
+    b) Hence find the greatest value and the least value of $g(x)$ in this domain, stating where each occurs.
+  </TabItem>
+  <TabItem label="✅ Solution 7">
+    **Part a)**
+
+    $$
+    g'(x) = 3x^2 - 3 = 0 \implies x^2 = 1 \implies x = \pm 1
+    $$
+
+    Both $x = -1$ and $x = 1$ lie in the domain $[-1, 2]$.
+
+    **Part b)**
+    Check the turning points and both endpoints:
+
+    $$
+    g(-1) = -1 + 3 + 2 = 4, \quad g(1) = 1 - 3 + 2 = 0, \quad g(2) = 8 - 6 + 2 = 4
+    $$
+
+    The greatest value is **$4$**, occurring at both $x = -1$ and $x = 2$. The least value is **$0$**, occurring at $x = 1$.
   </TabItem>
 </Tabs>
 

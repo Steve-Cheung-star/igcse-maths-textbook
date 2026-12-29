@@ -86,6 +86,53 @@ If a town's ice cream sales and swimming pool drownings are highly correlated, d
 
 ---
 
+## Worked Examples
+
+**Example 1: Calculating Spearman's Rank Correlation from Rank Differences**
+
+Four students are ranked for maths ability ($x$) and for physics ability ($y$). The ranks are:
+
+| Student | 1 | 2 | 3 | 4 |
+| :--- | :--- | :--- | :--- | :--- |
+| Rank $x$ | 1 | 2 | 3 | 4 |
+| Rank $y$ | 1 | 3 | 2 | 4 |
+
+Find Spearman's rank correlation coefficient, $\rho$.
+
+<details className="styled-details">
+<summary>View Step-by-Step Solution</summary>
+<Steps>
+1. **Find the rank differences:** Subtract each $y$-rank from the corresponding $x$-rank: $d = 0, -1, 1, 0$.
+2. **Square and add the differences:** The squared differences are $0^2, (-1)^2, 1^2, 0^2$, so $\sum d^2 = 0 + 1 + 1 + 0 = 2$.
+3. **Apply the formula:** With $n = 4$ and no tied ranks, $\rho = 1 - \frac{6 \times 2}{4(16 - 1)} = 1 - \frac{12}{60} = 1 - 0.2 = 0.8$.
+4. **State the answer:** $\rho = 0.8$, indicating a strong positive monotonic association between the two rankings.
+</Steps>
+</details>
+
+<Aside type="tip" title="No ties, use the shortcut">
+The formula $\rho = 1 - \frac{6\sum d^2}{n(n^2 - 1)}$ only works directly when there are no tied ranks. With ties, average the tied ranks and use your GDC (linear regression on the rank lists) instead.
+</Aside>
+
+**Example 2: Interpreting a Spearman Value**
+
+A study of $20$ runners finds Spearman's rank correlation coefficient $\rho = -0.9$ between the rank of a runner's training hours and the rank of their finishing time (Rank 1 = fastest).
+
+<details className="styled-details">
+<summary>View Step-by-Step Solution</summary>
+<Steps>
+1. **Check the sign:** The negative sign means the ranks move in opposite directions: as one rank increases, the other tends to decrease.
+2. **Check the strength:** $|\rho| = 0.9$ is close to $1$, so the association is strong.
+3. **State it in context:** There is a strong negative monotonic association. Runners who rank higher (more) in training hours tend to rank lower (faster) in finishing time.
+4. **Avoid overclaiming:** This shows association, not causation — training hours alone do not prove what caused the faster times.
+</Steps>
+</details>
+
+<SteveTip title="Interpret in context, always">
+In exams, never just write "strong negative correlation". Name the two variables, say which tends to increase or decrease as the other does, and use the word *monotonic* for Spearman — not *linear*.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -261,5 +308,57 @@ If a town's ice cream sales and swimming pool drownings are highly correlated, d
     * $y$ Ranks: `1, 2, 3, 4, 5.5, 5.5`
     Run linear regression on these ranked lists: 
     $$r_s = 0.971 \text{ (to 3 s.f.)}$$
+  </TabItem>
+</Tabs>
+
+
+<Tabs>
+  <TabItem label="📝 Question 7: Spearman's from Rank Differences">
+    Five students are ranked for revision hours ($x$) and for exam performance ($y$). The ranks are:
+
+    | Student | 1 | 2 | 3 | 4 | 5 |
+    | :--- | :--- | :--- | :--- | :--- | :--- |
+    | Rank $x$ | 1 | 2 | 3 | 4 | 5 |
+    | Rank $y$ | 5 | 3 | 4 | 2 | 1 |
+
+    **a)** Calculate Spearman's rank correlation coefficient, $\rho$.
+
+    **b)** Interpret your answer in context.
+  </TabItem>
+  <TabItem label="✅ Solution 7">
+    **a)** The rank differences are $d = -4, -1, -1, 2, 4$, so $\sum d^2 = 16 + 1 + 1 + 4 + 16 = 38$.
+
+    $$
+    \rho = 1 - \frac{6 \times 38}{5(25 - 1)} = 1 - \frac{228}{120} = -0.9
+    $$
+
+    **b)** There is a strong negative monotonic association. Students who rank higher for revision hours tend to rank lower for exam performance.
+  </TabItem>
+</Tabs>
+
+
+<Tabs>
+  <TabItem label="📝 Question 8: Calculating and Interpreting $\rho$">
+    Six swimmers are ranked for stroke length ($x$) and for race speed ($y$). The ranks are:
+
+    | Swimmer | 1 | 2 | 3 | 4 | 5 | 6 |
+    | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+    | Rank $x$ | 1 | 2 | 3 | 4 | 5 | 6 |
+    | Rank $y$ | 2 | 1 | 3 | 5 | 4 | 6 |
+
+    **a)** Calculate Spearman's rank correlation coefficient, $\rho$.
+
+    **b)** Interpret your answer in context, and state whether Pearson's $r$ would necessarily give the same conclusion about strength.
+  </TabItem>
+  <TabItem label="✅ Solution 8">
+    **a)** The rank differences are $d = -1, 1, 0, -1, 1, 0$, so $\sum d^2 = 1 + 1 + 0 + 1 + 1 + 0 = 4$.
+
+    $$
+    \rho = 1 - \frac{6 \times 4}{6(36 - 1)} = 1 - \frac{24}{210} \approx 0.886
+    $$
+
+    (to 3 s.f.)
+
+    **b)** There is a strong positive monotonic association: swimmers who rank higher for stroke length tend to rank higher for race speed. Pearson's $r$ would not necessarily give the same conclusion, because $r$ measures linearity of the raw values, whereas $\rho$ only measures whether the ranks move consistently in the same direction.
   </TabItem>
 </Tabs>

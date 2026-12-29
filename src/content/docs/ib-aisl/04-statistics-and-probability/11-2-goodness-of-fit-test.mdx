@@ -178,6 +178,49 @@ Applying **Yates' Continuity Correction** solves this by subtracting 0.5 from th
 
 ---
 
+## Worked Examples
+
+### Worked Example 1: A Die Rolled 60 Times
+
+A die is rolled 60 times, with observed frequencies 8, 12, 10, 11, 9 and 10 for faces 1 to 6. Test whether the die is fair by calculating the chi-squared statistic and the degrees of freedom.
+
+<details className="styled-details">
+<summary>Solution</summary>
+
+<Steps>
+1. If the die is fair, each face has probability $\frac{1}{6}$, so each expected frequency is $60 \times \frac{1}{6} = 10$.
+2. Calculate each contribution $\frac{(f_o - f_e)^2}{f_e}$: for face 1, $\frac{(8-10)^2}{10} = \frac{4}{10}$; for face 2, $\frac{(12-10)^2}{10} = \frac{4}{10}$; for face 3, $\frac{(10-10)^2}{10} = 0$.
+3. Continue: face 4 gives $\frac{(11-10)^2}{10} = \frac{1}{10}$, face 5 gives $\frac{(9-10)^2}{10} = \frac{1}{10}$, and face 6 gives $\frac{(10-10)^2}{10} = 0$.
+4. Add the contributions: $\chi^2_{calc} = \frac{4}{10} + \frac{4}{10} + 0 + \frac{1}{10} + \frac{1}{10} + 0 = 1.0$.
+5. There are $k = 6$ categories, so $df = k - 1 = 6 - 1 = 5$.
+</Steps>
+
+<Aside type="tip" title="Compare with the Critical Value">
+The critical value for $df = 5$ at the 5% level is 11.07. Since $1.0 < 11.07$, we do not reject $H_0$: there is insufficient evidence that the die is unfair.
+</Aside>
+
+</details>
+
+### Worked Example 2: Stating the Null Hypothesis
+
+A bag of sweets is claimed to contain red, blue and green sweets in the ratio $2 : 3 : 5$. A sample is taken to test the claim. State the null and alternative hypotheses.
+
+<details className="styled-details">
+<summary>Solution</summary>
+
+<Steps>
+1. The null hypothesis states that the data follows the stated model, so $H_0$: The distribution of sweet colours follows the claimed ratio of red to blue to green $= 2 : 3 : 5$.
+2. The alternative hypothesis states that the data does not follow the stated model, so $H_1$: The distribution of sweet colours does not follow the claimed ratio of red to blue to green $= 2 : 3 : 5$.
+</Steps>
+
+</details>
+
+<SteveTip title="Name the Model">
+A goodness of fit null hypothesis is incomplete without the model itself — "follows the stated distribution" only earns full marks when the distribution (fair die, ratio, percentages) is named in context.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -381,6 +424,55 @@ Applying **Yates' Continuity Correction** solves this by subtracting 0.5 from th
     3. **State Conclusion:** The significance level is 1% ($0.01$). 
        Since the p-value ($0.0021$) is less than $0.01$, we **reject $H_0$**. There is strong evidence that the genetic mutations are not uniformly distributed across the 4 chromosomal regions.
     </Steps>
-  </TabItem>
-</Tabs>
+    </TabItem>
+    </Tabs>
+
+    <Tabs>
+    <TabItem label="📝 Question 7: A Small Sample of Rolls">
+     A die is rolled 30 times. The observed frequencies for faces 1 to 6 are 3, 7, 5, 6, 4 and 5.
+
+     **a)** State the null hypothesis $H_0$ in context.
+
+     **b)** Show that the expected frequency for each face is 5.
+
+     **c)** Calculate the chi-squared test statistic by hand.
+
+     **d)** State the degrees of freedom, and using a critical value of 11.07 at the 5% significance level, state your conclusion.
+    </TabItem>
+    <TabItem label="✅ Solution 7">
+     <Steps>
+     1. **State $H_0$:** The die is fair (the faces are uniformly distributed).
+     2. **Show the expected frequency:** $f_e = 30 \times \frac{1}{6} = 5$.
+     3. **Calculate the statistic:** The contributions are $\frac{(3-5)^2}{5} = \frac{4}{5}$, $\frac{(7-5)^2}{5} = \frac{4}{5}$, $0$, $\frac{(6-5)^2}{5} = \frac{1}{5}$, $\frac{(4-5)^2}{5} = \frac{1}{5}$ and $0$. Hence $\chi^2_{calc} = 2.0$.
+     4. **Conclude:** $df = 6 - 1 = 5$. Since $2.0 < 11.07$, we **do not reject $H_0$** at the 5% level: there is insufficient evidence that the die is unfair.
+     </Steps>
+    </TabItem>
+    </Tabs>
+
+    <Tabs>
+    <TabItem label="📝 Question 8: Given Percentages">
+     A manufacturer claims that packets contain colours in the proportions 50% red, 25% blue, 15% green and 10% yellow. In a sample of 200 packets, the observed frequencies are:
+
+     * Red: 110
+     * Blue: 45
+     * Green: 30
+     * Yellow: 15
+
+     **a)** State the null hypothesis $H_0$ in context.
+
+     **b)** Calculate the expected frequency for each colour.
+
+     **c)** Calculate the chi-squared test statistic by hand.
+
+     **d)** State the degrees of freedom, and using a critical value of 7.815 at the 5% significance level, state your conclusion.
+    </TabItem>
+    <TabItem label="✅ Solution 8">
+     <Steps>
+     1. **State $H_0$:** The colour distribution follows the manufacturer's claimed proportions of 50% red, 25% blue, 15% green and 10% yellow.
+     2. **Calculate expected frequencies:** Red: $200 \times 0.50 = 100$; Blue: $200 \times 0.25 = 50$; Green: $200 \times 0.15 = 30$; Yellow: $200 \times 0.10 = 20$.
+     3. **Calculate the statistic:** The contributions are $\frac{(110-100)^2}{100} = 1$, $\frac{(45-50)^2}{50} = 0.5$, $\frac{(30-30)^2}{30} = 0$ and $\frac{(15-20)^2}{20} = 1.25$. Hence $\chi^2_{calc} = 2.75$.
+     4. **Conclude:** $df = 4 - 1 = 3$. Since $2.75 < 7.815$, we **do not reject $H_0$** at the 5% level: there is insufficient evidence that the packets do not follow the claimed proportions.
+     </Steps>
+    </TabItem>
+    </Tabs>
 

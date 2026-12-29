@@ -132,6 +132,58 @@ Governments worldwide are increasingly implementing taxes on single-use plastics
 
 ---
 
+## Worked Examples
+
+<section className="lesson-chunk">
+**Example 1: The Rectangle of Greatest Area**
+
+A rectangle has perimeter $60$ cm. Find the dimensions that give the greatest possible area, and state that greatest area.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 1</summary>
+<Steps>
+1. **Express the length in terms of the width**
+   Let the width be $w$ cm. The perimeter gives $2w + 2l = 60$, so $l = 30 - w$.
+2. **Formulate the area**
+   $A = w(30 - w) = 30w - w^2$.
+3. **Differentiate and set to zero**
+   $A'(w) = 30 - 2w = 0$, so $w = 15$ cm.
+4. **Find the other side and the maximum area**
+   $l = 30 - 15 = 15$ cm, and $A = 15 \times 15 = 225$ cm². Since $A''(w) = -2 < 0$, this is a maximum — the rectangle is a square.
+</Steps>
+</details>
+</section>
+
+<section className="lesson-chunk">
+**Example 2: Finding an Inflexion Point**
+
+Find the inflexion point of $f(x) = x^3 - 6x^2$, and explain why it is not a turning point.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 2</summary>
+<Steps>
+1. **Differentiate twice**
+   $f'(x) = 3x^2 - 12x$ and $f''(x) = 6x - 12$.
+2. **Set the second derivative to zero**
+   $6x - 12 = 0$ gives $x = 2$. The $y$-coordinate is $f(2) = 8 - 24 = -16$, so the inflexion point is $(2, -16)$.
+3. **Check the change of concavity**
+   $f''(x)$ changes sign from negative to positive as $x$ passes through $2$, so the curve changes from concave down to concave up at the inflexion point.
+4. **Confirm it is not a turning point**
+   $f'(2) = 12 - 24 = -12 \ne 0$, so the gradient is not zero there — the curve keeps decreasing through the point.
+</Steps>
+</details>
+</section>
+
+<Aside type="tip" title="Inflexion Point Checklist">
+An inflexion point needs two checks: $f''(x) = 0$ and $f''(x)$ actually changes sign there. A point with $f''(x) = 0$ but no sign change is not an inflexion point.
+</Aside>
+
+<SteveTip title="Always Answer What Was Asked">
+In Example 1 the question asks for dimensions and area, not just $w = 15$. Substitute back into $l = 30 - w$ and then into $A$ — leaving the answer as $w = 15$ alone loses the follow-on marks.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -727,8 +779,72 @@ Governments worldwide are increasingly implementing taxes on single-use plastics
     $$
     r = \sqrt[3]{\frac{165}{\pi}} \approx \sqrt[3]{52.52} \approx 3.74
     $$
-    
-    The radius that minimises the aluminium used is approximately $3.74$ cm.
+
+The radius that minimises the aluminium used is approximately $3.74$ cm.
+</TabItem>
+</Tabs>
+
+
+<Tabs>
+  <TabItem label="📝 Question 10: Maximising Profit">
+    The daily profit, $P$ in USD, from selling $x$ units of a product is modelled by $P(x) = -0.5x^2 + 100x - 1000$.
+
+    a) Find $P'(x)$.  
+    b) Show that the profit is maximised when $x = 100$.  
+    c) Find the maximum daily profit.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    **Part a)**
+
+    $$
+    P'(x) = -x + 100
+    $$
+
+    **Part b)**
+
+    $$
+    -x + 100 = 0 \implies x = 100
+    $$
+
+    **Part c)**
+
+    $$
+    P(100) = -0.5(100)^2 + 100(100) - 1000 = -5000 + 10000 - 1000 = 4000
+    $$
+
+    The maximum daily profit is $4000$ USD.
+  </TabItem>
+</Tabs>
+
+
+<Tabs>
+  <TabItem label="📝 Question 11: Fencing Against a Wall">
+    A farmer fences a single rectangular enclosure against a straight wall, using $100$ m of fencing. Two sides of length $x$ m are perpendicular to the wall, and the side parallel to the wall has length $y$ m (the wall itself needs no fence).
+
+    a) Write down an equation linking $x$ and $y$.  
+    b) Show that the enclosed area can be written as $A(x) = 100x - 2x^2$.  
+    c) Find the dimensions $x$ and $y$ that maximise the area.
+  </TabItem>
+  <TabItem label="✅ Solution 11">
+    **Part a)**
+
+    $$
+    2x + y = 100
+    $$
+
+    **Part b)**
+
+    $$
+    y = 100 - 2x, \quad \text{so} \quad A = xy = x(100 - 2x) = 100x - 2x^2
+    $$
+
+    **Part c)**
+
+    $$
+    A'(x) = 100 - 4x = 0 \implies x = 25
+    $$
+
+    Then $y = 100 - 2(25) = 50$. The optimal dimensions are $x = 25$ m and $y = 50$ m.
   </TabItem>
 </Tabs>
 

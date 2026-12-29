@@ -214,6 +214,58 @@ Calculus relies heavily on the concept of "infinitesimals"—numbers that are in
 
 ---
 
+## Worked Examples
+
+<section className="lesson-chunk">
+**Example 1: Evaluating a Limit by Factorising**
+
+Find $\lim_{x \to 2} \frac{x^2 - 4}{x - 2}$.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 1</summary>
+<Steps>
+1. **Notice why direct substitution fails**
+   Substituting $x = 2$ gives $\frac{4 - 4}{2 - 2} = \frac{0}{0}$, which is indeterminate, so the expression must be simplified first.
+2. **Factorise the numerator**
+   $x^2 - 4 = (x - 2)(x + 2)$, so $\frac{x^2 - 4}{x - 2} = \frac{(x - 2)(x + 2)}{x - 2}$.
+3. **Cancel the common factor**
+   For $x \neq 2$, the factor $x - 2$ cancels, leaving $x + 2$.
+4. **Substitute into the simplified form**
+   $\lim_{x \to 2} (x + 2) = 2 + 2 = 4$.
+</Steps>
+</details>
+</section>
+
+<Aside type="caution" title="Cancelling Is Only Valid for $x \neq 2$">
+The original function is still undefined at exactly $x = 2$. The limit asks what values the function approaches as $x$ gets close to 2, so cancelling and substituting is legitimate — but $f(2)$ itself does not exist.
+</Aside>
+
+<section className="lesson-chunk">
+**Example 2: Differentiating from First Principles**
+
+Find the derivative of $f(x) = x^2$ from first principles.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 2</summary>
+<Steps>
+1. **Write the definition of the derivative**
+   $f'(x) = \lim_{h \to 0} \frac{f(x + h) - f(x)}{h}$.
+2. **Substitute $f(x) = x^2$**
+   $f'(x) = \lim_{h \to 0} \frac{(x + h)^2 - x^2}{h}$.
+3. **Expand and simplify before taking the limit**
+   $(x + h)^2 - x^2 = x^2 + 2xh + h^2 - x^2 = 2xh + h^2$, so $\frac{(x + h)^2 - x^2}{h} = \frac{h(2x + h)}{h} = 2x + h$ for $h \neq 0$.
+4. **Take the limit as $h$ approaches 0**
+   $f'(x) = \lim_{h \to 0} (2x + h) = 2x$.
+</Steps>
+</details>
+</section>
+
+<SteveTip title="Expand First, Divide Second">
+In a first-principles question, expand the numerator and cancel the $h$ before you take the limit. If you substitute $h = 0$ too early you get $\frac{0}{0}$ and lose the mark — the whole point is to remove the indeterminate form first.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -413,6 +465,33 @@ Calculus relies heavily on the concept of "infinitesimals"—numbers that are in
        $$
        Because this is calculated over an interval between two distinct points on the curve, it represents a secant line.
        **Answer:** The average rate of change is 1.6 (or 1,600 euros per 1,000 euros spent). This is the gradient of a secant.
+    </Steps>
+    </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 9: Limit by Factorising">
+    Find $\lim_{x \to 3} \frac{x^2 - 9}{x - 3}$.
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    <Steps>
+    1. **Factorise the numerator:** $x^2 - 9 = (x - 3)(x + 3)$, so $\frac{x^2 - 9}{x - 3} = \frac{(x - 3)(x + 3)}{x - 3}$.
+    2. **Cancel the common factor:** For $x \neq 3$, this simplifies to $x + 3$.
+    3. **Substitute into the simplified form:** $\lim_{x \to 3} (x + 3) = 3 + 3 = 6$.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 10: Derivative from First Principles">
+    Find the derivative of $f(x) = 3x^2$ from first principles.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    <Steps>
+    1. **Write the definition of the derivative:** $f'(x) = \lim_{h \to 0} \frac{f(x + h) - f(x)}{h}$.
+    2. **Substitute $f(x) = 3x^2$:** $f'(x) = \lim_{h \to 0} \frac{3(x + h)^2 - 3x^2}{h}$.
+    3. **Expand and simplify before taking the limit:** $3(x + h)^2 - 3x^2 = 3x^2 + 6xh + 3h^2 - 3x^2 = 6xh + 3h^2 = h(6x + 3h)$, so the quotient simplifies to $6x + 3h$ for $h \neq 0$.
+    4. **Take the limit as $h$ approaches 0:** $f'(x) = \lim_{h \to 0} (6x + 3h) = 6x$.
     </Steps>
   </TabItem>
 </Tabs>

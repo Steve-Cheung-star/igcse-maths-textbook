@@ -115,6 +115,58 @@ If a car's velocity is recorded every 2 seconds, you can use the trapezoidal rul
 
 ---
 
+## Worked Examples
+
+<section className="lesson-chunk">
+**Example 1: Trapezoidal Rule with $n = 2$**
+
+Approximate $\int_0^2 x^2 \, dx$ using the trapezoidal rule with $n = 2$, and compare your estimate with the exact value.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 1</summary>
+<Steps>
+1. **Find the strip width**
+   $h = \frac{2 - 0}{2} = 1$, so the $x$-values are $0$, $1$ and $2$.
+2. **Find the $y$-values**
+   $y_0 = 0^2 = 0$, $y_1 = 1^2 = 1$ and $y_2 = 2^2 = 4$.
+3. **Apply the trapezoidal rule**
+   $\int_0^2 x^2 \, dx \approx 1 \times \left(\frac{0}{2} + 1 + \frac{4}{2}\right) = 1 \times (0 + 1 + 2) = 3$.
+4. **Compare with the exact value**
+   The exact integral is $\left[\frac{x^3}{3}\right]_0^2 = \frac{8}{3} \approx 2.67$. The estimate $3$ is an overestimate, as expected for a curve that is concave up.
+</Steps>
+</details>
+</section>
+
+<section className="lesson-chunk">
+**Example 2: The Rule Is Exact for a Straight Line**
+
+Use the trapezoidal rule with $n = 4$ to evaluate $\int_0^4 x \, dx$.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 2</summary>
+<Steps>
+1. **Find the strip width**
+   $h = \frac{4 - 0}{4} = 1$, so the $x$-values are $0$, $1$, $2$, $3$ and $4$.
+2. **Find the $y$-values**
+   Since $y = x$, the values are $y_0 = 0$, $y_1 = 1$, $y_2 = 2$, $y_3 = 3$ and $y_4 = 4$.
+3. **Apply the trapezoidal rule**
+   $\int_0^4 x \, dx \approx 1 \times \left(\frac{0}{2} + 1 + 2 + 3 + \frac{4}{2}\right) = 1 \times (0 + 1 + 2 + 3 + 2) = 8$.
+4. **Check against the exact value**
+   $\left[\frac{x^2}{2}\right]_0^4 = 8$. The estimate is exact here because each trapezoid fits the straight line exactly.
+</Steps>
+</details>
+</section>
+
+<Aside type="tip" title="Halving the Endpoints">
+Writing the rule as $h \times \left(\frac{y_0}{2} + y_1 + \dots + y_{n-1} + \frac{y_n}{2}\right)$ avoids a separate factor of $\frac{1}{2}$ at the front — use whichever form you find less error-prone, but be consistent.
+</Aside>
+
+<SteveTip title="State $h$ First">
+Examiners award method marks for $h = \frac{b-a}{n}$ and for a correct table of $y$-values before any substitution. Writing those two lines first protects your marks even if an arithmetic slip follows.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -601,6 +653,54 @@ If a car's velocity is recorded every 2 seconds, you can use the trapezoidal rul
        
        The canal must be deepened to increase the cross-section by approximately $3.27 \text{ m}^2$ (to 3 s.f.).
     </Steps>
+  </TabItem>
+</Tabs>
+
+
+<Tabs>
+  <TabItem label="📝 Question 9: Trapezoidal Rule and Exact Value">
+    Consider $f(x) = x^2 + 1$.
+    
+    a) Use the trapezoidal rule with $n = 3$ to estimate $\int_0^3 (x^2 + 1) \, dx$.  
+    b) Find the exact value of the integral, and state whether your estimate is an overestimate or an underestimate.
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    **Part a)**
+    $h = \frac{3 - 0}{3} = 1$, so $y_0 = 1$, $y_1 = 2$, $y_2 = 5$ and $y_3 = 10$.
+
+    $$
+    \int_0^3 (x^2 + 1) \, dx \approx 1 \times \left(\frac{1}{2} + 2 + 5 + \frac{10}{2}\right) = 0.5 + 2 + 5 + 5 = 12.5
+    $$
+
+    **Part b)**
+
+    $$
+    \int_0^3 (x^2 + 1) \, dx = \left[\frac{x^3}{3} + x\right]_0^3 = 9 + 3 = 12
+    $$
+
+    The estimate $12.5$ is an overestimate.
+  </TabItem>
+</Tabs>
+
+
+<Tabs>
+  <TabItem label="📝 Question 10: Distance from a Velocity Table">
+    The velocity, $v$ in $\text{m s}^{-1}$, of a runner is recorded at 2-second intervals:
+    
+    | $t$ (s) | 0 | 2 | 4 | 6 | 8 |
+    |---------|---|---|---|---|---|
+    | $v$ ($\text{m s}^{-1}$) | 0 | 3 | 5 | 4 | 1 |
+    
+    Use the trapezoidal rule to estimate the distance travelled in these 8 seconds.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    Here $h = 2$, with $y_0 = 0$, $y_1 = 3$, $y_2 = 5$, $y_3 = 4$ and $y_4 = 1$.
+
+    $$
+    \text{Distance} \approx 2 \times \left(\frac{0}{2} + 3 + 5 + 4 + \frac{1}{2}\right) = 2 \times (0 + 3 + 5 + 4 + 0.5) = 2 \times 12.5 = 25
+    $$
+
+    The estimated distance travelled is $25$ m.
   </TabItem>
 </Tabs>
 

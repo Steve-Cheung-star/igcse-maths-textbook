@@ -196,6 +196,45 @@ The normal distribution's mathematical foundations were largely derived by the F
 
 ---
 
+## Worked Examples
+
+**Example 1: Finding a Tail Probability**
+
+The heights of adult women in a population are normally distributed, $X \sim \text{N}(100, 15^2)$, where $X$ is measured in centimetres. Find $\text{P}(X > 130)$.
+
+<details className="styled-details">
+<summary>View Step-by-Step Solution</summary>
+<Steps>
+1. **Identify the parameters:** The mean is $\mu = 100$ and the variance is $\sigma^2 = 15^2$, so the standard deviation is $\sigma = 15$.
+2. **Standardise the boundary:** Convert $x = 130$ to a $z$-score: $z = \frac{130 - 100}{15} = \frac{30}{15} = 2$.
+3. **Find the upper tail:** We need $\text{P}(z > 2)$, which is the area to the right of $z = 2$. On the GDC this is $\text{normCdf}(130, 9E99, 100, 15) \approx 0.0228$.
+4. **State the answer:** $\text{P}(X > 130) \approx 0.0228$, so about $2.28\%$ of adult women are taller than $130$ cm.
+</Steps>
+</details>
+
+<Aside type="tip" title="Check with the 68-95-99.7 Rule">
+$130$ is exactly two standard deviations above the mean, so the area beyond it should be about half of the $5\%$ outside $\mu \pm 2\sigma$ — that is, about $2.5\%$. The exact value, $2.28\%$, is close, as expected.
+</Aside>
+
+**Example 2: Finding a Percentile (Inverse Normal)**
+
+A test score $X$ is normally distributed with $X \sim \text{N}(65, 10^2)$. Find the 90th percentile of the distribution.
+
+<details className="styled-details">
+<summary>View Step-by-Step Solution</summary>
+<Steps>
+1. **Identify the parameters:** The mean is $\mu = 65$ and the variance is $\sigma^2 = 10^2$, so the standard deviation is $\sigma = 10$.
+2. **Set up the inverse problem:** The 90th percentile is the value $x$ with $90\%$ of the distribution below it, so $\text{P}(X < x) = 0.90$.
+3. **Find the corresponding $z$-score:** The $z$-value with area $0.90$ to its left is $z \approx 1.28$ (from the GDC inverse normal function).
+4. **Convert back to $x$:** Use $x = \mu + z\sigma$, giving $x = 65 + 1.28 \times 10 = 65 + 12.8 = 77.8$.
+5. **State the answer:** The 90th percentile is $77.8$ (to 3 s.f.), so $90\%$ of scores are below $77.8$ and the top $10\%$ score above $77.8$.
+</Steps>
+</details>
+
+<SteveTip title="Percentile means area to the left">
+For any percentile, always enter the percentile as a proportion into `invNorm` as the area to the *left*. The 90th percentile is `invNorm(0.90, 65, 10)`. Do not enter $0.10$ — that would give the 10th percentile.
+</SteveTip>
+
 ## Practice Questions
 
 <Tabs>
@@ -643,8 +682,80 @@ The normal distribution's mathematical foundations were largely derived by the F
     $$
     P(Y = 3) = \text{binomPdf}(12, 0.09121..., 3) \approx 0.0716
     $$
-    
+
     (to 3 s.f.)
+  </TabItem>
+</Tabs>
+
+
+<Tabs>
+  <TabItem label="📝 Question 11: Normal Probabilities and a Percentile">
+    The heights of students in a school are normally distributed, $X \sim \text{N}(170, 10^2)$, where $X$ is measured in centimetres.
+
+    **a)** Find $\text{P}(X > 185)$.
+
+    **b)** Find $\text{P}(155 < X < 180)$.
+
+    **c)** Find the 75th percentile of the distribution.
+  </TabItem>
+  <TabItem label="✅ Solution 11">
+    Use your GDC with $\mu = 170$ and $\sigma = 10$.
+
+    **a)**
+
+    $$
+    \text{P}(X > 185) = \text{normCdf}(185, 9E99, 170, 10) \approx 0.0668
+    $$
+
+    (to 3 s.f., $0.0668$)
+
+    **b)**
+
+    $$
+    \text{P}(155 < X < 180) = \text{normCdf}(155, 180, 170, 10) \approx 0.433
+    $$
+
+    (to 3 s.f.)
+
+    **c)** The 75th percentile has area $0.75$ to its left, so use `invNorm`.
+
+    $$
+    x = \text{invNorm}(0.75, 170, 10) \approx 176.7
+    $$
+
+    The 75th percentile is $177$ cm (to 3 s.f.).
+  </TabItem>
+</Tabs>
+
+
+<Tabs>
+  <TabItem label="📝 Question 12: Symmetry and the 90th Percentile">
+    A machine fills bags of flour. The mass of a bag, in grams, is normally distributed, $Y \sim \text{N}(200, 20^2)$.
+
+    **a)** Find $\text{P}(Y < 170)$.
+
+    **b)** Explain why $\text{P}(Y > 230)$ is equal to the probability in part **a)**.
+
+    **c)** Find the 90th percentile of the mass distribution.
+  </TabItem>
+  <TabItem label="✅ Solution 12">
+    **a)**
+
+    $$
+    \text{P}(Y < 170) = \text{normCdf}(-9E99, 170, 200, 20) \approx 0.0668
+    $$
+
+    (to 3 s.f., $0.0668$)
+
+    **b)** $170$ is $30$ below the mean ($200 - 170 = 30$), and $230$ is $30$ above the mean ($230 - 200 = 30$). The normal curve is symmetrical about the mean, so the two tail areas are equal: $\text{P}(Y > 230) = \text{P}(Y < 170)$.
+
+    **c)** The 90th percentile has area $0.90$ to its left.
+
+    $$
+    y = \text{invNorm}(0.90, 200, 20) \approx 225.6
+    $$
+
+    The 90th percentile is $226$ g (to 3 s.f.).
   </TabItem>
 </Tabs>
 

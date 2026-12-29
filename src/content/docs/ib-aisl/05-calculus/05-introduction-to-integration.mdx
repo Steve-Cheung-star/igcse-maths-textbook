@@ -193,6 +193,58 @@ Once you have written down your definite integral expression on your exam paper,
 
 ---
 
+## Worked Examples
+
+<section className="lesson-chunk">
+**Example 1: Indefinite Integral of $6x^2 - 5$**
+
+Find $\int (6x^2 - 5) \, \mathrm{d}x$.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 1</summary>
+<Steps>
+1. **Integrate term by term**
+   Increase each power by 1 and divide by the new power. The constant $-5$ becomes $-5x$, since differentiating $-5x$ gives $-5$.
+2. **Integrate $6x^2$**
+   $6x^2$ becomes $\frac{6x^3}{3} = 2x^3$.
+3. **Integrate $-5$**
+   $-5$ becomes $-5x$.
+4. **Add the constant of integration**
+   An indefinite integral is a family of curves, so add $+C$: $2x^3 - 5x + C$.
+</Steps>
+</details>
+</section>
+
+<section className="lesson-chunk">
+**Example 2: Definite Integral $\int_1^3 (2x + 1) \, \mathrm{d}x$**
+
+Evaluate $\int_1^3 (2x + 1) \, \mathrm{d}x$.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 2</summary>
+<Steps>
+1. **Integrate first**
+   $\int (2x + 1) \, \mathrm{d}x = \frac{2x^2}{2} + x = x^2 + x$. No $+C$ is needed for a definite integral, since the constant cancels when the limits are subtracted.
+2. **Write the antiderivative with limits**
+   $\int_1^3 (2x + 1) \, \mathrm{d}x = \left[ x^2 + x \right]_1^3$.
+3. **Substitute the upper limit, $x = 3$**
+   $3^2 + 3 = 9 + 3 = 12$.
+4. **Substitute the lower limit, $x = 1$, and subtract**
+   $1^2 + 1 = 2$, so the answer is $12 - 2 = 10$.
+</Steps>
+</details>
+</section>
+
+<Aside type="caution" title="Upper Limit Minus Lower Limit">
+A definite integral is always the antiderivative at the upper limit minus the antiderivative at the lower limit: $\left[ F(x) \right]_a^b = F(b) - F(a)$. Reversing the order changes the sign of the answer.
+</Aside>
+
+<SteveTip title="Check an Indefinite Integral by Differentiating">
+To check Example 1, differentiate your answer: $\frac{\mathrm{d}}{\mathrm{d}x}\left(2x^3 - 5x + C\right) = 6x^2 - 5$, which is exactly the integrand. If the derivative does not match, the power or the coefficient is wrong.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -638,6 +690,48 @@ Once you have written down your definite integral expression on your exam paper,
     $$
     
     The total cost is **\$1500**.
+  </TabItem>
+</Tabs>
+
+
+<Tabs>
+  <TabItem label="📝 Question 11: Mixed-Power Indefinite Integral">
+    Find the indefinite integral $\int (4x^3 - 3x + 2) \, \mathrm{d}x$.
+  </TabItem>
+  <TabItem label="✅ Solution 11">
+    Integrate each term by increasing the power by 1 and dividing by the new power. The constant $2$ becomes $2x$, and do not forget the constant of integration.
+
+    $$
+    \int (4x^3 - 3x + 2) \, \mathrm{d}x = \frac{4x^4}{4} - \frac{3x^2}{2} + 2x + C
+    $$
+
+    $$
+    = x^4 - \frac{3}{2}x^2 + 2x + C
+    $$
+  </TabItem>
+</Tabs>
+
+
+<Tabs>
+  <TabItem label="📝 Question 12: Definite Integral by Hand">
+    Evaluate $\int_0^2 (3x^2 + 2x) \, \mathrm{d}x$ by hand, showing the antiderivative with its limits.
+  </TabItem>
+  <TabItem label="✅ Solution 12">
+    Integrate first:
+
+    $$
+    \int (3x^2 + 2x) \, \mathrm{d}x = \frac{3x^3}{3} + \frac{2x^2}{2} = x^3 + x^2
+    $$
+
+    Write the antiderivative with its limits, then substitute the upper limit minus the lower limit:
+
+    $$
+    \int_0^2 (3x^2 + 2x) \, \mathrm{d}x = \left[ x^3 + x^2 \right]_0^2
+    $$
+
+    $$
+    = \left(2^3 + 2^2\right) - \left(0^3 + 0^2\right) = 12 - 0 = 12
+    $$
   </TabItem>
 </Tabs>
 

@@ -353,6 +353,68 @@ It is given that the expected value $\mathrm{E}(X) = 4.3$.
 </Steps>
 </details>
 </section>
+
+<section className="lesson-chunk">
+**Example 5: Expected Value from a Table**
+
+A discrete random variable $X$ takes the values $0$, $1$, and $2$ with probabilities $0.5$, $0.3$, and $0.2$ respectively.
+
+Calculate $\mathrm{E}(X)$.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 5</summary>
+<Steps>
+1. **Write down the distribution**
+
+   | $x$ | 0 | 1 | 2 |
+   | :--- | :--- | :--- | :--- |
+   | $P(X=x)$ | 0.5 | 0.3 | 0.2 |
+
+2. **Multiply each value by its probability**
+
+   The three contributions are $0 \times 0.5 = 0$, $1 \times 0.3 = 0.3$, and $2 \times 0.2 = 0.4$.
+
+3. **Add the contributions**
+
+   $\mathrm{E}(X) = 0 + 0.3 + 0.4 = 0.7$.
+
+   On average, over many repetitions, the mean value of $X$ is $0.7$.
+</Steps>
+</details>
+</section>
+
+<section className="lesson-chunk">
+**Example 6: The Expected Value Need Not Be Possible**
+
+A discrete random variable $X$ takes the values $0$, $1$, $2$, $3$, $4$, and $5$ with the following probabilities:
+
+| $x$ | 0 | 1 | 2 | 3 | 4 | 5 |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| $P(X=x)$ | 0.1 | 0.2 | 0.25 | 0.2 | 0.15 | 0.1 |
+
+Calculate $\mathrm{E}(X)$, and explain why the answer does not have to be one of the values that $X$ can take.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 6</summary>
+<Steps>
+1. **Multiply each value by its probability**
+
+   The contributions are $0 \times 0.1 = 0$, $1 \times 0.2 = 0.2$, $2 \times 0.25 = 0.5$, $3 \times 0.2 = 0.6$, $4 \times 0.15 = 0.6$, and $5 \times 0.1 = 0.5$.
+
+2. **Add the contributions**
+
+   $\mathrm{E}(X) = 0 + 0.2 + 0.5 + 0.6 + 0.6 + 0.5 = 2.4$.
+
+3. **Interpret the result**
+
+   $2.4$ is not one of the values $0, 1, 2, 3, 4, 5$, and $X$ can never take the value $2.4$. This is fine: $\mathrm{E}(X)$ is a long-run average, not a value that $X$ must be able to take. Averaging whole numbers can give a non-integer, just as averaging scores of $2$ and $3$ gives $2.5$.
+</Steps>
+</details>
+
+<Aside type="caution" title="Do not reject a non-integer expected value">
+$\mathrm{E}(X)$ is an average over many repetitions. It need not be a possible value of $X$, and it need not be an integer — even when every value of $X$ is an integer. Only check that $\mathrm{E}(X)$ lies between the smallest and largest possible values of $X$.
+</Aside>
+</section>
 ---
 
 ## Practice Questions
@@ -654,6 +716,70 @@ It is given that the expected value $\mathrm{E}(X) = 4.3$.
     $$
     \text{Total Profit} = 1000 \times 300 = £300,000
     $$
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 7: Expected Value and Cumulative Probabilities">
+    A discrete random variable $X$ has the following probability distribution:
+
+    | $x$ | $1$ | $2$ | $3$ | $4$ |
+    | :--- | :--- | :--- | :--- | :--- |
+    | $P(X=x)$ | $0.2$ | $0.3$ | $0.3$ | $0.2$ |
+
+    **a)** Calculate $\mathrm{E}(X)$.
+
+    **b)** Find $P(X \le 2)$.
+
+    **c)** Find $P(X = 3 \text{ or } X = 4)$.
+  </TabItem>
+  <TabItem label="✅ Solution 7">
+    **a)** Multiply each value by its probability and add:
+
+    $$
+    \mathrm{E}(X) = (1 \times 0.2) + (2 \times 0.3) + (3 \times 0.3) + (4 \times 0.2)
+    $$
+
+    $$
+    \mathrm{E}(X) = 0.2 + 0.6 + 0.9 + 0.8 = 2.5
+    $$
+
+    **b)** $P(X \le 2) = P(X=1) + P(X=2) = 0.2 + 0.3 = 0.5$.
+
+    **c)** $P(X = 3 \text{ or } X = 4) = P(X=3) + P(X=4) = 0.3 + 0.2 = 0.5$.
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 8: Fairness of a Game">
+    A game costs £3 to play. A player wins £10 with probability $0.3$, wins £3 with probability $0.2$, and wins nothing with probability $0.5$.
+
+    Let $X$ be the player's financial gain from one game.
+
+    **a)** Write down a probability distribution table for $X$.
+
+    **b)** Calculate $\mathrm{E}(X)$.
+
+    **c)** Is the game fair? Give a reason for your answer.
+  </TabItem>
+  <TabItem label="✅ Solution 8">
+    **a)** Gain is winnings minus the £3 cost: winning £10 gives a gain of £7, winning £3 gives a gain of £0, and winning nothing gives a gain of $-£3$.
+
+    | $x$ (Gain in £) | $7$ | $0$ | $-3$ |
+    | :--- | :--- | :--- | :--- |
+    | $P(X=x)$ | $0.3$ | $0.2$ | $0.5$ |
+
+    **b)**
+
+    $$
+    \mathrm{E}(X) = (7 \times 0.3) + (0 \times 0.2) + (-3 \times 0.5)
+    $$
+
+    $$
+    \mathrm{E}(X) = 2.1 + 0 - 1.5 = 0.6
+    $$
+
+    **c)** The game is not fair, because a fair game requires $\mathrm{E}(X) = 0$. Here $\mathrm{E}(X) = 0.6 > 0$, so on average the player gains £0.60 per game and the game favours the player.
   </TabItem>
 </Tabs>
 

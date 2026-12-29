@@ -168,6 +168,56 @@ While the standard $\chi^2$ test works beautifully for large samples, if you are
 
 ---
 
+## Worked Examples
+
+### Worked Example 1: Expected Frequency and a Chi-Squared Contribution
+
+A survey of 100 students records favourite subject (Maths or English) against gender. The observed frequencies are:
+
+|  | Maths | English | Total |
+| :--- | :---: | :---: | :---: |
+| Girls | 30 | 10 | 40 |
+| Boys | 20 | 40 | 60 |
+| Total | 50 | 50 | 100 |
+
+Find the expected frequency for the top-left cell (Girls, Maths) and its contribution to the chi-squared statistic.
+
+<details className="styled-details">
+<summary>Solution</summary>
+
+<Steps>
+1. Read off the totals needed for the top-left cell: the row total is 40 (Girls) and the column total is 50 (Maths). The grand total is 100.
+2. Use $f_e = \frac{\text{Row Total} \times \text{Column Total}}{\text{Grand Total}}$, giving $f_e = \frac{40 \times 50}{100} = 20$.
+3. The observed frequency in this cell is 30, so the difference from the expected value is $30 - 20 = 10$.
+4. The chi-squared contribution for this cell is $\frac{(30-20)^2}{20} = \frac{100}{20} = 5$.
+</Steps>
+
+<Aside type="tip" title="Check the Other Cells">
+The other expected frequencies are 20, 30 and 30. Their contributions are 5, $\frac{(20-30)^2}{30} = \frac{10}{3}$ and $\frac{(40-30)^2}{30} = \frac{10}{3}$, so the full statistic is $\chi^2_{calc} = 16.7$ to 3 s.f.
+</Aside>
+
+</details>
+
+### Worked Example 2: Degrees of Freedom for a $2 \times 3$ Table
+
+A contingency table has 2 rows and 3 columns (excluding the totals). Find the degrees of freedom.
+
+<details className="styled-details">
+<summary>Solution</summary>
+
+<Steps>
+1. Use $df = (\text{number of rows} - 1) \times (\text{number of columns} - 1)$.
+2. Substitute the dimensions: $df = (2-1)(3-1) = 1 \times 2 = 2$.
+</Steps>
+
+</details>
+
+<SteveTip title="Do Not Count the Totals">
+Only count the data rows and columns. Counting the totals row and column would turn this into a $3 \times 4$ table and give the wrong degrees of freedom.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -369,6 +419,61 @@ While the standard $\chi^2$ test works beautifully for large samples, if you are
     2. **Explain reliability issue:** For a $\chi^2$ test to be valid, **all expected frequencies must be strictly greater than 5**. Because the expected frequency for Year 1/Fail is 1.5 (which is $\leq 5$), the resulting test statistic and p-value will not be mathematically reliable.
     3. **Suggest a modification:** The teacher should collect a larger sample size (survey more students) to increase the overall totals, ensuring all expected frequencies push past the threshold of 5.
     </Steps>
-  </TabItem>
-</Tabs>
+    </TabItem>
+    </Tabs>
+
+    <Tabs>
+    <TabItem label="📝 Question 7: A $2 \times 2$ Table by Hand">
+     A survey of 80 shoppers records whether they prefer online or in-store shopping, by age group:
+
+     | Age / Shopping | Online | In Store | Total |
+     | :--- | :---: | :---: | :---: |
+     | Under 30 | 25 | 15 | 40 |
+     | Over 30 | 10 | 30 | 40 |
+     | Total | 35 | 45 | 80 |
+
+     **a)** State the null hypothesis $H_0$ in context.
+
+     **b)** Show that the expected frequency for a shopper under 30 who prefers online shopping is 17.5.
+
+     **c)** Calculate the chi-squared contribution for this cell.
+
+     **d)** Calculate the full chi-squared test statistic and, using a critical value of 3.841 at the 5% significance level, state your conclusion.
+    </TabItem>
+    <TabItem label="✅ Solution 7">
+     <Steps>
+     1. **State $H_0$:** Shopping preference (online or in store) is independent of age group.
+     2. **Show the expected frequency:** Row total 40, column total 35, grand total 80, so $f_e = \frac{40 \times 35}{80} = 17.5$.
+     3. **Calculate the contribution:** $\frac{(25-17.5)^2}{17.5} = \frac{56.25}{17.5} = 3.21$ to 3 s.f.
+     4. **Calculate the full statistic and conclude:** The other expected frequencies are 22.5, 17.5 and 22.5, giving contributions of 2.50, 3.21 and 2.50. Hence $\chi^2_{calc} = 11.4$ to 3 s.f. Since $11.4 > 3.841$, we **reject $H_0$** at the 5% level: there is sufficient evidence that shopping preference is associated with age group.
+     </Steps>
+    </TabItem>
+    </Tabs>
+
+    <Tabs>
+    <TabItem label="📝 Question 8: Degrees of Freedom and One Cell">
+     A $2 \times 3$ contingency table has observed frequencies:
+
+     |  | A | B | C |
+     | :--- | :---: | :---: | :---: |
+     | Row 1 | 12 | 18 | 10 |
+     | Row 2 | 8 | 14 | 18 |
+
+     **a)** Calculate the degrees of freedom.
+
+     **b)** Show that the expected frequency for the Row 1, column A cell is 10.
+
+     **c)** Calculate the chi-squared contribution for this cell.
+
+     **d)** The full chi-squared statistic is 3.59 and the critical value at the 5% significance level is 5.991. State your conclusion.
+    </TabItem>
+    <TabItem label="✅ Solution 8">
+     <Steps>
+     1. **Calculate degrees of freedom:** $df = (2-1)(3-1) = 2$.
+     2. **Show the expected frequency:** Row 1 total is 40, column A total is 20, and the grand total is 80, so $f_e = \frac{40 \times 20}{80} = 10$.
+     3. **Calculate the contribution:** $\frac{(12-10)^2}{10} = \frac{4}{10} = 0.4$.
+     4. **State the conclusion:** Since $3.59 < 5.991$, we **do not reject $H_0$** at the 5% level: there is insufficient evidence that the two variables are associated.
+     </Steps>
+    </TabItem>
+    </Tabs>
 

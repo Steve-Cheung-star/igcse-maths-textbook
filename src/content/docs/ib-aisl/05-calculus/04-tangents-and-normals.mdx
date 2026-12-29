@@ -120,6 +120,60 @@ The calculator will output the equation of the tangent line in the form $y = mx 
 
 ---
 
+## Worked Examples
+
+<section className="lesson-chunk">
+**Example 1: Tangent to $y = x^2 + 2x$ at $x = 1$**
+
+Find the equation of the tangent to the curve $y = x^2 + 2x$ at the point where $x = 1$.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 1</summary>
+<Steps>
+1. **Find the $y$-coordinate**
+   Substitute $x = 1$ into the original function: $y = (1)^2 + 2(1) = 1 + 2 = 3$. The point is $(1, 3)$.
+2. **Differentiate**
+   $f(x) = x^2 + 2x$, so $f'(x) = 2x + 2$.
+3. **Find the tangent gradient**
+   Substitute $x = 1$ into $f'(x)$: $f'(1) = 2(1) + 2 = 4$. So $m_T = 4$.
+4. **Form the equation**
+   Using $(x_1, y_1) = (1, 3)$ and $m = 4$: $y - 3 = 4(x - 1)$.
+5. **Rearrange**
+   $y - 3 = 4x - 4$, so $y = 4x - 1$.
+</Steps>
+</details>
+</section>
+
+<section className="lesson-chunk">
+**Example 2: Normal to $y = x^2 + 2x$ at $x = 1$**
+
+Find the equation of the normal to the same curve at the same point, $x = 1$.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 2</summary>
+<Steps>
+1. **Use the point from Example 1**
+   The point is still $(1, 3)$, and the tangent gradient is still $m_T = 4$. You do not need to differentiate again.
+2. **Find the normal gradient**
+   The normal is perpendicular to the tangent, so take the negative reciprocal: $m_N = -\frac{1}{4}$.
+3. **Form the equation**
+   Using $(x_1, y_1) = (1, 3)$ and $m = -\frac{1}{4}$: $y - 3 = -\frac{1}{4}(x - 1)$.
+4. **Rearrange**
+   $y - 3 = -\frac{1}{4}x + \frac{1}{4}$, so $y = -\frac{1}{4}x + \frac{13}{4}$.
+</Steps>
+</details>
+</section>
+
+<Aside type="tip" title="Reuse Work When the Point Is the Same">
+If a question asks for both the tangent and the normal at the same point, find the point and the tangent gradient once. The normal only needs one extra step: take the negative reciprocal of that gradient.
+</Aside>
+
+<SteveTip title="Check Perpendicular Gradients">
+Multiply the two gradients to check your work: $4 \times \left(-\frac{1}{4}\right) = -1$. If the product is not $-1$, the normal gradient is wrong — most often because the sign was dropped or the fraction was not flipped.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -358,8 +412,100 @@ The calculator will output the equation of the tangent line in the form $y = mx 
     $$
     y = 3.75x - 5
     $$
-    
+
     *(Note: You could also write this as $y = \frac{15}{4}x - 5$)*
+  </TabItem>
+</Tabs>
+
+
+<Tabs>
+  <TabItem label="📝 Question 6: Tangent at a Negative $x$-Value">
+    Consider the curve $y = 2x^2 + 3x - 1$.
+
+    Find the equation of the tangent to the curve at the point where $x = -1$. Give your answer in the form $y = mx + c$.
+  </TabItem>
+  <TabItem label="✅ Solution 6">
+    **Step 1: Find the $y$-coordinate.**
+
+    $$
+    y = 2(-1)^2 + 3(-1) - 1
+    $$
+
+    $$
+    y = 2 - 3 - 1 = -2
+    $$
+
+    The point is $(-1, -2)$.
+
+    **Step 2: Find the derivative and the tangent gradient.**
+
+    $$
+    f'(x) = 4x + 3
+    $$
+
+    $$
+    m_T = f'(-1) = 4(-1) + 3 = -1
+    $$
+
+    **Step 3: Form the equation.**
+
+    $$
+    y - (-2) = -1(x - (-1))
+    $$
+
+    $$
+    y + 2 = -x - 1
+    $$
+
+    $$
+    y = -x - 3
+    $$
+  </TabItem>
+</Tabs>
+
+
+<Tabs>
+  <TabItem label="📝 Question 7: Normal to a Parabola">
+    Consider the curve $y = x^2 + 1$.
+
+    Find the equation of the normal to the curve at the point where $x = 3$. Give your answer in the form $y = mx + c$.
+  </TabItem>
+  <TabItem label="✅ Solution 7">
+    **Step 1: Find the $y$-coordinate.**
+
+    $$
+    y = (3)^2 + 1 = 10
+    $$
+
+    The point is $(3, 10)$.
+
+    **Step 2: Find the tangent gradient, then the normal gradient.**
+
+    $$
+    f'(x) = 2x
+    $$
+
+    $$
+    m_T = f'(3) = 6
+    $$
+
+    $$
+    m_N = -\frac{1}{6}
+    $$
+
+    **Step 3: Form the equation.**
+
+    $$
+    y - 10 = -\frac{1}{6}(x - 3)
+    $$
+
+    $$
+    y - 10 = -\frac{1}{6}x + \frac{1}{2}
+    $$
+
+    $$
+    y = -\frac{1}{6}x + \frac{21}{2}
+    $$
   </TabItem>
 </Tabs>
 

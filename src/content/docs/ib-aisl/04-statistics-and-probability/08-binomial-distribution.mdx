@@ -283,6 +283,62 @@ A popular video game features a "loot box" that has a 5% chance of containing a 
 
 </section>
 
+<section className="lesson-chunk">
+**Example 5: Mean and Variance from $n$ and $p$**
+
+A random variable $X$ follows a binomial distribution with $X \sim \text{Bin}(10, 0.4)$.
+
+Calculate $\mathrm{E}(X)$ and $\mathrm{Var}(X)$.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 5</summary>
+<Steps>
+1. **Identify the parameters**
+
+   Here $n = 10$ and $p = 0.4$. No probability table is needed.
+
+2. **Calculate the mean**
+
+   $\mathrm{E}(X) = np = 10 \times 0.4 = 4$.
+
+3. **Calculate the variance**
+
+   $\mathrm{Var}(X) = np(1-p) = 10 \times 0.4 \times (1 - 0.4) = 10 \times 0.4 \times 0.6 = 2.4$.
+
+   The standard deviation is $\sqrt{2.4} \approx 1.55$ (to 3 s.f.).
+</Steps>
+</details>
+</section>
+
+<section className="lesson-chunk">
+**Example 6: A Binomial Probability by Hand**
+
+Find $P(X = 2)$ for $X \sim \text{Bin}(5, 0.3)$.
+
+<details className="styled-details">
+<summary>Step-by-step solution for Example 6</summary>
+<Steps>
+1. **Write the binomial probability**
+
+   $P(X = 2) = \binom{5}{2} (0.3)^2 (0.7)^3$, where $0.7 = 1 - 0.3$ is the probability of failure.
+
+2. **Evaluate each part**
+
+   $\binom{5}{2} = 10$, $(0.3)^2 = 0.09$, and $(0.7)^3 = 0.343$.
+
+3. **Multiply**
+
+   $P(X = 2) = 10 \times 0.09 \times 0.343 = 0.3087$.
+
+   On the GDC, `binomPdf(5, 0.3, 2)` gives the same value.
+</Steps>
+</details>
+
+<SteveTip title="Hand or GDC?">
+The binomial formula is useful for checking your understanding and for small $n$, but in the exam use `binomPdf` for an exact count and `binomCdf` for inequalities — and always translate strict inequalities first, since $X$ can only take whole-number values.
+</SteveTip>
+</section>
+
 ---
 
 ## 5. Theory of Knowledge & International-Mindedness
@@ -647,13 +703,67 @@ However, this mathematical discovery is heavily misattributed (Aim 8). The exact
     $$
     
     **c)** Use the variance formula $\text{Var}(Y) = np(1-p)$ with the unrounded value of $p$:
-    
+
     $$
     \text{Var}(Y) = 12 \times 0.221 \times (1 - 0.221)
     $$
-    
+
     $$
     \text{Var}(Y) \approx 2.07 \text{ (to 3 s.f.)}
+    $$
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 9: Mean, Variance and an Exact Probability">
+    A random variable $X$ follows a binomial distribution with $X \sim \text{Bin}(9, 0.2)$.
+
+    **a)** Calculate $\text{E}(X)$ and $\text{Var}(X)$.
+
+    **b)** Find $P(X = 2)$, using the binomial formula or your GDC.
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    **a)** Here $n = 9$ and $p = 0.2$:
+
+    $$
+    \text{E}(X) = np = 9 \times 0.2 = 1.8
+    $$
+
+    $$
+    \text{Var}(X) = np(1-p) = 9 \times 0.2 \times 0.8 = 1.44
+    $$
+
+    **b)** $P(X = 2) = \binom{9}{2} (0.2)^2 (0.8)^7 = 36 \times 0.04 \times 0.2097152 \approx 0.302$ (to 3 s.f.). On the GDC, `binomPdf(9, 0.2, 2)` gives the same value.
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 10: Binomial Probability by Hand">
+    A fair coin is replaced by a biased coin with probability $0.3$ of landing Heads. The coin is tossed $7$ times. Let $X$ be the number of Heads.
+
+    **a)** State the distribution of $X$.
+
+    **b)** Find $P(X = 3)$ using the binomial formula.
+
+    **c)** Calculate $\text{E}(X)$ and $\text{Var}(X)$.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    **a)** $X \sim \text{Bin}(7, 0.3)$.
+
+    **b)**
+
+    $$
+    P(X = 3) = \binom{7}{3} (0.3)^3 (0.7)^4 = 35 \times 0.027 \times 0.2401 \approx 0.227 \text{ (to 3 s.f.)}
+    $$
+
+    **c)**
+
+    $$
+    \text{E}(X) = np = 7 \times 0.3 = 2.1
+    $$
+
+    $$
+    \text{Var}(X) = np(1-p) = 7 \times 0.3 \times 0.7 = 1.47
     $$
   </TabItem>
 </Tabs>
