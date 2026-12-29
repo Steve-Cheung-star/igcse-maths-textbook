@@ -1,0 +1,126 @@
+---
+title: "4.15 Problem-Solving Day: The 20%-Off Trap"
+description: Use multipliers for percentage change, predict before you calculate, and see why a 20% drop then a 10% rise does not bring you back to the start.
+---
+
+## 1. The Trap
+
+A price drops by $20\%$, then rises by $10\%$. Intuition says: "The percentages are close, so we must be nearly back where we started — maybe exactly?" Prediction first, then test. You will see that $£80 \to -20\% \to +10\%$ gives $£70.40$, **not** $£80$.
+
+## 2. Multipliers Beat Step-by-Step
+
+Each percentage change is really a single number to multiply by:
+
+- Increase by $20\%$: multiply by $1.2$ (since $100\% + 20\% = 120\%$).
+- Decrease by $20\%$: multiply by $0.8$ (since $100\% - 20\% = 80\%$).
+
+When two changes happen in a row, multiply the two multipliers together. The second change acts on the **new** amount, not the original — that is exactly why the trap works.
+
+**Predict-then-test culture:** before calculating, write down what you predict and why. Then test it. If the result surprises you, find the reason — do not just move on.
+
+---
+
+## Worked Examples
+
+### Example 1: £80 Down 20%, Then Up 10%
+
+Predict first: will a $20\%$ drop then a $10\%$ rise return to the start? Then calculate: $£80 \to -20\% \to +10\%$.
+
+<details className="styled-details">
+  <summary><strong>View Solution</strong></summary>
+
+  <Steps>
+    1. Predict: no — the $10\%$ rise acts on the smaller amount, so it adds back less than the $20\%$ drop took away.
+    2. First change: multiply by $0.8$: $80 \times 0.8 = 64$. The price is now £64.
+    3. Second change: multiply by $1.1$: $64 \times 1.1 = 70.40$.
+    4. Combined multiplier: $0.8 \times 1.1 = 0.88$, and $80 \times 0.88 = 70.40$. Final price £70.40, not £80.
+  </Steps>
+</details>
+
+### Example 2: Challenge — Up 40%, Then Down 25%
+
+Find the overall percentage change after an increase of $40\%$ followed by a decrease of $25\%$.
+
+<details className="styled-details">
+  <summary><strong>View Solution</strong></summary>
+
+  <Steps>
+    1. Multipliers: $+40\%$ is $1.4$ and $-25\%$ is $0.75$.
+    2. Combine: $1.4 \times 0.75 = 1.05$.
+    3. A combined multiplier of $1.05$ means an increase of $5\%$.
+    4. Check with $£100$: $100 \times 1.4 = 140$, then $140 \times 0.75 = 105$. Net change: $+5\%$.
+  </Steps>
+</details>
+
+---
+
+## Practice & Homework
+
+### Q1: Predict First
+
+Predict, then test with a multiplier calculation:
+
+a) $£120 \to -10\% \to +20\%$. Is the final amount more or less than $£120$?
+
+b) $£50 \to +30\% \to -30\%$. Do you end up back at $£50$?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Predict, then test with a multiplier calculation:
+
+    a) $£120 \to -10\% \to +20\%$. Is the final amount more or less than $£120$?
+
+    b) $£50 \to +30\% \to -30\%$. Do you end up back at $£50$?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+      1. a) Prediction: more than $£120$, because $0.9 \times 1.2 = 1.08 > 1$. Test: $120 \times 0.9 = 108$, then $108 \times 1.2 = 129.60$. Yes, $£129.60 > £120$.
+      2. b) Prediction: no, because the $-30\%$ acts on a larger amount. Test: $50 \times 1.3 = 65$, then $65 \times 0.7 = 45.50$. Final amount is $£45.50$, not $£50$.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+### Q2: One Multiplier for Both Changes
+
+a) Write a single multiplier for $-20\%$ then $+10\%$.
+
+b) A salary of $£200$ falls by $50\%$, then rises by $50\%$. What is the final salary? Explain why it is not $£200$.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    a) Write a single multiplier for $-20\%$ then $+10\%$.
+
+    b) A salary of $£200$ falls by $50\%$, then rises by $50\%$. What is the final salary? Explain why it is not $£200$.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+      1. a) $0.8 \times 1.1 = 0.88$.
+      2. b) $200 \times 0.5 = 100$, then $100 \times 1.5 = 150$.
+      3. b) Combined multiplier $0.5 \times 1.5 = 0.75$, and $200 \times 0.75 = 150$. The $50\%$ rise is on $£100$, so it adds only $£50$, while the fall removed $£100$.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+### Q3: Challenge Chains
+
+Find the net percentage change for each chain:
+
+a) $+40\%$ then $-25\%$
+
+b) $-10\%$ then $+20\%$
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Find the net percentage change for each chain:
+
+    a) $+40\%$ then $-25\%$
+
+    b) $-10\%$ then $+20\%$
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+      1. a) $1.4 \times 0.75 = 1.05$, so the net change is $+5\%$.
+      2. b) $0.9 \times 1.2 = 1.08$, so the net change is $+8\%$.
+    </Steps>
+  </TabItem>
+</Tabs>

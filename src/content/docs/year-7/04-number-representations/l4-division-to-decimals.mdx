@@ -1,0 +1,129 @@
+---
+title: "4.4 Whole ÷ Whole → Decimal; Rounding to Accuracy"
+description: "Dividing whole numbers to give decimals, and rounding to decimal places and significant figures with estimation checks."
+---
+
+## 1. Inquiry: When Division Refuses to Stop at a Whole Number
+
+**Inquiry Question:** *If 7 sweets are shared equally among 4 children, how much does each child get?*
+
+Dividing whole numbers can produce a decimal. Keep dividing past the decimal point, or use a shift: $7 \div 4$ is the same as $700 \div 4 = 175$, then shift two places right to get $1.75$.
+
+Once you have a decimal, you often round it to a stated accuracy. **Decimal places (dp)** count places after the decimal point. **Significant figures (sf)** count digits from the first non-zero digit. Look at the digit after the place you want, and round up if it is 5 or more, otherwise leave the digit unchanged.
+
+Use L3 shifts to check answers: $19 \times 0.51$ should be close to $20 \times 0.5 = 10$, and indeed $19 \times 0.51 = 9.69$.
+
+---
+
+## Worked Examples
+
+### Example 1: $7 \div 4$ as a Decimal
+
+Calculate $7 \div 4$.
+
+<details className="styled-details">
+  <summary><strong>View Solution</strong></summary>
+
+  <Steps>
+    1. $7 \div 4$ gives 1 with 3 left over, so write the decimal point and carry on: the remainder 3 becomes 30 tenths.
+    2. $30 \div 4 = 7$ with 2 left over, giving the tenths digit 7.
+    3. The remainder 2 becomes 20 hundredths, and $20 \div 4 = 5$ exactly, giving the hundredths digit 5.
+    4. So $7 \div 4 = 1.75$.
+  </Steps>
+</details>
+
+### Example 2: Rounding $3.14159$
+
+Round $3.14159$ to 2 dp, 1 dp, 3 sf and 4 sf.
+
+<details className="styled-details">
+  <summary><strong>View Solution</strong></summary>
+
+  <Steps>
+    1. To 2 dp, look at the hundredths digit 4 and the next digit 1: $1 < 5$, so stay at 3.14.
+    2. To 1 dp, look at the tenths digit 1 and the next digit 4: $4 < 5$, so stay at 3.1.
+    3. To 3 sf, count three significant digits (3, 1, 4) and look at the next digit 1: $1 < 5$, so stay at 3.14.
+    4. To 4 sf, count four significant digits (3, 1, 4, 1) and look at the next digit 5: $5 \geq 5$, so round up the last 1 to 2, giving 3.142.
+  </Steps>
+</details>
+
+<Aside type="tip" title="dp counts from the point, sf counts from the first non-zero digit">
+  $3.14$ to 2 dp and $3.14$ to 3 sf happen to give the same digits here. For $0.048$ to 1 sf, the first significant digit is 4, so the answer is $0.05$ — not $0.0$.
+</Aside>
+
+---
+
+## Practice & Homework
+
+### Q1: Whole ÷ Whole → Decimal
+
+Calculate the following as decimals:
+
+a) $7 \div 4$
+
+b) $5 \div 8$
+
+c) $9 \div 2$
+
+d) $11 \div 4$
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Calculate the following as decimals:
+
+    a) $7 \div 4$
+
+    b) $5 \div 8$
+
+    c) $9 \div 2$
+
+    d) $11 \div 4$
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) $1.75$
+
+    b) $0.625$
+
+    c) $4.5$
+
+    d) $2.75$
+  </TabItem>
+</Tabs>
+
+### Q2: Rounding to dp and sf
+
+a) Round $3.14159$ to 2 dp, 1 dp, 3 sf and 4 sf.
+
+b) Round $7.846$ to 1 dp, 2 dp, 2 sf and 3 sf.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    a) Round $3.14159$ to 2 dp, 1 dp, 3 sf and 4 sf.
+
+    b) Round $7.846$ to 1 dp, 2 dp, 2 sf and 3 sf.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) 2 dp: $3.14$; 1 dp: $3.1$; 3 sf: $3.14$; 4 sf: $3.142$.
+
+    b) 1 dp: $7.8$; 2 dp: $7.85$; 2 sf: $7.8$; 3 sf: $7.85$.
+  </TabItem>
+</Tabs>
+
+### Q3: Estimation Checks via L3 Shifts
+
+a) Estimate $19 \times 0.51$ by shifting to $20 \times 0.5$, then calculate exactly.
+
+b) Estimate $0.52 \times 38$ by shifting to $0.5 \times 40$, then calculate exactly.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    a) Estimate $19 \times 0.51$ by shifting to $20 \times 0.5$, then calculate exactly.
+
+    b) Estimate $0.52 \times 38$ by shifting to $0.5 \times 40$, then calculate exactly.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) Estimate: $20 \times 0.5 = 10$; exact: $19 \times 0.51 = 9.69$, close to 10.
+
+    b) Estimate: $0.5 \times 40 = 20$; exact: $0.52 \times 38 = 19.76$, close to 20.
+  </TabItem>
+</Tabs>
