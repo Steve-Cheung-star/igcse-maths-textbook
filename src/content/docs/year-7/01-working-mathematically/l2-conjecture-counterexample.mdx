@@ -1,97 +1,98 @@
 ---
 title: "1.2 Conjecture, test, counterexample"
-description: Form a conjecture from examples, test it, and hunt a counterexample — prove me wrong.
+description: Test conjectures numerically, hunt counterexamples, and find reasons that must always work.
 ---
 
-By the end of this lesson you will be able to form a conjecture from examples, test it, and hunt for a counterexample. A **conjecture** is an educated guess based on examples — not yet proved. Testing a few cases can destroy a conjecture (one counterexample is enough), but no number of examples proves it. In this lesson we adopt a "prove me wrong" culture: the best thing you can do to a claim is try hard to break it.
+By the end of this lesson you will be able to form a conjecture from examples, test it numerically, and hunt for a counterexample. A **conjecture** is a guess based on examples — not yet proved. One counterexample destroys a claim completely, however many examples supported it. The working method is always the same: test, record, then look for a reason.
 
 ## Worked Examples
 
-### Example 1: Testing "all odd numbers are prime"
+### Example 1: "All odd numbers are prime" — hunt the counterexample
 
-Test the claim: "All odd numbers are prime."
+Test the claim: "All odd numbers are prime." Test $3, 5, 7, 9, 11$ and $15$.
 
 <details className="styled-details">
 <summary>View the step-by-step solution</summary>
 <Steps>
-1. Test small odd numbers: $3$ is prime, $5$ is prime, $7$ is prime. So far the claim survives.
-2. Keep testing instead of stopping: $9$ is odd. Its factors are $1, 3$ and $9$ — more than two.
-3. So $9$ is a **counterexample**: it is odd but not prime. The claim is false.
-4. Record it on the conjecture board: claim — "all odd numbers are prime"; verdict — false; counterexample — $9$.
+1. Test the small odd numbers: $3$ has factors $1, 3$ only, so it is prime. $5$ has factors $1, 5$ only, and $7$ has factors $1, 7$ only. So far the claim survives.
+2. Keep testing instead of stopping at the easy cases. $9$ is odd, but its factors are $1, 3$ and $9$ — three factors.
+3. So $9$ is not prime. $9$ is a **counterexample**: it is odd but not prime, which breaks the claim.
+4. One counterexample is enough, so the claim "all odd numbers are prime" is false. The test also gives more counterexamples: $15$ is odd with factors $1, 3, 5$ and $15$.
 </Steps>
 </details>
 
-<Aside type="caution" title="One Counterexample Is Enough">
-Testing $3, 5$ and $7$ did not prove the claim. Finding $9$ disproved it completely. When you test, keep going past the easy cases — counterexamples usually hide further along.
+<Aside type="caution" title="One counterexample is enough">
+Testing $3, 5$ and $7$ did not prove the claim, and no number of successful tests would have. Finding $9$ disproved it completely. Keep testing past the easy cases — counterexamples usually hide further along.
 </Aside>
 
-### Example 2: Testing $n^2 + n$ and a Sequence Rule
+### Example 2: Is $n^2 + n$ always even? And what is the 20th term of $3, 7, 11, 15, \dots$?
 
-Test the conjecture "$n^2 + n$ is even for every $n$", then find the rule for $3, 7, 11, 15, \dots$ and predict the 20th term.
+Test the conjecture "$n^2 + n$ is even for every $n$", then find the rule for the sequence $3, 7, 11, 15, \dots$ and predict the 20th term.
 
 <details className="styled-details">
 <summary>View the step-by-step solution</summary>
 <Steps>
-1. Test $n = 1, 2, 3, 4, 5$: $1^2 + 1 = 2$, $2^2 + 2 = 6$, $3^2 + 3 = 12$, $4^2 + 4 = 20$, $5^2 + 5 = 30$. All even, so the conjecture survives these tests.
-2. Look for a reason: $n^2 + n = n(n + 1)$, the product of two consecutive numbers.
-3. One of any two consecutive numbers is even, so the product is always even. The conjecture now has an argument behind it, not just examples.
-4. For the sequence, each term adds $4$: $3, 7, 11, 15, \dots$ So the rule is $4n - 1$. Test it: $n = 4$ gives $4 \times 4 - 1 = 15$, which matches. The 20th term is $4 \times 20 - 1 = 79$.
+1. Test $n = 1, 2, 3, 4, 5$ numerically: $1^2 + 1 = 2$, $2^2 + 2 = 6$, $3^2 + 3 = 12$, $4^2 + 4 = 20$ and $5^2 + 5 = 30$.
+2. Every result is even, so the conjecture survives these tests — but examples alone do not prove it.
+3. Look for a reason: $n^2 + n = n \times n + n \times 1 = n(n + 1)$, the product of two consecutive numbers.
+4. One of any two consecutive numbers is even, and a product containing an even factor is even. So $n^2 + n$ must be even for every $n$.
+5. For the sequence, each term adds $4$: $3, 7, 11, 15, \dots$ The $n$th term is $4n - 1$.
+6. Test the rule on a known term: $n = 4$ gives $4 \times 4 - 1 = 15$, which matches. The 20th term is $4 \times 20 - 1 = 80 - 1 = 79$.
 </Steps>
 </details>
-
-<SteveTip title="From Examples to Reasons">
-Examples tell you a conjecture *might* be true. A reason — like "one of $n$ and $n + 1$ must be even" — is what turns a guess into an argument. Always ask: "Why must this always work?"
-</SteveTip>
 
 ---
 
 ## Practice & Homework
 
-### Q1: Counterexample Hunt
+### Q1: Conjecture hunt
 
-Test each claim. If it is false, give a counterexample; if it seems true, say what you tested.
+Test each claim numerically. If it is false, give a counterexample; if it looks true, say what you tested.
 
 a) "All numbers ending in $5$ are prime."  
 b) "The square of every whole number is even."  
-c) "Every number that is a multiple of $3$ is odd."
+c) "Every multiple of $3$ is odd."  
+d) "All prime numbers are odd."
 
 <Tabs>
   <TabItem label="📝 Question">
     a) "All numbers ending in $5$ are prime."  
     b) "The square of every whole number is even."  
-    c) "Every number that is a multiple of $3$ is odd."
+    c) "Every multiple of $3$ is odd."  
+    d) "All prime numbers are odd."
   </TabItem>
   <TabItem label="✅ Solution">
     <Steps>
-    1. a) False. Counterexample: $15$ ends in $5$ but has factors $1, 3, 5, 15$.
+    1. a) False. Counterexample: $15$ ends in $5$ but has factors $1, 3, 5$ and $15$.
     2. b) False. Counterexample: $3^2 = 9$, which is odd.
-    3. c) False. Counterexample: $6$ is a multiple of $3$ ($6 = 3 \times 2$) and is even.
+    3. c) False. Counterexample: $6$ is a multiple of $3$, since $6 = 3 \times 2$, and $6$ is even.
+    4. d) False. Counterexample: $2$ is prime and even.
     </Steps>
   </TabItem>
 </Tabs>
 
-### Q2: Test and Conjecture
+### Q2: Test and conjecture
 
 a) Work out $n^2 - n$ for $n = 1, 2, 3, 4, 5$.  
 b) State a conjecture about the results.  
-c) Can you explain why it must always work, using $n^2 - n = n(n - 1)$?
+c) Explain why it must always work, using $n^2 - n = n(n - 1)$.
 
 <Tabs>
   <TabItem label="📝 Question">
     a) Work out $n^2 - n$ for $n = 1, 2, 3, 4, 5$.  
     b) State a conjecture about the results.  
-    c) Can you explain why it must always work, using $n^2 - n = n(n - 1)$?
+    c) Explain why it must always work, using $n^2 - n = n(n - 1)$.
   </TabItem>
   <TabItem label="✅ Solution">
     <Steps>
-    1. a) $0, 2, 6, 12, 20$.
+    1. a) $1^2 - 1 = 0$, $2^2 - 2 = 2$, $3^2 - 3 = 6$, $4^2 - 4 = 12$, $5^2 - 5 = 20$.
     2. b) Conjecture: $n^2 - n$ is even for every $n$.
-    3. c) Yes. $n$ and $n - 1$ are consecutive numbers, so one of them is even, and the product of an even number with anything is even.
+    3. c) $n$ and $n - 1$ are consecutive numbers, so one of them is even, and the product of an even number with anything is even.
     </Steps>
   </TabItem>
 </Tabs>
 
-### Q3: Sequence Conjecture
+### Q3: Sequence conjecture
 
 The sequence is $2, 6, 10, 14, \dots$
 
@@ -115,25 +116,28 @@ c) Find the 25th term.
   </TabItem>
 </Tabs>
 
-### Q4: Conjecture Board
+### Q4: Conjecture board
 
 Complete the conjecture board: claim, test rows, verdict, counterexample or reason.
 
 a) Claim: "Doubling an odd number gives an even number."  
-b) Claim: "All prime numbers are odd."
+b) Claim: "The sum of two odd numbers is even."  
+c) Claim: "Every square number is a multiple of $2$."
 
 <Tabs>
   <TabItem label="📝 Question">
     Complete the conjecture board: claim, test rows, verdict, counterexample or reason.  
     a) Claim: "Doubling an odd number gives an even number."  
-    b) Claim: "All prime numbers are odd."
+    b) Claim: "The sum of two odd numbers is even."  
+    c) Claim: "Every square number is a multiple of $2$."
   </TabItem>
   <TabItem label="✅ Solution">
     <Steps>
     1. a) Test: $3 \times 2 = 6$, $7 \times 2 = 14$, $11 \times 2 = 22$ — all even. Verdict: looks true. Reason: doubling means multiplying by $2$, so the result is a multiple of $2$, which is the definition of even.
-    2. b) Test: $3, 5, 7, 11$ are odd primes, but $2$ is prime and even. Verdict: false. Counterexample: $2$.
+    2. b) Test: $3 + 5 = 8$, $7 + 11 = 18$, $9 + 13 = 22$ — all even. Verdict: looks true. Each odd number is one more than an even number, so the sum is even plus even plus $1 + 1$.
+    3. c) False. Counterexample: $3^2 = 9$, which is a square number but not a multiple of $2$.
     </Steps>
   </TabItem>
 </Tabs>
 
-> **Bridge:** Next lesson we lock in how we talk about claims like these — pair–quad–square, "because…" sentence stems, and the exit-ticket routine we will use all year.
+> **Bridge:** Next lesson the maths is the same — pairing sums, testing claims — but we lock in the exit-ticket routine we will use all year.
