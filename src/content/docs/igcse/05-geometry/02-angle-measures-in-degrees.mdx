@@ -52,36 +52,39 @@ You must understand the standard compass points and their corresponding bearings
 If a question states "point $D$ is due east of point $C$", it means the bearing of $D$ from $C$ is exactly $090^\circ$.
 
 <div className="fig-wrap">
-  <svg className="fig" viewBox="0 0 300 300">
+  <svg className="fig" viewBox="0 0 500 500">
     {/* Outer circle */}
-    <circle cx="150" cy="150" r="110" fill="#f1f5f9" stroke="#1e293b" stroke-width="2" />
+    <circle cx="250" cy="250" r="180" fill="#eff6ff" stroke="#1e293b" stroke-width="2" />
+
+    {/* Shaded quarter (north to east) */}
+    <path d="M 250 250 L 250 110 A 140 140 0 0 1 390 250 Z" fill="#3b82f6" opacity="0.12" />
 
     {/* Compass tick marks (12 x 30 deg) */}
     {Array.from({ length: 12 }, (_, i) => (
       <line
         key={i}
-        x1={150 + 100 * Math.sin((i * 30 * Math.PI) / 180)}
-        y1={150 - 100 * Math.cos((i * 30 * Math.PI) / 180)}
-        x2={150 + 110 * Math.sin((i * 30 * Math.PI) / 180)}
-        y2={150 - 110 * Math.cos((i * 30 * Math.PI) / 180)}
+        x1={250 + 160 * Math.sin((i * 30 * Math.PI) / 180)}
+        y1={250 - 160 * Math.cos((i * 30 * Math.PI) / 180)}
+        x2={250 + 180 * Math.sin((i * 30 * Math.PI) / 180)}
+        y2={250 - 180 * Math.cos((i * 30 * Math.PI) / 180)}
         stroke={i % 3 === 0 ? "#64748b" : "#cbd5e1"}
         stroke-width={i % 3 === 0 ? "3" : "1"}
       />
     ))}
 
     {/* Axes */}
-    <line x1="150" y1="40" x2="150" y2="260" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5,5" />
-    <line x1="40" y1="150" x2="260" y2="150" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5,5" />
+    <line x1="250" y1="70" x2="250" y2="430" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5,5" />
+    <line x1="70" y1="250" x2="430" y2="250" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5,5" />
 
     {/* Labels */}
-    <text x="150" y="28" font-size="14" font-weight="bold" text-anchor="middle" fill="#1e293b">N (000°)</text>
-    <text x="272" y="154" font-size="14" font-weight="bold" text-anchor="middle" fill="#1e293b">E (090°)</text>
-    <text x="150" y="282" font-size="14" font-weight="bold" text-anchor="middle" fill="#1e293b">S (180°)</text>
-    <text x="28" y="154" font-size="14" font-weight="bold" text-anchor="middle" fill="#1e293b">W (270°)</text>
+    <text x="250" y="42" font-size="16" font-weight="bold" text-anchor="middle" fill="#1e293b">N (000°)</text>
+    <text x="458" y="254" font-size="16" font-weight="bold" text-anchor="middle" fill="#1e293b">E (090°)</text>
+    <text x="250" y="462" font-size="16" font-weight="bold" text-anchor="middle" fill="#1e293b">S (180°)</text>
+    <text x="42" y="254" font-size="16" font-weight="bold" text-anchor="middle" fill="#1e293b">W (270°)</text>
 
-    {/* Angle arc to East: radius 80, from north (150,70) to (230,150) */}
-    <path d="M 150 70 A 80 80 0 0 1 230 150" fill="none" stroke="#3b82f6" stroke-width="3" />
-    <polygon points="230,150 220,144 220,156" fill="#3b82f6" />
+    {/* Angle arc to East: radius 140, from north (250,110) to (390,250) */}
+    <path d="M 250 110 A 140 140 0 0 1 390 250" fill="none" stroke="#3b82f6" stroke-width="3" />
+    <polygon points="390,250 378,243 378,257" fill="#3b82f6" />
   </svg>
 </div>
 </section>
@@ -116,29 +119,36 @@ Because North lines are always parallel, we can use the "allied angles" (co-inte
 
 <section className="lesson-chunk">
 <div className="fig-wrap">
-  <svg className="fig" viewBox="0 0 300 250">
+  <svg className="fig" viewBox="0 0 500 350">
+    {/* Ground line */}
+    <line x1="30" y1="300" x2="470" y2="300" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="4,4" />
+
+    {/* Bearing wedges (shaded) */}
+    <path d="M 120 280 L 120 225 A 55 55 0 0 1 143 230 Z" fill="#ef4444" opacity="0.14" />
+    <path d="M 196 117 L 196 69 A 48 48 0 0 1 176 161 Z" fill="#3b82f6" opacity="0.14" />
+
     {/* Point A */}
-    <circle cx="70" cy="190" r="4" fill="#ef4444" stroke="#fff" stroke-width="2" />
-    <text x="56" y="206" font-size="14" font-weight="bold" fill="#ef4444">A</text>
-    <line x1="70" y1="190" x2="70" y2="70" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4,4" />
-    <text x="70" y="58" font-size="12" text-anchor="middle" fill="#64748b">N</text>
+    <circle cx="120" cy="280" r="6" fill="#ef4444" stroke="#fff" stroke-width="2.5" />
+    <text x="100" y="308" font-size="16" font-weight="bold" fill="#ef4444">A</text>
+    <line x1="120" y1="280" x2="120" y2="80" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5,5" />
+    <text x="120" y="64" font-size="14" text-anchor="middle" fill="#64748b">N</text>
 
     {/* Point B (bearing 025 deg from A) */}
-    <circle cx="129" cy="63" r="4" fill="#3b82f6" stroke="#fff" stroke-width="2" />
-    <text x="140" y="70" font-size="14" font-weight="bold" fill="#3b82f6">B</text>
-    <line x1="129" y1="63" x2="129" y2="20" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4,4" />
-    <text x="129" y="12" font-size="12" text-anchor="middle" fill="#64748b">N</text>
+    <circle cx="196" cy="117" r="6" fill="#3b82f6" stroke="#fff" stroke-width="2.5" />
+    <text x="212" y="124" font-size="16" font-weight="bold" fill="#3b82f6">B</text>
+    <line x1="196" y1="117" x2="196" y2="30" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5,5" />
+    <text x="196" y="20" font-size="14" text-anchor="middle" fill="#64748b">N</text>
 
     {/* Line connecting A and B */}
-    <line x1="70" y1="190" x2="129" y2="63" stroke="#1e293b" stroke-width="2" />
+    <line x1="120" y1="280" x2="196" y2="117" stroke="#1e293b" stroke-width="2.5" />
 
-    {/* Angle at A (025 deg): arc radius 40, from north (70,150) to (87,154) */}
-    <path d="M 70 150 A 40 40 0 0 1 87 154" fill="none" stroke="#ef4444" stroke-width="2" />
-    <text x="94" y="142" font-size="12" font-weight="bold" fill="#ef4444">025°</text>
+    {/* Angle at A (025 deg): arc radius 55, from north (120,225) to (143,230) */}
+    <path d="M 120 225 A 55 55 0 0 1 143 230" fill="none" stroke="#ef4444" stroke-width="2.5" />
+    <text x="152" y="214" font-size="14" font-weight="bold" fill="#ef4444">025°</text>
 
-    {/* Angle at B (205 deg): arc radius 36, from north (129,27) to (114,96) */}
-    <path d="M 129 27 A 36 36 0 0 1 114 96" fill="none" stroke="#3b82f6" stroke-width="2" />
-    <text x="92" y="104" font-size="12" font-weight="bold" fill="#3b82f6">205°</text>
+    {/* Angle at B (205 deg): arc radius 48, from north (196,69) to (176,161) */}
+    <path d="M 196 69 A 48 48 0 0 1 176 161" fill="none" stroke="#3b82f6" stroke-width="2.5" />
+    <text x="138" y="172" font-size="14" font-weight="bold" fill="#3b82f6">205°</text>
   </svg>
 </div>
 </section>
@@ -178,31 +188,37 @@ Because North lines are always parallel, we can use the "allied angles" (co-inte
     Look at the layout of three landmarks below. Point $Q$ is on a bearing of $060^\circ$ from point $P$.
     
     <div className="fig-wrap">
-      <svg className="fig" viewBox="0 0 300 250">
-        {/* North lines */}
-        <line x1="70" y1="190" x2="70" y2="70" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4,4" />
-        <text x="70" y="58" font-size="12" text-anchor="middle" fill="#64748b">N</text>
+      <svg className="fig" viewBox="0 0 500 350">
+        {/* Ground line */}
+        <line x1="30" y1="320" x2="470" y2="320" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="4,4" />
 
-        <line x1="183" y1="125" x2="183" y2="55" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4,4" />
-        <text x="183" y="43" font-size="12" text-anchor="middle" fill="#64748b">N</text>
+        {/* Bearing wedge at P (shaded) */}
+        <path d="M 110 270 L 110 220 A 50 50 0 0 1 153 245 Z" fill="#ef4444" opacity="0.14" />
+
+        {/* North lines */}
+        <line x1="110" y1="270" x2="110" y2="90" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5,5" />
+        <text x="110" y="74" font-size="14" text-anchor="middle" fill="#64748b">N</text>
+
+        <line x1="257" y1="185" x2="257" y2="65" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5,5" />
+        <text x="257" y="49" font-size="14" text-anchor="middle" fill="#64748b">N</text>
 
         {/* Lines connecting points */}
-        <line x1="70" y1="190" x2="183" y2="125" stroke="#1e293b" stroke-width="2" />
-        <line x1="183" y1="125" x2="183" y2="205" stroke="#1e293b" stroke-width="2" />
+        <line x1="110" y1="270" x2="257" y2="185" stroke="#1e293b" stroke-width="2.5" />
+        <line x1="257" y1="185" x2="257" y2="290" stroke="#1e293b" stroke-width="2.5" />
 
-        {/* Angle at P (060 deg): arc radius 38, from north (70,152) to (103,171) */}
-        <path d="M 70 152 A 38 38 0 0 1 103 171" fill="none" stroke="#ef4444" stroke-width="2" />
-        <text x="110" y="162" font-size="12" font-weight="bold" fill="#ef4444">060°</text>
+        {/* Angle at P (060 deg): arc radius 50, from north (110,220) to (153,245) */}
+        <path d="M 110 220 A 50 50 0 0 1 153 245" fill="none" stroke="#ef4444" stroke-width="2.5" />
+        <text x="162" y="228" font-size="14" font-weight="bold" fill="#ef4444">060°</text>
 
         {/* Points */}
-        <circle cx="70" cy="190" r="4" fill="#ef4444" stroke="#fff" stroke-width="2" />
-        <text x="54" y="206" font-size="14" font-weight="bold" fill="#b91c1c">P</text>
+        <circle cx="110" cy="270" r="6" fill="#ef4444" stroke="#fff" stroke-width="2.5" />
+        <text x="88" y="298" font-size="16" font-weight="bold" fill="#b91c1c">P</text>
 
-        <circle cx="183" cy="125" r="4" fill="#3b82f6" stroke="#fff" stroke-width="2" />
-        <text x="194" y="132" font-size="14" font-weight="bold" fill="#1d4ed8">Q</text>
+        <circle cx="257" cy="185" r="6" fill="#3b82f6" stroke="#fff" stroke-width="2.5" />
+        <text x="272" y="192" font-size="16" font-weight="bold" fill="#1d4ed8">Q</text>
 
-        <circle cx="183" cy="205" r="4" fill="#10b981" stroke="#fff" stroke-width="2" />
-        <text x="194" y="212" font-size="14" font-weight="bold" fill="#047857">R</text>
+        <circle cx="257" cy="290" r="6" fill="#10b981" stroke="#fff" stroke-width="2.5" />
+        <text x="272" y="298" font-size="16" font-weight="bold" fill="#047857">R</text>
       </svg>
     </div>
 
@@ -377,11 +393,11 @@ Because North lines are always parallel, we can use the "allied angles" (co-inte
     Using the compass markings, determine the angles needed to complete the tasks below.
     
     <div className="fig-wrap">
-      <svg className="fig" viewBox="0 0 300 300">
-        <g transform="translate(150, 150)">
+      <svg className="fig" viewBox="0 0 500 500">
+        <g transform="translate(250, 250)">
           {/* Circular grid lines */}
-          <circle cx="0" cy="0" r="100" fill="#f1f5f9" stroke="#1e293b" stroke-width="2" />
-          <circle cx="0" cy="0" r="60" fill="none" stroke="#e2e8f0" stroke-width="1" />
+          <circle cx="0" cy="0" r="170" fill="#eff6ff" stroke="#1e293b" stroke-width="2" />
+          <circle cx="0" cy="0" r="105" fill="none" stroke="#e2e8f0" stroke-width="1" />
 
           {/* Spokes via loop: cardinals solid, intercardinals dashed */}
           {Array.from({ length: 8 }, (_, i) => (
@@ -389,8 +405,8 @@ Because North lines are always parallel, we can use the "allied angles" (co-inte
               key={i}
               x1="0"
               y1="0"
-              x2={100 * Math.sin((i * 45 * Math.PI) / 180)}
-              y2={-100 * Math.cos((i * 45 * Math.PI) / 180)}
+              x2={170 * Math.sin((i * 45 * Math.PI) / 180)}
+              y2={-170 * Math.cos((i * 45 * Math.PI) / 180)}
               stroke="#94a3b8"
               stroke-width={i % 2 === 0 ? "2" : "1"}
               stroke-dasharray={i % 2 === 0 ? "none" : "3,3"}
@@ -398,15 +414,15 @@ Because North lines are always parallel, we can use the "allied angles" (co-inte
           ))}
 
           {/* Centre and North */}
-          <circle cx="0" cy="0" r="3" fill="#1e293b" />
-          <circle cx="0" cy="-100" r="4" fill="#1e293b" stroke="#fff" stroke-width="2" />
-          <text x="0" y="-115" font-size="14" font-weight="bold" text-anchor="middle" fill="#1e293b">N</text>
+          <circle cx="0" cy="0" r="4" fill="#1e293b" />
+          <circle cx="0" cy="-170" r="6" fill="#1e293b" stroke="#fff" stroke-width="2.5" />
+          <text x="0" y="-192" font-size="16" font-weight="bold" text-anchor="middle" fill="#1e293b">N</text>
 
-          <circle cx={100 * Math.sin((3 * 45 * Math.PI) / 180)} cy={-100 * Math.cos((3 * 45 * Math.PI) / 180)} r="5" fill="#8b5cf6" stroke="#fff" stroke-width="2" />
-          <text x={118 * Math.sin((3 * 45 * Math.PI) / 180)} y={-118 * Math.cos((3 * 45 * Math.PI) / 180) + 5} font-size="14" font-weight="bold" text-anchor="middle" fill="#6d28d9">Point M</text>
+          <circle cx={170 * Math.sin((3 * 45 * Math.PI) / 180)} cy={-170 * Math.cos((3 * 45 * Math.PI) / 180)} r="7" fill="#8b5cf6" stroke="#fff" stroke-width="2.5" />
+          <text x={195 * Math.sin((3 * 45 * Math.PI) / 180)} y={-195 * Math.cos((3 * 45 * Math.PI) / 180) + 6} font-size="16" font-weight="bold" text-anchor="middle" fill="#6d28d9">Point M</text>
 
-          <circle cx={100 * Math.sin((7 * 45 * Math.PI) / 180)} cy={-100 * Math.cos((7 * 45 * Math.PI) / 180)} r="5" fill="#f59e0b" stroke="#fff" stroke-width="2" />
-          <text x={118 * Math.sin((7 * 45 * Math.PI) / 180)} y={-118 * Math.cos((7 * 45 * Math.PI) / 180) + 5} font-size="14" font-weight="bold" text-anchor="middle" fill="#d97706">Point K</text>
+          <circle cx={170 * Math.sin((7 * 45 * Math.PI) / 180)} cy={-170 * Math.cos((7 * 45 * Math.PI) / 180)} r="7" fill="#f59e0b" stroke="#fff" stroke-width="2.5" />
+          <text x={195 * Math.sin((7 * 45 * Math.PI) / 180)} y={-195 * Math.cos((7 * 45 * Math.PI) / 180) + 6} font-size="16" font-weight="bold" text-anchor="middle" fill="#d97706">Point K</text>
         </g>
       </svg>
     </div>
