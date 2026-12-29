@@ -1,0 +1,110 @@
+---
+title: "9.38 Additive vs multiplicative: arithmetic & geometric"
+description: "Classify sequences by computing differences and ratios — whichever is constant decides arithmetic or geometric."
+---
+
+## 1. Inquiry: Adding or Multiplying?
+
+**Inquiry Question:** *$3, 7, 11, \dots$ grows by adding. $2, 6, 18, 54, \dots$ grows by multiplying. How do you prove which one a new sequence is?*
+
+Compute **both** columns and see which one is constant:
+
+- **Differences** (subtract each term from the next): $3, 7, 11$ gives $4, 4$ — constant. Additive growth. This is an **arithmetic** sequence, with common difference $+4$.
+- **Ratios** (divide each term by the one before): $2, 6, 18, 54$ gives $3, 3, 3$ — constant. Multiplicative growth. This is a **geometric** sequence, with common ratio $\times 3$.
+
+The constant column decides. A sequence with neither column constant is neither arithmetic nor geometric — and that is a finding, not a failure.
+
+---
+
+## 2. The Table-Column Method
+
+Write the sequence in a row, a difference row underneath, and a ratio row underneath that. Work every entry, not just the first two — a sequence can fake constancy for one step. Name the family only after the evidence: arithmetic (constant difference), geometric (constant ratio), or neither.
+
+**The hybrid trap:** $1, 2, 4, 7, 11, \dots$ Differences: $1, 2, 3, 4$ — growing, not constant. Ratios: $2, 2, 1.75, \dots$ — not constant. So it is neither. But look closer: the differences themselves grow by $+1$ each time. That is the doorway to quadratic sequences (L6) — the sequence is "almost" linear, with the growth itself growing.
+
+---
+
+## Worked Examples
+
+### Worked Example 1: Classifying with Both Columns
+
+Classify $10, 7, 4, 1, \dots$ and $3, 9, 27, 81, \dots$, giving reasons.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. For $10, 7, 4, 1$: differences are $7 - 10 = -3$, $4 - 7 = -3$, $1 - 4 = -3$ — constant. Ratios are $0.7$, $\tfrac{4}{7}$, $0.25$ — not constant.
+2. Constant difference, so $10, 7, 4, 1$ is **arithmetic** with common difference $-3$.
+3. For $3, 9, 27, 81$: ratios are $9 \div 3 = 3$, $27 \div 9 = 3$, $81 \div 27 = 3$ — constant. Differences are $6, 18, 54$ — not constant.
+4. Constant ratio, so $3, 9, 27, 81$ is **geometric** with common ratio $\times 3$.
+5. **Answers:** arithmetic ($d = -3$); geometric ($r = 3$).
+</Steps>
+</details>
+
+### Worked Example 2: The Hybrid Trap
+
+Classify $1, 2, 4, 7, 11, \dots$ using both columns.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Differences: $2 - 1 = 1$, $4 - 2 = 2$, $7 - 4 = 3$, $11 - 7 = 4$ — not constant.
+2. Ratios: $2 \div 1 = 2$, $4 \div 2 = 2$, $7 \div 4 = 1.75$, $11 \div 7 \approx 1.57$ — not constant.
+3. Neither column is constant, so the sequence is **neither** arithmetic nor geometric.
+4. But the differences $1, 2, 3, 4$ grow by $+1$ each time — the growth is itself growing. Hold that thought for the quadratic doorway (L6).
+5. **Answer:** Neither — differences grow by $+1$ each step.
+</Steps>
+</details>
+
+<Aside type="tip" title="Check Every Entry">
+Two equal differences do not prove arithmetic. $1, 2, 4, \dots$ starts with differences $1, 2$ — already not constant — but a sequence like $5, 9, 13, 18, \dots$ has differences $4, 4, 5$: the first two agree, the third breaks it. Work the whole row.
+</Aside>
+
+<SteveTip title="Name After Evidence">
+"Arithmetic" and "geometric" are conclusions, not guesses. Compute the difference column and the ratio column first, then name the family from whichever column stayed constant.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: Classify Six Families
+
+Classify each sequence as arithmetic, geometric, or neither, and state the common difference or ratio where there is one:
+a) $5, 10, 15, 20$ b) $100, 50, 25, 12.5$ c) $1, 1, 2, 3, 5$ d) $8, 6, 4, 2$ e) $2, 6, 18, 54$ f) $7, 7, 7, 7$
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Classify each sequence as arithmetic, geometric, or neither, and state the common difference or ratio where there is one:
+    a) $5, 10, 15, 20$ b) $100, 50, 25, 12.5$ c) $1, 1, 2, 3, 5$ d) $8, 6, 4, 2$ e) $2, 6, 18, 54$ f) $7, 7, 7, 7$
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) Arithmetic, $d = +5$. b) Geometric, $r = \tfrac{1}{2}$ (halving). c) Neither: differences $0, 1, 1, 2$ and ratios $1, 2, 1.5, \dots$ are both non-constant. d) Arithmetic, $d = -2$. e) Geometric, $r = 3$. f) Arithmetic, $d = 0$ (constant sequences are arithmetic).
+  </TabItem>
+</Tabs>
+
+### Q2: Table Columns
+
+Complete the difference and ratio columns for $4, 12, 36, 108$, then classify it.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Complete the difference and ratio columns for $4, 12, 36, 108$, then classify it.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Differences: $12 - 4 = 8$, $36 - 12 = 24$, $108 - 36 = 72$ — not constant. Ratios: $12 \div 4 = 3$, $36 \div 12 = 3$, $108 \div 36 = 3$ — constant. **Geometric**, common ratio $\times 3$.
+  </TabItem>
+</Tabs>
+
+### Q3: Neither, and Why It Matters
+
+$1, 3, 7, 15, 31, \dots$ has differences $2, 4, 8, 16$. Classify it, and comment on the difference column.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    $1, 3, 7, 15, 31, \dots$ has differences $2, 4, 8, 16$. Classify it, and comment on the difference column.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Differences $2, 4, 8, 16$ are not constant, and ratios $3, \tfrac{7}{3}, \tfrac{15}{7}, \dots$ are not constant either, so it is neither arithmetic nor geometric. But the difference column itself doubles each time — a pattern inside the pattern. This is the kind of sequence the quadratic doorway (L6) opens up.
+  </TabItem>
+</Tabs>

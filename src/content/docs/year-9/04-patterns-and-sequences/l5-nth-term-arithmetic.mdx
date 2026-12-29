@@ -1,0 +1,138 @@
+---
+title: "9.39 nth Term of Arithmetic Sequences"
+description: Find the nth term of arithmetic sequences — the common difference becomes the n-coefficient — including decreasing and constant sequences, and meet the gradient idea hiding inside.
+---
+
+## 1. Inquiry: The Difference Becomes the Coefficient
+
+**Inquiry Question:** *If a sequence always climbs by the same amount, what does that climb look like in its $n^{th}$ term formula?*
+
+In Year 8 you met the idea. Here it is formalised. Take $5, 9, 13, \dots$ The common difference is $9 - 5 = 4$, and the $n^{th}$ term is $4n + 1$. That is not a coincidence: **the common difference is the coefficient of $n$**.
+
+The method is difference-then-tune:
+
+1. Find the common difference $d$. The formula starts $dn$.
+2. Step back one difference from the first term to find the constant. That constant is what the formula would give at $n = 0$.
+3. Check with $n = 1$ and $n = 2$.
+
+---
+
+## 2. Decreasing and Constant Sequences
+
+The method does not care about the sign of the difference. For $20, 15, 10, \dots$ the difference is $-5$, so the formula starts $-5n$. Step back one difference from $20$: $20 - (-5) = 20 + 5 = 25$. The $n^{th}$ term is $-5n + 25$.
+
+The constant family is the trick that catches people out. For $7, 7, 7, \dots$ the difference is $0$, so the formula is $0n + 7$, which is just $7$ for every $n$. A flat sequence is still arithmetic — its difference is zero.
+
+---
+
+## 3. A Gradient Tease
+
+Plot the pairs $(n, \text{term})$ for $5, 9, 13, \dots$: $(1, 5)$, $(2, 9)$, $(3, 13)$. The points lie on a straight line, and each step moves up by $4$ — the common difference. Next unit, that "up by $d$ each step" is called the **gradient** of the line. The difference *is* the gradient of the $(n, \text{term})$ plot. Hold that thought: Y9 functions are next.
+
+---
+
+## Worked Examples
+
+### Worked Example 1: $5, 9, 13, \dots$
+
+Find the $n^{th}$ term of $5, 9, 13, \dots$
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Common difference: $9 - 5 = 4$, so the formula starts $4n$.
+2. Step back one difference from the first term: $5 - 4 = 1$.
+3. Combine them: $4n + 1$.
+4. Check: $n = 1$ gives $4(1) + 1 = 5$; $n = 2$ gives $4(2) + 1 = 9$. **Answer:** $4n + 1$.
+</Steps>
+</details>
+
+### Worked Example 2: Decreasing, Then Far Out
+
+Find the $n^{th}$ term of $20, 15, 10, \dots$, then find the $100^{th}$ term.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Common difference: $15 - 20 = -5$, so the formula starts $-5n$.
+2. Step back one difference from the first term: $20 - (-5) = 25$.
+3. Combine them: $-5n + 25$.
+4. Substitute $n = 100$: $-5(100) + 25 = -500 + 25 = -475$.
+5. **Answers:** $n^{th}$ term $-5n + 25$; $100^{th}$ term $-475$. Negative answers are legal here — the sequence keeps falling.
+</Steps>
+</details>
+
+<Aside type="tip" title="Always Test with $n = 1$">
+Once you have a formula, check that $n = 1$ gives the first term and $n = 2$ gives the second. It catches most sign errors immediately, especially with negative differences.
+</Aside>
+
+<SteveTip title="Difference First, Tune Second">
+Never guess the constant from the first term. The constant is one step *back* from the first term, in the direction opposite the difference. Write $dn$ first, then tune.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: Positive Difference
+
+Find the $n^{th}$ term of $2, 7, 12, \dots$
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Find the $n^{th}$ term of $2, 7, 12, \dots$
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. Common difference: $7 - 2 = 5$, so the formula starts $5n$.
+    2. Step back one difference: $2 - 5 = -3$.
+    **Answer:** $5n - 3$
+  </TabItem>
+</Tabs>
+
+### Q2: Negative Difference
+
+Find the $n^{th}$ term of $30, 22, 14, \dots$, then find the $20^{th}$ term.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Find the $n^{th}$ term of $30, 22, 14, \dots$, then find the $20^{th}$ term.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Common difference: $22 - 30 = -8$, so the formula starts $-8n$.
+2. Step back one difference: $30 - (-8) = 38$.
+3. $n^{th}$ term: $-8n + 38$.
+4. Substitute $n = 20$: $-8(20) + 38 = -160 + 38 = -122$.
+5. **Answers:** $-8n + 38$; $20^{th}$ term $-122$.
+</Steps>
+</details>
+  </TabItem>
+</Tabs>
+
+### Q3: The Constant Trick
+
+Find the $n^{th}$ term of $7, 7, 7, \dots$ Explain why it works.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Find the $n^{th}$ term of $7, 7, 7, \dots$ Explain why it works.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    The common difference is $7 - 7 = 0$, so the formula starts $0n$. Stepping back one difference changes nothing: $7 - 0 = 7$. **Answer:** $0n + 7$, which is $7$ for every $n$ — a flat sequence has difference zero.
+  </TabItem>
+</Tabs>
+
+### Q4: Fluency Sprint
+
+Find the $n^{th}$ term of each sequence: a) $3, 11, 19, \dots$ b) $50, 40, 30, \dots$ c) $12, 12, 12, \dots$
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Find the $n^{th}$ term of each sequence: a) $3, 11, 19, \dots$ b) $50, 40, 30, \dots$ c) $12, 12, 12, \dots$
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) Difference $+8$: $8n + (3 - 8) = \mathbf{8n - 5}$. b) Difference $-10$: $-10n + (50 + 10) = \mathbf{-10n + 60}$. c) Difference $0$: $\mathbf{0n + 12}$.
+  </TabItem>
+</Tabs>

@@ -1,0 +1,105 @@
+---
+title: "9.36 Repeating & geometric patterns: predict"
+description: "Predict far terms in repeating motifs by remainder, and in doubling patterns by powers of 2 — and defend the answer."
+---
+
+## 1. Inquiry: Counting to 1,000 Is Not a Strategy
+
+**Inquiry Question:** *A pattern repeats every 4 tiles. Which tile is number 37 — without listing all 37?*
+
+Two kinds of pattern reward a shortcut instead of counting.
+
+**Repeating motifs.** A motif of period $4$ — say red, blue, green, yellow, then red, blue, green, yellow, … — cycles through four positions. To find tile $n$, divide $n$ by $4$ and look at the **remainder**: remainder $1$ means the first tile of a cycle, remainder $2$ the second, remainder $3$ the third, remainder $0$ the fourth. For tile $37$: $37 = 4 \times 9 + 1$, remainder $1$, so tile 37 is the **first** tile. The defence is the division itself — "show the rule you used".
+
+**Doubling patterns.** In $1, 2, 4, 8, 16, \dots$ each term is $\times 2$. Term $n$ is $2^{n-1}$: term 1 is $2^0 = 1$, term 2 is $2^1 = 2$, term 3 is $2^2 = 4$, and so on. So term 10 is $2^9 = 512$. This is the index law from Topic 1 reappearing — powers, not counting, do the work.
+
+---
+
+## 2. Defending a Prediction
+
+A prediction without a defence is a guess. For a repeat, defend with the remainder: write $n = (\text{period}) \times q + r$ and name the tile for remainder $r$. For a doubling, defend with a power: state term $n = 2^{n-1}$ and evaluate it. If someone checks your answer by counting, it must agree.
+
+---
+
+## Worked Examples
+
+### Worked Example 1: A Repeating Motif
+
+Tiles repeat in the order: star, circle, triangle, square (period 4). Which shape is tile 37?
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Divide the position by the period: $37 \div 4 = 9$ remainder $1$, i.e. $37 = 4 \times 9 + 1$.
+2. Remainder $1$ means the first shape in the cycle — after 9 complete cycles, the next tile starts the cycle again.
+3. **Answer:** A star (the first tile of the motif).
+</Steps>
+</details>
+
+### Worked Example 2: A Doubling Pattern
+
+The sequence is $1, 2, 4, 8, \dots$ (each term $\times 2$). Find term 10 and defend the answer.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Each term doubles, so term $n$ is $2^{n-1}$ — term 1 is $2^0 = 1$, term 2 is $2^1 = 2$, term 3 is $2^2 = 4$.
+2. Substitute $n = 10$: term 10 $= 2^{10-1} = 2^9$.
+3. $2^9 = 512$.
+4. **Answer:** Term 10 is $512$, because term $n = 2^{n-1}$.
+</Steps>
+</details>
+
+<Aside type="tip" title="Remainder 0 Means the Last Tile">
+Dividing by the period, remainder $0$ does not mean "before the first" — it means the last tile of the cycle. For period 4, tile 36 gives $36 = 4 \times 9 + 0$, so it is the fourth tile, the square.
+</Aside>
+
+<SteveTip title="Defend With the Rule, Not the Count">
+Saying "I counted" proves nothing past term 10. Remainder for repeats and powers for doubling are defences that work for term 1000 just as well as term 10.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: Repeating Motif
+
+A border pattern repeats: blue, yellow, red (period 3). Which colour is position 100? Defend your answer with a division.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A border pattern repeats: blue, yellow, red (period 3). Which colour is position 100? Defend your answer with a division.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    $100 = 3 \times 33 + 1$, remainder $1$, so position 100 is the first colour in the cycle. **Answer:** Blue.
+  </TabItem>
+</Tabs>
+
+### Q2: Doubling Prediction
+
+The sequence is $1, 2, 4, 8, \dots$ Find term 15 using a power of 2, and state the rule you used.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    The sequence is $1, 2, 4, 8, \dots$ Find term 15 using a power of 2, and state the rule you used.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Term $n = 2^{n-1}$, so term 15 $= 2^{14} = 16384$. Rule used: each term doubles, so term $n$ is $2^{n-1}$.
+  </TabItem>
+</Tabs>
+
+### Q3: Both Kinds, Both Defences
+
+a) A motif repeats red, green, blue, yellow, purple (period 5). Which colour is position 1000?
+b) The sequence $1, 3, 9, 27, \dots$ triples each time. Find term 6 using a power.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    a) A motif repeats red, green, blue, yellow, purple (period 5). Which colour is position 1000?
+    b) The sequence $1, 3, 9, 27, \dots$ triples each time. Find term 6 using a power.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) $1000 = 5 \times 200 + 0$, remainder $0$ means the last tile of the cycle. **Answer:** Purple.
+    b) Term $n = 3^{n-1}$, so term 6 $= 3^5 = 243$.
+  </TabItem>
+</Tabs>

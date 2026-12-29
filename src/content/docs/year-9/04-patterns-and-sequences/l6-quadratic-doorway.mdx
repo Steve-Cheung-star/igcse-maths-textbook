@@ -1,0 +1,125 @@
+---
+title: "9.40 The Quadratic Doorway"
+description: Meet sequences whose differences are not constant — take the difference of the differences, and see constant second differences in triangular and square numbers. A doorway, not yet a demand.
+---
+
+## 1. Inquiry: When the Differences Themselves Move
+
+**Inquiry Question:** *If the first differences are not constant, what is left to look for?*
+
+So far, a constant first difference meant an arithmetic sequence. The triangular numbers break that rule:
+
+$1, 3, 6, 10, 15, \dots$
+
+First differences: $2, 3, 4, 5$ — not constant, and growing. So take the difference of the differences:
+
+Second differences: $3 - 2 = 1$, $4 - 3 = 1$, $5 - 4 = 1$ — constant.
+
+**Constant second differences mean the $n^{th}$ term involves $n^2$.** "Sequence" is a spectrum, not a single trick: arithmetic sequences climb by a fixed amount, quadratic ones climb faster and faster. This lesson is the doorway. We preview the formulas; we do not demand them yet.
+
+---
+
+## 2. Testing a Gifted Formula
+
+Someone gifts you a candidate formula for the triangular numbers: $\text{term}_n = \frac{n(n+1)}{2}$. Do not trust it — test it, for $n = 1$ to $4$:
+
+- $n = 1$: $\frac{1 \times 2}{2} = 1$ ✓
+- $n = 2$: $\frac{2 \times 3}{2} = 3$ ✓
+- $n = 3$: $\frac{3 \times 4}{2} = 6$ ✓
+- $n = 4$: $\frac{4 \times 5}{2} = 10$ ✓
+
+It survives every test. Pattern-spotting, formula-gifted — the verification habit is what matters.
+
+The square numbers $1, 4, 9, 16, \dots$ have first differences $3, 5, 7$ and second differences $2, 2$. Same story, different family: their $n^{th}$ term is $n^2$. A constant second difference tells you there is an $n^2$ term; it does not tell you the whole formula, and its value ($1$ for triangular, $2$ for squares) is a clue, not the answer.
+
+---
+
+## Worked Examples
+
+### Worked Example 1: Triangular Numbers
+
+Investigate $1, 3, 6, 10, \dots$ using differences, then test the gifted formula $\text{term}_n = \frac{n(n+1)}{2}$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. First differences: $3 - 1 = 2$, $6 - 3 = 3$, $10 - 6 = 4$ — not constant.
+2. Second differences: $3 - 2 = 1$ and $4 - 3 = 1$ — constant, so the formula involves $n^2$.
+3. Test the gifted formula: $n = 1 \to \frac{1 \times 2}{2} = 1$; $n = 2 \to \frac{2 \times 3}{2} = 3$; $n = 3 \to \frac{3 \times 4}{2} = 6$; $n = 4 \to \frac{4 \times 5}{2} = 10$.
+4. All four match. **Answer:** first differences $2, 3, 4$; second differences constant ($1$); $\text{term}_n = \frac{n(n+1)}{2}$ verified for $n = 1$ to $4$.
+</Steps>
+</details>
+
+### Worked Example 2: Square Numbers
+
+Investigate $1, 4, 9, 16, \dots$ using differences, and find the $6^{th}$ term.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. First differences: $4 - 1 = 3$, $9 - 4 = 5$, $16 - 9 = 7$ — not constant.
+2. Second differences: $5 - 3 = 2$ and $7 - 5 = 2$ — constant, so the formula involves $n^2$.
+3. Recognise the terms as squares: $1^2, 2^2, 3^2, 4^2, \dots$, so the $n^{th}$ term is $n^2$.
+4. Substitute $n = 6$: $6^2 = 36$.
+5. **Answer:** $n^{th}$ term $n^2$; $6^{th}$ term $36$. Note the second difference here ($2$) differs from the triangular case ($1$) — constant second differences prove $n^2$ is present, but do not fix the whole formula.
+</Steps>
+</details>
+
+<Aside type="tip" title="Difference of the Differences">
+Write the sequence, then a row of first differences underneath, then a row of second differences underneath that. The pattern announces itself only when you look one level down.
+</Aside>
+
+<SteveTip title="Preview, Not Demand">
+0607 calls these quadratic sequences. The doorway is open — you can spot them and test gifted formulas. Building the full $an^2 + bn + c$ formula comes later; do not force it here.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: Triangular Numbers, Extended
+
+The triangular numbers are $1, 3, 6, 10, 15, \dots$ a) Write the first and second differences. b) Use $\text{term}_n = \frac{n(n+1)}{2}$ to find the $6^{th}$ triangular number.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    The triangular numbers are $1, 3, 6, 10, 15, \dots$ a) Write the first and second differences. b) Use $\text{term}_n = \frac{n(n+1)}{2}$ to find the $6^{th}$ triangular number.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) First differences: $2, 3, 4, 5$. Second differences: $3 - 2 = 1$, $4 - 3 = 1$, $5 - 4 = 1$ — constant $1$. b) $n = 6$: $\frac{6 \times 7}{2} = \frac{42}{2} = \mathbf{21}$. (Check by adding: $15 + 6 = 21$ ✓.)
+  </TabItem>
+</Tabs>
+
+### Q2: A Hybrid Family
+
+Investigate $2, 5, 10, 17, \dots$ Write the first and second differences, and test whether $n^2 + 1$ fits.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Investigate $2, 5, 10, 17, \dots$ Write the first and second differences, and test whether $n^2 + 1$ fits.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. First differences: $5 - 2 = 3$, $10 - 5 = 5$, $17 - 10 = 7$ — not constant.
+2. Second differences: $5 - 3 = 2$ and $7 - 5 = 2$ — constant, so $n^2$-ish.
+3. Test $n^2 + 1$: $n = 1 \to 2$ ✓; $n = 2 \to 5$ ✓; $n = 3 \to 10$ ✓; $n = 4 \to 17$ ✓.
+4. **Answer:** first differences $3, 5, 7$; second differences $2, 2$; $n^2 + 1$ fits all four terms.
+</Steps>
+</details>
+  </TabItem>
+</Tabs>
+
+### Q3: Which Level Is Constant?
+
+For each sequence, state whether the first differences or the second differences are constant: a) $4, 9, 14, 19, \dots$ b) $1, 4, 9, 16, \dots$ c) $3, 7, 13, 21, \dots$
+
+<Tabs>
+  <TabItem label="📝 Question">
+    For each sequence, state whether the first differences or the second differences are constant: a) $4, 9, 14, 19, \dots$ b) $1, 4, 9, 16, \dots$ c) $3, 7, 13, 21, \dots$
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) First differences $5, 5, 5$ — **first differences constant** (arithmetic). b) First differences $3, 5, 7$; second differences $2, 2$ — **second differences constant** (quadratic, $n^2$). c) First differences $4, 6, 8$; second differences $2, 2$ — **second differences constant** (quadratic).
+  </TabItem>
+</Tabs>
