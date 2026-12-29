@@ -1,0 +1,178 @@
+---
+title: "6.1 Mystery-Number Machine: What Is a Variable?"
+description: Meet variables through a number machine and a mystery box — a letter can stand for an unknown, or for a quantity that changes.
+---
+
+## What is a variable?
+
+A **variable** is a letter that stands for a number. It does two jobs:
+
+- **Unknown:** the number is fixed, but we do not know it yet. A mystery box hides one number.
+- **Changing quantity:** the letter moves with the situation. In a growing pattern, the letter changes as the position changes.
+
+### The number machine
+
+A machine follows a rule. Numbers go in, and numbers come out.
+
+The rule is **×3 + 1**: multiply the input by 3, then add 1.
+
+| In | ×3 | +1 | Out |
+| :--- | :--- | :--- | :--- |
+| 4 | $4 \times 3 = 12$ | $12 + 1$ | **13** |
+
+Running the machine backwards uses the opposite steps, in reverse order. To get an output of 22, undo the $+1$ first, then undo the $\times 3$:
+
+$$ (22 - 1) \div 3 = 21 \div 3 = 7 $$
+
+So an input of **7** gives an output of 22.
+
+### The mystery box
+
+A box hides a number. Two boxes together, plus 3, make 11. If each box holds the same number $x$:
+
+$$ 2x + 3 = 11 $$
+
+Try $x = 4$: $2(4) + 3 = 8 + 3 = 11$. The box holds **4**. We are not calling this an equation yet — just a puzzle to solve by trial, undoing, or reasoning.
+
+### Two meanings of the letter
+
+Look at a growing staircase pattern:
+
+| Position | 1 | 2 | 3 | 4 |
+| :--- | :--- | :--- | :--- | :--- |
+| Steps | 3 | 5 | 7 | 9 |
+
+Here the letter for the position changes from row to row: 1, then 2, then 3, then 4. That is the second job of a variable — a changing quantity — not a single hidden number.
+
+---
+
+## Worked Examples
+
+### Worked Example 1: Running a machine forwards and backwards
+
+The machine rule is **×3 + 1**.
+
+a) What comes out if 4 goes in?
+
+b) What goes in to give an output of 22?
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. a) Multiply first: $4 \times 3 = 12$.
+2. Then add 1: $12 + 1 = 13$. The output is **13**.
+3. b) Run backwards. Undo the $+1$ first: $22 - 1 = 21$.
+4. Then undo the $\times 3$: $21 \div 3 = 7$. The input is **7**.
+5. **Answers:** a) $13$; b) $7$.
+</Steps>
+</details>
+
+### Worked Example 2: Opening a mystery box
+
+Three mystery boxes together, plus 2, make 14. Each box holds the same number. What is in each box?
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Write the puzzle with $x$ for the number in each box: $3x + 2 = 14$.
+2. Undo the $+2$ first: $14 - 2 = 12$.
+3. Undo the $\times 3$: $12 \div 3 = 4$.
+4. Check: $3(4) + 2 = 12 + 2 = 14$. It works.
+5. **Answer:** Each box holds **4**.
+</Steps>
+</details>
+
+---
+
+## Practice & Homework
+
+### Q1: The number machine
+
+The machine rule is **×2 + 5**.
+
+a) What comes out if 6 goes in?
+
+b) What comes out if 10 goes in?
+
+c) What goes in to give an output of 21?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    The machine rule is **×2 + 5**.
+
+    a) What comes out if 6 goes in?
+
+    b) What comes out if 10 goes in?
+
+    c) What goes in to give an output of 21?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) $6 \times 2 + 5 = 12 + 5 = 17$.
+
+    b) $10 \times 2 + 5 = 20 + 5 = 25$.
+
+    c) Undo the $+5$: $21 - 5 = 16$. Then undo the $\times 2$: $16 \div 2 = 8$.
+
+    **Answers:** a) $17$; b) $25$; c) $8$.
+  </TabItem>
+</Tabs>
+
+### Q2: Mystery boxes
+
+a) Four boxes together, plus 1, make 17. What is in each box?
+
+b) Two boxes together, plus 5, make 15. What is in each box?
+
+c) Five boxes together make 25. What is in each box?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    a) Four boxes together, plus 1, make 17. What is in each box?
+
+    b) Two boxes together, plus 5, make 15. What is in each box?
+
+    c) Five boxes together make 25. What is in each box?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) $4x + 1 = 17$, so $x = (17 - 1) \div 4 = 16 \div 4 = 4$.
+
+    b) $2x + 5 = 15$, so $x = (15 - 5) \div 2 = 10 \div 2 = 5$.
+
+    c) $5x = 25$, so $x = 25 \div 5 = 5$.
+
+    **Answers:** a) $4$; b) $5$; c) $5$.
+  </TabItem>
+</Tabs>
+
+### Q3: Two jobs of a letter
+
+A pattern grows like this:
+
+| Position | 1 | 2 | 3 | 4 | 5 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Tiles | 2 | 5 | 8 | 11 | 14 |
+
+a) How many tiles are at position 6?
+
+b) Is the letter for the position an unknown number or a changing quantity? Explain.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A pattern grows like this:
+
+    | Position | 1 | 2 | 3 | 4 | 5 |
+    | :--- | :--- | :--- | :--- | :--- | :--- |
+    | Tiles | 2 | 5 | 8 | 11 | 14 |
+
+    a) How many tiles are at position 6?
+
+    b) Is the letter for the position an unknown number or a changing quantity? Explain.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) The tiles grow by 3 each time: $14 + 3 = 17$.
+
+    b) A changing quantity. The position is 1, then 2, then 3, and so on — it takes different values in different rows, unlike a mystery box hiding one fixed number.
+
+    **Answer:** a) $17$; b) changing quantity.
+  </TabItem>
+</Tabs>

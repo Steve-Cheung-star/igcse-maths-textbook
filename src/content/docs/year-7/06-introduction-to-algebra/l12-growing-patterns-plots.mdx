@@ -1,0 +1,84 @@
+---
+title: "6.12 Growing Patterns: Plots and Predictions"
+description: Plot a pattern table to reveal a straight line, write its rule, and predict far terms.
+---
+
+## 1. Inquiry: Why Is the Plot a Straight Line?
+**Inquiry Question:** *When we plot the matchstick table, why do the points line up instead of curving?*
+
+Take the table from the matchstick squares: $(1, 4)$, $(2, 7)$, $(3, 10)$, $(4, 13)$. Plot each pair as a point on a grid. Because the table grows by the same amount every step, the points fall on a **straight line**.
+
+## 2. From Plot to Rule
+Do not start with gradient language. Say it plainly first: **the line rises $3$ per step** — move one step along, and the term goes up by $3$. To turn that into a rule, start from the first term, $4$, and add $3$ for each step beyond the first: $4 + 3(n - 1) = 3n + 1$. Check it: $n = 1$ gives $3(1) + 1 = 4$, and $n = 4$ gives $3(4) + 1 = 13$.
+
+## 3. Predicting Far Terms
+With the rule, far terms need no drawing and no counting. Term $20$ is $3(20) + 1 = 61$. The line stays straight, so the rule works for term $20$, term $50$, and beyond.
+
+---
+
+## Worked Examples
+
+### Worked Example 1: Plotting and finding the rule
+
+The matchstick table gives $(1, 4)$, $(2, 7)$, $(3, 10)$, $(4, 13)$. Plot the points, describe the line, and find the rule.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Plot $(1, 4)$, $(2, 7)$, $(3, 10)$ and $(4, 13)$. The points lie on a straight line.
+2. Describe the line without gradient language: it rises $3$ per step.
+3. Start from $4$ and add $3$ each step: the rule is $3n + 1$.
+4. Check: $n = 1$ gives $4$ and $n = 4$ gives $13$. **Answer:** the rule is $3n + 1$.
+</Steps>
+</details>
+
+### Worked Example 2: Predicting term 20
+
+The matchstick rule is $3n + 1$. Find the 20th term and the 50th term.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Substitute $n = 20$: $3(20) + 1 = 60 + 1$.
+2. Term $20$ is $61$.
+3. Substitute $n = 50$: $3(50) + 1 = 150 + 1$.
+4. **Answer:** term $20$ is $61$ and term $50$ is $151$.
+</Steps>
+</details>
+
+<Aside type="tip" title="Always Test with $n = 1$">
+After finding a rule, substitute $n = 1$ and check that you get the first term. This catches a wrong constant straight away.
+</Aside>
+---
+
+## 4. Practice & Homework
+
+### Q1: Rule for a New Pattern
+<Tabs>
+  <TabItem label="📝 Question">
+    A pattern is $5, 9, 13, 17, \ldots$ Find its rule and predict the 20th term.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    The table grows by $+4$ per step, so the line rises $4$ per step. Starting from $5$: rule $4n + 1$. Check $n = 1$: $4(1) + 1 = 5$. Term $20$: $4(20) + 1 =$ **$81$**.
+  </TabItem>
+</Tabs>
+
+### Q2: Far Predictions
+<Tabs>
+  <TabItem label="📝 Question">
+    The matchstick rule is $3n + 1$. Find the 50th term and the 100th term.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Term $50$: $3(50) + 1 = 150 + 1 =$ **$151$**. Term $100$: $3(100) + 1 = 300 + 1 =$ **$301$**.
+  </TabItem>
+</Tabs>
+
+### Q3: Describe the Line
+<Tabs>
+  <TabItem label="📝 Question">
+    A pattern is $2, 6, 10, 14, \ldots$ Describe how the plot rises, find the rule, and predict the 20th term.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    The line rises $4$ per step. Starting from $2$: rule $4n - 2$. Check $n = 1$: $4(1) - 2 = 2$. Term $20$: $4(20) - 2 = 80 - 2 =$ **$78$**.
+  </TabItem>
+</Tabs>
