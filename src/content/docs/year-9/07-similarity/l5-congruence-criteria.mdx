@@ -1,0 +1,153 @@
+---
+title: "9.71 Congruence Criteria & First Derivations"
+description: "Sort SSS, SAS, ASA and RHS; then use congruence to prove the diagonals of a rectangle are equal and that base angles of an isosceles triangle are equal."
+---
+
+## 1. Inquiry: Same Shape Is Not Enough
+
+**Inquiry Question:** *Two triangles can have the same shape but different sizes. When are they exactly the same — congruent?*
+
+Similar triangles have the same angles and proportional sides. **Congruent** triangles are stronger: exactly the same size and shape, so every side and every angle matches. You do not need to check all six measurements. A few key facts force the rest:
+
+* **SSS** — all three sides equal.
+* **SAS** — two sides and the **included** angle equal.
+* **ASA** — two angles and the **included** side equal.
+* **RHS** — for right-angled triangles only: the hypotenuse and one other side equal.
+
+## 2. Sorting: Which Criterion, or None?
+
+Work through the information given, not the picture. If the given angle is not included between the two given sides, SAS does not apply. If the given side is not included between the two given angles, ASA does not apply. And "two sides and a non-included angle" — SSA — is **not** a criterion: it can make two different triangles.
+
+The sort below has twelve pairs. Some are congruent, some are not. Say *which criterion* or *not congruent* — the criterion is the answer, not just "yes".
+
+| # | Given | Verdict |
+|---|---|---|
+| 1 | Three sides $5, 7, 9$ in both | SSS |
+| 2 | Two sides $4, 6$ and included angle $70^\circ$ in both | SAS |
+| 3 | Two angles $50^\circ, 60^\circ$ and included side $8$ in both | ASA |
+| 4 | Right angle, hypotenuse $10$, other side $6$ in both | RHS |
+| 5 | Two sides $4, 6$ and a $70^\circ$ angle opposite one of them | Not congruent (SSA) |
+| 6 | One angle and one side in both | Not congruent |
+| 7 | Three sides $3, 4, 5$ in both | SSS |
+| 8 | Two angles $40^\circ, 80^\circ$ and side $9$ between them in both | ASA (the third angle is $60^\circ$, but ASA needs only the two given angles and the included side) |
+| 9 | Right angle and hypotenuse $13$ only | Not congruent |
+| 10 | Two sides $5, 5$ and included angle $90^\circ$ in both | SAS |
+| 11 | Two angles $45^\circ, 45^\circ$ and included side $7$ in both | ASA |
+| 12 | Right angle, hypotenuse $15$, other side $9$ in both | RHS |
+
+## 3. RHS for Right Triangles
+
+For right-angled triangles, the right angle plus the hypotenuse and one other side is enough. That is **RHS**: Right angle, Hypotenuse, Side. It is a shortcut — two sides and the included right angle would already give SAS, but RHS also covers the case where the given side is a leg and the hypotenuse is the other given side, with the right angle between them. Either way, the right angle is the included angle.
+
+## 4. First Real Proofs
+
+Congruence earns its keep when it proves things you did not just measure. A proof has a claim, reasons, and a conclusion. Two derivations follow — the rectangle and the isosceles triangle.
+
+### The diagonals of a rectangle are equal
+
+Draw rectangle $ABCD$ with diagonal $AC$ and diagonal $BD$. The diagonals split the rectangle into triangles $ABC$ and $BAD$. The two pairs of opposite sides are equal (rectangle property), and $\angle ABC = \angle BAD = 90^\circ$. So $\triangle ABC \cong \triangle BAD$ by SAS: two sides and the included $90^\circ$ angle. Corresponding sides of congruent triangles are equal, so $AC = BD$. The diagonals are equal. ∎
+
+### Base angles of an isosceles triangle are equal
+
+In $\triangle ABC$, $AB = AC$ (the equal sides), with apex $A$ and base $BC$. Draw the angle bisector from $A$, meeting $BC$ at $D$ — this is the mirror line: fold along $AD$ and the two halves trace onto each other. Now $\triangle ABD$ and $\triangle ACD$ share side $AD$, have $AB = AC$, and $\angle BAD = \angle CAD$ (the bisector). So they are congruent by SAS. Corresponding angles are equal, so $\angle B = \angle C$. The base angles are equal. ∎
+
+These are your first real proofs, built from angle facts, congruence, and — in the isosceles case — the symmetry idea you will meet again in circles.
+
+---
+
+## Worked Examples
+
+### Example 1: RHS — Spot It and Use It
+
+Two right-angled triangles both have hypotenuse $13$ cm and one other side $5$ cm. Prove they are congruent and find the third side.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Both triangles are right-angled, both have hypotenuse $13$ cm, and both have another side of $5$ cm.
+2. That is hypotenuse + one side + right angle: the triangles are congruent by $\mathbf{RHS}$.
+3. Congruent triangles have equal corresponding sides, so the third side is the same in both.
+4. By Pythagoras: $\sqrt{13^2 - 5^2} = \sqrt{169 - 25} = \sqrt{144} = \mathbf{12\ cm}$.
+</Steps>
+</details>
+
+### Example 2: Derivation Lite — Rectangle Diagonals
+
+Prove that the diagonals of a rectangle are equal, using congruent triangles.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Draw rectangle $ABCD$ and both diagonals $AC$ and $BD$. Consider triangles $ABC$ and $BAD$.
+2. $AB$ is common to both triangles.
+3. $BC = AD$, because opposite sides of a rectangle are equal.
+4. $\angle ABC = \angle BAD = 90^\circ$, because all angles of a rectangle are right angles.
+5. So $\triangle ABC \cong \triangle BAD$ by $\mathbf{SAS}$: two sides and the included $90^\circ$ angle.
+6. Corresponding sides of congruent triangles are equal, so $AC = BD$. The diagonals are equal. ∎
+</Steps>
+</details>
+
+<Aside type="tip" title="Included Means Between">
+SAS needs the angle *between* the two sides. ASA needs the side *between* the two angles. If the given angle or side is not between the others, the criterion does not apply — that is the most common sorting trap.
+</Aside>
+
+<SteveTip title="Proof Skeleton">
+Claim → list the matching facts → name the criterion → conclude corresponding parts are equal. Four moves, every time.
+</SteveTip>
+
+---
+
+## Practice & Homework (20 Minutes)
+
+### Q1: Criteria Sort — Six Pairs
+
+For each pair, name the criterion or say "not congruent":
+a) Sides $6, 8, 10$ in both triangles.
+b) Two sides $3, 7$ and included angle $55^\circ$ in both.
+c) Two angles $30^\circ, 90^\circ$ and included side $4$ in both.
+d) Right angle, hypotenuse $17$, other side $8$ in both.
+e) Two sides $3, 7$ and a $55^\circ$ angle opposite the side of length $3$.
+f) One side and two angles, where the side is opposite one of the angles.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    a) $6, 8, 10$? b) $3, 7$, included $55^\circ$? c) $30^\circ, 90^\circ$, included $4$? d) RHS numbers? e) SSA? f) Side opposite an angle?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) $\mathbf{SSS}$. b) $\mathbf{SAS}$ (angle included). c) $\mathbf{ASA}$ (side included). d) $\mathbf{RHS}$.
+    e) $\mathbf{Not\ congruent}$ — SSA, angle not included. f) $\mathbf{Not\ congruent\ by\ ASA}$: a side is always between the angles at its two endpoints, so a side opposite one of the given angles is not between the two given angles. Inclusion fails.
+  </TabItem>
+</Tabs>
+
+### Q2: Isosceles Base Angles — Write the Proof
+
+In $\triangle PQR$, $PQ = PR$. Draw the bisector of $\angle P$, meeting $QR$ at $S$. Prove $\angle Q = \angle R$.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    $PQ = PR$, bisector $PS$ of $\angle P$ meets $QR$ at $S$. Prove $\angle Q = \angle R$.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. $PS$ is common to $\triangle PQS$ and $\triangle PRS$.
+    2. $PQ = PR$ (given — the equal sides).
+    3. $\angle QPS = \angle RPS$ (bisector of $\angle P$).
+    4. So $\triangle PQS \cong \triangle PRS$ by $\mathbf{SAS}$.
+    5. Corresponding angles are equal, so $\angle Q = \angle R$. ∎
+  </TabItem>
+</Tabs>
+
+### Q3: RHS in Action
+
+A right-angled triangle has hypotenuse $25$ cm and one leg $7$ cm. A second right-angled triangle has hypotenuse $25$ cm and a leg $7$ cm.
+a) Are the triangles congruent? Which criterion?
+b) Find the other leg.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Right triangles: hypotenuse $25$, leg $7$ in both. Congruent? Which criterion? Other leg?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) Yes — $\mathbf{RHS}$: right angle, hypotenuse $25$, side $7$.
+    b) $\sqrt{25^2 - 7^2} = \sqrt{625 - 49} = \sqrt{576} = \mathbf{24\ cm}$.
+  </TabItem>
+</Tabs>

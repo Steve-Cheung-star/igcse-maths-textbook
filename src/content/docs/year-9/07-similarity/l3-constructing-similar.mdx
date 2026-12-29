@@ -1,0 +1,131 @@
+---
+title: "9.69 Constructing Similar Figures"
+description: "Construct a similar triangle by a given scale factor, use ray-method enlargement from a centre, and write vertex correspondence in order."
+---
+
+## 1. Inquiry: Build It Twice
+
+**Inquiry Question:** *You have a triangle with sides $3$, $4$ and $5$. Build a second triangle that is the same shape but $1.5$ times as big — using only ruler, compasses and a protractor. How do you know you got it right?*
+
+You already know how to enlarge a shape by counting squares (Year 8). This lesson formalises it with construction tools: first multiply every side by the scale factor, then construct the new triangle with those lengths.
+
+## 2. Enlarging by a Scale Factor
+
+A scale factor of $1.5$ means every side is multiplied by $1.5$:
+
+$$3 \times 1.5 = 4.5, \qquad 4 \times 1.5 = 6, \qquad 5 \times 1.5 = 7.5.$$
+
+Construct the new triangle from the sides $4.5$, $6$ and $7.5$ with compasses, exactly as you would for any triangle. Then measure its angles and compare with the original: they match. **Enlarging changes lengths, never angles** — that is what "same shape" means.
+
+## 3. Correspondence: Order Matters
+
+When you write $\triangle ABC \sim \triangle DEF$, the letters are listed **in order**, so each letter in the first triangle corresponds to the letter in the same position in the second. That means:
+
+$$A \leftrightarrow D, \quad B \leftrightarrow E, \quad C \leftrightarrow F$$
+
+— $A$ and $D$ have equal angles, $B$ and $E$ have equal angles, and $C$ and $F$ have equal angles. Write the vertices in the wrong order and the statement is wrong, even if the triangles are similar.
+
+## 4. The Ray Method
+
+To enlarge a shape from an external centre $O$:
+
+1. Draw rays from $O$ through each vertex of the original shape.
+2. On each ray, mark the scaled distance from $O$ — multiply the original distance by the scale factor.
+3. Join the new points. The result is similar to the original, with the same correspondence as the rays.
+
+This works for any shape, not just triangles, and it is the method behind scale models and map enlargements.
+
+---
+
+## Worked Examples
+
+### Example 1: Enlarging a 3-4-5 Triangle by 1.5
+
+Construct a triangle similar to a $3$-$4$-$5$ triangle, with scale factor $1.5$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Multiply each side by the scale factor: $3 \times 1.5 = 4.5$, $4 \times 1.5 = 6$, $5 \times 1.5 = 7.5$.
+2. Draw a base of length $6$. From one end, swing a compass arc of radius $4.5$; from the other end, swing an arc of radius $7.5$.
+3. Where the arcs cross is the third vertex. Join it to the ends of the base.
+4. Measure the angles and compare with the original $3$-$4$-$5$ triangle: they match, so the triangles are similar.
+</Steps>
+</details>
+
+### Example 2: Correspondence in Order
+
+Triangle $ABC$ has angles $A = 37^\circ$, $B = 53^\circ$ and $C = 90^\circ$. Triangle $DEF$ is similar to $ABC$, with $D = 37^\circ$, $E = 53^\circ$ and $F = 90^\circ$. Write the similarity statement, and state which sides correspond.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Match equal angles in order: $A$ matches $D$, $B$ matches $E$, $C$ matches $F$.
+2. So the statement in order is $\triangle ABC \sim \triangle DEF$.
+3. Corresponding sides join corresponding vertices: $AB$ corresponds to $DE$, $BC$ corresponds to $EF$, and $CA$ corresponds to $FD$.
+4. Writing $\triangle ABC \sim \triangle DFE$ would be wrong — it would claim $B$ matches $F$, but $53^\circ \ne 90^\circ$.
+</Steps>
+</details>
+
+<Aside type="tip" title="Measure-Check Your Angles">
+After constructing an enlargement, measure the angles. If they do not match the original, a side length was wrong — go back and check the multiplication first.
+</Aside>
+
+<SteveTip title="Letters in Order, Always">
+Before writing $\sim$, list the vertices so equal angles stand in the same position. The order *is* the correspondence.
+</SteveTip>
+
+---
+
+## Practice & Homework (20 Minutes)
+
+### Q1: Constructing by Scale Factor
+
+For a $3$-$4$-$5$ triangle, find the side lengths of a similar triangle with:
+
+a) Scale factor $2$.
+
+b) Scale factor $0.5$.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Similar to $3$-$4$-$5$: a) scale factor $2$. b) scale factor $0.5$.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) $3 \times 2 = 6$, $4 \times 2 = 8$, $5 \times 2 = 10$ → sides $\mathbf{6,\ 8,\ 10}$.
+    b) $3 \times 0.5 = 1.5$, $4 \times 0.5 = 2$, $5 \times 0.5 = 2.5$ → sides $\mathbf{1.5,\ 2,\ 2.5}$.
+  </TabItem>
+</Tabs>
+
+### Q2: Correspondence
+
+Triangle $PQR$ has angles $P = 28^\circ$, $Q = 102^\circ$ and $R = 50^\circ$. Triangle $XYZ$ is similar, with $X = 102^\circ$, $Y = 28^\circ$ and $Z = 50^\circ$.
+
+a) Write the similarity statement with vertices in order.
+
+b) Which side of $XYZ$ corresponds to $PQ$?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    $PQR$: $28^\circ, 102^\circ, 50^\circ$; $XYZ$: $X = 102^\circ, Y = 28^\circ, Z = 50^\circ$. a) Similarity in order? b) Side corresponding to $PQ$?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) Match equal angles: $P \leftrightarrow Y$, $Q \leftrightarrow X$, $R \leftrightarrow Z$, so $\triangle PQR \sim \triangle YXZ$.
+    b) $PQ$ joins $P$ and $Q$, so it corresponds to the side joining $Y$ and $X$: $\mathbf{YX}$.
+  </TabItem>
+</Tabs>
+
+### Q3: The Ray Method
+
+Describe, in order, how to enlarge a triangle by scale factor $2$ from an external centre $O$ using the ray method.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Enlarge a triangle by factor $2$ from centre $O$ (ray method). Describe the steps.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. Draw rays from $O$ through each of the three vertices.
+    2. On each ray, mark a point twice as far from $O$ as the corresponding vertex.
+    3. Join the three new points. The new triangle is similar to the original, with vertices in the same order as the rays.
+  </TabItem>
+</Tabs>
