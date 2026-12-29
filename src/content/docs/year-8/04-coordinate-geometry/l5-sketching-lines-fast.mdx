@@ -1,0 +1,177 @@
+---
+title: "8.41 Sketching Lines Fast"
+description: "Sketch straight lines quickly from y = mx + c: start at the intercept, then step by the gradient as rise over run."
+---
+
+## 1. Inquiry: Two Moves and You Are Done
+
+**Inquiry Questions:** *How can you sketch a line without building a whole table of values? What does the gradient tell you about each step along the line?*
+
+In earlier lessons you plotted a line by choosing several $x$-values, substituting, and joining the points. That works, but it is slow. For a line in the form $y = mx + c$, you only need two facts:
+
+* **$c$ is where the line crosses the y-axis.** Start there, at $(0, c)$.
+* **$m$ is the step you take from one point to the next.** Move one place to the right, then go up or down by $m$.
+
+The gradient is a **rise over run**: how far you go *up* (rise) for how far you go *right* (run). So $m = 2$ means up 2, right 1. A negative gradient means the line falls as you move right, so you go *down* instead of up.
+
+---
+
+## 2. The Intercept-Then-Step Method
+
+1. **Start at the intercept.** Plot $(0, c)$, where $c$ is the constant term.
+2. **Make one step using $m$.** Go right 1, then up $m$ (or down $|m|$ if $m$ is negative).
+3. **Repeat and draw.** Take another step the same way, then draw a straight line through your points.
+
+**Example:** Sketch $y = 2x + 3$. The intercept is $c = 3$, so start at $(0, 3)$. The gradient is $m = 2$, so step up 2, right 1 to reach $(1, 5)$, then step again to $(2, 7)$. Draw the line through these points.
+
+### Fractional gradients
+
+A fractional gradient still works — you just take a bigger step. For $y = \frac{1}{2}x - 4$, the gradient is $\frac{1}{2}$, so instead of up $\frac{1}{2}$, right 1, use up 1, right 2. Same idea, doubled step. Likewise $m = -1.5$ means down 1.5, right 1 — or, to stay on whole squares, down 3, right 2.
+
+---
+
+## Worked Examples
+
+### Example 1: Sketching $y = 2x + 3$
+
+Sketch $y = 2x + 3$ using the intercept-then-step method.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Find the intercept: $c = 3$, so start at $(0, 3)$.
+2. Find the gradient: $m = 2$, so each step is up 2, right 1.
+3. Step once from $(0, 3)$ to $(1, 5)$.
+4. Step again to $(2, 7)$.
+5. Draw a straight line through $(0, 3)$, $(1, 5)$ and $(2, 7)$.
+</Steps>
+</details>
+
+### Example 2: A fractional gradient, $y = \frac{1}{2}x - 4$
+
+Sketch $y = \frac{1}{2}x - 4$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Find the intercept: $c = -4$, so start at $(0, -4)$.
+2. Find the gradient: $m = \frac{1}{2}$, so use the doubled step up 1, right 2.
+3. Step once from $(0, -4)$ to $(2, -3)$.
+4. Step again to $(4, -2)$.
+5. Draw a straight line through $(0, -4)$, $(2, -3)$ and $(4, -2)$.
+</Steps>
+</details>
+
+### Example 3: A negative decimal gradient, $y = -1.5x$
+
+Sketch $y = -1.5x$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. There is no constant term, so $c = 0$ and the line passes through the origin $(0, 0)$.
+2. The gradient is $m = -1.5$, so the line falls. Use the step down 3, right 2.
+3. Step once from $(0, 0)$ to $(2, -3)$.
+4. Step again to $(4, -6)$.
+5. Draw a straight line through $(0, 0)$, $(2, -3)$ and $(4, -6)$.
+</Steps>
+</details>
+
+<Aside type="tip" title="Make Fractional Steps Whole">
+If $m$ is a fraction or a decimal like $-1.5$, multiply the rise and the run by the same number so both steps land on whole squares. Up 1, right 2 for $\frac{1}{2}$ and down 3, right 2 for $-1.5$ give exactly the same line.
+</Aside>
+
+<SteveTip title="Check with One Substitution">
+After sketching, test one point on your line by substituting its $x$-value. If it gives the $y$-value you plotted, your intercept and step are both right.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: Sketching from the intercept and gradient
+
+Sketch each line using the intercept-then-step method. State the starting point and the step you used.
+
+a) $y = -x + 2$
+
+b) $y = 3x - 1$
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Sketch each line using the intercept-then-step method. State the starting point and the step you used.
+
+    a) $y = -x + 2$
+
+    b) $y = 3x - 1$
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) Start at $(0, 2)$; step down 1, right 1, through $(1, 1)$ and $(2, 0)$.
+
+    b) Start at $(0, -1)$; step up 3, right 1, through $(1, 2)$ and $(2, 5)$.
+  </TabItem>
+</Tabs>
+
+### Q2: Fractional and negative steps
+
+Sketch each line. Use a doubled step where the gradient is a fraction or decimal.
+
+a) $y = -\frac{1}{2}x + 3$
+
+b) $y = 1.5x - 2$
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Sketch each line. Use a doubled step where the gradient is a fraction or decimal.
+
+    a) $y = -\frac{1}{2}x + 3$
+
+    b) $y = 1.5x - 2$
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) Start at $(0, 3)$; step down 1, right 2, through $(2, 2)$ and $(4, 1)$.
+
+    b) Start at $(0, -2)$; step up 3, right 2, through $(2, 1)$ and $(4, 4)$.
+  </TabItem>
+</Tabs>
+
+### Q3: Five-line sketch sprint
+
+Sketch all five lines on one grid. For each, write down the intercept and the step first — then draw.
+
+a) $y = x + 1$
+
+b) $y = -2x$
+
+c) $y = \frac{1}{3}x + 2$
+
+d) $y = -x - 3$
+
+e) $y = 2x - 5$
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Sketch all five lines on one grid. For each, write down the intercept and the step first — then draw.
+
+    a) $y = x + 1$
+
+    b) $y = -2x$
+
+    c) $y = \frac{1}{3}x + 2$
+
+    d) $y = -x - 3$
+
+    e) $y = 2x - 5$
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) Start $(0, 1)$; up 1, right 1.
+
+    b) Start $(0, 0)$; down 2, right 1.
+
+    c) Start $(0, 2)$; up 1, right 3.
+
+    d) Start $(0, -3)$; down 1, right 1.
+
+    e) Start $(0, -5)$; up 2, right 1.
+  </TabItem>
+</Tabs>

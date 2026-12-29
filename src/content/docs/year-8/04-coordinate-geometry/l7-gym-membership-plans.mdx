@@ -1,0 +1,137 @@
+---
+title: "8.43 Gym & Membership: Where Do Plans Meet?"
+description: Compare two linear membership plans, find where their costs meet, and choose the cheaper plan for any number of visits.
+---
+
+## 1. Inquiry: Which Plan Is Cheaper — and When?
+
+**Inquiry Questions:** *Can one plan be cheaper for some people and dearer for others? What does the crossing point of two graphs mean in real life?*
+
+Two gyms both charge a joining fee plus a price per visit, but with different numbers. Each plan is a constant-rate model of exactly the kind you built for taxi fares:
+
+* **Plan A:** \$40 joining fee plus \$2 per visit, so $A = 40 + 2p$.
+* **Plan B:** \$55 joining fee plus \$1 per visit, so $B = 55 + p$.
+
+Here $p$ is the number of visits and $A$ and $B$ are the total costs in dollars. Plan A starts cheaper but charges more per visit; Plan B starts dearer but charges less per visit. So which one wins depends on how often you go.
+
+---
+
+## 2. Finding Where the Plans Meet
+
+Build a table first. Work out both costs for $p = 0, 5, 10, 15, 20$:
+
+| Visits ($p$) | 0 | 5 | 10 | 15 | 20 |
+| :--- | :--- | :--- | :--- | :--- |
+| Plan A ($40 + 2p$) | \$40 | \$50 | \$60 | \$70 | \$80 |
+| Plan B ($55 + p$) | \$55 | \$60 | \$65 | \$70 | \$75 |
+
+At $p = 15$ both plans cost \$70. That is the **meeting point**: the number of visits where the two plans cost exactly the same. You can write it as an equation, $40 + 2p = 55 + p$, and the same $p = 15$ comes out — but the table finds it without any formal solving.
+
+Sketch both lines on one grid and they cross at $(15, 70)$: 15 visits, \$70. Below 15 visits Plan A is cheaper (its line sits lower); above 15 visits Plan B is cheaper. The crossing point is where the advantage swaps hands.
+
+---
+
+## Worked Examples
+
+### Example 1: Finding where the plans cost the same
+
+Plan A costs \$40 plus \$2 per visit and Plan B costs \$55 plus \$1 per visit. How many visits make the two plans cost the same?
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Write the two models: $A = 40 + 2p$ and $B = 55 + p$.
+2. Make a table for $p = 0, 5, 10, 15, 20$ and work out both costs.
+3. At $p = 10$: Plan A is \$60 and Plan B is \$65, so Plan A is still cheaper.
+4. At $p = 15$: Plan A is $40 + 2 \times 15 = 70$ and Plan B is $55 + 15 = 70$.
+5. The plans cost the same at $15$ visits, at a cost of \$70.
+</Steps>
+</details>
+
+### Example 2: Choosing a plan
+
+Using the same two plans, should someone who visits 8 times a month choose Plan A or Plan B? What about someone who visits 20 times?
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. The plans meet at $15$ visits, so below $15$ visits Plan A is cheaper and above $15$ visits Plan B is cheaper.
+2. For $8$ visits: Plan A costs $40 + 2 \times 8 = 56$ and Plan B costs $55 + 8 = 63$.
+3. So the 8-visit member should choose Plan A.
+4. For $20$ visits: Plan A costs $40 + 2 \times 20 = 80$ and Plan B costs $55 + 20 = 75$.
+5. So the 20-visit member should choose Plan B.
+</Steps>
+</details>
+
+### Example 3: Reading the crossing from the graphs
+
+Both plans are sketched on one grid. The two lines cross at $(15, 70)$. What does this point tell you?
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. The first coordinate, $15$, is the number of visits.
+2. The second coordinate, $70$, is the cost in dollars.
+3. At $15$ visits the two plans cost exactly the same amount: \$70.
+4. To the left of the crossing Plan A is lower, so it is cheaper; to the right Plan B is lower, so it is cheaper.
+</Steps>
+</details>
+
+<Aside type="tip" title="Trust the Table First">
+You do not need to solve $40 + 2p = 55 + p$ formally yet. A table of sensible values reveals the meeting point — and sketching both lines confirms it. Formal equation-solving will catch up later.
+</Aside>
+
+<SteveTip title="State the Reason, Not Just the Plan">
+"Choose Plan A" is incomplete. Say "Plan A is cheaper because 8 visits is below the meeting point of 15" — the number of visits is the whole argument.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: Comparing costs
+
+Plan A costs \$40 plus \$2 per visit and Plan B costs \$55 plus \$1 per visit. Work out the cost of each plan for a) $5$ visits, b) $12$ visits, c) $18$ visits. Which plan is cheaper in each case?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Plan A costs \$40 plus \$2 per visit and Plan B costs \$55 plus \$1 per visit. Work out the cost of each plan for a) $5$ visits, b) $12$ visits, c) $18$ visits. Which plan is cheaper in each case?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) A: $40 + 2 \times 5 = 50$; B: $55 + 5 = 60$. **Plan A** is cheaper.
+
+    b) A: $40 + 2 \times 12 = 64$; B: $55 + 12 = 67$. **Plan A** is cheaper.
+
+    c) A: $40 + 2 \times 18 = 76$; B: $55 + 18 = 73$. **Plan B** is cheaper.
+  </TabItem>
+</Tabs>
+
+### Q2: A new pair of plans
+
+Plan X costs \$30 plus \$2 per visit and Plan Y costs \$60 plus \$1 per visit. a) Make a table for $p = 0, 10, 20, 30$ and find where the plans cost the same. b) Which plan should someone visiting $25$ times choose, and why?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Plan X costs \$30 plus \$2 per visit and Plan Y costs \$60 plus \$1 per visit. a) Make a table for $p = 0, 10, 20, 30$ and find where the plans cost the same. b) Which plan should someone visiting $25$ times choose, and why?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) At $p = 0$: X \$30, Y \$60. At $p = 10$: X \$50, Y \$70. At $p = 20$: X \$70, Y \$80. At $p = 30$: X \$90, Y \$90. The plans cost the same at **$30$ visits**.
+
+    b) $25$ visits is below the meeting point of $30$, so **Plan X** is cheaper: X costs $30 + 2 \times 25 = 80$ against Y's $60 + 25 = 85$.
+  </TabItem>
+</Tabs>
+
+### Q3: The crossing point
+
+Two plans are sketched on one grid. Plan A starts at $(0, 40)$ and Plan B starts at $(0, 55)$. The lines cross at $(15, 70)$. a) What do the $15$ and the $70$ mean? b) A member visits $10$ times. Which plan is cheaper, and how do you know from the graph?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Two plans are sketched on one grid. Plan A starts at $(0, 40)$ and Plan B starts at $(0, 55)$. The lines cross at $(15, 70)$. a) What do the $15$ and the $70$ mean? b) A member visits $10$ times. Which plan is cheaper, and how do you know from the graph?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) $15$ is the number of visits where the costs are equal, and $70$ is that shared cost in dollars.
+
+    b) $10$ visits is to the left of the crossing, where Plan A's line sits below Plan B's line, so **Plan A is cheaper**.
+  </TabItem>
+</Tabs>

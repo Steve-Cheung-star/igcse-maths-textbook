@@ -1,0 +1,132 @@
+---
+title: "8.42 Constant Rates: Taxi Fares"
+description: Build a cost model C = 4 + 1.5d from a pickup fee and a per-kilometre rate, then predict costs, work backwards, and graph the fare.
+---
+
+## 1. Inquiry: A Fare That Starts Before You Move
+
+**Inquiry Questions:** *What is already charged before the taxi travels any distance? How do the two numbers in a fare formula each earn their place?*
+
+A taxi does not charge only for distance. You pay a **pickup fee** the moment you get in, plus a **per-kilometre rate** for every kilometre travelled. Two numbers, one formula:
+
+$$C = 4 + 1.5d$$
+
+Here $C$ is the cost in dollars and $d$ is the distance in kilometres. The $4$ is the pickup fee and the $1.5$ is the rate: \$1.50 for each kilometre. Because the rate stays the same for every kilometre, this is a constant-rate model — and its graph is a straight line.
+
+---
+
+## 2. Reading Both Numbers
+
+* **The constant, $4$, is the starting point.** It is charged even for a journey of $0$ km, so the graph of the fare starts at $(0, 4)$ — not at the origin. You pay \$4 before you move.
+* **The coefficient, $1.5$, is the rate.** It tells you how much the cost grows for each extra kilometre.
+
+**Example:** What does a 12 km ride cost? Substitute $d = 12$: $C = 4 + 1.5 \times 12 = 4 + 18 = \$22$. Notice the pickup fee is added *after* the distance charge — forget it and you undercharge by \$4 every time.
+
+The model also works backwards. If you were charged \$19, the distance charge must have been $19 - 4 = 15$, and $15 \div 1.5 = 10$ km.
+
+---
+
+## Worked Examples
+
+### Example 1: Predicting a fare
+
+A taxi charges a \$4 pickup fee plus \$1.50 per kilometre. What is the fare for a 12 km journey?
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Write the model: $C = 4 + 1.5d$, with $d$ in kilometres.
+2. Substitute $d = 12$: $C = 4 + 1.5 \times 12$.
+3. Calculate the distance charge: $1.5 \times 12 = 18$.
+4. Add the pickup fee: $C = 4 + 18 = 22$.
+5. The fare is \$22.
+</Steps>
+</details>
+
+### Example 2: Working backwards from the fare
+
+A ride with the same taxi cost \$19. How far did the taxi travel?
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. The pickup fee of \$4 was charged first, so the distance charge was $19 - 4 = 15$.
+2. The distance charge is \$1.50 per kilometre, so divide by $1.5$: $15 \div 1.5 = 10$.
+3. The taxi travelled $10$ km.
+4. Check: $C = 4 + 1.5 \times 10 = 4 + 15 = 19$. It matches.
+</Steps>
+</details>
+
+### Example 3: Interpreting the model and its graph
+
+For the model $C = 4 + 1.5d$, what do the $4$ and the $1.5$ mean, and where does the graph start?
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. The $4$ is the pickup fee — the cost when $d = 0$, before any distance is travelled.
+2. The $1.5$ is the rate of \$1.50 per kilometre — how much the cost grows for each extra kilometre.
+3. Since $d = 0$ gives $C = 4$, the graph starts at $(0, 4)$ on the $C$-axis.
+</Steps>
+</details>
+
+<Aside type="caution" title="Do Not Forget the Pickup Fee">
+In $C = 4 + 1.5d$, multiplying only by the rate gives the distance charge, not the total fare. The \$4 is charged even on the shortest journey.
+</Aside>
+
+<SteveTip title="Name the Units Before You Calculate">
+Say what each number means out loud — "\$4 to start, \$1.50 for each kilometre" — before substituting. That sentence is the model.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: Building a fare model
+
+A taxi charges a \$5 pickup fee plus \$2.00 per kilometre. a) Write a model $C = a + bd$ for the cost $C$ of a journey of $d$ km. b) What is the fare for 8 km?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A taxi charges a \$5 pickup fee plus \$2.00 per kilometre. a) Write a model $C = a + bd$ for the cost $C$ of a journey of $d$ km. b) What is the fare for 8 km?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) **$C = 5 + 2d$**
+
+    b) $C = 5 + 2 \times 8 = 5 + 16 = \mathbf{\$21}$
+  </TabItem>
+</Tabs>
+
+### Q2: Working backwards
+
+A ride with a taxi charging \$3 plus \$1.25 per kilometre cost \$16. How far was the journey?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A ride with a taxi charging \$3 plus \$1.25 per kilometre cost \$16. How far was the journey?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <Steps>
+    1. Subtract the pickup fee: $16 - 3 = 13$ was the distance charge.
+    2. Divide by the rate: $13 \div 1.25 = 10.4$.
+    3. The journey was $10.4$ km.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+### Q3: Interpreting the graph
+
+A fare is modelled by $C = 6 + 1.8d$. a) What does the $6$ mean? b) What does the $1.8$ mean? c) Where does the graph of the fare start?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A fare is modelled by $C = 6 + 1.8d$. a) What does the $6$ mean? b) What does the $1.8$ mean? c) Where does the graph of the fare start?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) The $6$ is the pickup fee, charged before the taxi moves.
+
+    b) The $1.8$ is the rate of \$1.80 per kilometre.
+
+    c) When $d = 0$, $C = 6$, so the graph starts at **$(0, 6)$**.
+  </TabItem>
+</Tabs>
