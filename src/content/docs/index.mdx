@@ -44,11 +44,12 @@ import ResumeBanner from '../../components/ResumeBanner.astro';
   /* 1. HIDE ONLY THE SEARCH BAR (Keep the header & toggle) */
   site-search { display: none !important; }
 
-  /* 2. MAKE STARLIGHT'S LAYOUT TRANSPARENT */
+  /* 2. TRANSPARENT LAYERS over the fixed hero background — but keep
+     Starlight's isolation shields intact (removing them flattened the
+     layer tree and forced full-page repaints on scroll). */
   html, body, .page, .main-frame, .main-pane, .content-panel, .sl-container, main, article {
     background-color: transparent !important;
   }
-  .main-pane, .content-panel { isolation: auto !important; }
 
   /* 3. BASE BACKGROUND (DARK MODE DEFAULT) */
   #hero-bg {
@@ -56,6 +57,8 @@ import ResumeBanner from '../../components/ResumeBanner.astro';
     top: 0; left: 0; width: 100vw; height: 100vh;
     z-index: -100;
     pointer-events: none;
+    overflow: hidden;
+    transform: translateZ(0);
     background-color: #030712;
     transition: background-color 0.3s ease; 
   }
@@ -116,7 +119,7 @@ import ResumeBanner from '../../components/ResumeBanner.astro';
   </svg>
 </div>
 
-<div style={{ background: 'rgba(255,255,255,0.04)', backdropFilter: 'blur(8px)', WebkitBackdropFilter: 'blur(8px)', border: '1px solid rgba(255,255,255,0.12)', borderRadius: '2rem', padding: '2rem', marginBottom: '3rem' }}>
+<div style={{ background: 'rgba(255,255,255,0.05)', border: '1px solid rgba(255,255,255,0.14)', borderRadius: '2rem', padding: '2rem', marginBottom: '3rem' }}>
   <ResumeBanner />
 </div>
 
