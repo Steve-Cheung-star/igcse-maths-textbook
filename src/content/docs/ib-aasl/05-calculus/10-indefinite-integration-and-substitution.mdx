@@ -252,6 +252,43 @@ While non-CAS TI-Nspires cannot output algebraic integrals, you can visually ver
 
 ---
 
+## Worked Examples
+
+### Example 1: Power Rule for a Polynomial
+
+Find $\int (6x^2 - 5) \, \text{d}x$.
+
+<details className="styled-details">
+  <summary>View Step-by-Step Solution</summary>
+  <Steps>
+    1. Integrate each term using the reverse power rule, $\int x^n \, \text{d}x = \dfrac{x^{n+1}}{n+1}$.
+    2. For $6x^2$: $6 \times \dfrac{x^3}{3} = 2x^3$.
+    3. For $-5$, which is $-5x^0$: $-5 \times \dfrac{x^1}{1} = -5x$.
+    4. Add the constant of integration: $2x^3 - 5x + C$.
+  </Steps>
+</details>
+
+### Example 2: Substitution with a Composite Function
+
+Find $\int 2x \cos(x^2) \, \text{d}x$ using substitution.
+
+<details className="styled-details">
+  <summary>View Step-by-Step Solution</summary>
+  <Steps>
+    1. Let $u = x^2$, the inner function inside the cosine.
+    2. Differentiate: $\dfrac{\text{d}u}{\text{d}x} = 2x$, so $\text{d}u = 2x \, \text{d}x$. This matches the factor outside the cosine exactly.
+    3. Substitute $u$ and $\text{d}u$ into the integral: $\int \cos(u) \, \text{d}u$.
+    4. Integrate with respect to $u$: $\sin(u) + C$.
+    5. Substitute $x^2$ back in for $u$: $\sin(x^2) + C$.
+  </Steps>
+</details>
+
+<Aside type="tip" title="Spot the Derivative of the Inner Function">
+  Before substituting, check whether the factor outside the composite function is the derivative of the inner function (or a constant multiple of it). Here $2x$ is exactly $\dfrac{\text{d}}{\text{d}x}(x^2)$, so the substitution cancels cleanly with no leftover $x$ terms.
+</Aside>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -599,6 +636,36 @@ While non-CAS TI-Nspires cannot output algebraic integrals, you can visually ver
      &= \dfrac{3}{2}(\ln x)^2 + C
      \end{aligned}
      $$
+</Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q11: Substitution - Polynomial Composite">
+    Use substitution to find $\int x(4x^2 - 1)^3 \, \text{d}x$.
+  </TabItem>
+  <TabItem label="✅ Solution 11">
+<Steps>
+  1. Let $u = 4x^2 - 1$, the inner function inside the bracket.
+  2. Differentiate: $\dfrac{\text{d}u}{\text{d}x} = 8x$, so $\text{d}u = 8x \, \text{d}x$, which means $x \, \text{d}x = \dfrac{\text{d}u}{8}$.
+  3. Substitute into the integral: $\int u^3 \cdot \dfrac{\text{d}u}{8} = \dfrac{1}{8} \int u^3 \, \text{d}u$.
+  4. Integrate with respect to $u$: $\dfrac{1}{8} \times \dfrac{u^4}{4} + C = \dfrac{u^4}{32} + C$.
+  5. Substitute $4x^2 - 1$ back in for $u$: $\dfrac{(4x^2 - 1)^4}{32} + C$.
+</Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q12: Substitution - Exponential Composite">
+    Use substitution to find $\int 4x \text{e}^{2x^2} \, \text{d}x$.
+  </TabItem>
+  <TabItem label="✅ Solution 12">
+<Steps>
+  1. Let $u = 2x^2$, the inner function inside the exponential.
+  2. Differentiate: $\dfrac{\text{d}u}{\text{d}x} = 4x$, so $\text{d}u = 4x \, \text{d}x$. This matches the factor outside the exponential exactly.
+  3. Substitute $u$ and $\text{d}u$ into the integral: $\int \text{e}^u \, \text{d}u$.
+  4. Integrate with respect to $u$: $\text{e}^u + C$.
+  5. Substitute $2x^2$ back in for $u$: $\text{e}^{2x^2} + C$.
 </Steps>
   </TabItem>
 </Tabs>

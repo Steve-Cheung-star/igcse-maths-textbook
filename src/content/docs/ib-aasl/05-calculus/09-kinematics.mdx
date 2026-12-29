@@ -218,6 +218,43 @@ A particle moves with velocity $v(t) = 4 - 2t \text{ m/s}$ for $0 \le t \le 4$. 
 
 ---
 
+## Worked Examples
+
+### Example 1: Velocity and Acceleration from Displacement
+
+A particle moves in a straight line with displacement $s(t) = t^3 - 6t^2 + 9t$ metres, where $t$ is in seconds. Find expressions for its velocity and acceleration, and state the velocity at $t = 2$.
+
+<details className="styled-details">
+  <summary>View Step-by-Step Solution</summary>
+  <Steps>
+    1. Differentiate $s(t)$ to get velocity: $v(t) = \dfrac{\text{d}s}{\text{d}t} = 3t^2 - 12t + 9$.
+    2. Differentiate again to get acceleration: $a(t) = \dfrac{\text{d}v}{\text{d}t} = 6t - 12$.
+    3. Substitute $t = 2$ into $v(t)$: $v(2) = 3(2)^2 - 12(2) + 9 = 12 - 24 + 9 = -3$.
+    4. The velocity is $-3 \text{ m/s}$ at $t = 2$, so the particle is moving in the negative direction at $3 \text{ m/s}$.
+  </Steps>
+</details>
+
+### Example 2: Displacement from a Velocity Function
+
+An object moves with velocity $v(t) = 4t - 3$ m/s. Find its displacement between $t = 1$ and $t = 4$.
+
+<details className="styled-details">
+  <summary>View Step-by-Step Solution</summary>
+  <Steps>
+    1. Displacement is the definite integral of velocity: $\int_1^4 (4t - 3) \, \text{d}t$.
+    2. Find the antiderivative: $\int (4t - 3) \, \text{d}t = 2t^2 - 3t$.
+    3. Evaluate between the limits: $\left[ 2t^2 - 3t \right]_1^4 = (2(16) - 3(4)) - (2(1) - 3(1))$.
+    4. Simplify: $(32 - 12) - (2 - 3) = 20 - (-1) = 21$.
+    5. The displacement is $21$ m.
+  </Steps>
+</details>
+
+<Aside type="tip" title="Sign of Displacement">
+  A negative velocity does not make the displacement negative by itself — displacement is the signed area under the $v$-$t$ graph. If the velocity is negative over part of the interval, that part subtracts from the total, as in Example 2, where the early negative velocities slightly reduce the net displacement.
+</Aside>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -547,6 +584,61 @@ A particle moves with velocity $v(t) = 4 - 2t \text{ m/s}$ for $0 \le t \le 4$. 
      \end{aligned}
      $$
      Because $a(2) < 0$, the curve is concave down, confirming $t=2$ is a local maximum.
+</Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q9: Times at Rest">
+    The displacement of a particle moving in a straight line is given by $s(t) = t^3 - 9t^2 + 24t + 2$ metres, where $t \ge 0$ is in seconds.
+    **a)** Find expressions for the velocity $v(t)$ and the acceleration $a(t)$.
+    **b)** Find the times at which the particle is momentarily at rest.
+    **c)** Find the acceleration at each of those times.
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    **a)**
+<Steps>
+  1. Differentiate $s(t)$ to get velocity: $v(t) = 3t^2 - 18t + 24$.
+  2. Differentiate again to get acceleration: $a(t) = 6t - 18$.
+</Steps>
+    **b)**
+<Steps>
+  1. The particle is at rest when $v(t) = 0$: $3t^2 - 18t + 24 = 0$.
+  2. Factorise: $3(t^2 - 6t + 8) = 3(t - 2)(t - 4) = 0$, so $t = 2$ or $t = 4$ seconds.
+</Steps>
+    **c)**
+<Steps>
+  1. Substitute $t = 2$ into $a(t)$: $a(2) = 6(2) - 18 = -6 \text{ m/s}^2$.
+  2. Substitute $t = 4$ into $a(t)$: $a(4) = 6(4) - 18 = 6 \text{ m/s}^2$.
+</Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Q10: Displacement and Distance">
+    A particle has velocity $v(t) = t^2 - 4t + 3$ m/s.
+    **a)** Find the times at which the particle changes direction.
+    **b)** Without using a calculator, find the displacement of the particle between $t = 0$ and $t = 4$.
+    **c)** Without using a calculator, find the total distance travelled by the particle between $t = 0$ and $t = 4$.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    **a)**
+<Steps>
+  1. The particle changes direction when $v(t) = 0$: $t^2 - 4t + 3 = (t - 1)(t - 3) = 0$.
+  2. The particle changes direction at $t = 1$ and $t = 3$ seconds.
+</Steps>
+    **b)**
+<Steps>
+  1. Integrate $v(t)$ directly from $t = 0$ to $t = 4$: $\int_0^4 (t^2 - 4t + 3) \, \text{d}t = \left[ \dfrac{t^3}{3} - 2t^2 + 3t \right]_0^4$.
+  2. Evaluate: $\left( \dfrac{64}{3} - 32 + 12 \right) - 0 = \dfrac{64}{3} - 20 = \dfrac{4}{3}$ m.
+</Steps>
+    **c)**
+<Steps>
+  1. Split the integral at the turning points $t = 1$ and $t = 3$, using the antiderivative $F(t) = \dfrac{t^3}{3} - 2t^2 + 3t$.
+  2. First interval: $F(1) - F(0) = \left( \dfrac{1}{3} - 2 + 3 \right) - 0 = \dfrac{4}{3}$.
+  3. Second interval: $F(3) - F(1) = (9 - 18 + 9) - \dfrac{4}{3} = -\dfrac{4}{3}$.
+  4. Third interval: $F(4) - F(3) = \dfrac{4}{3} - 0 = \dfrac{4}{3}$.
+  5. Add the absolute values: $\left| \dfrac{4}{3} \right| + \left| -\dfrac{4}{3} \right| + \left| \dfrac{4}{3} \right| = 4$ m.
 </Steps>
   </TabItem>
 </Tabs>
