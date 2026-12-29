@@ -139,6 +139,66 @@ If a question asks for the "4th term", you must use **$r = 3$**, not $r = 4$!
 
 ---
 
+## Worked Examples
+
+<section className="lesson-chunk">
+### Example 1: A Single Term, Then a Shift (Past Paper)
+
+*IB AA SL, 2016 Paper 2 [6 marks]*
+
+(a) Find the term in $x^6$ in the expansion of $(x + 2)^9$.
+
+(b) Hence find the term in $x^7$ in the expansion of $5x(x + 2)^9$.
+
+<details className="styled-details">
+  <summary><strong>View Solution</strong></summary>
+
+  **Part (a)**
+
+  <Steps>
+    1. Identify $a = x$, $b = 2$ and $n = 9$. Use the general term $\binom{n}{r}a^{n-r}b^r$.
+    2. The power of $a$ is $n - r = 9 - r$. Set $9 - r = 6$, so $r = 3$.
+    3. Substitute $r = 3$: the term is $\binom{9}{3}x^6 \times 2^3$.
+    4. Evaluate: $\binom{9}{3} = 84$ and $2^3 = 8$, so the term is $84 \times 8 \, x^6 = 672x^6$.
+  </Steps>
+
+  **Part (b)**
+
+  <Steps>
+    1. Multiplying by $5x$ raises every power of $x$ by $1$ and multiplies every coefficient by $5$.
+    2. The $x^6$ term from part (a) therefore becomes the $x^7$ term: $5x \times 672x^6 = 3360x^7$.
+  </Steps>
+</details>
+</section>
+
+<section className="lesson-chunk">
+### Example 2: Finding a Coefficient When the Powers Move
+
+Find the coefficient of $x^2$ in the expansion of $(3x + 2)^7$.
+
+<details className="styled-details">
+  <summary><strong>View Solution</strong></summary>
+
+  <Steps>
+    1. Identify $a = 3x$, $b = 2$ and $n = 7$. The general term is $\binom{7}{r}(3x)^{7-r}2^r$.
+    2. The power of $x$ comes only from $(3x)^{7-r}$, so set $7 - r = 2$, giving $r = 5$.
+    3. Substitute $r = 5$: the term is $\binom{7}{5}(3x)^2 \times 2^5$.
+    4. Evaluate the parts: $\binom{7}{5} = 21$, $(3x)^2 = 9x^2$ and $2^5 = 32$.
+    5. Multiply: $21 \times 9 \times 32 \, x^2 = 6048x^2$, so the coefficient is $6048$.
+  </Steps>
+</details>
+
+<Aside type="tip" title="Read the power of $x$ first">
+  In $(ax + b)^n$ the power of $x$ is just $n - r$. Find $r$ from the power of $x$ you want *before* substituting anything else — most errors in this question type come from using the wrong $r$.
+</Aside>
+
+<SteveTip title="Keep the coefficient inside the bracket">
+  Never split $3x$ into a $3$ and an $x$ before substituting. Write $(3x)^{7-r}$ as one power, expand it only after $r$ is fixed, and the coefficient takes care of itself.
+</SteveTip>
+</section>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -482,3 +542,29 @@ If a question asks for the "4th term", you must use **$r = 3$**, not $r = 4$!
 </Tabs>
 
 <SmartAIGenerator topic="Solving equations algebraically involving combination formulas and ratio coefficients" />
+
+<Tabs>
+  <TabItem label="📝 Question 9: Hence — Shifting a Term">
+    **a)** Find the term in $x^5$ in the expansion of $(x + 3)^6$.
+
+    **b)** Hence find the term in $x^6$ in the expansion of $2x^2(x + 3)^6$.
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    **Part a:** Here $a = x$, $b = 3$ and $n = 6$. Set $6 - r = 5$, so $r = 1$. The term is $\binom{6}{1}x^5 \times 3^1 = 6 \times 3 \, x^5 = 18x^5$.
+
+    **Part b:** Multiplying by $2x^2$ raises every power of $x$ by $2$ and multiplies every coefficient by $2$. So the required term comes from the $x^4$ term of $(x + 3)^6$: set $6 - r = 4$, so $r = 2$, giving $\binom{6}{2}x^4 \times 3^2 = 15 \times 9 \, x^4 = 135x^4$. Then $2x^2 \times 135x^4 = 270x^6$.
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 10: Constant Term with a Negative Power">
+    Find the constant term in the expansion of $\left(x^2 + \dfrac{3}{x}\right)^3$.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    Write $\dfrac{3}{x}$ as $3x^{-1}$. The general term is $\binom{3}{r}(x^2)^{3-r}(3x^{-1})^r$, whose power of $x$ is $2(3 - r) - r = 6 - 3r$.
+
+    For a constant term, $6 - 3r = 0$, so $r = 2$. Substituting $r = 2$ gives $\binom{3}{2}(x^2)^1(3x^{-1})^2 = 3 \times x^2 \times 9x^{-2} = 27$.
+
+    The constant term is **$27$**.
+  </TabItem>
+</Tabs>

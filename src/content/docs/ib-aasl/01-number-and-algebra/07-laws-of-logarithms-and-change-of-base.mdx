@@ -159,6 +159,62 @@ If the bases cannot be made equal (e.g., $2^{x-1} = 10$), you must "take the log
 
 ---
 
+## Worked Examples
+
+### Example 1: Writing Logarithms in Terms of $x$ and $y$ (IB AA SL, 2016 Paper 1)
+
+Let $x = \ln 3$ and $y = \ln 5$. Write the following in terms of $x$ and $y$:
+
+**a)** $\ln(5/3)$
+
+**b)** $\ln 45$
+
+<details className="styled-details">
+<summary><strong>View Solution</strong></summary>
+
+Do not expand the brackets inside the logarithm. First rewrite each argument as a product or quotient of powers of $3$ and $5$, then use the product, quotient and power laws, and finally substitute $x$ and $y$.
+
+<Steps>
+1. **Part a — quotient law:** $\ln(5/3) = \ln 5 - \ln 3$.
+2. **Part a — substitute:** $\ln 5 = y$ and $\ln 3 = x$, so $\ln(5/3) = y - x$.
+3. **Part b — factorise the argument:** $45 = 9 \times 5 = 3^2 \times 5$.
+4. **Part b — product and power laws:** $\ln 45 = \ln(3^2 \times 5) = \ln(3^2) + \ln 5 = 2\ln 3 + \ln 5$.
+5. **Part b — substitute:** $2\ln 3 + \ln 5 = 2x + y$.
+</Steps>
+
+</details>
+
+<SteveTip title="Factorise Before You Expand">
+
+In Paper 1, the marks are for recognising the factorisation — for example, $45 = 3^2 \times 5$ — before applying any log law. If the argument is not split into powers of the given bases first, the laws cannot be used to reach $x$ and $y$.
+
+</SteveTip>
+
+### Example 2: Using the Change of Base Formula
+
+Find $\log_4 32$ exactly, without using a calculator.
+
+<details className="styled-details">
+<summary><strong>View Solution</strong></summary>
+
+The bases $4$ and $32$ are both powers of $2$, but the change of base formula shows the same idea without needing to spot that.
+
+<Steps>
+1. **Apply change of base** with $b = 2$: $\log_4 32 = \dfrac{\log_2 32}{\log_2 4}$.
+2. **Evaluate the powers:** $32 = 2^5$, so $\log_2 32 = 5$, and $4 = 2^2$, so $\log_2 4 = 2$.
+3. **Substitute and divide:** $\log_4 32 = \dfrac{5}{2}$.
+</Steps>
+
+</details>
+
+<Aside type="tip" title="Choose a Convenient New Base">
+
+Pick a base that makes both the argument and the old base easy powers — here $2$. If both are powers of the same integer, you may also skip the formula and equate exponents directly, as in Strategy 1 above.
+
+</Aside>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -490,3 +546,43 @@ If the bases cannot be made equal (e.g., $2^{x-1} = 10$), you must "take the log
 </Tabs>
 
 <SmartAIGenerator topic="Solving simultaneous equations involving logarithmic expressions" />
+
+<Tabs>
+  <TabItem label="📝 Question 9: Writing Logarithms in Terms of $x$ and $y$">
+    Let $x = \ln 2$ and $y = \ln 3$. Write the following in terms of $x$ and $y$:
+
+    **a)** $\ln(8/9)$
+
+    **b)** $\ln 18$
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    **Part a:** Use the quotient law, then the power law:
+
+    $$\ln\left(\frac{8}{9}\right) = \ln(8) - \ln(9) = \ln(2^3) - \ln(3^2) = 3\ln 2 - 2\ln 3$$
+
+    Substituting $x = \ln 2$ and $y = \ln 3$:
+
+    $$\ln\left(\frac{8}{9}\right) = 3x - 2y$$
+
+    **Part b:** Factorise $18 = 2 \times 3^2$ and use the product and power laws:
+
+    $$\ln 18 = \ln(2 \times 3^2) = \ln 2 + 2\ln 3 = x + 2y$$
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 10: Change of Base with a Power">
+    Given that $\log_5(x) = y$, write $\log_{25}(x^3)$ in terms of $y$.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    Use the power law first, then change the base from $25$ to $5$:
+
+    $$\log_{25}(x^3) = 3\log_{25}(x)$$
+
+    $$\log_{25}(x) = \frac{\log_5(x)}{\log_5(25)} = \frac{y}{2}$$
+
+    since $5^2 = 25$, so $\log_5(25) = 2$. Therefore:
+
+    $$\log_{25}(x^3) = 3 \times \frac{y}{2} = \frac{3y}{2}$$
+  </TabItem>
+</Tabs>

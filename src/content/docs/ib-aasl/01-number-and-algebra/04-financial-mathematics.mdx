@@ -117,6 +117,48 @@ Money is entirely a human construct—a piece of paper or a digital number on a 
 
 ---
 
+## Worked Examples
+
+### Example 1: Compound Interest, Annual Compounding
+
+$\$8000$ is invested at $6\%$ compound interest per year, compounded annually. Find the value of the investment after $3$ years.
+
+<details className="styled-details">
+<summary><strong>View Solution</strong></summary>
+
+<Steps>
+1. **Identify the values:** Here $PV = 8000$, $r = 6$ and $n = 3$. Annual compounding gives $k = 1$.
+2. **Write the multiplier:** Each year the balance is multiplied by $1 + \frac{6}{100} = 1.06$, so $FV = 8000 \times (1.06)^{1 \times 3} = 8000 \times (1.06)^3$.
+3. **Evaluate:** Since $(1.06)^3 = 1.191016$, this gives $FV = 8000 \times 1.191016 = 9528.128$.
+4. **Round for currency:** To two decimal places, the value is $\$9528.13$.
+</Steps>
+
+<Aside type="tip" title="One multiplier, repeated">
+With annual compounding, build the multiplier first (for 6% that is $1 + 0.06 = 1.06$) and raise it to the power $n$. The same multiplier logic works for compounding $k$ times a year: use $1 + 0.06/k$ raised to the power $kn$.
+</Aside>
+</details>
+
+### Example 2: Annual Depreciation
+
+A car costing $\$20000$ depreciates by $10\%$ per year. Find its value after $3$ years.
+
+<details className="styled-details">
+<summary><strong>View Solution</strong></summary>
+
+<Steps>
+1. **Identify the values:** Here $PV = 20000$, $r = 10$ and $n = 3$.
+2. **Write the multiplier:** Depreciation uses a subtraction, so each year the value is multiplied by $1 - \frac{10}{100} = 0.9$, giving $FV = 20000 \times (0.9)^3$.
+3. **Evaluate:** Since $(0.9)^3 = 0.729$, this gives $FV = 20000 \times 0.729 = 14580$.
+4. **State the answer:** The car is worth $\$14580.00$ after $3$ years.
+</Steps>
+
+<Aside type="caution" title="Sanity-check the sign">
+Depreciation must make the future value smaller than the present value. If your answer is larger than $20000, you have almost certainly used $1 + 0.10$ instead of $1 - 0.10$.
+</Aside>
+</details>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -439,3 +481,42 @@ Money is entirely a human construct—a piece of paper or a digital number on a 
 </Tabs>
 
 <SmartAIGenerator topic="Using logarithms to solve inequalities involving depreciation and half-life" />
+
+<Tabs>
+  <TabItem label="📝 Question 9: Annual Compound Interest">
+    $£9000$ is invested at a nominal annual interest rate of $4\%$, compounded annually. Calculate the value of the investment after $5$ years.
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    With $PV = 9000$, $r = 4$, $n = 5$ and $k = 1$:
+    $$
+    \begin{aligned}
+    FV &= 9000 \times \left(1 + \frac{4}{100}\right)^5 \\
+    &= 9000(1.04)^5 \\
+    &= 10949.876...
+    \end{aligned}
+    $$
+    The value is **$£10,949.88$**.
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 10: Annual Depreciation">
+    A motorbike costing $£18000$ depreciates at a rate of $15\%$ per year.
+
+    **a)** Find its value after $3$ years.
+
+    **b)** Find the total amount of value lost over this $3$-year period.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    **Part a:** Using $FV = PV \left(1 - \frac{r}{100}\right)^n$ with $PV = 18000$, $r = 15$ and $n = 3$:
+    $$
+    \begin{aligned}
+    FV &= 18000 \times (0.85)^3 \\
+    &= 18000 \times 0.614125 = 11054.25
+    \end{aligned}
+    $$
+    The motorbike is worth **$£11,054.25$**.
+
+    **Part b:** The value lost is $18000 - 11054.25 = 6945.75$, so **$£6,945.75$** is lost.
+  </TabItem>
+</Tabs>

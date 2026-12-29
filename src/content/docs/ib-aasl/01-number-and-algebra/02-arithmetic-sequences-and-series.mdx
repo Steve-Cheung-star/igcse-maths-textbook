@@ -559,6 +559,59 @@ If you need to find an unknown upper bound (like in Example 2 above), the fastes
 
 ---
 
+## Worked Examples
+
+### Example 8: Finding $d$, $u_{30}$ and $S_{30}$ (IB AA SL, 2016 Paper 2)
+
+The first three terms of an arithmetic sequence are $u_1 = 0.3$, $u_2 = 1.5$ and $u_3 = 2.7$.
+
+a) Find the common difference, $d$.
+
+b) Find the value of $u_{30}$.
+
+c) Find the value of $S_{30}$.
+
+<details className="styled-details">
+<summary>
+<strong>View Solution</strong>
+</summary>
+
+<Steps>
+1. **Find $d$ for part (a):** Subtract consecutive terms: $d = u_2 - u_1 = 1.5 - 0.3 = 1.2$. Check with the next pair: $u_3 - u_2 = 2.7 - 1.5 = 1.2$, confirming a constant difference.
+2. **Find $u_{30}$ for part (b):** Use $u_n = u_1 + (n-1)d$ with $n = 30$: $u_{30} = 0.3 + (30-1)(1.2) = 0.3 + 29 \times 1.2 = 0.3 + 34.8 = 35.1$.
+3. **Find $S_{30}$ for part (c):** Now that both end terms are known, use $S_n = \frac{n}{2}(u_1 + u_n)$: $S_{30} = \frac{30}{2}(0.3 + 35.1) = 15 \times 35.4 = 531$.
+</Steps>
+
+<Aside type="tip" title="Use $u_n$ once you have found it">
+Part (c) is fastest with $S_n = \frac{n}{2}(u_1 + u_n)$ because part (b) already gave you $u_n$. Using the $(2u_1 + (n-1)d)$ form instead would repeat work and invite an arithmetic slip.
+</Aside>
+</details>
+
+### Example 9: A Decreasing Sequence
+
+An arithmetic sequence has first term $u_1 = 12$ and common difference $d = -3$.
+
+a) Find $u_{10}$.
+
+b) Find $S_{10}$.
+
+<details className="styled-details">
+<summary>
+<strong>View Solution</strong>
+</summary>
+
+<Steps>
+1. **Find $u_{10}$ for part (a):** Use $u_n = u_1 + (n-1)d$: $u_{10} = 12 + (10-1)(-3) = 12 - 27 = -15$.
+2. **Find $S_{10}$ for part (b):** Use $S_n = \frac{n}{2}(u_1 + u_n)$: $S_{10} = \frac{10}{2}(12 + (-15)) = 5 \times (-3) = -15$.
+</Steps>
+
+<SteveTip title="Negative differences are not a special case">
+The formulae work unchanged when $d < 0$ — just keep the sign attached to $d$ and to $u_n$. Dropping a minus sign is the commonest error here; writing $(-3)$ in brackets stops it.
+</SteveTip>
+</details>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -868,3 +921,33 @@ If you need to find an unknown upper bound (like in Example 2 above), the fastes
 </Tabs>
 
 <SmartAIGenerator topic="Solving algebraic expressions in arithmetic sequences and setting up quadratics for the sum" />
+
+<Tabs>
+  <TabItem label="📝 Question 9: Term and Sum from Two Terms">
+    In an arithmetic sequence, $u_1 = 5$ and $u_{12} = 49$.
+
+    a) Find the common difference, $d$.
+
+    b) Find the sum of the first $12$ terms, $S_{12}$.
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    **Part a:** Use $u_n = u_1 + (n-1)d$ with $n = 12$: $49 = 5 + 11d$, so $44 = 11d$ and $d = 4$.
+
+    **Part b:** Use $S_n = \frac{n}{2}(u_1 + u_n)$: $S_{12} = \frac{12}{2}(5 + 49) = 6 \times 54 = 324$.
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 10: A Decreasing Sequence">
+    An arithmetic sequence has first term $u_1 = 20$ and common difference $d = -2.5$.
+
+    a) Find $u_5$.
+
+    b) Find $S_5$.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    **Part a:** $u_5 = 20 + (5-1)(-2.5) = 20 - 10 = 10$.
+
+    **Part b:** $S_5 = \frac{5}{2}(20 + 10) = 2.5 \times 30 = 75$.
+  </TabItem>
+</Tabs>

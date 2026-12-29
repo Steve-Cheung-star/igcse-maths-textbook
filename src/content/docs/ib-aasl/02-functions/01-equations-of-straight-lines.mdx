@@ -196,6 +196,68 @@ Given two straight lines with gradients $m_1$ and $m_2$:
 
 ---
 
+## Worked Examples
+
+<section className="lesson-chunk">
+### Example 1: Perpendicular to a Line Joining Two Points (Past Paper)
+
+*IB AA SL, 2022 Paper 1 [5 marks]*
+
+Consider points $A(-2, 20)$, $B(4, 6)$ and $C(-14, 12)$. The line $L$ passes through $A$ and is perpendicular to $[BC]$.
+
+(a) Find the equation of $L$.
+
+(b) $L$ passes through $(k, 2)$; find $k$.
+
+<details className="styled-details">
+  <summary><strong>View Solution</strong></summary>
+
+  **Part (a)**
+
+  <Steps>
+    1. Find the gradient of $[BC]$: $m_{BC} = \frac{12 - 6}{-14 - 4} = \frac{6}{-18} = -\frac{1}{3}$.
+    2. Since $L$ is perpendicular to $[BC]$, its gradient is the negative reciprocal: $m_L = 3$.
+    3. Use point-gradient form with $m = 3$ and $A(-2, 20)$: $y - 20 = 3(x + 2)$.
+    4. Expand and rearrange: $y = 3x + 6 + 20$, so $y = 3x + 26$.
+  </Steps>
+
+  **Part (b)**
+
+  <Steps>
+    1. Substitute $(k, 2)$ into $y = 3x + 26$: $2 = 3k + 26$.
+    2. Solve: $3k = 2 - 26 = -24$, so $k = -8$.
+  </Steps>
+</details>
+</section>
+
+<section className="lesson-chunk">
+### Example 2: Perpendicular to a Line in General Form
+
+A line passes through $(3, -2)$ and is perpendicular to $2x + 3y = 6$. Find its equation in the form $ax + by + d = 0$, where $a, b, d \in \mathbb{Z}$.
+
+<details className="styled-details">
+  <summary><strong>View Solution</strong></summary>
+
+  <Steps>
+    1. Rearrange $2x + 3y = 6$ to $y = -\frac{2}{3}x + 2$, so its gradient is $-\frac{2}{3}$.
+    2. The required gradient is the negative reciprocal: $m = \frac{3}{2}$.
+    3. Use point-gradient form with $m = \frac{3}{2}$ and $(3, -2)$: $y + 2 = \frac{3}{2}(x - 3)$.
+    4. Multiply by $2$ to clear the fraction: $2y + 4 = 3x - 9$.
+    5. Bring all terms to one side with a positive $x$ coefficient: $3x - 2y - 13 = 0$.
+  </Steps>
+</details>
+
+<Aside type="caution" title="General form must use integers">
+  A fraction in the final answer loses the mark. Multiply through by the denominator *before* rearranging, and check that the coefficient of $x$ is positive.
+</Aside>
+
+<SteveTip title="Do not rearrange the given line into $y = mx + c$ unless you need the gradient">
+  You only need its gradient, so rearrange just enough to read $m$ off — then go straight to point-gradient form with your perpendicular gradient and the given point.
+</SteveTip>
+</section>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -511,3 +573,33 @@ Given two straight lines with gradients $m_1$ and $m_2$:
 </Tabs>
 
 <SmartAIGenerator topic="Finding the equation of a perpendicular bisector between two coordinates" />
+
+<Tabs>
+  <TabItem label="📝 Question 9: Perpendicular to a Joining Line">
+    A line $L$ passes through $(2, 5)$ and is perpendicular to the line joining $(0, 1)$ and $(4, 3)$.
+
+    **a)** Find the equation of $L$, in the form $y = mx + c$.
+
+    **b)** Find the $x$-intercept and the $y$-intercept of $L$.
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    **Part a:** The gradient of the joining line is $m = \frac{3 - 1}{4 - 0} = \frac{1}{2}$, so $L$ has gradient $m_L = -2$. Using point-gradient form with $(2, 5)$: $y - 5 = -2(x - 2)$, giving $y = -2x + 9$.
+
+    **Part b:** The $y$-intercept is $9$, at $(0, 9)$. For the $x$-intercept set $y = 0$: $0 = -2x + 9$, so $x = \frac{9}{2} = 4.5$, at $(4.5, 0)$.
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 10: Missing Coordinate on a Perpendicular Line">
+    A line passes through $(k, 6)$ and $(4, 1)$ and is perpendicular to $y = 2x - 3$.
+
+    Find the exact value of $k$.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    The given line has gradient $2$, so the required line has gradient $m = -\frac{1}{2}$. Using the gradient formula between $(k, 6)$ and $(4, 1)$:
+
+    $-\frac{1}{2} = \frac{1 - 6}{4 - k} = \frac{-5}{4 - k}$
+
+    Cross-multiplying gives $-2(4 - k) = -10$, so $8 - 2k = 10$, hence $2k = -2$ and $k = -6$.
+  </TabItem>
+</Tabs>

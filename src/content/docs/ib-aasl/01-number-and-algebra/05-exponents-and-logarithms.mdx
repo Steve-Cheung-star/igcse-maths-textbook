@@ -127,6 +127,55 @@ The syllabus explicitly requires you to be able to evaluate logarithms numerical
 
 ---
 
+## Worked Examples
+
+### Example 1: Simplifying a Quotient of Powers
+
+Simplify $\frac{x^{7/2}}{x^{1/2}}$.
+
+<details className="styled-details">
+  <summary>
+  <strong>View Solution</strong>
+  </summary>
+
+  The bases are the same, so use the division law: subtract the exponents.
+
+  <Steps>
+    1. Write the quotient as a single power of $x$: $\frac{x^{7/2}}{x^{1/2}} = x^{7/2 - 1/2}$.
+    2. Subtract the fractions in the exponent: $\frac{7}{2} - \frac{1}{2} = \frac{6}{2} = 3$.
+    3. Therefore, $\frac{x^{7/2}}{x^{1/2}} = x^3$.
+  </Steps>
+</details>
+
+<Aside type="tip" title="Keep the Base, Combine the Exponents">
+Division of powers with the same base never changes the base. Only the exponents are combined, and for division they are subtracted. If the result still has a negative exponent, rewrite it as a fraction with a positive exponent before finishing.
+</Aside>
+
+### Example 2: Solving an Exponential Equation
+
+Solve $2^{3x} = 32$.
+
+<details className="styled-details">
+  <summary>
+  <strong>View Solution</strong>
+  </summary>
+
+  Express both sides as powers of the same base, then equate the exponents.
+
+  <Steps>
+    1. Write $32$ as a power of $2$: $32 = 2^5$, so the equation becomes $2^{3x} = 2^5$.
+    2. Since the bases are identical, the exponents must be equal: $3x = 5$.
+    3. Divide both sides by $3$: $x = \frac{5}{3}$.
+    4. Check: $2^{3 \times \frac{5}{3}} = 2^5 = 32$, so the answer is correct.
+  </Steps>
+</details>
+
+<SteveTip title="Same Base First, Exponents Second">
+In Paper 1, do not take logarithms or use a calculator on an equation like $2^{3x} = 32$. First rewrite the right-hand side as a power of the same base, then equate exponents. The whole question is usually worth marks for that one idea.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -467,3 +516,57 @@ The syllabus explicitly requires you to be able to evaluate logarithms numerical
 </Tabs>
 
 <SmartAIGenerator topic="Solving word problems and algebraic identities using exponents and logarithms" />
+
+<Tabs>
+  <TabItem label="📝 Question 9: Mixed Exponent Laws">
+
+    Simplify the following expressions completely, ensuring no negative indices remain in your final answer:
+
+    **a)** $\dfrac{8a^3}{2a^{-1}}$
+
+    **b)** $(5x^{-2})^{-1}$
+
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+
+    **Part a:** Divide the coefficients and subtract the exponents.
+
+    $$
+    \frac{8}{2} \times a^{3 - (-1)} = 4a^4
+    $$
+
+    **Part b:** Apply the outer power of $-1$ to both the coefficient and the variable.
+
+    $$
+    5^{-1} \times (x^{-2})^{-1} = \frac{1}{5} \times x^2 = \frac{x^2}{5}
+    $$
+
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 10: Exact Logarithms and Inverses">
+
+    Find the exact value of the following without using a calculator:
+
+    **a)** $\log_4(64)$
+
+    **b)** $\log_5\left(\frac{1}{25}\right)$
+
+    **c)** $\ln(e^3)$
+
+    **d)** $e^{\ln(7)}$
+
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+
+    **Part a:** $4^3 = 64$, so $\log_4(64) = 3$.
+
+    **Part b:** $5^{-2} = \frac{1}{25}$, so $\log_5\left(\frac{1}{25}\right) = -2$.
+
+    **Part c:** $\ln(e^3)$ asks to which power must $e$ be raised to get $e^3$. The answer is $3$.
+
+    **Part d:** $e^{\ln(7)}$ undoes the natural logarithm. The answer is $7$.
+
+  </TabItem>
+</Tabs>

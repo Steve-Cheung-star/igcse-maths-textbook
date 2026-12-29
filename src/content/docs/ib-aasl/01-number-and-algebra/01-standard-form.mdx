@@ -246,6 +246,57 @@ For instance, typing `6.99E4` binds the exponent directly to the mantissa, preve
 </details>
 </section>
 
+<section className="lesson-chunk">
+### Example 4: Converting and Multiplying in Standard Form
+
+a) Write $0.0000472$ in standard form.
+
+b) Calculate $(2.4 \times 10^6) \times (7.5 \times 10^{-3})$ without a calculator, giving your answer in standard form.
+
+<details className="styled-details">
+<summary>
+<strong>View Solution</strong>
+</summary>
+
+<Steps>
+1. **Convert for part (a):** Place the decimal point after the first non-zero digit, $4$, giving a mantissa of $4.72$. The decimal point moves $5$ places to the right, so the exponent is $-5$: $0.0000472 = 4.72 \times 10^{-5}$.
+2. **Multiply the mantissas for part (b):** $2.4 \times 7.5 = 18$.
+3. **Add the exponents:** $6 + (-3) = 3$, so the product is $18 \times 10^3$.
+4. **Adjust the mantissa:** $18$ is not between $1$ and $10$, so write $18 = 1.8 \times 10^1$, giving $1.8 \times 10^1 \times 10^3 = 1.8 \times 10^4$.
+</Steps>
+
+<Aside type="tip" title="Count the shift, not the zeros">
+For a small number, count places from the decimal point to the first non-zero digit — here, $5$ places — rather than counting the zeros after it. That count is the size of the negative exponent.
+</Aside>
+</details>
+</section>
+
+<section className="lesson-chunk">
+### Example 5: The Volume of a Spherical Planet (IB AA SL, 2021 Paper 1)
+
+The diameter of a spherical planet is $6 \times 10^4$ km. The volume can be expressed as $\pi(a \times 10^k)$ km³ with $1 \le a < 10$, $k \in \mathbb{Z}$.
+
+a) Write down the radius of the planet.
+
+b) Find the values of $a$ and $k$.
+
+<details className="styled-details">
+<summary>
+<strong>View Solution</strong>
+</summary>
+
+<Steps>
+1. **Find the radius for part (a):** The radius is half the diameter, so $r = \frac{6 \times 10^4}{2} = 3 \times 10^4$ km.
+2. **Substitute into the volume formula for part (b):** $V = \frac{4}{3}\pi r^3 = \frac{4}{3}\pi \times (3 \times 10^4)^3 = \frac{4}{3}\pi \times 27 \times 10^{12}$.
+3. **Simplify the mantissa and exponent:** $\frac{4}{3} \times 27 = 36$, and $(10^4)^3 = 10^{12}$, so $V = 36\pi \times 10^{12}$ km³.
+4. **Adjust to the required form:** The mantissa must satisfy $1 \le a < 10$, but $36$ does not. Write $36 = 3.6 \times 10^1$, so $V = 3.6\pi \times 10^{13}$ km³. Hence $a = 3.6$ and $k = 13$.
+</Steps>
+
+<Aside type="caution" title="The mantissa trap">
+$36\pi \times 10^{12}$ looks finished, but it is not in the required form because $36 \ge 10$. Shifting the decimal one place left in the mantissa requires adding $1$ to the exponent — forgetting that adjustment loses the final mark.
+</Aside>
+</details>
+</section>
 
 ---
 
@@ -594,3 +645,38 @@ For instance, typing `6.99E4` binds the exponent directly to the mantissa, preve
 </Tabs>
 
 <SmartAIGenerator topic="Solving algebraic expressions with standard form and showing exponent manipulation" />
+
+<Tabs>
+  <TabItem label="📝 Question 10: Mixed Standard Form Operations">
+    Calculate the following without a calculator, giving your answers in standard form:
+
+    a) $(8.4 \times 10^{-5}) \times (5 \times 10^2)$  
+    b) $(6.3 \times 10^7) \div (2.5 \times 10^4)$  
+    c) $(4.2 \times 10^{-2}) + (9.6 \times 10^{-3})$
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    **Part a:** Multiply the mantissas and add the exponents: $(8.4 \times 5) \times 10^{-5+2} = 42 \times 10^{-3} = 4.2 \times 10^{-2}$.
+
+    **Part b:** Divide the mantissas and subtract the exponents: $(6.3 \div 2.5) \times 10^{7-4} = 2.52 \times 10^3$.
+
+    **Part c:** Rewrite $9.6 \times 10^{-3} = 0.96 \times 10^{-2}$, then add the mantissas: $(4.2 + 0.96) \times 10^{-2} = 5.16 \times 10^{-2}$.
+  </TabItem>
+</Tabs>
+
+<SmartAIGenerator topic="Mixed multiplication, division and addition in standard form without a calculator" />
+
+<Tabs>
+  <TabItem label="📝 Question 11: Unit Conversions in Standard Form">
+    A bacterium is $7.25 \times 10^{-4}$ mm long.
+
+    a) Express this length in micrometres, giving your answer in standard form. *(Hint: $1 \text{ mm} = 10^3 \text{ }\mu\text{m}$)*  
+    b) A second bacterium is $1.28 \times 10^{-6}$ m long. Express this length in millimetres, giving your answer in standard form. *(Hint: $1 \text{ m} = 10^3 \text{ mm}$)*
+  </TabItem>
+  <TabItem label="✅ Solution 11">
+    **Part a:** Multiply by $10^3$: $(7.25 \times 10^{-4}) \times 10^3 = 7.25 \times 10^{-1} \ \mu\text{m}$.
+
+    **Part b:** Multiply by $10^3$: $(1.28 \times 10^{-6}) \times 10^3 = 1.28 \times 10^{-3}$ mm.
+  </TabItem>
+</Tabs>
+
+<SmartAIGenerator topic="Converting lengths between mm, micrometres and metres in standard form" />

@@ -132,6 +132,53 @@ Given a revenue function $R(x) = 50x - x^2$ and a cost function $C(x) = 10x + 10
 
 ---
 
+## Worked Examples
+
+### Example 1: Finding Roots Using a GDC
+
+Use a GDC to find the roots of $y = x^3 - 4x + 1$, giving your answers correct to 2 decimal places.
+
+<details className="styled-details">
+  <summary>
+  <strong>View Solution</strong>
+  </summary>
+
+  <Steps>
+    1. Enter $y = x^3 - 4x + 1$ into your GDC and set a window wide enough to show all three $x$-intercepts, for example $-3 \le x \le 3$.
+    2. Use the GDC's Analyze Graph **Zero** tool, placing the cursor just to the left and right of the first crossing of the $x$-axis.
+    3. Repeat the Zero tool at each of the other two crossings.
+    4. The GDC gives approximate roots $x \approx -2.11$, $x \approx 0.25$ and $x \approx 1.86$.
+  </Steps>
+</details>
+
+<Aside type="tip" title="Approximate, Not Exact">
+  These values are approximations read from the GDC — a cubic like this does not have a simple exact form to leave as your answer. Always write the $\approx$ sign, and give the roots to the number of decimal places requested.
+</Aside>
+
+### Example 2: Intersection of Two Graphs
+
+Find the coordinates of the intersection points of $y = x^2 - 2$ and $y = 2x - 1$, leaving your answers in exact form.
+
+<details className="styled-details">
+  <summary>
+  <strong>View Solution</strong>
+  </summary>
+
+  <Steps>
+    1. At an intersection point both equations give the same $y$, so set them equal: $x^2 - 2 = 2x - 1$.
+    2. Rearrange into a quadratic equation: $x^2 - 2x - 1 = 0$.
+    3. Use the quadratic formula, $x = \frac{2 \pm \sqrt{(-2)^2 - 4(1)(-1)}}{2(1)}$, to get $x = \frac{2 \pm \sqrt{8}}{2} = 1 \pm \sqrt{2}$.
+    4. Substitute each $x$-value into the simpler equation $y = 2x - 1$: when $x = 1 + \sqrt{2}$, $y = 2(1 + \sqrt{2}) - 1 = 1 + 2\sqrt{2}$; when $x = 1 - \sqrt{2}$, $y = 2(1 - \sqrt{2}) - 1 = 1 - 2\sqrt{2}$.
+    5. The intersection points are $(1 + \sqrt{2},\, 1 + 2\sqrt{2})$ and $(1 - \sqrt{2},\, 1 - 2\sqrt{2})$.
+  </Steps>
+</details>
+
+<SteveTip title="Exact Before Decimal">
+  When a question says "in exact form", stop at $1 \pm \sqrt{2}$ and $1 \pm 2\sqrt{2}$ — do not round to decimals. Save the GDC's decimal intersection values for questions that ask for approximations.
+</SteveTip>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -247,8 +294,31 @@ Given a revenue function $R(x) = 50x - x^2$ and a cost function $C(x) = 10x + 10
        h(0) &= -2
        \end{aligned}
        $$
-       The coordinate is $(0, -2)$. 
+       The coordinate is $(0, -2)$.
        *(Notice this is exactly $f(0) + g(0) \implies -4 + 2 = -2$. The sum of the functions holds true at every individual coordinate!)*
+    </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 4: GDC Root of a Cubic">
+    Use a GDC to find the root of $y = x^3 + x - 1$, correct to 2 decimal places.
+  </TabItem>
+  <TabItem label="✅ Solution 4">
+    Enter $y = x^3 + x - 1$ into your GDC and use the Analyze Graph **Zero** tool on the single crossing of the $x$-axis. The GDC gives $x \approx 0.68$. This is an approximation, so write the $\approx$ sign.
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 5: Intersection in Exact Form">
+    Find the coordinates of the intersection points of $y = x^2 - 3x + 2$ and $y = 2 - x$, leaving your answers in exact form.
+  </TabItem>
+  <TabItem label="✅ Solution 5">
+    <Steps>
+      1. Set the two expressions for $y$ equal: $x^2 - 3x + 2 = 2 - x$.
+      2. Rearrange into a quadratic equation: $x^2 - 2x = 0$, so $x(x - 2) = 0$ and $x = 0$ or $x = 2$.
+      3. Substitute into $y = 2 - x$: when $x = 0$, $y = 2$; when $x = 2$, $y = 0$.
+      4. The intersection points are $(0, 2)$ and $(2, 0)$.
     </Steps>
   </TabItem>
 </Tabs>

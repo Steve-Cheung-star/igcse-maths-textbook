@@ -103,6 +103,60 @@ The formula $S_\infty = \frac{u_1}{1-r}$ is incredibly satisfying. It takes an i
 
 ---
 
+## Worked Examples
+
+### Example 1: Sum to Infinity from $u_1$ and $r$
+
+A geometric sequence has first term $u_1 = 18$ and common ratio $r = \dfrac{2}{3}$. Find the sum to infinity, $S_\infty$.
+
+<details className="styled-details">
+<summary><strong>View Solution</strong></summary>
+
+First confirm the series converges, then substitute directly into the sum-to-infinity formula.
+
+<Steps>
+1. **Check convergence:** $|r| = \left|\dfrac{2}{3}\right| = \dfrac{2}{3} < 1$, so the series converges and $S_\infty$ exists.
+2. **Substitute into the formula:** $S_\infty = \dfrac{u_1}{1 - r} = \dfrac{18}{1 - \frac{2}{3}}$.
+3. **Simplify the denominator:** $1 - \dfrac{2}{3} = \dfrac{1}{3}$, so $S_\infty = \dfrac{18}{\frac{1}{3}}$.
+4. **Divide by a fraction (multiply by its reciprocal):** $S_\infty = 18 \times 3 = 54$.
+</Steps>
+
+</details>
+
+<SteveTip title="State the Convergence Check First">
+
+Write $|r| < 1$ before substituting. It is a quick method mark, and it protects you from applying the formula to a divergent series where no finite sum exists.
+
+</SteveTip>
+
+### Example 2: A Repeating Decimal as a Fraction
+
+Express the repeating decimal $0.\dot{3}\dot{6}$ as a fraction in its simplest form, using the sum to infinity of a geometric series.
+
+<details className="styled-details">
+<summary><strong>View Solution</strong></summary>
+
+Split the decimal into its repeating blocks, identify the first term and common ratio, then use $S_\infty = \dfrac{u_1}{1 - r}$.
+
+<Steps>
+1. **Split into repeating blocks:** $0.\dot{3}\dot{6} = 0.36 + 0.0036 + 0.000036 + \dots$
+2. **Identify the first term:** $u_1 = 0.36$.
+3. **Identify the common ratio:** each block is $\dfrac{1}{100}$ of the previous one, so $r = 0.01$.
+4. **Check convergence:** $|r| = 0.01 < 1$, so the series converges.
+5. **Apply the formula:** $S_\infty = \dfrac{0.36}{1 - 0.01} = \dfrac{0.36}{0.99}$.
+6. **Convert to fractions and simplify:** $\dfrac{0.36}{0.99} = \dfrac{36}{99} = \dfrac{4}{11}$.
+</Steps>
+
+</details>
+
+<Aside type="caution" title="The First Term Is the First Block">
+
+The first term is the whole first repeating block ($0.36$ here), not the first digit. The ratio is $10^{-(\text{number of digits in one block})}$ — for a two-digit block, $r = \dfrac{1}{100}$.
+
+</Aside>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -445,3 +499,35 @@ The formula $S_\infty = \frac{u_1}{1-r}$ is incredibly satisfying. It takes an i
 </Tabs>
 
 <SmartAIGenerator topic="Solving complex algebraic proofs involving sum to infinity" />
+
+<Tabs>
+  <TabItem label="📝 Question 9: Sum to Infinity with a Negative Ratio">
+    A geometric sequence has first term $u_1 = 40$ and common ratio $r = -\dfrac{1}{2}$.
+
+    **a)** Show that the sequence is convergent.
+
+    **b)** Find the sum to infinity, $S_\infty$.
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    **Part a:** $|r| = \left|-\dfrac{1}{2}\right| = \dfrac{1}{2} < 1$, so the sequence is convergent.
+
+    **Part b:**
+
+    $$S_\infty = \frac{u_1}{1 - r} = \frac{40}{1 - \left(-\frac{1}{2}\right)} = \frac{40}{\frac{3}{2}} = 40 \times \frac{2}{3} = \frac{80}{3}$$
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 10: Repeating Decimal as a Fraction">
+    Express the repeating decimal $0.454545\dots$ as a fraction in its simplest form using the sum to infinity of a geometric series.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    Split the decimal into repeating blocks:
+
+    $$0.454545\dots = 0.45 + 0.0045 + 0.000045 + \dots$$
+
+    This is a geometric series with $u_1 = 0.45$ and $r = \dfrac{1}{100}$ (each block is $\dfrac{1}{100}$ of the previous one). Since $|r| < 1$, it converges:
+
+    $$S_\infty = \frac{0.45}{1 - 0.01} = \frac{0.45}{0.99} = \frac{45}{99} = \frac{5}{11}$$
+  </TabItem>
+</Tabs>
