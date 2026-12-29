@@ -1,13 +1,22 @@
 ---
 title: "1.2 Conjecture, test, counterexample"
-description: Test conjectures numerically, hunt counterexamples, and find reasons that must always work.
+description: Form a conjecture from examples, test it, and hunt a counterexample — "prove me wrong" culture.
 ---
 
-By the end of this lesson you will be able to form a conjecture from examples, test it numerically, and hunt for a counterexample. A **conjecture** is a guess based on examples — not yet proved. One counterexample destroys a claim completely, however many examples supported it. The working method is always the same: test, record, then look for a reason.
+By the end of this lesson you will be able to form a conjecture from examples, test it, and hunt a counterexample. A **conjecture** is a guess based on examples — not yet proved. One counterexample destroys a claim completely, however many examples supported it. The culture here is simple: "prove me wrong" is a compliment, and the working method is always the same — test, record, then look for a reason.
 
-## Worked Examples
+## Activity 1: The conjecture board
 
-### Example 1: "All odd numbers are prime" — hunt the counterexample
+Use the conjecture-board sheet for every claim today: **claim / test rows / verdict / counterexample**. Fill the test rows before you give a verdict. The four claims on the board rise in difficulty — the first two fall quickly, the next two need a reason, not just tests.
+
+| Claim | Test rows | Verdict | Counterexample / reason |
+|---|---|---|---|
+| All odd numbers are prime | $3, 5, 7, 9, \dots$ | False | $9$ — odd, factors $1, 3, 9$ |
+| $n^2 + n$ is even for every $n$ | $n = 1, 2, 3, 4, 5$ | True — reason found | $n(n+1)$: consecutive numbers |
+| The sum of two odd numbers is even | $3 + 5, 7 + 11, \dots$ | True — reason found | odd $=$ even $+ 1$; $1 + 1 = 2$ |
+| The square of every whole number is even | $1^2, 2^2, 3^2, \dots$ | False | $3^2 = 9$, which is odd |
+
+### Worked example: "All odd numbers are prime" — hunt the counterexample
 
 Test the claim: "All odd numbers are prime." Test $3, 5, 7, 9, 11$ and $15$.
 
@@ -25,9 +34,9 @@ Test the claim: "All odd numbers are prime." Test $3, 5, 7, 9, 11$ and $15$.
 Testing $3, 5$ and $7$ did not prove the claim, and no number of successful tests would have. Finding $9$ disproved it completely. Keep testing past the easy cases — counterexamples usually hide further along.
 </Aside>
 
-### Example 2: Is $n^2 + n$ always even? And what is the 20th term of $3, 7, 11, 15, \dots$?
+### Worked example: Is $n^2 + n$ always even?
 
-Test the conjecture "$n^2 + n$ is even for every $n$", then find the rule for the sequence $3, 7, 11, 15, \dots$ and predict the 20th term.
+Test the conjecture "$n^2 + n$ is even for every $n$", for $n = 1$ to $5$, then find the reason.
 
 <details className="styled-details">
 <summary>View the step-by-step solution</summary>
@@ -36,12 +45,32 @@ Test the conjecture "$n^2 + n$ is even for every $n$", then find the rule for th
 2. Every result is even, so the conjecture survives these tests — but examples alone do not prove it.
 3. Look for a reason: $n^2 + n = n \times n + n \times 1 = n(n + 1)$, the product of two consecutive numbers.
 4. One of any two consecutive numbers is even, and a product containing an even factor is even. So $n^2 + n$ must be even for every $n$.
-5. For the sequence, each term adds $4$: $3, 7, 11, 15, \dots$ The $n$th term is $4n - 1$.
-6. Test the rule on a known term: $n = 4$ gives $4 \times 4 - 1 = 15$, which matches. The 20th term is $4 \times 20 - 1 = 80 - 1 = 79$.
 </Steps>
 </details>
 
----
+### Worked example: Sequence conjecture — $3, 7, 11, 15, \dots$
+
+Conjecture the rule for $3, 7, 11, 15, \dots$, test it, then find the 20th term.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Each term adds $4$: $7 - 3 = 4$, $11 - 7 = 4$ and $15 - 11 = 4$. Conjecture: the $n$th term is $4n - 1$.
+2. Test the rule on a known term: $n = 4$ gives $4 \times 4 - 1 = 15$, which matches.
+3. The 20th term is $4 \times 20 - 1 = 80 - 1 = 79$.
+4. Record on the conjecture board: claim "the rule is $4n - 1$"; test rows $n = 1, 2, 3, 4$ all pass; verdict: conjecture survives — and the constant $+4$ gap gives the reason.
+</Steps>
+</details>
+
+## Activity 2: Counterexample hunt
+
+Take the counterexample-hunt card deck: 8 claims, 5 of which have counterexamples. Draw a card, test it, and write a verdict with evidence. If you find a counterexample, shout "prove me wrong — I did it" and pin it to the board. If a claim survives five tests, write "survives so far" — never "proved" — and look for a reason.
+
+The capture-box prompt strip stays on your desk all lesson: *Claim it. Test it. Break it or explain it.* Every claim you test goes in the box before the bell.
+
+<SteveTip title="Test the awkward cases first">
+Counterexamples hide at the edges: $1$, $2$, $9$, $15$, $0$, and the largest numbers you can manage. Testing $3, 5, 7$ and stopping is how false claims survive.
+</SteveTip>
 
 ## Practice & Homework
 
@@ -116,26 +145,29 @@ c) Find the 25th term.
   </TabItem>
 </Tabs>
 
-### Q4: Conjecture board
+### Q4: Conjecture board — four claims, rising difficulty
 
 Complete the conjecture board: claim, test rows, verdict, counterexample or reason.
 
-a) Claim: "Doubling an odd number gives an even number."  
-b) Claim: "The sum of two odd numbers is even."  
-c) Claim: "Every square number is a multiple of $2$."
+a) "Doubling an odd number gives an even number."  
+b) "The sum of two odd numbers is even."  
+c) "Every square number is a multiple of $2$."  
+d) "$n^2 + n + 1$ is odd for every $n$."
 
 <Tabs>
   <TabItem label="📝 Question">
     Complete the conjecture board: claim, test rows, verdict, counterexample or reason.  
-    a) Claim: "Doubling an odd number gives an even number."  
-    b) Claim: "The sum of two odd numbers is even."  
-    c) Claim: "Every square number is a multiple of $2$."
+    a) "Doubling an odd number gives an even number."  
+    b) "The sum of two odd numbers is even."  
+    c) "Every square number is a multiple of $2$."  
+    d) "$n^2 + n + 1$ is odd for every $n$."
   </TabItem>
   <TabItem label="✅ Solution">
     <Steps>
     1. a) Test: $3 \times 2 = 6$, $7 \times 2 = 14$, $11 \times 2 = 22$ — all even. Verdict: looks true. Reason: doubling means multiplying by $2$, so the result is a multiple of $2$, which is the definition of even.
-    2. b) Test: $3 + 5 = 8$, $7 + 11 = 18$, $9 + 13 = 22$ — all even. Verdict: looks true. Each odd number is one more than an even number, so the sum is even plus even plus $1 + 1$.
+    2. b) Test: $3 + 5 = 8$, $7 + 11 = 18$, $9 + 13 = 22$ — all even. Verdict: looks true. Each odd number is one more than an even number, so the sum is even plus even plus $1 + 1 = 2$, which is even.
     3. c) False. Counterexample: $3^2 = 9$, which is a square number but not a multiple of $2$.
+    4. d) Test: $n = 1$ gives $3$; $n = 2$ gives $7$; $n = 3$ gives $13$ — all odd. Verdict: looks true. Reason: $n^2 + n$ is even (conjecture board, Activity 1), and even $+ 1$ is odd.
     </Steps>
   </TabItem>
 </Tabs>
