@@ -1,0 +1,110 @@
+---
+title: "9.26 Literal equations with powers and roots"
+description: Rearrange when the subject sits under a square root or a power — and decide, from context, whether ± is needed.
+---
+
+## 1. When the Subject Is Hidden Under a Power
+
+In $A = 4\pi r^2$ the subject $r$ is squared. Divide by $4\pi$ first, then undo the square with a square root:
+
+$$A = 4\pi r^2 \quad \Longrightarrow \quad r = \sqrt{\frac{A}{4\pi}}$$
+
+A radius is a length, so the positive root is the only answer the geometry allows.
+
+Physics formulas are less forgiving. From $v^2 = u^2 + 2as$, making $u$ the subject gives $u^2 = v^2 - 2as$, so $u = \pm\sqrt{v^2 - 2as}$. Both signs are mathematically correct: in physics the sign tells you the **direction** of motion, so you cannot throw one away without asking which way the object is travelling. Pure algebra keeps both roots; geometry and lengths take the positive one; direction questions keep both.
+
+## 2. Nested Powers: Order Matters
+
+Sometimes the subject is wrapped in two operations at once. In $T = 2\pi\sqrt{\frac{l}{g}}$, the $l$ sits inside a square root, which sits inside a multiplication by $2\pi$. Undo them in reverse order:
+
+1. Divide by $2\pi$: $\frac{T}{2\pi} = \sqrt{\frac{l}{g}}$.
+2. Square both sides: $\left(\frac{T}{2\pi}\right)^2 = \frac{l}{g}$.
+3. Multiply by $g$: $l = g\left(\frac{T}{2\pi}\right)^2$.
+
+Squaring too early — before dividing by $2\pi$ — is the classic error here. For a cube, undo with a cube root instead: from the volume of a sphere, $V = \frac{4}{3}\pi r^3$, multiply by $\frac{3}{4\pi}$ and take the cube root: $r = \sqrt[3]{\frac{3V}{4\pi}}$.
+
+---
+
+## Worked Examples
+
+### Example 1: The Area of a Circle (4πr² Version)
+
+Make $r$ the subject of $A = 4\pi r^2$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. $r$ has been squared, then multiplied by $4\pi$.
+2. Undo the multiplication by $4\pi$ first: $r^2 = \frac{A}{4\pi}$.
+3. Undo the squaring: $r = \sqrt{\frac{A}{4\pi}}$.
+4. Take the positive root — $r$ is a radius. (If $A = 16\pi$, then $r = \sqrt{4} = 2$ ✓.)
+</Steps>
+</details>
+
+### Example 2: The Pendulum Formula
+
+Make $l$ the subject of $T = 2\pi\sqrt{\frac{l}{g}}$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. The last operation was multiplying by $2\pi$ — undo it first: $\frac{T}{2\pi} = \sqrt{\frac{l}{g}}$.
+2. The next operation was the square root — undo it by squaring both sides: $\left(\frac{T}{2\pi}\right)^2 = \frac{l}{g}$.
+3. Undo the division by $g$ by multiplying by $g$: $l = g\left(\frac{T}{2\pi}\right)^2$.
+</Steps>
+</details>
+
+<Aside type="caution" title="The ± Decision">
+Every time you undo a square, ask: *is this a length, or a direction?* Lengths (radii, side lengths) take the positive root only. Quantities with direction, such as a velocity $u$ in $v^2 = u^2 + 2as$, keep both signs: $u = \pm\sqrt{v^2 - 2as}$.
+</Aside>
+
+---
+
+## Practice & Homework
+
+### Q1: Initial Velocity
+
+Make $u$ the subject of $v^2 = u^2 + 2as$, and state what the $\pm$ means in a physics context.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Make $u$ the subject of $v^2 = u^2 + 2as$, and state what the $\pm$ means in a physics context.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Rearrange: $u^2 = v^2 - 2as$, so $u = \pm\sqrt{v^2 - 2as}$.
+
+    Both signs are kept because the sign of a velocity records its **direction** — the object may be moving forwards or backwards.
+  </TabItem>
+</Tabs>
+
+### Q2: Volume of a Sphere
+
+Make $r$ the subject of $V = \frac{4}{3}\pi r^3$.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Make $r$ the subject of $V = \frac{4}{3}\pi r^3$.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Multiply both sides by $\frac{3}{4\pi}$: $r^3 = \frac{3V}{4\pi}$.
+
+    Undo the cube with a cube root: $r = \sqrt[3]{\frac{3V}{4\pi}}$.
+  </TabItem>
+</Tabs>
+
+### Q3: A Square Root with a Shift
+
+Make $x$ the subject of $y = 2\sqrt{x - 1}$.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Make $x$ the subject of $y = 2\sqrt{x - 1}$.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Divide by $2$ first: $\frac{y}{2} = \sqrt{x - 1}$.
+
+    Square both sides: $\left(\frac{y}{2}\right)^2 = x - 1$.
+
+    Then add $1$: $x = 1 + \left(\frac{y}{2}\right)^2$.
+  </TabItem>
+</Tabs>

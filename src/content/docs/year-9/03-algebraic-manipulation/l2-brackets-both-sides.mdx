@@ -1,0 +1,107 @@
+---
+title: "9.22 Brackets + Both Sides, Full Stack"
+description: "Expand every bracket, collect the x terms, then isolate x — in that order, every time."
+---
+
+## 1. Inquiry: The Three-Stage Pipeline
+
+**Inquiry Question:** *What is the one order of attack that works for every equation with brackets and $x$ on both sides?*
+
+Equations like $3(x - 2) - 2(x + 1) = 7$ look messy because three things are happening at once. Use the pipeline every time:
+
+1. **Expand** — multiply out every bracket, distributing the sign in front of it.
+2. **Collect** — gather all $x$ terms on one side and all numbers on the other.
+3. **Isolate** — divide (or multiply) by the coefficient of $x$, then check by substitution.
+
+Do not start moving terms before every bracket is expanded — that is the most common lost mark.
+
+---
+
+## 2. Watch the Sign in Front of the Bracket
+
+- $3(x - 2) - 2(x + 1) = 7$ expands to $3x - 6 - 2x - 2 = 7$, so $x - 8 = 7$ and $x = 15$.
+- $5(x + 1) - 2(x - 3) = 21$ expands to $5x + 5 - 2x + 6 = 21$, so $3x + 11 = 21$ and $x = \frac{10}{3}$. A fractional answer is legal — verify it by substitution instead of assuming you made an error.
+- $-2(3 - x) = 4$ expands to $-6 + 2x = 4$, so $x = 5$. The $-2$ changes both $3$ and $-x$: $-2 \times -x = +2x$.
+
+---
+
+## Worked Examples
+
+### Example 1: The Full Stack
+
+Solve $3(x - 2) - 2(x + 1) = 7$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Expand both brackets: $3x - 6 - 2x - 2 = 7$.
+2. Collect: $x - 8 = 7$.
+3. Isolate: add $8$ to both sides, so $x = 15$.
+4. Check: $3(15 - 2) - 2(15 + 1) = 3 \times 13 - 2 \times 16 = 39 - 32 = 7$. Correct.
+</Steps>
+</details>
+
+### Example 2: The Double-Negative Bracket
+
+Solve $-2(3 - x) = 4$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Expand, distributing the $-2$ to both terms: $-6 + 2x = 4$.
+2. Add $6$ to both sides: $2x = 10$.
+3. Divide by $2$: $x = 5$.
+4. Check: $-2(3 - 5) = -2 \times (-2) = 4$. Correct.
+</Steps>
+</details>
+
+---
+
+## Practice & Homework
+
+### Q1: Expand, Then Collect
+
+Solve $2(x + 3) - 3(x - 1) = 4$.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Solve $2(x + 3) - 3(x - 1) = 4$.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. Expand: $2x + 6 - 3x + 3 = 4$, so $-x + 9 = 4$.
+    2. Subtract $9$: $-x = -5$.
+    3. Divide by $-1$: **$x = 5$**.
+    4. Check: $2(8) - 3(4) = 16 - 12 = 4$. Correct.
+  </TabItem>
+</Tabs>
+
+### Q2: Both Sides Still Have Brackets
+
+Solve $4(x - 1) = 2(x + 5) + 2$.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Solve $4(x - 1) = 2(x + 5) + 2$.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. Expand: $4x - 4 = 2x + 10 + 2$, so $4x - 4 = 2x + 12$.
+    2. Collect: $2x = 16$.
+    3. Divide by $2$: **$x = 8$**.
+    4. Check: $4(7) = 28$ and $2(13) + 2 = 28$. Correct.
+  </TabItem>
+</Tabs>
+
+### Q3: Check Both Sides
+
+Solve $3(x + 2) - 2(x - 3) = 2x - 1$.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Solve $3(x + 2) - 2(x - 3) = 2x - 1$.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. Expand: $3x + 6 - 2x + 6 = 2x - 1$, so $x + 12 = 2x - 1$.
+    2. Collect: $12 + 1 = 2x - x$, so $13 = x$.
+    3. **$x = 13$**. Check: $3(15) - 2(10) = 45 - 20 = 25$ and $2(13) - 1 = 25$. Correct.
+  </TabItem>
+</Tabs>

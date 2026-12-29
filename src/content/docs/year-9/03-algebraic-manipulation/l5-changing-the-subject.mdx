@@ -1,0 +1,116 @@
+---
+title: "9.25 Changing the subject"
+description: Rearrange formulas to make any letter the subject — undo operations in reverse order, and judge the sign from context.
+---
+
+## 1. The Subject Is Just "Whatever's Alone"
+
+In $v = u + at$, the subject is $v$ — it sits alone on the left. "Changing the subject" means rearranging the formula so a *different* letter sits alone instead.
+
+To get $t$ alone in $v = u + at$, undo what has been done to $t$, in reverse order: $t$ was multiplied by $a$, then $u$ was added. So subtract $u$ first, then divide by $a$:
+
+$$v = u + at \quad \Longrightarrow \quad t = \frac{v - u}{a}$$
+
+The same idea handles a formula with brackets. In $P = 2(l + w)$, divide both sides by $2$ first, then subtract $l$:
+
+$$P = 2(l + w) \quad \Longrightarrow \quad l + w = \frac{P}{2} \quad \Longrightarrow \quad w = \frac{P}{2} - l$$
+
+And when the subject is squared, undo the squaring with a square root. In $A = \pi r^2$, divide by $\pi$, then take the square root:
+
+$$A = \pi r^2 \quad \Longrightarrow \quad r = \sqrt{\frac{A}{\pi}}$$
+
+Here the positive root is the only sensible one: a radius cannot be negative. In pure algebra both roots can matter — in geometry, context decides. The same caution applies to $C = 2\pi r$, which rearranges simply to $r = \frac{C}{2\pi}$ — no root needed, and again $r$ is a length, so it is positive.
+
+## 2. The Method
+
+1. Decide which letter is the new subject.
+2. Work out what has been done to it, in order.
+3. Undo those operations in **reverse order**, doing the same thing to both sides.
+4. **Check** by substituting values back into the original formula.
+
+---
+
+## Worked Examples
+
+### Example 1: Making $t$ the Subject
+
+Make $t$ the subject of $v = u + at$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. $t$ has been multiplied by $a$, and then $u$ has been added.
+2. Undo the addition first: $v - u = at$.
+3. Undo the multiplication by $a$: $t = \frac{v - u}{a}$.
+4. Check: if $u = 2$, $a = 3$ and $t = 4$, then $v = 2 + 3 \times 4 = 14$, and $\frac{14 - 2}{3} = 4$ ✓.
+</Steps>
+</details>
+
+### Example 2: Making $r$ the Subject of the Area of a Circle
+
+Make $r$ the subject of $A = \pi r^2$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. $r$ has been squared, and then multiplied by $\pi$.
+2. Undo the multiplication by $\pi$ first: $r^2 = \frac{A}{\pi}$.
+3. Undo the squaring with a square root: $r = \sqrt{\frac{A}{\pi}}$.
+4. Take the **positive** root — $r$ is a radius, so it must be a length. (If $A = 9\pi$, then $r = \sqrt{9} = 3$ ✓.)
+</Steps>
+</details>
+
+<SteveTip title="Undo in Reverse Order">
+The last operation done to the subject is the first one you undo. Writing the steps backwards — like unwinding — stops the common slip of dividing before you have subtracted.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: Perimeter of a Rectangle
+
+Make $w$ the subject of $P = 2(l + w)$.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Make $w$ the subject of $P = 2(l + w)$.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Divide both sides by $2$: $l + w = \frac{P}{2}$.
+
+    Then subtract $l$: $w = \frac{P}{2} - l$.
+  </TabItem>
+</Tabs>
+
+### Q2: Circumference of a Circle
+
+Make $r$ the subject of $C = 2\pi r$. Then find $r$ when $C = 10\pi$.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Make $r$ the subject of $C = 2\pi r$. Then find $r$ when $C = 10\pi$.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Divide both sides by $2\pi$: $r = \frac{C}{2\pi}$.
+
+    When $C = 10\pi$: $r = \frac{10\pi}{2\pi} = \mathbf{5}$.
+  </TabItem>
+</Tabs>
+
+### Q3: A Line, Rearranged
+
+Make $x$ the subject of $y = 3x - 5$. Check your answer by substituting $x = 4$.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Make $x$ the subject of $y = 3x - 5$. Check your answer by substituting $x = 4$.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Add $5$ to both sides: $y + 5 = 3x$.
+
+    Divide by $3$: $x = \frac{y + 5}{3}$.
+
+    Check: $x = 4$ gives $y = 3 \times 4 - 5 = 7$, and $\frac{7 + 5}{3} = 4$ ✓.
+  </TabItem>
+</Tabs>

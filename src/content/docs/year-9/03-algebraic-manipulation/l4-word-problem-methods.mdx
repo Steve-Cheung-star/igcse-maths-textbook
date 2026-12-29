@@ -1,0 +1,110 @@
+---
+title: "9.24 Word Problems + Method Comparison"
+description: "Solve the same word problem three ways — algebra, arithmetic backwards, and trial-and-improve — and judge which tool fits."
+---
+
+## 1. Inquiry: Which Method Wins?
+
+**Inquiry Question:** *If three methods all reach the same answer, which one should you choose — and why?*
+
+A word problem can be attacked in three ways:
+
+- **Algebraically:** let a letter stand for the unknown, form an equation, and solve it. This finds the answer *exactly* and works when you do not know roughly where to start.
+- **Arithmetically backwards:** start from the answer and reverse the operations. Fast when the steps are simple and reversible.
+- **Trial-and-improve:** guess, test, and adjust — smarter when you can bound the answer first. Good for building intuition, slow for an exact crossover point.
+
+Exam technique is not just getting the answer: it is picking the method that fits the problem, and being able to defend that choice. In pairs, take one method each, report back, and vote on the best tool for the job.
+
+---
+
+## 2. The Perimeter Problem, Three Ways
+
+A rectangle has width $4$ cm more than its length. Its perimeter is $60$ cm. Find the length and width.
+
+- **Algebra:** let the length be $l$, so the width is $l + 4$. Then $2(l + l + 4) = 60$, giving $l = 13$ and width $17$ cm.
+- **Arithmetic backwards:** the perimeter is twice the length-plus-width, so length + width $= 30$. Width is $4$ more than length, so $2 \times$ length $+ 4 = 30$, length $= 13$, width $= 17$ cm.
+- **Trial-and-improve:** guess length $15$ → width $19$ → perimeter $68$, too big. Guess $10$ → width $14$ → perimeter $48$, too small. Narrow in: $13$ → $17$ → $60$. Correct.
+
+All three agree. Algebra and arithmetic are both exact here; trial-and-improve needed luck or a systematic search.
+
+---
+
+## Worked Examples
+
+### Example 1: Perimeter by Algebra
+
+A rectangle has width $4$ cm more than its length. Its perimeter is $60$ cm. Find the length and width.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Let the length be $l$ cm. Then the width is $l + 4$ cm.
+2. Perimeter $= 2(l + w)$, so $2(l + (l + 4)) = 60$.
+3. Simplify: $2(2l + 4) = 60$, so $4l + 8 = 60$ and $4l = 52$.
+4. $l = 13$, so the length is $13$ cm and the width is $13 + 4 = 17$ cm.
+5. Check: $2(13 + 17) = 2 \times 30 = 60$. Correct.
+</Steps>
+</details>
+
+### Example 2: Where Do Two Phone Plans Cross?
+
+Plan A costs £10 per month plus 50p per minute. Plan B costs £15 per month plus 40p per minute. After how many minutes do the plans cost the same?
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Let $m$ be the number of minutes. Plan A costs $10 + 0.5m$ pounds; Plan B costs $15 + 0.4m$ pounds.
+2. Set them equal: $10 + 0.5m = 15 + 0.4m$.
+3. Collect: $0.1m = 5$, so $m = 50$.
+4. At $50$ minutes both cost $10 + 25 = £35$. Algebra finds the crossover exactly; a table of minutes would only find it close, if the right row happened to be included.
+</Steps>
+</details>
+
+---
+
+## Practice & Homework
+
+### Q1: Perimeter, Arithmetic Backwards
+
+A rectangle has width $3$ cm more than its length. Its perimeter is $44$ cm. Find the length and width, working backwards from the perimeter. Then check algebraically.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A rectangle has width $3$ cm more than its length. Its perimeter is $44$ cm. Find the length and width, working backwards from the perimeter. Then check algebraically.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Length + width $= 44 \div 2 = 22$. Width $=$ length $+ 3$, so $2 \times$ length $+ 3 = 22$, giving length $= 9.5$ cm and width $= 12.5$ cm.
+
+    Algebraic check: $2(l + (l + 3)) = 44 \Rightarrow 4l + 6 = 44 \Rightarrow 4l = 38 \Rightarrow l = 9.5$. Same answer.
+  </TabItem>
+</Tabs>
+
+### Q2: A Second Crossover
+
+Plan C costs £8 per month plus 60p per minute. Plan D costs £14 per month plus 45p per minute. After how many minutes do they cost the same? Use algebra.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Plan C costs £8 per month plus 60p per minute. Plan D costs £14 per month plus 45p per minute. After how many minutes do they cost the same? Use algebra.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. Let $m$ be the minutes: $8 + 0.6m = 14 + 0.45m$.
+    2. Collect: $0.15m = 6$, so $m = 40$.
+    3. Both cost $8 + 24 = £32$ at $40$ minutes. Check Plan D: $14 + 18 = £32$. Correct.
+  </TabItem>
+</Tabs>
+
+### Q3: Judge the Method
+
+A rectangle has area $72$ cm² and its length is twice its width. Find the width and length. State which method you used — algebra, arithmetic backwards, or trial-and-improve — and defend your choice.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A rectangle has area $72$ cm² and its length is twice its width. Find the width and length. State which method you used — algebra, arithmetic backwards, or trial-and-improve — and defend your choice.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Algebra: let the width be $w$, so the length is $2w$. Then $w \times 2w = 72$, so $w^2 = 36$ and $w = 6$ cm (the negative root is rejected — a width cannot be negative). Length $= 12$ cm.
+
+    Defence: algebra is the best tool here because the equation involves $w^2$, so trial-and-improve would take several guesses and arithmetic backwards has no simple first step to reverse. Algebra gives the exact answer in two steps.
+  </TabItem>
+</Tabs>

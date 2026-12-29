@@ -1,0 +1,127 @@
+---
+title: "9.33 Simultaneous Equations by Substitution"
+description: Solve simultaneous equations by substitution — one equation hands you a value for a variable, and the other equation uses it. Check every solution in both equations.
+---
+
+## 1. Inquiry: One Value That Satisfies Two Truths
+
+**Inquiry Question:** *How can one pair of numbers make two different equations true at the same time?*
+
+A simultaneous system gives you two equations in the same two unknowns, $x$ and $y$. A **solution** is a pair $(x, y)$ that makes **both** equations true at once — not just one of them. That is what "simultaneous" means: both conditions must hold simultaneously.
+
+Substitution is a move, not a new topic. One equation already tells you what $y$ is (or what $x$ is) in terms of the other variable. You simply carry that expression into the second equation, and suddenly there is only one unknown left to solve for.
+
+---
+
+## 2. Substitution as a Move
+
+When both equations are already written with $y$ on its own, substitution is just an equals-sign swap:
+
+$$y = 2x + 1 \quad \text{and} \quad y = x + 4$$
+
+Since both sides of each equation equal the same $y$, the right-hand sides must equal each other: $2x + 1 = x + 4$. One unknown, one equation — the usual solving from earlier in this unit takes over.
+
+The routine, whatever the starting forms:
+
+1. **Get one variable alone** in one equation — make $y$ (or $x$) the subject if it is not already.
+2. **Substitute** that expression into the *other* equation, in place of that variable.
+3. **Solve** the resulting one-variable equation.
+4. **Back-substitute** to find the second variable.
+5. **Check in both equations.** A pair that works in only one equation is not a solution to the system.
+
+---
+
+## 3. Building a System from Words
+
+Word problems become simultaneous equations when there are two unknowns and two facts. "Two numbers differ by $3$ and sum to $15$" gives two facts, so let the larger number be $y$ and the smaller be $x$: the difference gives $y - x = 3$ and the sum gives $y + x = 15$. From $y - x = 3$, make $y$ the subject: $y = x + 3$. Substitute into $y + x = 15$: $(x + 3) + x = 15$, so $2x + 3 = 15$, $2x = 12$, $x = 6$ and $y = 9$. Check in both: $9 - 6 = 3$ ✓ and $9 + 6 = 15$ ✓.
+
+---
+
+## 4. The Graphical Meaning, Teased
+
+Remember from linear functions: each equation $y = \dots$ is a straight line, and a point $(x, y)$ on that line satisfies that equation. A pair satisfying **both** equations must lie on **both** lines — so it is the point where the two lines **cross**. Substitution finds that crossing point exactly, without needing a graph at all. Sketch the two lines for $y = 2x + 1$ and $y = x + 4$ and the crossing should sit at $(3, 7)$ — the answer in Example 1 below.
+
+---
+
+## Worked Examples
+
+### Example 1: Both Equations Already in $y$ Form
+
+Solve $y = 2x + 1$ and $y = x + 4$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Both equations give $y$, so set the right-hand sides equal: $2x + 1 = x + 4$.
+2. Subtract $x$ from both sides: $x + 1 = 4$.
+3. Subtract $1$ from both sides: $x = 3$.
+4. Back-substitute into the simpler equation, $y = x + 4$: $y = 3 + 4 = 7$.
+5. Check in **both** equations: $2(3) + 1 = 7$ ✓ and $3 + 4 = 7$ ✓. So $(x, y) = (3, 7)$.
+</Steps>
+</details>
+
+### Example 2: One Equation Is Just $y = x$
+
+Solve $y = x$ and $y = 3x - 4$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. The first equation says $y$ is exactly $x$, so substitute $x$ for $y$ in the second: $x = 3x - 4$.
+2. Subtract $x$ from both sides: $0 = 2x - 4$.
+3. Add $4$ to both sides: $4 = 2x$, so $x = 2$.
+4. Back-substitute: $y = x = 2$.
+5. Check in **both** equations: $y = x$ gives $2 = 2$ ✓, and $3(2) - 4 = 2$ ✓. So $(x, y) = (2, 2)$.
+</Steps>
+</details>
+
+---
+
+## Practice & Homework
+
+### Q1: Both Equations in $y$ Form
+
+Solve $y = 3x - 2$ and $y = x + 6$. Check your answer in both equations.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Solve $y = 3x - 2$ and $y = x + 6$. Check your answer in both equations.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. Set the right-hand sides equal: $3x - 2 = x + 6$.
+    2. Subtract $x$ from both sides: $2x - 2 = 6$.
+    3. Add $2$ to both sides: $2x = 8$, so $x = 4$.
+    4. Back-substitute: $y = 4 + 6 = 10$.
+    5. Check: $3(4) - 2 = 10$ ✓ and $4 + 6 = 10$ ✓. **Solution: $(4, 10)$**
+  </TabItem>
+</Tabs>
+
+### Q2: Rearrange, Then Substitute
+
+Solve $3x - y = 5$ and $x + y = 7$.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Solve $3x - y = 5$ and $x + y = 7$.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. Rearrange the second equation to make $y$ the subject: $y = 7 - x$.
+    2. Substitute into the first: $3x - (7 - x) = 5$.
+    3. Simplify: $4x - 7 = 5$.
+    4. Add $7$ to both sides: $4x = 12$, so $x = 3$.
+    5. Back-substitute: $y = 7 - 3 = 4$. Check: $3(3) - 4 = 5$ ✓ and $3 + 4 = 7$ ✓. **Solution: $(3, 4)$**
+  </TabItem>
+</Tabs>
+
+### Q3: The Crossing Point
+
+Sketch the lines $y = 2x + 1$ and $y = x + 4$ on the same axes. Read off where they cross, then verify your reading algebraically by substitution.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Sketch the lines $y = 2x + 1$ and $y = x + 4$ on the same axes. Read off where they cross, then verify your reading algebraically by substitution.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    The lines cross at $(3, 7)$. Verify by substitution (as in Example 1): $2x + 1 = x + 4$ gives $x = 3$, then $y = 3 + 4 = 7$. The graph and the algebra agree — the crossing point is the solution of the system.
+  </TabItem>
+</Tabs>
