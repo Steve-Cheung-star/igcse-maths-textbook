@@ -1,0 +1,122 @@
+---
+title: "9.44 Linear vs Non-Linear: The Sorting Lab"
+description: Plot candidate rules, test whether the table climbs by the same amount each step, and sort them into straight and curved — linear is defined by shape.
+---
+
+## 1. Inquiry: What Makes a Graph Straight?
+
+**Inquiry Question:** *Is a graph straight because its equation looks simple — or because of how it climbs?*
+
+Linear is a **shape** word, not an algebra word. A relation is linear when its graph is a straight line, and that happens exactly when the table climbs by the **same amount every step** — a constant rate. If the steps change, the graph must bend to catch up. You decide by the rate, then you confirm by the shape.
+
+---
+
+## 2. The Sorting Lab
+
+Make a table for $x = 0$ to $4$ and plot each relation. Watch the steps.
+
+| $x$ | 0 | 1 | 2 | 3 | 4 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| $y = 2x + 1$ | 1 | 3 | 5 | 7 | 9 |
+| $y = x^2$ | 0 | 1 | 4 | 9 | 16 |
+| $y = 2^x$ | 1 | 2 | 4 | 8 | 16 |
+| $y = 5$ | 5 | 5 | 5 | 5 | 5 |
+
+- $y = 2x + 1$: steps $+2, +2, +2, +2$ — constant, so a **straight line**.
+- $y = x^2$: steps $+1, +3, +5, +7$ — growing, so a **curve**.
+- $y = 2^x$: steps $+1, +2, +4, +8$ — doubling, so a steeper **curve**.
+- $y = 5$: steps $0, 0, 0, 0$ — constant at zero, so a **horizontal line**. Flat still counts as linear!
+
+**The discriminator:** *does the table climb by the SAME amount each step?* Yes → straight (linear). No → curved (non-linear). The exponent or power in the equation is a clue, never the definition.
+
+---
+
+## Worked Examples
+
+### Worked Example 1: Sort by the Steps
+
+Sort $y = 3x - 2$ and $y = x^2 + 1$ into straight or curved, justifying with the steps.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. For $y = 3x - 2$ at $x = 0, 1, 2, 3$: $y = -2, 1, 4, 7$.
+2. Steps: $+3, +3, +3$ — the same every time, so the graph is a straight line.
+3. For $y = x^2 + 1$ at $x = 0, 1, 2, 3$: $y = 1, 2, 5, 10$.
+4. Steps: $+1, +3, +5$ — growing, so the graph curves.
+5. **Answer:** $y = 3x - 2$ is linear (straight); $y = x^2 + 1$ is non-linear (curved).
+</Steps>
+</details>
+
+### Worked Example 2: The Constant Trick
+
+Is $y = 7$ linear or non-linear? Justify from its table.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Make the table for $x = 0, 1, 2, 3$: $y = 7, 7, 7, 7$.
+2. Steps: $0, 0, 0$ — the same amount (zero) every step.
+3. A constant rate gives a straight line; here the line is horizontal.
+4. **Answer:** $y = 7$ is linear. Constant means constant, even when the climb is zero.
+</Steps>
+</details>
+
+<Aside type="tip" title="Shape Beats Formula">
+Do not sort by "has a power, so curved". Sort by the steps. A rule can look odd and still climb constantly, and $y = 2^x$ looks harmless until its steps double.
+</Aside>
+
+<SteveTip title="Three Steps Is Enough">
+You rarely need the whole table. Three or four values give you two or three steps — enough to see whether the step size is holding still.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: Sort Four Relations
+
+Sort these into STRAIGHT and CURVED, with a rate justification for each: $y = -x + 4$, $y = x^2$, $y = 2^x$, $y = 3$.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Classify $y = -x + 4$, $y = x^2$, $y = 2^x$ and $y = 3$ as linear or non-linear. Justify each using its steps.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    STRAIGHT: $y = -x + 4$ (steps $-1, -1, -1$ — constant); $y = 3$ (steps $0, 0, 0$ — constant). CURVED: $y = x^2$ (steps $1, 3, 5$ — growing); $y = 2^x$ (steps $1, 2, 4$ — doubling).
+  </TabItem>
+</Tabs>
+
+### Q2: Constant Rate Test
+
+A table gives $y = 2, 5, 8, 11, \dots$ as $x$ increases by $1$ each time. Is the relation linear? What rule fits?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    The $y$-values $2, 5, 8, 11$ occur at $x = 0, 1, 2, 3$. Is this linear? Write its equation.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Steps: $+3, +3, +3$ — constant, so linear. Starting value at $x = 0$ is $2$, so **$y = 3x + 2$**.
+  </TabItem>
+</Tabs>
+
+### Q3: Spot the Non-Linear One
+
+Three relations are plotted. Relation A climbs by $2$ each step, relation B climbs by $2, 4, 6, \dots$, and relation C climbs by $-3$ each step. Which is non-linear, and why?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Relations A, B and C climb by $2$ each step, by $2, 4, 6, \dots$, and by $-3$ each step. Which is non-linear?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Relation A: constant step $+2$, so straight.
+2. Relation C: constant step $-3$, so straight (falling, but straight).
+3. Relation B: steps $2, 4, 6$ grow, so the rate is not constant.
+4. **Answer:** relation B is non-linear — its steps change, so its graph must curve.
+</Steps>
+</details>
+  </TabItem>
+</Tabs>

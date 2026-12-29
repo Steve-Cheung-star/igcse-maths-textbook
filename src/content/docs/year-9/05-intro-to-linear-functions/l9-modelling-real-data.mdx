@@ -1,0 +1,133 @@
+---
+title: "9.51 Modelling Real Data"
+description: Fit a best-fit line to real context data, interpret both numbers in it, and predict carefully — including why predictions outside the data range need caution.
+---
+
+## 1. Inquiry: When the Data Is Not Perfect
+
+**Inquiry Question:** *Real measurements rarely sit exactly on a line. How do we still use a line to describe them — and when should we trust it?*
+
+A table from the real world is rarely as tidy as $y = 2x + 1$. A plant does not grow by exactly the same amount every week. But if the heights climb steadily, a straight line drawn through the middle of the points — a **best-fit line** — still describes the growth. The two numbers in that line then carry meaning: the gradient is the rate, and the intercept is the starting value.
+
+---
+
+## 2. Fitting a Line to Context Data
+
+Plot the points first, then draw the straight line that passes as close to all of them as possible — roughly equal numbers of points above and below. The line does not have to hit every point.
+
+**Example — plant height against weeks:**
+
+| Weeks, $x$ | $0$ | $1$ | $2$ | $3$ | $4$ | $5$ |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Height, $y$ (cm) | $5$ | $9$ | $13$ | $17$ | $20$ | $25$ |
+
+A best-fit line by eye is $y = 4x + 5$. It matches the first four points exactly and sits within $1$ cm of the rest. One point, week $4$, was "sacrificed" slightly — that is normal: fitting by eye means balancing errors, not eliminating them.
+
+**Interpreting both numbers:**
+
+- **Gradient $4$:** the plant grows about $4$ cm per week.
+- **Intercept $5$:** at week $0$, the plant was already $5$ cm tall.
+
+---
+
+## 3. Predicting — and Predicting with Caution
+
+Using the line inside the range of the table (between week $0$ and week $5$) is **interpolation**. Predicting beyond it (week $9$) is **extrapolation**. The line "might not keep going": a plant may slow down, or the pot may run out of room. An extrapolated prediction is a guess based on the pattern continuing — always say so.
+
+**Reverse reading:** given an equation, describe the situation. For $y = 0.8x + 12$, $y$ grows by $0.8$ per step from a start of $12$: a tree that grows $0.8$ m per year and was $12$ m tall at the start.
+
+---
+
+## Worked Examples
+
+### Worked Example 1: Fitting a Best-Fit Line and Predicting
+
+A plant was measured as in the table above. Find a best-fit line, interpret both numbers, and predict the height at week $9$.
+
+<details className="styled-details">
+<summary>View the calculation steps</summary>
+<Steps>
+1. Plot the six points $(0, 5)$, $(1, 9)$, $(2, 13)$, $(3, 17)$, $(4, 20)$, $(5, 25)$ and draw the straight line through the middle of them.
+2. The line rises about $4$ cm for every $1$ week and crosses the $y$-axis at $5$, so the best-fit line is $y = 4x + 5$.
+3. **Gradient $4$:** the plant grows about $4$ cm per week. **Intercept $5$:** it started at $5$ cm tall.
+4. Predict week $9$: $y = 4(9) + 5 = 41$ cm.
+5. **Answer:** best-fit line $y = 4x + 5$; week $9$ prediction $41$ cm — but this is extrapolation, outside the $0$–$5$ week range, so it is only reliable if the growth keeps going at the same rate.
+</Steps>
+</details>
+
+### Worked Example 2: Describing a Situation from an Equation
+
+Given $y = 0.8x + 12$, where $x$ is years and $y$ is height in metres, describe the situation.
+
+<details className="styled-details">
+<summary>View the calculation steps</summary>
+<Steps>
+1. Compare with $y = mx + b$: the gradient is $m = 0.8$ and the intercept is $b = 12$.
+2. The intercept $12$ is the value when $x = 0$: the tree was $12$ m tall at the start.
+3. The gradient $0.8$ is the change in $y$ for each $1$ increase in $x$: the tree grows $0.8$ m each year.
+4. **Answer:** a tree that was $12$ m tall initially and grows by $0.8$ m every year.
+</Steps>
+</details>
+
+<Aside type="tip" title="Say What Both Numbers Mean">
+A gradient without units is only half an answer. "Grows $4$ cm per week" beats "$m = 4$" every time — and the intercept needs its starting value too.
+</Aside>
+
+<SteveTip title="Extrapolation Is a Flag, Not a Ban">
+You may predict outside the table, but flag it. Examiners reward "predicted $41$ cm, assuming the growth continues" and penalise a bare number presented as fact.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: Fit, Interpret, and Predict Inside the Range
+
+A phone battery loses charge over time:
+
+| Minutes, $x$ | $0$ | $30$ | $60$ | $90$ |
+| :--- | :--- | :--- | :--- | :--- |
+| Charge remaining, $y$ (%) | $100$ | $78$ | $55$ | $34$ |
+
+Find a best-fit line by eye, interpret both numbers, and predict the charge after $45$ minutes.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A phone battery loses charge over time:
+
+    | Minutes, $x$ | $0$ | $30$ | $60$ | $90$ |
+    | :--- | :--- | :--- | :--- | :--- |
+    | Charge remaining, $y$ (%) | $100$ | $78$ | $55$ | $34$ |
+
+    Find a best-fit line by eye, interpret both numbers, and predict the charge after $45$ minutes.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    The line falls about $0.9\%$ for every minute and starts at $100\%$, so a best-fit line is $y = -0.9x + 100$. Gradient $-0.9$: the battery loses about $0.9\%$ per minute. Intercept $100$: it starts fully charged. At $45$ minutes: $y = -0.9(45) + 100 = 59.5\%$. This is inside the $0$–$90$ minute range, so it is interpolation and reasonably trustworthy.
+  </TabItem>
+</Tabs>
+
+### Q2: Reverse — Equation to Situation
+
+Given $y = 3x + 2$, where $x$ is the number of items and $y$ is the cost in dollars, describe the situation.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Given $y = 3x + 2$, where $x$ is the number of items and $y$ is the cost in dollars, describe the situation.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Intercept $2$: there is a fixed starting cost of $\$2$ before any items are bought. Gradient $3$: each item costs an extra $\$3$. The situation is a shop charging a $\$2$ handling fee plus $\$3$ per item.
+  </TabItem>
+</Tabs>
+
+### Q3: The Caution — Interpolation or Extrapolation?
+
+For the plant model $y = 4x + 5$ (data from weeks $0$ to $5$): a) predict week $3$; b) predict week $12$; c) which prediction do you trust more, and why?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    For the plant model $y = 4x + 5$ (data from weeks $0$ to $5$): a) predict week $3$; b) predict week $12$; c) which prediction do you trust more, and why?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) $y = 4(3) + 5 = 17$ cm. b) $y = 4(12) + 5 = 53$ cm. c) Trust a) more: week $3$ is interpolation, inside the measured range, and the table actually recorded $17$ cm. Week $12$ is extrapolation — the line "might not keep going", because a real plant may slow down or outgrow its pot.
+  </TabItem>
+</Tabs>

@@ -1,0 +1,141 @@
+---
+title: "9.47 Gradient Meaning in Context"
+description: Read a gradient as speed or cost per unit and an intercept as a starting value — decoding equations like M = 50 + 6d both ways, and judging when a negative intercept makes sense.
+---
+
+## 1. Inquiry: What Does the Gradient Mean?
+
+**Inquiry Question:** *Is the gradient just a number from a formula — or does it tell a story?*
+
+It tells a story. In $y = mx + b$, the gradient $m$ is a **rate**: how much $y$ changes for every one step in $x$. The intercept $b$ is the **starting value**: what $y$ is when $x = 0$. The same two numbers mean different things in different situations — speed, cost, mass, water — but the pattern never changes:
+
+- **Gradient = rate of change** (per unit, per minute, per item, per kilometre).
+- **Intercept = starting value** (before any change happens).
+
+---
+
+## 2. Decoding $M = 50 + 6d$ — Both Ways
+
+Here $M$ is the total mass in grams and $d$ is the number of flyers in a parcel. Read the equation forwards and backwards:
+
+- **Forwards (numbers → story):** $50$ is the mass when $d = 0$ — no flyers at all — so $50$ g is the packaging. The $6$ is added for every flyer, so each flyer adds $6$ g.
+- **Backwards (story → numbers):** "packaging weighs $50$ g, each flyer adds $6$ g" becomes $M = 50 + 6d$ straight away.
+
+Both directions use exactly the same two numbers: start first, then rate.
+
+**Check:** for $d = 12$ flyers, $M = 50 + 6(12) = 50 + 72 = 122$ g. Twelve flyers add $72$ g to the $50$ g packaging.
+
+---
+
+## 3. The Gradient as Speed, Cost and Flow
+
+The gradient is always "per one $x$":
+
+- **Speed:** a car travelling at $60$ km/h has gradient $60$ — $60$ km for every $1$ hour.
+- **Cost per unit:** a gym charging $\$40$ plus $\$2$ per person gives $C = 2p + 40$. The gradient $2$ is $\$2$ per person; the intercept $40$ is the $\$40$ flat fee paid before anyone arrives.
+- **Water tank:** if the height (or volume) of water rises along a straight line, the gradient is the **litres per minute** the tap adds. A gradient of $4$ means $4$ litres every minute — not $4$ litres in total.
+
+A negative gradient is not automatically wrong, either: a draining tank, a cooling drink, or a discount that grows with each item can all fall as $x$ increases. What matters is whether the story fits.
+
+---
+
+## 4. Reading Backwards: Gradient $3$, Intercept $-1$
+
+Sometimes you are given only the numbers and must invent the situation — and judge whether it is plausible. For gradient $3$ and intercept $-1$, the equation is $y = 3x - 1$: $y$ rises by $3$ for every $1$ step in $x$, starting at $-1$.
+
+One possible story: a shop charges $\$3$ per item, but the first item is covered by a $\$1$ voucher. After $x$ items, you pay $\$3x - \$1$ — the $-1$ is the voucher, a starting position of $-\$1$. That is plausible, because the negative start is explained by the voucher. A story like "a parcel weighs $-1$ g before any flyers are added" is *not* plausible: a mass cannot start negative. The gradient and intercept must both make sense in the situation, not just sit in the equation.
+
+---
+
+## Worked Examples
+
+### Worked Example 1: Decoding the Parcel and the Gym
+
+A parcel has mass $M = 50 + 6d$ grams, where $d$ is the number of flyers. A gym charges $C = 2p + 40$ dollars, where $p$ is the number of people. Explain both equations, and find the parcel's mass when $d = 12$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. For $M = 50 + 6d$: when $d = 0$ there are no flyers, so the $50$ is the packaging alone — $50$ g.
+2. The gradient $6$ means each flyer adds $6$ g, so $M$ rises by $6$ for every $1$ extra flyer.
+3. For $C = 2p + 40$: when $p = 0$ nobody has arrived, so the $40$ is the flat fee — $\$40$ before any person is charged.
+4. The gradient $2$ means each person adds $\$2$, so $C$ rises by $2$ for every $1$ extra person.
+5. Substitute $d = 12$ into the parcel equation: $M = 50 + 6(12) = 50 + 72 = 122$.
+6. **Answers:** packaging $50$ g, $6$ g per flyer; flat fee $\$40$, $\$2$ per person; parcel mass at $d = 12$ is $122$ g.
+</Steps>
+</details>
+
+### Worked Example 2: Describing a Situation from Gradient $3$ and Intercept $-1$
+
+Write down a plausible situation whose equation has gradient $3$ and intercept $-1$, and say why a second suggested situation is not plausible.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. The gradient $3$ means the total rises by $3$ for every $1$ step in $x$ — for example, $\$3$ per item.
+2. The intercept $-1$ means the total starts at $-1$ — the cost is $\$1$ below zero before any item is bought.
+3. A plausible story: a shop charges $\$3$ per item, but the customer holds a $\$1$ voucher, so they pay $\$3x - 1$ dollars for $x$ items.
+4. A story such as "a tank contains $-1$ litres before the tap is turned on" is not plausible, because a volume cannot be negative.
+5. **Answer:** gradient $3$ = $\$3$ per item, intercept $-1$ = the $\$1$ voucher; negative starting *volumes* or *masses* do not make sense.
+</Steps>
+</details>
+
+<Aside type="tip" title="Start, Then Rate">
+Read any real-life equation in the same order: the number without $x$ is the starting value, the number multiplying $x$ is the rate. If either one sounds impossible in the story, the equation does not fit the story.
+</Aside>
+
+<SteveTip title="Judge the Intercept Too">
+A negative gradient is easy to defend (things fall, drain or cool). A negative intercept needs a reason — a voucher, a debt, a temperature below zero. If you cannot name the reason, the situation is probably implausible.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: Decoding a Water Tank
+
+A tank fills along the line $V = 4t + 20$, where $V$ is the volume in litres and $t$ is time in minutes. What do the gradient and the intercept mean? How much water is in the tank after $10$ minutes?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A tank fills along the line $V = 4t + 20$, where $V$ is the volume in litres and $t$ is time in minutes. What do the gradient and the intercept mean? How much water is in the tank after $10$ minutes?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    The gradient $4$ is the rate: $4$ litres per minute. The intercept $20$ is the starting volume: $20$ litres are already in the tank at $t = 0$. After $10$ minutes, $V = 4(10) + 20 = 40 + 20 = \mathbf{60}$ litres.
+  </TabItem>
+</Tabs>
+
+### Q2: Story to Equation
+
+A taxi charges a $\$5$ pickup fee plus $\$1.50$ per kilometre. Write the equation for the total cost $C$ after $k$ kilometres, and find the cost of a $12$ km ride.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A taxi charges a $\$5$ pickup fee plus $\$1.50$ per kilometre. Write the equation for the total cost $C$ after $k$ kilometres, and find the cost of a $12$ km ride.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    The pickup fee is the starting value, and the per-kilometre rate is the gradient, so $C = 1.5k + 5$. For $k = 12$: $C = 1.5(12) + 5 = 18 + 5 = \mathbf{23}$ (in dollars).
+  </TabItem>
+</Tabs>
+
+### Q3: Reverse Item — Gradient $2$, Intercept $-3$
+
+Describe a plausible situation with gradient $2$ and intercept $-3$, and give one implausible situation for the same numbers, explaining why it fails.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Describe a plausible situation with gradient $2$ and intercept $-3$, and give one implausible situation for the same numbers, explaining why it fails.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. The gradient $2$ means the total rises by $2$ for every $1$ step in $x$ — for example, $\$2$ per item.
+2. The intercept $-3$ means the total starts at $-3$ — $\$3$ below zero before anything is bought.
+3. Plausible: a shop charges $\$2$ per item and the customer has a $\$3$ voucher, so they pay $\$2x - 3$ dollars for $x$ items.
+4. Implausible: "a package weighs $-3$ g before any items are added" — a mass cannot start negative, and no voucher-like reason explains it.
+5. **Answer:** gradient $2$ = $\$2$ per item, intercept $-3$ = a $\$3$ voucher (plausible) or a negative starting mass (implausible).
+</Steps>
+</details>
+  </TabItem>
+</Tabs>

@@ -1,0 +1,130 @@
+---
+title: "9.43 Table → Graph → Equation: The Same Object Three Ways"
+description: Build a linear relation as a table, as dots on a graph, and as an equation — and verify that all three never disagree.
+---
+
+## 1. Inquiry: One Relation, Three Languages
+
+**Inquiry Question:** *Are a table, a dot plot, and an equation three different things — or the same thing said three ways?*
+
+They are the same object in three languages. Last unit you learned to find the $n^{th}$ term of a sequence. This unit the sequence grows up: the pairs $(n, \text{term})$ become points on a graph, and the $n^{th}$ term formula becomes the equation of a line. Nothing changes except the name.
+
+Take the sequence $1, 4, 7, 10, \dots$
+
+- **As a table:** list $n$ against the term.
+- **As a graph:** plot each pair $(n, \text{term})$ as a **dot**. Dots, not a line — $n$ counts whole terms, so $n = 2.5$ is not allowed here. This is sequence world.
+- **As an equation:** the $n^{th}$ term is $\text{term} = 3n - 2$.
+
+The **never-disagree principle**: all three say exactly the same thing, at every $n$. If the table, the dots, and the equation ever give different answers, one of them is wrong — check, don't shrug.
+
+---
+
+## 2. The Three-Way Build
+
+| $n$ | 1 | 2 | 3 | 4 | 5 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Term | 1 | 4 | 7 | 10 | 13 |
+
+Plot $(1, 1)$, $(2, 4)$, $(3, 7)$, $(4, 10)$, $(5, 13)$ as dots. The dots climb by $3$ each step and line up — a straight line waiting to be drawn when $x$ is allowed to be any number. That is next.
+
+**Check the equation against the table:** $n = 1$ gives $3(1) - 2 = 1$ ✓; $n = 4$ gives $3(4) - 2 = 10$ ✓. And far out, $n = 20$ gives $3(20) - 2 = 58$ — the table would take 20 rows to reach there; the equation gets there in one step, and the dot at $(20, 58)$ sits on the same line.
+
+**A simpler starter:** $2, 3, 4, 5, \dots$ has table pairs $(1, 2)$, $(2, 3)$, $(3, 4)$, and equation $t = n + 1$. Same climb, by $1$ each step.
+
+---
+
+## Worked Examples
+
+### Worked Example 1: Verify Term 20 Three Ways
+
+For the sequence $1, 4, 7, 10, \dots$, find the $20^{th}$ term using the equation, and confirm the table pattern agrees.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Find the common difference: $4 - 1 = 3$, so the equation starts $3n$.
+2. Step back one difference from the first term: $1 - 3 = -2$, giving $\text{term} = 3n - 2$.
+3. Substitute $n = 20$: $3(20) - 2 = 60 - 2 = 58$.
+4. Table check: each step adds $3$, and $1 + 19 \times 3 = 1 + 57 = 58$ — the same answer, by counting instead of by formula.
+5. **Answer:** the $20^{th}$ term is $58$; the graph's dot at $(20, 58)$ lies on the same line as the first five dots.
+</Steps>
+</details>
+
+### Worked Example 2: Build All Three from $t = n + 1$
+
+Write the table and list the graph dots for $t = n + 1$ for $n = 1$ to $5$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Substitute $n = 1$: $t = 1 + 1 = 2$, giving the pair $(1, 2)$.
+2. Substitute $n = 2$: $t = 2 + 1 = 3$, giving the pair $(2, 3)$.
+3. Substitute $n = 3$: $t = 3 + 1 = 4$, giving the pair $(3, 4)$.
+4. Substitute $n = 4$: $t = 4 + 1 = 5$, giving the pair $(4, 5)$.
+5. Substitute $n = 5$: $t = 5 + 1 = 6$, giving the pair $(5, 6)$.
+6. **Answer:** the dots $(1, 2)$, $(2, 3)$, $(3, 4)$, $(4, 5)$, $(5, 6)$ climb by $1$ each step — the same information the table and the equation already said.
+</Steps>
+</details>
+
+<Aside type="tip" title="Dots for Sequences, Lines for Functions">
+Sequences only take whole-number $n$, so plot dots. When the next unit lets $x$ be any number, those dots join up into a line. The equation does not change.
+</Aside>
+
+<SteveTip title="Always Cross-Check">
+Pick one $n$, get the answer from the table or equation, then check the dot is where you expect it. Two agreements mean you can trust the third.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: The $10^{th}$ Term, Two Ways
+
+For the sequence $1, 4, 7, 10, \dots$, find the $10^{th}$ term using the equation, then by adding differences.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Find the $10^{th}$ term of $1, 4, 7, 10, \dots$ using $\text{term} = 3n - 2$, and confirm it by counting differences from the first term.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Equation: $3(10) - 2 = 30 - 2 = 28$. Counting: $1 + 9 \times 3 = 1 + 27 = 28$. **Answer:** $28$ both ways.
+  </TabItem>
+</Tabs>
+
+### Q2: Table and Dots
+
+Write the table for $t = 2n + 1$ for $n = 1$ to $4$, and list the graph dots.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    For $t = 2n + 1$, make a table for $n = 1, 2, 3, 4$ and list the dots to plot.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    | $n$ | 1 | 2 | 3 | 4 |
+    | :--- | :--- | :--- | :--- | :--- |
+    | $t$ | 3 | 5 | 7 | 9 |
+    Dots: $(1, 3)$, $(2, 5)$, $(3, 7)$, $(4, 9)$ — climbing by $2$ each step.
+  </TabItem>
+</Tabs>
+
+### Q3: Find the Equation, Then Test It
+
+Find the equation of $6, 11, 16, 21, \dots$ and use it to find the $20^{th}$ term.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Write the $n^{th}$ term formula for $6, 11, 16, 21, \dots$ and find the $20^{th}$ term.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Common difference: $11 - 6 = 5$, so the formula starts $5n$.
+2. Step back one difference from the first term: $6 - 5 = 1$, giving $\text{term} = 5n + 1$.
+3. Check: $n = 3$ gives $5(3) + 1 = 16$ ✓.
+4. Substitute $n = 20$: $5(20) + 1 = 101$.
+5. **Answer:** $\text{term} = 5n + 1$; the $20^{th}$ term is $101$.
+</Steps>
+</details>
+  </TabItem>
+</Tabs>

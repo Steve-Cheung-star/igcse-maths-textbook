@@ -1,0 +1,133 @@
+---
+title: "9.49 y = mx + b: Identify & Build"
+description: Read m and b from y = mx + b — rearranging first when the x-term is not in place — and build equations from a gradient and a point.
+---
+
+## 1. Inquiry: Two Numbers That Fix a Line
+
+**Inquiry Question:** *Can two numbers — a gradient and an intercept — pin down a whole line?*
+
+Yes. In $y = mx + b$, the gradient $m$ fixes the steepness and the intercept $b$ fixes where the line crosses the $y$-axis. Given $m = -2$ and $c = 5$ (using $c$ for the intercept here), the line is $y = -2x + 5$: it falls $2$ for every $1$ step right, starting at $(0, 5)$. This lesson practises the two directions: **identify** $m$ and $b$ from an equation, and **build** an equation from $m$ and a point.
+
+---
+
+## 2. Identifying $m$ and $b$ — Rearrange First
+
+Compare the equation with $y = mx + b$ and read off $m$ and $b$ directly — but only when the equation is already in that shape. If the $x$-term is not in its place, rearrange first.
+
+The trap: $y = 7 - 3x$. The $7$ is *not* the gradient; it is the intercept. Rearranged, $y = -3x + 7$, so $m = -3$ and $b = 7$. Always check: is the $x$-term written as $mx$ on the right? If the equation opens with a constant, the constant is $b$, not $m$.
+
+---
+
+## 3. Building from a Point on the $y$-Axis
+
+If the given point is on the $y$-axis, it *is* the intercept. For gradient $m = \frac{1}{2}$ through $(0, -3)$: the point gives $b = -3$ at once, so the equation is $y = \frac{1}{2}x - 3$. No solving needed.
+
+---
+
+## 4. Building from a Point Plus a Gradient
+
+If the point is off the $y$-axis, substitute it into $y = mx + b$ and solve for $b$. For $(2, 5)$ with $m = -1$: the equation is $y = -x + b$, so $5 = -1(2) + b$, giving $5 = -2 + b$ and $b = 7$. The line is $y = -x + 7$. The same route works for any point: write $y = mx + b$ with the known $m$, substitute the point, solve for $b$.
+
+---
+
+## Worked Examples
+
+### Worked Example 1: Rearrange First — $y = 7 - 3x$
+
+Identify the gradient and the $y$-intercept of $y = 7 - 3x$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. The equation opens with a constant, so it is not in $y = mx + b$ shape yet.
+2. Rearrange by writing the $x$-term first: $y = -3x + 7$.
+3. Compare with $y = mx + b$: the coefficient of $x$ is $m = -3$.
+4. The constant term is $b = 7$ — it is the $y$-intercept, where the line crosses at $(0, 7)$.
+5. **Answers:** gradient $m = -3$; $y$-intercept $b = 7$.
+</Steps>
+</details>
+
+### Worked Example 2: Build from a Point and a Gradient
+
+Find the equation of the line through $(2, 5)$ with gradient $m = -1$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Write the equation with the known gradient: $y = -x + b$.
+2. Substitute the point $(2, 5)$ into $y = -x + b$: $5 = -(2) + b$.
+3. Simplify and solve for $b$: $5 = -2 + b$, so $b = 7$.
+4. Substitute $m = -1$ and $b = 7$ into $y = mx + b$.
+5. **Answer:** $y = -x + 7$.
+</Steps>
+</details>
+
+<Aside type="tip" title="b Is the $y$-Intercept">
+To find $b$, set $x = 0$ in the equation — that is exactly what the $y$-intercept means. If the equation is already in $y = mx + b$ form, $b$ is sitting there; if not, substitute $x = 0$ and solve.
+</Aside>
+
+<SteveTip title="Rearrange Before You Read">
+The most common error is reading $y = 7 - 3x$ as gradient $7$. Check the $x$-term's position first: if the constant comes first, it is $b$.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: Identify, Rearranging First
+
+Identify the gradient and the $y$-intercept of each equation: a) $y = 4 - 2x$; b) $y = \frac{1}{3}x + 6$.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Identify the gradient and the $y$-intercept of each equation: a) $y = 4 - 2x$; b) $y = \frac{1}{3}x + 6$.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) Rearrange first: $y = -2x + 4$, so $m = -2$ and $b = 4$. b) Already in $y = mx + b$ form, so $m = \frac{1}{3}$ and $b = 6$.
+  </TabItem>
+</Tabs>
+
+### Q2: Build Through a $y$-Axis Point
+
+Find the equation of the line with gradient $m = 4$ through $(1, 3)$, and the equation of the line with gradient $m = -3$ through $(0, 2)$.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Find the equation of the line with gradient $m = 4$ through $(1, 3)$, and the equation of the line with gradient $m = -3$ through $(0, 2)$.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. For $m = 4$ through $(1, 3)$: write $y = 4x + b$ and substitute: $3 = 4(1) + b$.
+2. Solve: $3 = 4 + b$, so $b = -1$, giving $y = 4x - 1$.
+3. For $m = -3$ through $(0, 2)$: the point is on the $y$-axis, so $b = 2$ at once.
+4. **Answers:** $y = 4x - 1$; $y = -3x + 2$.
+</Steps>
+</details>
+  </TabItem>
+</Tabs>
+
+### Q3: Build from a Point, Then Check
+
+Find the equation of the line through $(3, -1)$ with gradient $m = 2$. Check your answer by substituting $(3, -1)$ back into it.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Find the equation of the line through $(3, -1)$ with gradient $m = 2$. Check your answer by substituting $(3, -1)$ back into it.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Write the equation with the known gradient: $y = 2x + b$.
+2. Substitute the point $(3, -1)$: $-1 = 2(3) + b$.
+3. Solve for $b$: $-1 = 6 + b$, so $b = -7$.
+4. The equation is $y = 2x - 7$.
+5. Check: $2(3) - 7 = 6 - 7 = -1$ — matches the given point.
+6. **Answer:** $y = 2x - 7$.
+</Steps>
+</details>
+  </TabItem>
+</Tabs>

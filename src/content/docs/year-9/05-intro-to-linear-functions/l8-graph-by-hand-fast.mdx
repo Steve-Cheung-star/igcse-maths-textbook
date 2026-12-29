@@ -1,0 +1,133 @@
+---
+title: "9.50 Graph by Hand, Fast"
+description: Draw straight lines quickly by intercept-then-step — including fractional gradients like 1/2 — and self-check every line by re-substitution.
+---
+
+## 1. Inquiry: Two Points, Then Draw
+
+**Inquiry Question:** *How fast can you draw a line if you stop building tables of values?*
+
+You do not need a table. Every line $y = mx + b$ is fixed by two points, and you can find them in seconds:
+
+1. **Intercept first:** plot $(0, b)$ — the $y$-intercept.
+2. **Step by the gradient:** from $(0, b)$, move right by the run and up (or down) by the rise, where $m = \frac{\text{rise}}{\text{run}}$.
+3. **Join** the two points with a straight line.
+
+The gradient is the step. If $m = 3$, the step is up $3$, right $1$. If $m$ is fractional, the step stretches: $m = \frac{1}{2}$ means up $1$, right $2$ — you cannot rise by half a square cleanly, so take two squares sideways for one square up. The same idea handles $m = 1.5$: write it as $\frac{3}{2}$, so the step is up $3$, right $2$.
+
+---
+
+## 2. The Sprint Set
+
+Draw these four lines as fast as you can, intercept first:
+
+- $y = 3x - 1$ — intercept $(0, -1)$; step up $3$, right $1$ to $(1, 2)$.
+- $y = -\frac{1}{2}x + 4$ — intercept $(0, 4)$; step down $1$, right $2$ to $(2, 3)$.
+- $y = 1.5x$ — intercept $(0, 0)$; step up $3$, right $2$ to $(2, 3)$.
+- $y = -2$ — horizontal: the intercept is $(0, -2)$, and there is no step at all. Draw a horizontal line through $(0, -2)$ and another point, say $(-2, -2)$. A horizontal line has gradient $0$ — it never rises.
+
+The goal is five lines in ten minutes. Add one more line of your own choosing to the sprint — any $y = mx + b$ — and time yourself.
+
+---
+
+## 3. Self-Check by Re-Substitution
+
+Speed is useless if the line is wrong. Check each line with two points:
+
+- Substitute $x = 0$ into *your* equation and confirm the answer is the intercept you plotted.
+- Substitute $x = 2$ (or another $x$) and confirm the resulting point lies on your drawn line.
+
+If either check fails, the error is in the intercept or the step — re-plot before moving on. Two checks take seconds and catch nearly every slip.
+
+---
+
+## Worked Examples
+
+### Worked Example 1: Integer Gradient — $y = 3x - 1$
+
+Draw $y = 3x - 1$ by intercept-then-step, then self-check.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Intercept first: $b = -1$, so plot $(0, -1)$.
+2. The gradient $m = 3$ means up $3$, right $1$: from $(0, -1)$, move up $3$ and right $1$ to $(1, 2)$.
+3. Join $(0, -1)$ and $(1, 2)$ with a straight line.
+4. Self-check: $x = 0$ gives $y = 3(0) - 1 = -1$ — matches the intercept; $x = 2$ gives $y = 3(2) - 1 = 5$, and $(2, 5)$ lies on the drawn line.
+5. **Answer:** line through $(0, -1)$ and $(1, 2)$, verified.
+</Steps>
+</details>
+
+### Worked Example 2: Fractional Gradient and the Horizontal Line
+
+Draw $y = -\frac{1}{2}x + 4$ and $y = -2$ by intercept-then-step, then self-check both.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. For $y = -\frac{1}{2}x + 4$: intercept $b = 4$, so plot $(0, 4)$.
+2. The gradient $-\frac{1}{2}$ means down $1$, right $2$: from $(0, 4)$, move down $1$ and right $2$ to $(2, 3)$.
+3. Join $(0, 4)$ and $(2, 3)$.
+4. Self-check: $x = 0$ gives $y = 4$ — matches; $x = 2$ gives $y = -\frac{1}{2}(2) + 4 = -1 + 4 = 3$ — matches $(2, 3)$.
+5. For $y = -2$: this is horizontal, so plot $(0, -2)$ and $(-2, -2)$ and join them horizontally — no step, gradient $0$.
+6. **Answers:** $y = -\frac{1}{2}x + 4$ through $(0, 4)$ and $(2, 3)$; $y = -2$ as the horizontal line through $(0, -2)$.
+</Steps>
+</details>
+
+<Aside type="tip" title="Fractional Gradients: Stretch the Step">
+Write the gradient as a fraction, then use numerator as rise and denominator as run. $m = \frac{1}{2}$ → up $1$, right $2$; $m = -\frac{2}{3}$ → down $2$, right $3$; $m = 1.5 = \frac{3}{2}$ → up $3$, right $2$. Never try to rise by a fraction of a square.
+</Aside>
+
+<SteveTip title="Two Checks, Every Line">
+Substitute $x = 0$ and $x = 2$ into your equation and compare with your drawing. A line that passes both checks is almost certainly right; a line that fails one is wrong somewhere in the intercept or the step.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: The Sprint — Two Lines
+
+Draw $y = 1.5x$ and $y = -x + 2$ by intercept-then-step. State the intercept and the step for each line, and self-check each with $x = 0$ and $x = 2$.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Draw $y = 1.5x$ and $y = -x + 2$ by intercept-then-step. State the intercept and the step for each line, and self-check each with $x = 0$ and $x = 2$.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. $y = 1.5x$: intercept $(0, 0)$; $1.5 = \frac{3}{2}$, so step up $3$, right $2$ to $(2, 3)$. Check: $x = 0 \to y = 0$; $x = 2 \to y = 3$ — both on the line.
+2. $y = -x + 2$: intercept $(0, 2)$; gradient $-1$, so step down $1$, right $1$ to $(1, 1)$. Check: $x = 0 \to y = 2$; $x = 2 \to y = 0$ — both on the line.
+3. **Answers:** $y = 1.5x$ through $(0, 0)$ and $(2, 3)$; $y = -x + 2$ through $(0, 2)$ and $(1, 1)$, both verified.
+</Steps>
+</details>
+  </TabItem>
+</Tabs>
+
+### Q2: Fractional Gradient, Negative Run Direction
+
+Draw $y = -\frac{2}{3}x + 3$. State the intercept and the step, and self-check with $x = 0$ and $x = 3$.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Draw $y = -\frac{2}{3}x + 3$. State the intercept and the step, and self-check with $x = 0$ and $x = 3$.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Intercept: $b = 3$, so plot $(0, 3)$. Gradient $-\frac{2}{3}$ means down $2$, right $3$: from $(0, 3)$ move down $2$ and right $3$ to $(3, 1)$, then join. Self-check: $x = 0 \to y = 3$ — matches the intercept; $x = 3 \to y = -\frac{2}{3}(3) + 3 = -2 + 3 = 1$ — matches $(3, 1)$.
+  </TabItem>
+</Tabs>
+
+### Q3: The Horizontal Line, Then a Full Sprint
+
+a) Draw $y = -2$ and explain why there is no step. b) Now draw all five sprint lines — $y = 3x - 1$, $y = -\frac{1}{2}x + 4$, $y = 1.5x$, $y = -2$, and $y = -x + 2$ — in under ten minutes, and self-check each one with two substitutions.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    a) Draw $y = -2$ and explain why there is no step. b) Now draw all five sprint lines — $y = 3x - 1$, $y = -\frac{1}{2}x + 4$, $y = 1.5x$, $y = -2$, and $y = -x + 2$ — in under ten minutes, and self-check each one with two substitutions.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) $y = -2$ is horizontal: every point has $y = -2$, so the gradient is $0$ — the line never rises, hence no step. Plot $(0, -2)$ and $(-2, -2)$ and join horizontally. b) Key points: $y = 3x - 1$ through $(0, -1), (1, 2)$; $y = -\frac{1}{2}x + 4$ through $(0, 4), (2, 3)$; $y = 1.5x$ through $(0, 0), (2, 3)$; $y = -2$ through $(0, -2), (-2, -2)$; $y = -x + 2$ through $(0, 2), (1, 1)$. Self-check each by substituting $x = 0$ and $x = 2$ (for $y = -2$, both give $-2$) and confirming the points lie on your drawing.
+  </TabItem>
+</Tabs>

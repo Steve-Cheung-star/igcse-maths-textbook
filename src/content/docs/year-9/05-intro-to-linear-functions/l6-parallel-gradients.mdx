@@ -1,0 +1,129 @@
+---
+title: "9.48 Parallel Gradients"
+description: Discover that parallel lines share the same gradient by plotting and calculating, then use that fact to build a parallel line through a given point.
+---
+
+## 1. Inquiry: Same Steepness, Different Height
+
+**Inquiry Question:** *What do two lines that never meet have in common?*
+
+Plot $y = 2x + 1$ and $y = 2x - 4$ on the same axes. By eye, they look like two copies of the same line, one shifted down from the other — they never meet. The intercepts differ ($1$ versus $-4$), so the lines are in different places. But they rise in exactly the same way: from any point on either line, moving right $1$ and up $2$ lands on another point of the same line. That shared steepness is the key, and this lesson discovers it by calculation rather than by guessing.
+
+---
+
+## 2. Discovering the Shared Gradient
+
+Take two points on each line and use the gradient formula $m = \frac{y_2 - y_1}{x_2 - x_1}$:
+
+- On $y = 2x + 1$, the points $(0, 1)$ and $(2, 5)$ give $m = \frac{5 - 1}{2 - 0} = \frac{4}{2} = 2$.
+- On $y = 2x - 4$, the points $(0, -4)$ and $(2, 0)$ give $m = \frac{0 - (-4)}{2 - 0} = \frac{4}{2} = 2$.
+
+Both gradients are $2$. The discovery, now stated as a rule:
+
+**Parallel lines have the same gradient: $m_1 = m_2$.**
+
+The intercepts may differ — that is what separates the lines. If the gradients differ, the lines are not parallel and (on the plane) they will meet somewhere.
+
+---
+
+## 3. A Line That Cuts Across
+
+Now plot a third line, $y = -\frac{1}{2}x + 3$. It is not parallel to the other two: it falls as $x$ increases, while they rise. What is special about it compared with $y = 2x$? Multiply the gradients: $2 \times \left(-\frac{1}{2}\right) = -1$. The product is $-1$ — just an observation to notice for now. Do not attach a name to this relationship yet; it belongs to a later topic (0607 E4.4), and this lesson is only about *parallel* lines, where the gradients are equal.
+
+---
+
+## 4. Parallel Through a Point
+
+To draw a line parallel to a given line through a given point, keep the gradient and find the new intercept. For a line parallel to $y = 2x + 1$ through $(0, 5)$: the gradient stays $2$, and the point $(0, 5)$ sits on the $y$-axis, so the intercept is $5$. The parallel line is $y = 2x + 5$. If the point is not on the $y$-axis, substitute it into $y = 2x + b$ and solve for $b$ (the method from L7).
+
+---
+
+## Worked Examples
+
+### Worked Example 1: Are They Parallel? Calculate, Don't Guess
+
+Show by calculation whether $y = 2x + 1$ and $y = 2x - 4$ are parallel.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. On $y = 2x + 1$, use $(0, 1)$ and $(2, 5)$: $m_1 = \frac{5 - 1}{2 - 0} = \frac{4}{2} = 2$.
+2. On $y = 2x - 4$, use $(0, -4)$ and $(2, 0)$: $m_2 = \frac{0 - (-4)}{2 - 0} = \frac{4}{2} = 2$.
+3. The gradients are equal, $m_1 = m_2 = 2$, so the lines have the same steepness.
+4. The intercepts differ ($1$ and $-4$), so the lines are in different places and never meet.
+5. **Answer:** the lines are parallel — both gradients are $2$.
+</Steps>
+</details>
+
+### Worked Example 2: Parallel Through a Point
+
+Find the equation of the line parallel to $y = 2x + 1$ that passes through $(0, 5)$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. A parallel line must keep the same gradient, so $m = 2$ and the equation has the form $y = 2x + b$.
+2. The given point $(0, 5)$ lies on the $y$-axis, so it is the intercept itself: $b = 5$.
+3. Substitute $m = 2$ and $b = 5$ into $y = mx + b$.
+4. **Answer:** $y = 2x + 5$.
+</Steps>
+</details>
+
+<Aside type="tip" title="Parallel Means Same Gradient Only">
+Parallel lines share $m$ and differ in $b$. If you copy the intercept too, you have redrawn the same line, not a parallel one.
+</Aside>
+
+<SteveTip title="Check by Plotting Two Points">
+If you are unsure whether two lines are parallel, plot two points on each and compute both gradients. Equal gradients settle it — the picture alone can mislead when the scale is stretched.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: Parallel or Not?
+
+Find the gradient of each line and state whether the pair is parallel: a) $y = 3x + 2$ and $y = 3x - 5$; b) $y = -x + 4$ and $y = 2x + 4$.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Find the gradient of each line and state whether the pair is parallel: a) $y = 3x + 2$ and $y = 3x - 5$; b) $y = -x + 4$ and $y = 2x + 4$.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) Both gradients are $3$, so the lines are parallel (intercepts $2$ and $-5$ differ). b) The gradients are $-1$ and $2$, so the lines are not parallel — they will meet somewhere.
+  </TabItem>
+</Tabs>
+
+### Q2: The $-1$ Product Observation
+
+The gradient of $y = -\frac{1}{2}x + 3$ is $-\frac{1}{2}$. Multiply it by the gradient of $y = 2x$. What do you notice? Does this line look parallel to $y = 2x$? Give a reason.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    The gradient of $y = -\frac{1}{2}x + 3$ is $-\frac{1}{2}$. Multiply it by the gradient of $y = 2x$. What do you notice? Does this line look parallel to $y = 2x$? Give a reason.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    $2 \times \left(-\frac{1}{2}\right) = -1$ — the product is $-1$. The line is not parallel to $y = 2x$: its gradient $-\frac{1}{2}$ is not equal to $2$, so the lines have different steepness and will meet. (What the product $-1$ *means* is saved for a later topic — observe it now, name it later.)
+  </TabItem>
+</Tabs>
+
+### Q3: Parallel Through a Point, Off the $y$-Axis
+
+Find the equation of the line parallel to $y = 3x - 1$ that passes through $(1, 4)$.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Find the equation of the line parallel to $y = 3x - 1$ that passes through $(1, 4)$.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. A parallel line keeps the gradient, so $m = 3$ and the equation has the form $y = 3x + b$.
+2. Substitute the point $(1, 4)$: $4 = 3(1) + b$.
+3. Solve for $b$: $4 = 3 + b$, so $b = 1$.
+4. **Answer:** $y = 3x + 1$.
+</Steps>
+</details>
+  </TabItem>
+</Tabs>

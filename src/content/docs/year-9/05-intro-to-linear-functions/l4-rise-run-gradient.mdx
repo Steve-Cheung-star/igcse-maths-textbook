@@ -1,0 +1,113 @@
+---
+title: "9.46 Rise/Run → the Gradient Formula"
+description: Count the stair between two points to earn m = (y₂ − y₁)/(x₂ − x₁), then use the formula — including negative gradients and the vertical-line exception.
+---
+
+## 1. Inquiry: Turning a Climb into a Number
+
+**Inquiry Question:** *Yesterday you compared steepness in words. How do we turn a climb into a single number?*
+
+Count the stair between two points on a plotted line. From $(1, 2)$ to $(5, 14)$ you move right $4$ and up $12$. The climb per step is $12 \div 4 = 3$ — that number is the **gradient**, written $m$. Counting first is the point: the formula below is just counting, written neatly.
+
+$$m = \frac{\text{rise}}{\text{run}} = \frac{y_2 - y_1}{x_2 - x_1}$$
+
+Always subtract in the same order — second point minus first point — top and bottom. The sign comes out correctly, including for falling lines.
+
+---
+
+## 2. Negative, Zero, and Undefined
+
+A falling line gives a negative gradient: from $(1, 5)$ to $(4, -1)$ the rise is $-6$ and the run is $3$, so $m = -2$. A horizontal line has rise $0$, so $m = 0$ — still a gradient.
+
+A **vertical line** has run $0$, so the formula demands division by zero. Division by zero has no answer, so the gradient of a vertical line is **undefined** — not zero. Zero rise means flat; zero run means vertical. Do not mix them up.
+
+---
+
+## Worked Examples
+
+### Worked Example 1: Count the Stair, Then Use the Formula
+
+Find the gradient of the line through $(1, 2)$ and $(5, 14)$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Count from $(1, 2)$ to $(5, 14)$: right $4$, up $12$ — rise $12$, run $4$.
+2. Gradient by counting: $12 \div 4 = 3$.
+3. Now with the formula: $m = \frac{14 - 2}{5 - 1} = \frac{12}{4} = 3$.
+4. **Answer:** $m = 3$ — the formula gives exactly what counting gave.
+</Steps>
+</details>
+
+### Worked Example 2: A Negative Gradient
+
+Find the gradient of the line through $(1, 5)$ and $(4, -1)$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Substitute into the formula, second point minus first point: $m = \frac{-1 - 5}{4 - 1}$.
+2. Simplify the top: $-1 - 5 = -6$; the bottom is $3$.
+3. Divide: $m = \frac{-6}{3} = -2$.
+4. **Answer:** $m = -2$ — the negative sign is the falling line.
+</Steps>
+</details>
+
+<Aside type="tip" title="Same Order, Top and Bottom">
+$m = \frac{y_2 - y_1}{x_2 - x_1}$. If you subtract backwards on top but forwards on the bottom, the sign flips. Keep the order the same and the sign takes care of itself.
+</Aside>
+
+<SteveTip title="Vertical Is Not Zero">
+Run $0$ → undefined (you would divide by zero). Rise $0$ → gradient $0$. Say which one you have before you answer.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: Count First
+
+Two points on a line are $(0, 1)$ and $(3, 10)$. Count the rise and run, then find $m$ with the formula.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Find the gradient through $(0, 1)$ and $(3, 10)$, counting the stair first.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Rise $= 10 - 1 = 9$, run $= 3 - 0 = 3$, so $m = 9 \div 3 = 3$. Formula: $m = \frac{10 - 1}{3 - 0} = \frac{9}{3} = 3$. **Answer:** $m = 3$.
+  </TabItem>
+</Tabs>
+
+### Q2: Falling Line
+
+Find the gradient of the line through $(2, 8)$ and $(6, 0)$.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Calculate $m$ for the line through $(2, 8)$ and $(6, 0)$.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    $m = \frac{0 - 8}{6 - 2} = \frac{-8}{4} = -2$. **Answer:** $m = -2$.
+  </TabItem>
+</Tabs>
+
+### Q3: Zero vs Undefined
+
+A line through $(1, 4)$ and $(5, 4)$ and a line through $(3, 1)$ and $(3, 7)$: what are their gradients, and why are they different kinds of special?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Find the gradients of the lines through $(1, 4)$ and $(5, 4)$, and through $(3, 1)$ and $(3, 7)$.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    <details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. First line: $m = \frac{4 - 4}{5 - 1} = \frac{0}{4} = 0$ — horizontal, rise zero.
+2. Second line: $m = \frac{7 - 1}{3 - 3} = \frac{6}{0}$ — vertical, run zero.
+3. Division by zero has no answer, so the second gradient is undefined, not zero.
+4. **Answers:** $0$ (horizontal) and undefined (vertical).
+</Steps>
+</details>
+  </TabItem>
+</Tabs>

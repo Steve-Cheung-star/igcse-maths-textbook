@@ -1,0 +1,123 @@
+---
+title: "9.53 Forms & Extensions"
+description: Work with Ax + By + C = 0, the vertical line x = a and horizontal line y = b, and build the equation of a line from two points.
+---
+
+## 1. Inquiry: One Line, Several Forms
+
+**Inquiry Question:** *If $y = mx + b$ is so useful, why do other forms of the equation of a line exist at all?*
+
+The form $y = mx + b$ shows gradient and intercept at a glance, but lines are not always handed to you in that form. The general form $Ax + By + C = 0$ contains the same line with the $y$ buried — rearrange first, then read. And two lines do not fit $y = mx + b$ at all: vertical lines, where $y$ is not determined by $x$.
+
+---
+
+## 2. The General Form: $Ax + By + C = 0$
+
+**Example:** $2x + 3y - 6 = 0$.
+
+Rearrange to make $y$ the subject: subtract $2x$ and add $6$, then divide by $3$:
+
+$$3y = -2x + 6 \quad\Longrightarrow\quad y = -\frac{2}{3}x + 2$$
+
+Now the gradient and intercept are visible: $m = -\frac{2}{3}$ and $b = 2$. The rule is always the same — rearrange to $y = mx + b$ **before** identifying $m$ and $b$.
+
+---
+
+## 3. Vertical and Horizontal Lines
+
+- **$x = a$** is a vertical line through $x = a$ — every point on it has the same $x$-coordinate, and $y$ can be anything. There is no $y$ in the equation, and the gradient is **undefined** (run is $0$). For example, $x = 3$ is the vertical line through $3$ on the $x$-axis.
+- **$y = b$** is a horizontal line through $y = b$ — every point has the same $y$-coordinate, and the gradient is **$0$**. For example, $y = -2$ is the horizontal line through $-2$ on the $y$-axis.
+
+Do not swap them: $x = a$ stands up (vertical), $y = b$ lies down (horizontal).
+
+---
+
+## 4. Equation from Two Points
+
+The method has three steps: find the gradient, substitute one point to find $b$, then verify with the other point.
+
+**Example:** from $(1, 3)$ and $(5, 11)$: $m = \frac{11 - 3}{5 - 1} = \frac{8}{4} = 2$. Substitute $(1, 3)$ into $y = 2x + b$: $3 = 2 + b$, so $b = 1$ and $y = 2x + 1$. Check: at $x = 5$, $y = 2(5) + 1 = 11$ ✓.
+
+---
+
+## Worked Examples
+
+### Worked Example 1: Converting from $Ax + By + C = 0$
+
+Rewrite $2x + 3y - 6 = 0$ in the form $y = mx + b$ and identify $m$ and $b$.
+
+<details className="styled-details">
+<summary>View the calculation steps</summary>
+<Steps>
+1. Move the $x$-term and the constant to the right-hand side: $3y = -2x + 6$.
+2. Divide every term by $3$: $y = -\frac{2}{3}x + 2$.
+3. Compare with $y = mx + b$: the gradient is $m = -\frac{2}{3}$ and the $y$-intercept is $b = 2$.
+4. **Answer:** $y = -\frac{2}{3}x + 2$, with $m = -\frac{2}{3}$ and $b = 2$.
+</Steps>
+</details>
+
+### Worked Example 2: Equation from Two Points
+
+Find the equation of the line through $(1, 3)$ and $(5, 11)$.
+
+<details className="styled-details">
+<summary>View the calculation steps</summary>
+<Steps>
+1. Find the gradient: $m = \frac{11 - 3}{5 - 1} = \frac{8}{4} = 2$.
+2. Write $y = 2x + b$ and substitute the first point $(1, 3)$: $3 = 2(1) + b$.
+3. Solve for $b$: $3 = 2 + b$, so $b = 1$.
+4. The equation is $y = 2x + 1$. Verify with the second point: $y = 2(5) + 1 = 11$ ✓.
+5. **Answer:** $y = 2x + 1$.
+</Steps>
+</details>
+
+<Aside type="tip" title="Rearrange First, Read Second">
+In $Ax + By + C = 0$ the coefficient of $x$ is not the gradient. Rearrange to $y = mx + b$ before reading anything off.
+</Aside>
+
+<SteveTip title="Verify with the Second Point">
+Finding $b$ uses one point; the other point is your free check. If it does not satisfy your equation, the gradient or $b$ is wrong — catch it before moving on.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: Convert and Identify
+
+Rewrite $4x - 2y + 8 = 0$ in the form $y = mx + b$ and state the gradient and $y$-intercept.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Rewrite $4x - 2y + 8 = 0$ in the form $y = mx + b$ and state the gradient and $y$-intercept.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Move the other terms across: $-2y = -4x - 8$. Divide by $-2$: $y = 2x + 4$. Gradient $m = 2$, $y$-intercept $b = 4$.
+  </TabItem>
+</Tabs>
+
+### Q2: Vertical and Horizontal Lines
+
+a) Describe the line $x = 3$. What is its gradient? b) Describe the line $y = -2$. What is its gradient?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    a) Describe the line $x = 3$. What is its gradient? b) Describe the line $y = -2$. What is its gradient?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    a) $x = 3$ is a **vertical** line through $3$ on the $x$-axis — every point has $x$-coordinate $3$ and $y$ is free. Its gradient is **undefined** (run $= 0$). b) $y = -2$ is a **horizontal** line through $-2$ on the $y$-axis — every point has $y$-coordinate $-2$. Its gradient is **$0$**.
+  </TabItem>
+</Tabs>
+
+### Q3: Equation from Two Points
+
+Find the equation of the line through $(0, -1)$ and $(3, 5)$, and verify your answer with both points.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Find the equation of the line through $(0, -1)$ and $(3, 5)$, and verify your answer with both points.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Gradient: $m = \frac{5 - (-1)}{3 - 0} = \frac{6}{3} = 2$. The point $(0, -1)$ is on the $y$-axis, so $b = -1$ straight away. Equation: $y = 2x - 1$. Verify: at $x = 0$, $y = -1$ ✓; at $x = 3$, $y = 2(3) - 1 = 5$ ✓.
+  </TabItem>
+</Tabs>

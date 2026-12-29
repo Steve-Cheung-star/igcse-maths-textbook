@@ -1,0 +1,121 @@
+---
+title: "9.52 Intersections: Solve & Interpret"
+description: Find where two lines cross, graphically and algebraically, and interpret both sides of the crossing in context — including lines that never meet.
+---
+
+## 1. Inquiry: Where Do Two Lines Agree?
+
+**Inquiry Question:** *At the point where two lines cross, what is actually true about the two equations?*
+
+Where two lines intersect, the $x$-coordinate satisfies **both** equations at once, and both give the **same** $y$-value. In other words, at an intersection the outputs agree. That single fact gives two ways to find it: read it off a graph, then verify it algebraically by setting the two right-hand sides equal.
+
+---
+
+## 2. Graphical First, Algebraic Verify
+
+**Example:** $y = 2x + 1$ and $y = -x + 4$.
+
+Plot both lines. They cross at $(1, 3)$ — the graph gives the answer at a glance. Then verify algebraically:
+
+$$2x + 1 = -x + 4$$
+
+Adding $x$ to both sides and subtracting $1$: $3x = 3$, so $x = 1$, and $y = 2(1) + 1 = 3$. Same point, $(1, 3)$. The graph and the algebra must agree — if they do not, one of them is wrong.
+
+---
+
+## 3. Intersections in Context
+
+An intersection in context is a break-even point. Two gym plans cross at $(15, 70)$: Plan A costs $\$40$ plus $\$2$ per visit ($y = 2x + 40$), Plan B costs $\$55$ plus $\$1$ per visit ($y = x + 55$).
+
+- **At $15$ visits:** both cost $\$70$.
+- **Below $15$ visits:** Plan A wins — at $10$ visits, A costs $\$60$ and B costs $\$65$.
+- **Above $15$ visits:** Plan B wins — at $20$ visits, A costs $\$80$ and B costs $\$75$.
+
+Always interpret **both** sides of the crossing, not just the point itself.
+
+**Lines that never meet:** parallel lines, such as $y = 2x + 40$ and $y = 2x + 55$, have the same gradient. In context: same cost per visit, different starting fee — Plan B is always $\$15$ more, so one plan wins at every visit count and there is no break-even point.
+
+---
+
+## Worked Examples
+
+### Worked Example 1: Solve Graphically, Then Algebraically
+
+Find where $y = 2x + 1$ and $y = -x + 4$ intersect.
+
+<details className="styled-details">
+<summary>View the calculation steps</summary>
+<Steps>
+1. Plot both lines from their intercepts and gradients. The lines cross at $(1, 3)$.
+2. Verify algebraically by setting the right-hand sides equal: $2x + 1 = -x + 4$.
+3. Add $x$ to both sides and subtract $1$: $3x = 3$, so $x = 1$.
+4. Substitute into either equation: $y = 2(1) + 1 = 3$ (check with the other: $y = -1 + 4 = 3$).
+5. **Answer:** the lines intersect at $(1, 3)$ — the graphical read and the algebraic answer are the same point.
+</Steps>
+</details>
+
+### Worked Example 2: Interpreting a Break-Even Point
+
+Plan A costs $\$40$ plus $\$2$ per visit and Plan B costs $\$55$ plus $\$1$ per visit. The plans cross at $(15, 70)$. Interpret the crossing and both sides of it.
+
+<details className="styled-details">
+<summary>View the calculation steps</summary>
+<Steps>
+1. The $x$-coordinate $15$ is the number of visits and the $y$-coordinate $70$ is the cost in dollars.
+2. At $15$ visits both plans cost $\$70$ — neither is cheaper.
+3. Below $15$ visits, Plan A wins: at $10$ visits, A costs $2(10) + 40 = \$60$ and B costs $10 + 55 = \$65$.
+4. Above $15$ visits, Plan B wins: at $20$ visits, A costs $2(20) + 40 = \$80$ and B costs $20 + 55 = \$75$.
+5. **Answer:** break-even at $15$ visits / $\$70$; Plan A is cheaper below $15$ visits, Plan B is cheaper above $15$ visits.
+</Steps>
+</details>
+
+<Aside type="tip" title="Graph, Then Prove">
+The graph is fast but can mislead by a square. Always confirm a graphical intersection algebraically — if the two methods disagree, trust neither until you find the error.
+</Aside>
+
+<SteveTip title="Never Meet Means Never Tie">
+Parallel lines have equal gradients. In a cost context that means the same per-unit charge, so the gap between the two plans stays constant and no crossing — no tie — is possible.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: Graphical Read, Algebraic Verify
+
+Find where $y = 3x - 2$ and $y = x + 6$ intersect, by sketching both lines and then verifying algebraically.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Find where $y = 3x - 2$ and $y = x + 6$ intersect, by sketching both lines and then verifying algebraically.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Sketch both lines: $y = 3x - 2$ crosses the $y$-axis at $-2$, and $y = x + 6$ crosses at $6$; they meet at $(4, 10)$. Algebraically: $3x - 2 = x + 6$, so $2x = 8$, $x = 4$, and $y = 4 + 6 = 10$. **Answer:** $(4, 10)$ — both methods agree.
+  </TabItem>
+</Tabs>
+
+### Q2: Interpret Both Sides of the Gym Crossing
+
+Using the gym plans from Worked Example 2 (Plan A: $y = 2x + 40$; Plan B: $y = x + 55$), explain which plan a member who visits $8$ times a month should choose, and which plan a member who visits $25$ times should choose.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Using the gym plans from Worked Example 2 (Plan A: $y = 2x + 40$; Plan B: $y = x + 55$), explain which plan a member who visits $8$ times a month should choose, and which plan a member who visits $25$ times should choose.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    The plans cross at $15$ visits, so the cheaper plan changes sides there. At $8$ visits (below $15$): A costs $2(8) + 40 = \$56$ and B costs $8 + 55 = \$63$ — choose **Plan A**. At $25$ visits (above $15$): A costs $2(25) + 40 = \$90$ and B costs $25 + 55 = \$80$ — choose **Plan B**.
+  </TabItem>
+</Tabs>
+
+### Q3: Two Lines That Never Meet
+
+The lines $y = 2x + 40$ and $y = 2x + 55$ are the costs of two gym plans. Why do they never intersect, and what does that mean in context?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    The lines $y = 2x + 40$ and $y = 2x + 55$ are the costs of two gym plans. Why do they never intersect, and what does that mean in context?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    Both lines have gradient $2$, so they are parallel and never meet. In context, both plans charge the same $\$2$ per visit, but the second has a higher starting fee of $\$55$ instead of $\$40$. The second plan is therefore always exactly $\$15$ more expensive, at every visit count — there is no break-even point.
+  </TabItem>
+</Tabs>
