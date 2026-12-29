@@ -347,6 +347,25 @@ Sara has a bag containing $4$ yellow balls and $5$ white balls. Sara takes a bal
   For different colours, work out both orders and add them. If you only do yellow then white, you get half of the required probability. Remember that without replacement, the denominator for the second pick falls from $9$ to $8$.
 </Aside>
 
+### Worked Example 3: Two Fair Coins, At Least One Head (Complement Method)
+
+Two fair coins are tossed together. Find the probability of getting at least one head.
+
+<details className="styled-details">
+  <summary><strong>View Worked Solution</strong></summary>
+  <Steps>
+    1. "At least one head" means one head or two heads, so work with the complement instead: the only outcome with no heads is two tails.
+    2. Each coin lands tails with probability $\frac{1}{2}$, and the tosses are independent.
+    3. $P(\text{no heads}) = \frac{1}{2} \times \frac{1}{2} = \frac{1}{4}$.
+    4. Use the complement rule: $P(\text{at least one head}) = 1 - \frac{1}{4} = \frac{3}{4}$.
+    5. **The probability of at least one head is $\frac{3}{4}$.**
+  </Steps>
+</details>
+
+<SteveTip title="Use the Complement for 'At Least One'">
+  Whenever a question says "at least one", first ask what the opposite outcome is. The opposite of "at least one head" is "no heads at all", which is a single case to calculate. Then subtract from $1$.
+</SteveTip>
+
 ---
 
 ## Practice Questions
@@ -1147,6 +1166,33 @@ Sara has a bag containing $4$ yellow balls and $5$ white balls. Sara takes a bal
       4. Add the two paths: $\frac{6}{42} + \frac{12}{42} = \frac{18}{42}$.
       5. **The probability that the two balls are the same colour is $\frac{18}{42} = \frac{3}{7}$.**
       6. Check: $\frac{4}{7} + \frac{3}{7} = 1$, as required.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 14: At Least One, Using the Complement">
+    a) Two fair six-sided dice are rolled. Find the probability of getting at least one six.
+
+    b) Three fair coins are tossed. Find the probability of getting at least one head.
+  </TabItem>
+  <TabItem label="✅ Solution 14">
+    **a)**
+    <Steps>
+      1. Use the complement: "at least one six" is the opposite of "no sixes".
+      2. The probability of not rolling a six on one die is $\frac{5}{6}$, and the rolls are independent.
+      3. $P(\text{no sixes}) = \frac{5}{6} \times \frac{5}{6} = \frac{25}{36}$.
+      4. $P(\text{at least one six}) = 1 - \frac{25}{36} = \frac{11}{36}$.
+      5. **The probability of at least one six is $\frac{11}{36}$.**
+    </Steps>
+
+    **b)**
+    <Steps>
+      1. Use the complement: "at least one head" is the opposite of "no heads".
+      2. The probability of tails on one coin is $\frac{1}{2}$, and the tosses are independent.
+      3. $P(\text{no heads}) = \frac{1}{2} \times \frac{1}{2} \times \frac{1}{2} = \frac{1}{8}$.
+      4. $P(\text{at least one head}) = 1 - \frac{1}{8} = \frac{7}{8}$.
+      5. **The probability of at least one head is $\frac{7}{8}$.**
     </Steps>
   </TabItem>
 </Tabs>

@@ -284,6 +284,36 @@ The IQR only uses the quartiles. The minimum and maximum tell you the range, not
 </SteveTip>
 </section>
 
+<section className="lesson-chunk">
+**Example 3: Mode, Median and Mean from a Frequency Table**
+
+A survey records the number of goals scored by teams in $20$ matches:
+
+| Goals | Frequency |
+| :--- | :--- |
+| $1$ | $5$ |
+| $2$ | $8$ |
+| $3$ | $6$ |
+| $4$ | $1$ |
+
+Find the mode, the median and the mean number of goals scored.
+
+<details className="styled-details">
+<summary>View Step-by-Step Solution for Example 3</summary>
+<Steps>
+1. Find the mode first. The largest frequency is $8$, and it belongs to $2$ goals, so the mode is $2$.
+2. Find the median. The total frequency is $5 + 8 + 6 + 1 = 20$, so the median is the mean of the $10$th and $11$th values in order.
+3. Count in order. The first $5$ values are $1$, and the next $8$ values are $2$, so both the $10$th and $11$th values are $2$. The median is $2$.
+4. Find the mean by weighting each value by its frequency. The total number of goals is $1 \times 5 + 2 \times 8 + 3 \times 6 + 4 \times 1 = 47$.
+5. Divide the total by the total frequency. The mean is $\frac{1 \times 5 + 2 \times 8 + 3 \times 6 + 4 \times 1}{20} = \frac{47}{20} = 2.35$.
+</Steps>
+</details>
+
+<Aside type="tip" title="Median from a Frequency Table">
+Do not list all $20$ values out. Add the frequencies in order until you pass the middle position, then read off which value contains that position.
+</Aside>
+</section>
+
 ---
 
 ## Practice Questions
@@ -630,5 +660,50 @@ The IQR only uses the quartiles. The minimum and maximum tell you the range, not
   </TabItem>
 </Tabs>
 
+
+<Tabs>
+  <TabItem label="📝 Question 11 (Core): Averages from a Frequency Table">
+    The table shows the ages of $18$ people at a youth club meeting.
+
+    | Age | Frequency |
+    | :--- | :--- |
+    | $2$ | $4$ |
+    | $3$ | $7$ |
+    | $4$ | $5$ |
+    | $5$ | $2$ |
+
+    a) Find the mode age.
+
+    b) Find the median age.
+
+    c) Find the mean age, giving your answer to $2$ decimal places.
+  </TabItem>
+  <TabItem label="✅ Solution 11">
+    <Steps>
+      1. **Part (a):** The largest frequency is $7$, which belongs to age $3$. The mode is $3$.
+      2. **Part (b):** The total frequency is $4 + 7 + 5 + 2 = 18$, so the median is the mean of the $9$th and $10$th ages in order. The first $4$ ages are $2$ and the next $7$ ages are $3$, so both the $9$th and $10$th ages are $3$. The median is $3$.
+      3. **Part (c):** The total of the ages is $2 \times 4 + 3 \times 7 + 4 \times 5 + 5 \times 2 = 59$. The mean is $\frac{59}{18} \approx 3.28$.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 12 (Extended): Reading a Box-and-Whisker Plot">
+    A box-and-whisker plot for the heights, in centimetres, of $30$ plants shows a minimum of $10$, a lower quartile of $18$, a median of $25$, an upper quartile of $32$ and a maximum of $44$.
+
+    a) Find the interquartile range.
+
+    b) Find the range.
+
+    c) The median height is $25$ and the upper quartile is $32$. Explain what this tells you about the spread of the taller half of the plants.
+  </TabItem>
+  <TabItem label="✅ Solution 12">
+    <Steps>
+      1. **Part (a):** The interquartile range is the upper quartile minus the lower quartile. The IQR is $32 - 18 = 14$.
+      2. **Part (b):** The range is the maximum minus the minimum. The range is $44 - 10 = 34$.
+      3. **Part (c):** The plants between the median and the upper quartile are the lower half of the taller half, and they span only $32 - 25 = 7$ centimetres. So the taller half is fairly tightly clustered near the median, compared with the full range of $34$ centimetres.
+    </Steps>
+  </TabItem>
+</Tabs>
 
 <QuizWidget code="E10.2" />
