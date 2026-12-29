@@ -246,6 +246,62 @@ Examiners will consistently blend these symmetry theorems with Pythagoras' Theor
 
 ---
 
+<section className="lesson-chunk">
+## Worked Examples
+
+### Worked Example 1: Radius from a Chord and Its Distance from the Centre
+
+A chord of length $20\text{ cm}$ is drawn in a circle. The perpendicular distance from the centre to the chord is $15\text{ cm}$. Find the radius of the circle.
+
+<details className="styled-details">
+<summary>View Step-by-Step Solution</summary>
+<Steps>
+  1. The perpendicular line from the centre bisects the chord. Half of the chord is $10\text{ cm}$.
+  2. The radius, the $15\text{ cm}$ distance and the $10\text{ cm}$ half-chord form a right-angled triangle, with the radius as the hypotenuse.
+  3. Use Pythagoras' Theorem:
+     $$r^2 = 10^2 + 15^2$$
+     $$r^2 = 100 + 225$$
+     $$r^2 = 325$$
+  4. Take the square root and round to $2$ decimal places:
+     $$r = \sqrt{325} \approx 18.03$$
+  5. The radius is approximately $18.03\text{ cm}$.
+</Steps>
+</details>
+
+<Aside type="tip" title="Half the Chord First">
+Always halve the chord before using Pythagoras. The triangle uses half the chord, not the whole chord, because the perpendicular from the centre bisects it.
+</Aside>
+
+### Worked Example 2: Length of a Tangent from an External Point
+
+An external point $P$ is $25\text{ cm}$ from the centre $O$ of a circle of radius $7\text{ cm}$. Find the length of a tangent drawn from $P$ to the circle.
+
+<details className="styled-details">
+<summary>View Step-by-Step Solution</summary>
+<Steps>
+  1. Let $T$ be the point where the tangent touches the circle. The radius $OT$ is perpendicular to the tangent $PT$, so angle $OTP$ is a right angle.
+  2. The triangle $OTP$ is right-angled, with $OP$ as the hypotenuse, $OT = 7\text{ cm}$ and $PT$ unknown.
+  3. Use Pythagoras' Theorem:
+     $$PT^2 + 7^2 = 25^2$$
+     $$PT^2 = 625 - 49$$
+     $$PT^2 = 576$$
+  4. Take the square root:
+     $$PT = \sqrt{576} = 24$$
+  5. The tangent length is $24\text{ cm}$.
+</Steps>
+</details>
+
+<SteveTip title="Spot the Right Angle">
+Every tangent problem hides a right-angled triangle: the radius to the touching point, the tangent, and the line joining the centre to the external point. Find the right angle first, then Pythagoras does the rest.
+</SteveTip>
+
+<Aside type="caution" title="Hypotenuse Check">
+In the tangent triangle the longest side is always the line from the centre to the external point, because it is opposite the right angle. If your tangent comes out longer than that line, you have subtracted in the wrong direction.
+</Aside>
+</section>
+
+---
+
 ## Practice Questions
 
 <Tabs>
@@ -807,5 +863,140 @@ Examiners will consistently blend these symmetry theorems with Pythagoras' Theor
   </TabItem>
 </Tabs>
 
+
+<Tabs>
+  <TabItem label="📝 Question 9: Equal Chords Equidistant (Core)">
+    A circle has radius $17\text{ cm}$. Two chords $AB$ and $CD$ each have length $16\text{ cm}$. A third chord $EF$ has length $30\text{ cm}$.
+
+    a) Calculate the perpendicular distance from the centre to chord $AB$.
+
+    b) State the perpendicular distance from the centre to chord $CD$, and give the geometrical reason.
+
+    c) Calculate the perpendicular distance from the centre to chord $EF$.
+
+    d) Which chord is closest to the centre, and why?
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    **a)**
+    <Steps>
+      1. The perpendicular from the centre bisects the chord. Half of $16\text{ cm}$ is $8\text{ cm}$.
+      2. Use Pythagoras' Theorem with the radius as the hypotenuse:
+         $$d^2 + 8^2 = 17^2$$
+         $$d^2 = 289 - 64 = 225$$
+         $$d = 15$$
+      3. The distance to chord $AB$ is $15\text{ cm}$.
+    </Steps>
+
+    **b)**
+    <Steps>
+      1. Chord $CD$ has the same length as chord $AB$.
+      2. The distance to chord $CD$ is $15\text{ cm}$.
+      3. Reason: equal chords are equidistant from the centre.
+    </Steps>
+
+    **c)**
+    <Steps>
+      1. Half of $30\text{ cm}$ is $15\text{ cm}$.
+      2. Use Pythagoras' Theorem:
+         $$d^2 + 15^2 = 17^2$$
+         $$d^2 = 289 - 225 = 64$$
+         $$d = 8$$
+      3. The distance to chord $EF$ is $8\text{ cm}$.
+    </Steps>
+
+    **d)**
+    Chord $EF$ is closest to the centre. It is the longest chord, and longer chords sit closer to the centre, leaving a shorter perpendicular distance.
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 10: Tangent and Radius at $90$ Degrees (Core)">
+    A tangent $PT$ is drawn from an external point $P$ to a circle with centre $O$ and radius $5\text{ cm}$. The tangent length is $12\text{ cm}$.
+
+    a) State the angle between the radius $OT$ and the tangent $PT$, and give the geometrical reason.
+
+    b) Calculate the distance $OP$ from the centre to $P$.
+
+    c) A second tangent $PS$ is drawn from $P$ to the circle. State the length of $PS$ and give the geometrical reason.
+
+    d) **[Involves Trigonometry]** Calculate the angle $OPT$, giving your answer to $1$ decimal place.
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    **a)**
+    The angle is $90^{\circ}$. A radius to the point of contact is perpendicular to the tangent.
+
+    **b)**
+    <Steps>
+      1. Triangle $OTP$ is right-angled at $T$, with $OP$ as the hypotenuse.
+      2. Use Pythagoras' Theorem:
+         $$OP^2 = 5^2 + 12^2$$
+         $$OP^2 = 25 + 144 = 169$$
+         $$OP = 13$$
+      3. The distance $OP$ is $13\text{ cm}$.
+    </Steps>
+
+    **c)**
+    $PS = 12\text{ cm}$. Tangents from an external point are equal in length.
+
+    **d)**
+    <Steps>
+      1. In the right-angled triangle $OTP$, angle $P$ has opposite side $OT = 5\text{ cm}$ and hypotenuse $OP = 13\text{ cm}$.
+      2. Use sine:
+         $$\sin(OPT) = \dfrac{5}{13}$$
+         $$OPT = \sin^{-1}\left(\dfrac{5}{13}\right) = 22.619\ldots^{\circ}$$
+      3. Angle $OPT = 22.6^{\circ}$ to $1$ decimal place.
+    </Steps>
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 11: Tangent Lengths by Pythagoras (Extended)">
+    An external point $P$ is $26\text{ cm}$ from the centre $O$ of a circle of radius $10\text{ cm}$. Tangents $PT$ and $PS$ are drawn from $P$ to the circle.
+
+    a) Calculate the length of the tangent $PT$.
+
+    b) Calculate the area of the kite $OPTS$.
+
+    c) **[Involves Trigonometry]** Calculate the angle $TOP$, giving your answer to $1$ decimal place.
+
+    d) A chord $AB$ in the same circle is drawn at a perpendicular distance of $6\text{ cm}$ from $O$. Calculate the length of chord $AB$.
+  </TabItem>
+  <TabItem label="✅ Solution 11">
+    **a)**
+    <Steps>
+      1. Triangle $OTP$ is right-angled at $T$, with $OP = 26\text{ cm}$ and $OT = 10\text{ cm}$.
+      2. Use Pythagoras' Theorem:
+         $$PT^2 + 10^2 = 26^2$$
+         $$PT^2 = 676 - 100 = 576$$
+         $$PT = 24$$
+      3. The tangent length is $24\text{ cm}$.
+    </Steps>
+
+    **b)**
+    <Steps>
+      1. The kite consists of two identical right-angled triangles, each with area $\dfrac{1}{2} \times 10 \times 24 = 120\text{ cm}^2$.
+      2. Total area $= 120 \times 2 = 240\text{ cm}^2$.
+    </Steps>
+
+    **c)**
+    <Steps>
+      1. In the right-angled triangle $OTP$, angle $O$ has opposite side $PT = 24\text{ cm}$ and hypotenuse $OP = 26\text{ cm}$.
+      2. Use sine:
+         $$\sin(TOP) = \dfrac{24}{26}$$
+         $$TOP = \sin^{-1}\left(\dfrac{24}{26}\right) = 67.380\ldots^{\circ}$$
+      3. Angle $TOP = 67.4^{\circ}$ to $1$ decimal place.
+    </Steps>
+
+    **d)**
+    <Steps>
+      1. The perpendicular from the centre bisects the chord. The radius, the $6\text{ cm}$ distance and half the chord form a right-angled triangle.
+      2. Use Pythagoras' Theorem:
+         $$h^2 + 6^2 = 10^2$$
+         $$h^2 = 100 - 36 = 64$$
+         $$h = 8$$
+      3. Half the chord is $8\text{ cm}$, so the chord $AB$ is $16\text{ cm}$ long.
+    </Steps>
+  </TabItem>
+</Tabs>
 
 <QuizWidget code="E5.7" />

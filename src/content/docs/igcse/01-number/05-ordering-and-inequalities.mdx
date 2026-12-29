@@ -215,6 +215,48 @@ Converting is only a working step. The answer line must show the numbers exactly
 
 </details>
 
+### Example 3: Ordering negative fractions and decimals
+
+Write these in order of size, starting with the smallest: $-\frac{2}{3}$, $0.6$, $-0.75$, $\frac{5}{6}$.
+
+<details className="styled-details">
+<summary>Show worked solution</summary>
+
+<Steps>
+1. **Convert everything to decimals.** $-\frac{2}{3} = -0.666...$, $0.6$ stays as $0.6$, $-0.75$ stays as $-0.75$, and $\frac{5}{6} = 0.833...$.
+2. **Pad with zeros to three decimal places.** This gives $-0.667$, $0.600$, $-0.750$ and $0.833$ for comparison.
+3. **Sort from smallest to largest, then revert to the original forms.** The negatives come first, and among them the one furthest from zero is smallest: $-0.750$, then $-0.667$, then $0.600$, then $0.833$.
+</Steps>
+
+**Answer:** $-0.75$, $-\frac{2}{3}$, $0.6$, $\frac{5}{6}$
+
+<Aside type="tip" title="Negatives: furthest from zero is smallest">
+For negative values, compare how far from zero they are, not how large the digits look. $-0.75$ is further left than $-\frac{2}{3}$, so $-0.75$ is smaller even though $75$ looks bigger than $67$.
+</Aside>
+
+</details>
+
+### Example 4: A compound inequality with an inclusive lower bound
+
+List the integer values of $x$ such that $-4 \leqslant x < 2$.
+
+<details className="styled-details">
+<summary>Show worked solution</summary>
+
+<Steps>
+1. **Read the endpoints.** The symbol $\leqslant$ is inclusive, so $x$ may be equal to $-4$. The symbol $<$ is strict, so $x$ must be less than $2$, but $2$ itself is not allowed.
+2. **List the integers from the inclusive lower bound up to, but not including, the upper bound.** Starting at $-4$ and stopping before $2$, the integers are $-4$, $-3$, $-2$, $-1$, $0$ and $1$.
+3. **Check the boundaries.** $-4$ works because $-4 \leqslant -4$ is true, while $2$ fails because $2 < 2$ is false.
+</Steps>
+
+**Answer:** $-4, -3, -2, -1, 0, 1$
+
+<Aside type="caution" title="Inclusive on one side, strict on the other">
+Compound inequalities often mix the two kinds of endpoint. Decide the status of each end separately before listing, or you will include an excluded value or miss an included one.
+</Aside>
+
+</details>
+
 ---
 
 ## Practice Problems
@@ -278,5 +320,47 @@ Converting is only a working step. The answer line must show the numbers exactly
   </TabItem>
 </Tabs>
 
+
+<Tabs>
+  <TabItem label="📝 Question 4: Inclusive and Strict Boundaries (Core)">
+    List the integer values of $x$ such that $1 \leqslant x < 5$.
+  </TabItem>
+  <TabItem label="✅ Solution 4">
+    <Steps>
+      1. **Read the endpoints.** The symbol $\leqslant$ is inclusive, so $1$ is allowed. The symbol $<$ is strict, so $5$ is not allowed.
+      2. **List the integers from the inclusive lower bound up to, but not including, the upper bound.** The integers are $1$, $2$, $3$ and $4$.
+      3. **Check the boundaries.** $1$ works because $1 \leqslant 1$ is true, while $5$ fails because $5 < 5$ is false.
+    </Steps>
+    **Final Answer:** $1, 2, 3, 4$
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 5: Ordering Mixed Formats (Core)">
+    Write the following quantities in **ascending order** (smallest to largest): $\frac{2}{5}$, $0.42$, $41\%$, $\frac{7}{16}$.
+  </TabItem>
+  <TabItem label="✅ Solution 5">
+    <Steps>
+      1. **Convert all to decimals.** $\frac{2}{5} = 0.40$, $0.42$ stays as $0.42$, $41\% = 0.41$, and $\frac{7}{16} = 0.4375$.
+      2. **Pad with zeros to four decimal places.** This gives $0.4000$, $0.4200$, $0.4100$ and $0.4375$.
+      3. **Sort, then revert to the original forms.** The smallest is $0.4000$, then $0.4100$, then $0.4200$, then $0.4375$.
+    </Steps>
+    **Final Answer:** $\frac{2}{5}$, $41\%$, $0.42$, $\frac{7}{16}$
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 6: Ordering with Negatives (Extended)">
+    Write the following in **ascending order** (smallest to largest): $-0.4$, $-\frac{1}{3}$, $-35\%$, $-\frac{3}{8}$.
+  </TabItem>
+  <TabItem label="✅ Solution 6">
+    <Steps>
+      1. **Convert to decimals.** $-0.4 = -0.40$, $-\frac{1}{3} = -0.333...$, $-35\% = -0.35$, and $-\frac{3}{8} = -0.375$.
+      2. **Sort from smallest to largest.** The most negative value is furthest left, and the value closest to zero is largest. This gives $-0.40$, then $-0.375$, then $-0.35$, then $-0.333...$.
+      3. **Revert to the original forms.**
+    </Steps>
+    **Final Answer:** $-0.4$, $-\frac{3}{8}$, $-35\%$, $-\frac{1}{3}$
+  </TabItem>
+</Tabs>
 
 <QuizWidget code="E1.5" />

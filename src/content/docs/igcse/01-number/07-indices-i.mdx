@@ -172,6 +172,50 @@ The hardest questions will mix negative and fractional indices together. Just ta
 
 ---
 
+## Worked Examples
+
+### Worked Example 1: Fractional Powers and Cube Roots
+
+Work out $(0.5)^2$.
+
+Work out $\sqrt[3]{64} \times 3^2$.
+
+<details className="styled-details">
+<summary>View Step-by-Step Solution</summary>
+<Steps>
+1. Square the decimal: $(0.5)^2 = 0.5 \times 0.5 = 0.25$.
+2. Find the cube root first: $\sqrt[3]{64} = 4$, because $4 \times 4 \times 4 = 64$.
+3. Square the $3$: $3^2 = 9$.
+4. Multiply the two results: $4 \times 9 = 36$.
+</Steps>
+**Answers:** $0.25$ and $36$
+</details>
+
+*Source: 2025 03 TZ2 Paper 2, Q14 [5 marks] (first two parts only).*
+
+<Aside type="tip" title="Root First, Then Multiply">
+In a product like $\sqrt[3]{64} \times 3^2$, evaluate each power separately before combining them. Mixing the operations together is where most slips happen.
+</Aside>
+
+### Worked Example 2: Making the Bases Match
+
+Solve $16^n = 2^{n-1}$.
+
+<details className="styled-details">
+<summary>View Step-by-Step Solution</summary>
+<Steps>
+1. Rewrite $16$ as a power of $2$: $16 = 2^4$, so $16^n = (2^4)^n = 2^{4n}$.
+2. Now both sides have base $2$, so their indices must be equal: $4n = n - 1$.
+3. Collect the $n$ terms: $4n - n = -1$, giving $3n = -1$.
+4. Divide by $3$: $n = -\frac{1}{3}$.
+</Steps>
+**Answer:** $n = -\frac{1}{3}$
+</details>
+
+<SteveTip title="The Only Rule That Matters">
+You can only compare indices directly once the bases are identical. If they are not, rewrite one base as a power of the other first — do not try to equate the indices straight away.
+</SteveTip>
+
 ## Practice Problems
 
 ### Part A: The Three Golden Laws
@@ -277,5 +321,49 @@ The hardest questions will mix negative and fractional indices together. Just ta
   </TabItem>
 </Tabs>
 
+
+<Tabs>
+  <TabItem label="📝 Question 8 (Core): Fractional and Negative Indices">
+    Find the exact value of:
+    * **a)** $27^{\\scriptstyle -\\frac{1}{3}}$
+    * **b)** $16^{\\scriptstyle \\frac{3}{4}}$
+    * **c)** $32^{\\scriptstyle -\\frac{2}{5}}$
+  </TabItem>
+  <TabItem label="✅ Solution 8">
+    * **a)** Flip, then take the cube root: $\frac{1}{\sqrt[3]{27}} = \frac{1}{3}$. **Answer:** $\frac{1}{3}$
+    * **b)** Root bottom, power top: $(\sqrt[4]{16})^3 = 2^3 = \mathbf{8}$
+    * **c)** Flip, then root bottom, power top: $\frac{1}{(\sqrt[5]{32})^2} = \frac{1}{2^2} = \mathbf{\frac{1}{4}}$
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 9 (Extended): Surd-Style Powers of Two">
+    Find the exact value of each expression. Leave answers involving $\sqrt{2}$ in surd form.
+    * **a)** $9^{\\scriptstyle \\frac{3}{2}}$
+    * **b)** $2^{\\scriptstyle \\frac{7}{2}}$
+    * **c)** $2^{\\scriptstyle \\frac{9}{2}}$
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    * **a)** Root bottom, power top: $(\sqrt{9})^3 = 3^3 = \mathbf{27}$
+    * **b)** Root bottom, power top: $(\sqrt{2})^7 = 2^3 \times \sqrt{2} = \mathbf{8\sqrt{2}}$
+    * **c)** Root bottom, power top: $(\sqrt{2})^9 = 2^4 \times \sqrt{2} = \mathbf{16\sqrt{2}}$
+  </TabItem>
+</Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 10 (Extended): Simplifying with Letters">
+    Simplify each expression, giving your answer in index form.
+    * **a)** $\frac{15w^{15}}{3w^3}$
+    * **b)** $\frac{18x^7}{3x^2}$
+    * **c)** $\frac{20y^{10}}{4y^6}$
+
+    *Source for part **a)**: 2020 06 TZ1 Paper 2, Q7 [4 marks].*
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    * **a)** Divide the coefficients and subtract the indices: $15 \div 3 = 5$ and $15 - 3 = 12$, giving $\mathbf{5w^{12}}$
+    * **b)** $18 \div 3 = 6$ and $7 - 2 = 5$, giving $\mathbf{6x^5}$
+    * **c)** $20 \div 4 = 5$ and $10 - 6 = 4$, giving $\mathbf{5y^4}$
+  </TabItem>
+</Tabs>
 
 <QuizWidget code="E1.7" />

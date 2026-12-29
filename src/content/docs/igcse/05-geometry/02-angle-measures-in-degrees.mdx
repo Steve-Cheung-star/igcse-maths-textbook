@@ -154,6 +154,47 @@ Because North lines are always parallel, we can use the "allied angles" (co-inte
 
 ---
 
+## Worked Examples
+
+**Example 1: Due North-West and Its Reverse**
+
+A point is due north-west of another point. What is its three-figure bearing, and what is the reverse bearing?
+
+<details className="styled-details">
+  <summary>View Step-by-Step Solution for Example 1</summary>
+  <Steps>
+    1. North-west is exactly halfway between North, $000^\circ$, and West, $270^\circ$, so it is $45^\circ$ short of a full turn clockwise from North.
+    2. The bearing is therefore $360^\circ - 45^\circ = 315^\circ$.
+    3. To find the reverse bearing, check the given bearing against $180^\circ$. Since $315^\circ$ is more than $180^\circ$, subtract $180^\circ$: $315^\circ - 180^\circ = 135^\circ$.
+    4. Check the other way: $135^\circ$ is less than $180^\circ$, so add $180^\circ$ to get back to $135^\circ + 180^\circ = 315^\circ$.
+    5. **The bearing is $315^\circ$ and the reverse bearing is $135^\circ$.**
+  </Steps>
+</details>
+
+<Aside type="caution" title="The Plus-or-Minus 180 Decision">
+Always compare the given bearing with $180^\circ$ first. Less than $180^\circ$: add $180^\circ$. More than $180^\circ$: subtract $180^\circ$. Going the wrong way gives an answer more than $360^\circ$ or less than $000^\circ$, which cannot be a bearing.
+</Aside>
+
+**Example 2: Reverse Bearing from $080^\circ$**
+
+$A$ is on a bearing of $080^\circ$ from $B$. Find the bearing of $B$ from $A$.
+
+<details className="styled-details">
+  <summary>View Step-by-Step Solution for Example 2</summary>
+  <Steps>
+    1. The bearing of $B$ from $A$ is the reverse of the bearing of $A$ from $B$.
+    2. The given bearing is $080^\circ$, which is less than $180^\circ$, so add $180^\circ$.
+    3. $$080^\circ + 180^\circ = 260^\circ$$
+    4. **The bearing of $B$ from $A$ is $260^\circ$.**
+  </Steps>
+</details>
+
+<SteveTip title="Keep the Leading Zero">
+Write $080^\circ$, not $80^\circ$. Bearings always use three figures, including a leading zero when the angle is under $100^\circ$. Examiners mark a two-figure bearing wrong.
+</SteveTip>
+
+---
+
 ## Practice Problems
 
 <Tabs>
@@ -458,5 +499,139 @@ Because North lines are always parallel, we can use the "allied angles" (co-inte
     </Steps>
   </TabItem>
 </Tabs>
+
+<Tabs>
+  <TabItem label="📝 Question 8: Core — Reverse Bearings, Both Ways">
+    Find the reverse bearing in each case.
+
+    a) The bearing is $340^\circ$.
+
+    b) The bearing is $120^\circ$.
+
+    c) The bearing is $250^\circ$.
+
+    d) The bearing is $045^\circ$.
+  </TabItem>
+  <TabItem label="✅ Solution 8">
+    **a)**
+    <Steps>
+      1. $340^\circ$ is more than $180^\circ$, so subtract $180^\circ$.
+      2. $340^\circ - 180^\circ = 160^\circ$.
+      3. **$160^\circ$**
+    </Steps>
+
+    **b)**
+    <Steps>
+      1. $120^\circ$ is less than $180^\circ$, so add $180^\circ$.
+      2. $120^\circ + 180^\circ = 300^\circ$.
+      3. **$300^\circ$**
+    </Steps>
+
+    **c)**
+    <Steps>
+      1. $250^\circ$ is more than $180^\circ$, so subtract $180^\circ$.
+      2. $250^\circ - 180^\circ = 70^\circ$.
+      3. Write it with three figures.
+      4. **$070^\circ$**
+    </Steps>
+
+    **d)**
+    <Steps>
+      1. $045^\circ$ is less than $180^\circ$, so add $180^\circ$.
+      2. $045^\circ + 180^\circ = 225^\circ$.
+      3. **$225^\circ$**
+    </Steps>
+  </TabItem>
+</Tabs>
+
+
+<Tabs>
+  <TabItem label="📝 Question 9: Core — Bearings from Directions">
+    Write the three-figure bearing for each direction.
+
+    a) Due north
+
+    b) North-east
+
+    c) Due east
+
+    d) South-west
+
+    e) Due west
+  </TabItem>
+  <TabItem label="✅ Solution 9">
+    **a)**
+    <Steps>
+      1. North is the start of the clockwise measurement from North.
+      2. **$000^\circ$**
+    </Steps>
+
+    **b)**
+    <Steps>
+      1. North-east is halfway between North, $000^\circ$, and East, $090^\circ$.
+      2. $000^\circ + 45^\circ = 45^\circ$.
+      3. Write it with three figures.
+      4. **$045^\circ$**
+    </Steps>
+
+    **c)**
+    <Steps>
+      1. East is a quarter turn clockwise from North.
+      2. **$090^\circ$**
+    </Steps>
+
+    **d)**
+    <Steps>
+      1. South-west is halfway between South, $180^\circ$, and West, $270^\circ$.
+      2. $180^\circ + 45^\circ = 225^\circ$.
+      3. **$225^\circ$**
+    </Steps>
+
+    **e)**
+    <Steps>
+      1. West is three quarters of a turn clockwise from North.
+      2. **$270^\circ$**
+    </Steps>
+  </TabItem>
+</Tabs>
+
+
+<Tabs>
+  <TabItem label="📝 Question 10: Extended — Bearing and Interior Angle">
+    Point $Q$ is on a bearing of $070^\circ$ from point $P$. Point $R$ is due north of point $Q$.
+
+    a) Find the bearing of $P$ from $Q$.
+
+    b) Find the interior angle $PQR$.
+
+    c) If $R$ were due east of $Q$ instead, what would the interior angle $PQR$ be?
+  </TabItem>
+  <TabItem label="✅ Solution 10">
+    **a)**
+    <Steps>
+      1. The bearing of $P$ from $Q$ is the reverse of the bearing of $Q$ from $P$.
+      2. $070^\circ$ is less than $180^\circ$, so add $180^\circ$.
+      3. $070^\circ + 180^\circ = 250^\circ$.
+      4. **$250^\circ$**
+    </Steps>
+
+    **b)**
+    <Steps>
+      1. At $Q$, the bearing towards $P$ is $250^\circ$ and the bearing towards $R$ is $000^\circ$.
+      2. Go clockwise from $250^\circ$ through North back to $000^\circ$: $360^\circ - 250^\circ = 110^\circ$.
+      3. This is the smaller angle between the two lines.
+      4. **$110^\circ$**
+    </Steps>
+
+    **c)**
+    <Steps>
+      1. At $Q$, the bearing towards $P$ is still $250^\circ$.
+      2. The bearing towards $R$ would now be $090^\circ$ for due east.
+      3. The difference between the bearings is $250^\circ - 090^\circ = 160^\circ$.
+      4. **$160^\circ$**
+    </Steps>
+  </TabItem>
+</Tabs>
+
 
 <QuizWidget code="E5.2" />
