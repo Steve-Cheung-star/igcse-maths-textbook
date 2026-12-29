@@ -1,0 +1,122 @@
+---
+title: "8.60 Prism and cylinder applications: boxes, tanks and pipes"
+description: Paint a box from its net, convert tank volumes to litres, and find the material in a hollow pipe.
+---
+
+## 1. Surface Area of a Prism: Count the Faces
+
+Volume tells you how much fits inside. **Surface area** tells you how much outside you paint, wrap or cover. For a rectangular box, draw the net and count the faces: each pair of opposite faces has the same area, so there are three pairs.
+
+$$SA = 2(lw + lh + wh)$$
+
+**Example:** Paint a box $5$ cm by $4$ cm by $10$ cm. The three face sizes are $5 \times 4 = 20$, $5 \times 10 = 50$ and $4 \times 10 = 40$ cm$^2$, so:
+
+$$SA = 2(20 + 50 + 40) = 2 \times 110 = 220 \text{ cm}^2$$
+
+Its volume, for comparison, is $5 \times 4 \times 10 = 200$ cm$^3$. Surface area is in square units, volume in cubic units — never mix them.
+
+---
+
+## 2. From cm$^3$ to Litres
+
+A water tank's volume in cm$^3$ is not how anyone talks about it. The bridge is simple:
+
+$$1000 \text{ cm}^3 = 1 \text{ L}$$
+
+Divide the volume in cm$^3$ by $1000$ to get litres. A tank $40$ cm by $30$ cm by $20$ cm holds $40 \times 30 \times 20 = 24000$ cm$^3 = 24$ L.
+
+---
+
+## 3. A Pipe Is a Cylinder with a Hole
+
+A pipe is a hollow cylinder. The material in it is the outer cylinder *minus* the empty inner cylinder:
+
+$$V_{\text{material}} = \pi R^2 h - \pi r^2 h$$
+
+where $R$ is the outer radius and $r$ the inner radius. Same height, two bases — subtract the volumes.
+
+---
+
+## Worked Examples
+
+### Example 1: Paint the Box
+
+Find the surface area and volume of a box $5$ cm by $4$ cm by $10$ cm.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Face areas: $5 \times 4 = 20$, $5 \times 10 = 50$, $4 \times 10 = 40$ cm$^2$.
+2. Surface area: $SA = 2(20 + 50 + 40) = 2 \times 110 = 220$ cm$^2$.
+3. Volume: $V = 5 \times 4 \times 10 = 200$ cm$^3$.
+</Steps>
+</details>
+
+### Example 2: Tank Capacity in Litres
+
+A cylindrical water tank has radius $10$ cm and height $50$ cm. How many litres does it hold?
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Volume: $V = \pi \times 10^2 \times 50 = 5000\pi \approx 15708$ cm$^3$.
+2. Use the litre bridge: $15708 \div 1000 = 15.708$.
+3. The tank holds about $15.7$ litres.
+</Steps>
+</details>
+
+<Aside type="tip" title="Net Counting">
+Draw the net before you calculate. If the net shows six faces and you have only counted three, you have forgotten the pairs.
+</Aside>
+
+<SteveTip title="The Litre Bridge">
+$1000$ cm$^3$ = $1$ L, always. A volume of $24\,000$ cm$^3$ is $24$ L — move the point three places, do not divide by $100$.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: A Smaller Box
+
+Find the surface area and volume of a box $3$ cm by $4$ cm by $5$ cm.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Find the surface area and volume of a box $3$ cm by $4$ cm by $5$ cm.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. Face areas: $3 \times 4 = 12$, $3 \times 5 = 15$, $4 \times 5 = 20$ cm$^2$.
+    2. Surface area: $SA = 2(12 + 15 + 20) = 2 \times 47 = \mathbf{94}$ cm$^2$.
+    3. Volume: $V = 3 \times 4 \times 5 = \mathbf{60}$ cm$^3$.
+  </TabItem>
+</Tabs>
+
+### Q2: A Rectangular Tank
+
+A water tank is $40$ cm by $30$ cm by $20$ cm. How many litres does it hold?
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A water tank is $40$ cm by $30$ cm by $20$ cm. How many litres does it hold?
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. Volume: $40 \times 30 \times 20 = 24000$ cm$^3$.
+    2. Litre bridge: $24000 \div 1000 = \mathbf{24}$ L.
+  </TabItem>
+</Tabs>
+
+### Q3: Stretch — The Pipe
+
+A pipe has outer radius $6$ cm, inner radius $4$ cm and length $10$ cm. Find the volume of material in the pipe.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A pipe has outer radius $6$ cm, inner radius $4$ cm and length $10$ cm. Find the volume of material in the pipe.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. Outer cylinder: $\pi \times 6^2 \times 10 = 360\pi$ cm$^3$.
+    2. Inner (empty) cylinder: $\pi \times 4^2 \times 10 = 160\pi$ cm$^3$.
+    3. Material: $360\pi - 160\pi = 200\pi \approx 200 \times 3.14 = \mathbf{628}$ cm$^3$.
+  </TabItem>
+</Tabs>

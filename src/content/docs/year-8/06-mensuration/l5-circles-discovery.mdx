@@ -1,0 +1,126 @@
+---
+title: "8.57 Circles by discovery: circumference and area"
+description: Measure round objects with string to discover pi, then use C = pi d = 2 pi r and A = pi r^2.
+---
+
+## 1. The String Experiment: pi Emerges
+
+**Objective:** Measure the circumference and diameter of round objects and discover that their ratio is always about $3.1$.
+
+Take a string, a ruler and three round objects — a mug, a plate, a bottle top. Wrap the string around each object to measure its circumference $C$, then measure its diameter $d$ (straight across through the centre). Divide:
+
+$$\frac{C}{d} \approx 3.1$$
+
+It does not matter which object you use. A coin, a dinner plate and a bike wheel all give the same answer, to the accuracy of your string. That constant ratio is **$\pi$** (pi), approximately $3.14$. It is not a measurement of one circle — it is a property of *every* circle.
+
+Once $\pi$ is known, the circumference follows at once:
+
+$$C = \pi d = 2\pi r$$
+
+The two forms are the same formula: the diameter is twice the radius, so $\pi d$ is $\pi \times 2r$.
+
+---
+
+## 2. Area by Cut-and-Rearrange
+
+Cut a paper circle into 16 equal sectors (like slices of a pizza) and rearrange them alternately, point-up and point-down. The sectors interlock into a shape that is nearly a rectangle: its height is the radius $r$, and its top edge is made of half the circumference, $\pi r$. As you cut more sectors, the shape gets closer and closer to a true rectangle.
+
+$$\text{Area} \approx r \times \pi r = \pi r^2$$
+
+$$A = \pi r^2$$
+
+---
+
+## 3. Radius or Diameter? The Trap
+
+Every circle formula uses the **radius** in the form $2\pi r$ and $\pi r^2$, but the diameter form $C = \pi d$ uses the diameter. Mixing them up is the most common circle error:
+
+- Given a diameter, **halve it first** before using $r$.
+- Never square the diameter in $\pi r^2$.
+
+**Example:** A circle has radius $5$ cm. Then $C = 2\pi \times 5 = 10\pi \approx 31.4$ cm, and $A = \pi \times 5^2 = 25\pi \approx 78.5$ cm$^2$. Note the area is *much* bigger than the circumference — do not confuse the two.
+
+---
+
+## Worked Examples
+
+### Example 1: Circumference from the Diameter
+
+A circular plate has diameter $12$ cm. Find its circumference.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Use the diameter form: $C = \pi d$.
+2. Substitute: $C = \pi \times 12 = 12\pi$.
+3. Using $\pi \approx 3.14$: $12 \times 3.14 = 37.68$, so $C \approx 37.7$ cm.
+</Steps>
+</details>
+
+### Example 2: Area from the Diameter (Radius First)
+
+A pizza has diameter $10$ cm. Find its area.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Halve the diameter to get the radius: $r = 10 \div 2 = 5$ cm.
+2. Use $A = \pi r^2$: $A = \pi \times 5^2 = 25\pi$.
+3. Using $\pi \approx 3.14$: $25 \times 3.14 = 78.5$, so the area is about $78.5$ cm$^2$.
+</Steps>
+</details>
+
+<Aside type="caution" title="Radius, Not Diameter">
+Squaring the diameter in $\pi r^2$ makes the area four times too big. Halve first, every time.
+</Aside>
+
+<SteveTip title="Sanity-Check with 3.1">
+If you only need a rough answer, $C \approx 3.1 \times d$ is enough. A circle of diameter $10$ cm has circumference a little over $30$ cm — if you get $6.28$ cm, you have used the radius twice.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: The Mug Experiment
+
+A mug has circumference about $30$ cm. Estimate its diameter, and check that $C \div d \approx 3.1$.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A mug has circumference about $30$ cm. Estimate its diameter, and check that $C \div d \approx 3.1$.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. $d \approx C \div \pi \approx 30 \div 3.14 \approx 9.6$ cm.
+    2. Check: $30 \div 9.6 \approx 3.1$. ✓
+  </TabItem>
+</Tabs>
+
+### Q2: Circumference from the Radius
+
+Find the circumference of a circle with radius $6$ cm. Give your answer to $1$ decimal place.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Find the circumference of a circle with radius $6$ cm. Give your answer to $1$ decimal place.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. $C = 2\pi r = 2 \times \pi \times 6 = 12\pi$.
+    2. $12 \times 3.14 = 37.68 \approx \mathbf{37.7}$ cm.
+  </TabItem>
+</Tabs>
+
+### Q3: Area with the Radius-vs-Diameter Trap
+
+A wheel has diameter $14$ cm. Find its area. (Careful: the formula needs the radius.)
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A wheel has diameter $14$ cm. Find its area. (Careful: the formula needs the radius.)
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. Radius: $r = 14 \div 2 = 7$ cm.
+    2. $A = \pi r^2 = \pi \times 7^2 = 49\pi$.
+    3. $49 \times 3.14 = 153.86 \approx \mathbf{153.9}$ cm$^2$.
+  </TabItem>
+</Tabs>

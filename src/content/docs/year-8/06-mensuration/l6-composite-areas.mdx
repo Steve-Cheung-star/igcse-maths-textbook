@@ -1,0 +1,126 @@
+---
+title: "8.58 Composite areas: decompose"
+description: Split composite shapes into known parts, choose your decomposition, and defend it — starting with the window problem.
+---
+
+## 1. Decompose: Split, Then Add
+
+A composite shape is one built from familiar parts — rectangles, triangles, circles, semicircles. You cannot use one formula for the whole thing, so **decompose** it:
+
+1. **Draw** lines to split the shape into parts you already know how to measure.
+2. **Label** each part with its dimensions.
+3. Find each part's area, then **add** (or subtract, if you removed a piece).
+
+The split is your choice. There is often more than one correct decomposition — but you must be able to *defend* yours: "I split here because…" A decomposition that makes the arithmetic easy is a good one.
+
+---
+
+## 2. The Window Problem
+
+A window is a rectangle with a semicircular top. The rectangle is $60$ cm wide and $40$ cm high, and the semicircle sits on the $40$ cm side, so its diameter is $40$ cm.
+
+$$A_{\text{rectangle}} = 60 \times 40 = 2400 \text{ cm}^2$$
+
+$$A_{\text{semicircle}} = \tfrac{1}{2}\pi r^2 = \tfrac{1}{2}\pi \times 20^2 = 200\pi \approx 628.3 \text{ cm}^2$$
+
+$$A_{\text{total}} \approx 2400 + 628.3 = 3028.3 \text{ cm}^2$$
+
+The semicircle's radius is half its diameter — the same radius trap as in circles. Halve first.
+
+---
+
+## 3. Two Ways to Split an L-Shape
+
+An L-shaped room can be split into two rectangles in two different ways (cut horizontally or vertically). Or you can take the big rectangle that would fill the corner and **subtract** the missing small rectangle. All three routes must give the same answer — if they do not, one of your measurements is wrong. Comparing routes is a free check.
+
+**Example:** A running track is a rectangle with a semicircle at each end. The straight section is $30$ m by $20$ m, and each semicircle has diameter $20$ m, so radius $10$ m. The two semicircles together make one full circle:
+
+$$A = 30 \times 20 + \pi \times 10^2 = 600 + 100\pi \approx 600 + 314.2 = 914.2 \text{ m}^2$$
+
+---
+
+## Worked Examples
+
+### Example 1: The Window
+
+A window is a $60$ cm by $40$ cm rectangle topped by a semicircle of diameter $40$ cm. Find its area.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Split the window into a rectangle and a semicircle, and label each part.
+2. Rectangle: $60 \times 40 = 2400$ cm$^2$.
+3. Semicircle: radius $r = 40 \div 2 = 20$ cm, so area $= \tfrac{1}{2}\pi \times 20^2 = 200\pi \approx 628.3$ cm$^2$.
+4. Add: $2400 + 628.3 = 3028.3$ cm$^2$.
+</Steps>
+</details>
+
+### Example 2: An L-Shaped Room, Two Ways
+
+An L-shaped room is $12$ m by $8$ m overall, with a $5$ m by $4$ m rectangular corner missing. Find its floor area.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Decomposition A (big minus small): $12 \times 8 - 5 \times 4 = 96 - 20 = 76$ m$^2$.
+2. Decomposition B (two rectangles): bottom strip $12 \times 4 = 48$ m$^2$, plus the remaining strip $7 \times 4 = 28$ m$^2$.
+3. $48 + 28 = 76$ m$^2$ — the same answer, as it must be.
+</Steps>
+</details>
+
+<Aside type="tip" title="Defend Your Split">
+Write one sentence under every decomposition: "I split here because both parts are rectangles I can measure." If you cannot say why, choose a different split.
+</Aside>
+
+<SteveTip title="Semicircles Pair Up">
+Two semicircles of the same radius make one full circle. On a track, never calculate them separately — use $\pi r^2$ once.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: The Semicircle Top
+
+A garden arch is a rectangle $8$ m wide and $3$ m high, topped by a semicircle of diameter $8$ m. Find its area.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A garden arch is a rectangle $8$ m wide and $3$ m high, topped by a semicircle of diameter $8$ m. Find its area.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. Rectangle: $8 \times 3 = 24$ m$^2$.
+    2. Semicircle: $r = 8 \div 2 = 4$ m, so $\tfrac{1}{2}\pi \times 4^2 = 8\pi \approx 25.1$ m$^2$.
+    3. Total: $24 + 25.1 = \mathbf{49.1}$ m$^2$.
+  </TabItem>
+</Tabs>
+
+### Q2: Two Decompositions, One Answer
+
+An L-shaped floor is $10$ m by $6$ m overall, with a $4$ m by $3$ m corner missing. Find its area two ways and show they agree.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    An L-shaped floor is $10$ m by $6$ m overall, with a $4$ m by $3$ m corner missing. Find its area two ways and show they agree.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. Big minus small: $10 \times 6 - 4 \times 3 = 60 - 12 = 48$ m$^2$.
+    2. Two rectangles: $10 \times 3 + 6 \times 3 = 30 + 18 = 48$ m$^2$.
+    3. Both routes give $\mathbf{48}$ m$^2$.
+  </TabItem>
+</Tabs>
+
+### Q3: The Track
+
+A running track has a straight section $30$ m by $20$ m with a semicircle of diameter $20$ m at each end. Find the area of the track.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A running track has a straight section $30$ m by $20$ m with a semicircle of diameter $20$ m at each end. Find the area of the track.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. Rectangle: $30 \times 20 = 600$ m$^2$.
+    2. Two semicircles make one circle of radius $10$ m: $\pi \times 10^2 = 100\pi \approx 314.2$ m$^2$.
+    3. Total: $600 + 314.2 = \mathbf{914.2}$ m$^2$.
+  </TabItem>
+</Tabs>

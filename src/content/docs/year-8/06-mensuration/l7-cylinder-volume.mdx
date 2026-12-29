@@ -1,0 +1,114 @@
+---
+title: "8.59 Cylinder volume: base times height"
+description: Build a cylinder from stacked discs to see why volume is base area times height, V = pi r^2 h.
+---
+
+## 1. The Stacking-Discs Idea
+
+Imagine slicing a cylinder into very thin discs, like coins stacked on a table. Every disc has the same area — the area of the circular base, $\pi r^2$. Stack them up to the height $h$ and you have filled the whole cylinder.
+
+So the volume is just the base area, repeated for each unit of height:
+
+$$V = \text{base area} \times \text{height}$$
+
+For a cylinder, the base is a circle:
+
+$$V = \pi r^2 h$$
+
+This is the *same* logic as for any prism — a prism is a stack of identical cross-sections too. Only the shape of the base changes. One rule, two bases: rectangle or circle.
+
+---
+
+## 2. Work It Out
+
+**Example:** A cylinder has radius $3$ cm and height $8$ cm.
+
+$$\pi \times 3^2 \times 8 = \pi \times 9 \times 8 = 72\pi \approx 226.2 \text{ cm}^3$$
+
+Keep the $\pi$ until the last step, then substitute $\pi \approx 3.14$. And keep the units cubic: cm$^3$, never cm$^2$ — volume is space, not surface.
+
+---
+
+## Worked Examples
+
+### Example 1: The Stacking Discs in Numbers
+
+Find the volume of a cylinder with radius $3$ cm and height $8$ cm.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Base area: $\pi r^2 = \pi \times 3^2 = 9\pi$ cm$^2$ — this is the area of each disc in the stack.
+2. Stack to height $8$: $V = 9\pi \times 8 = 72\pi$ cm$^3$.
+3. Using $\pi \approx 3.14$: $72 \times 3.14 = 226.08 \approx 226.2$ cm$^3$.
+</Steps>
+</details>
+
+### Example 2: Cylinder vs Prism, Same Logic
+
+A rectangular prism has base $5$ cm by $3$ cm and height $8$ cm. Compare its volume with a cylinder of radius $3$ cm and height $8$ cm.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Prism: base area $= 5 \times 3 = 15$ cm$^2$, so $V = 15 \times 8 = 120$ cm$^3$.
+2. Cylinder: base area $= \pi \times 3^2 = 9\pi$ cm$^2$, so $V = 9\pi \times 8 = 72\pi \approx 226.2$ cm$^3$.
+3. Same rule in both cases — base area times height. Only the base shape differs.
+</Steps>
+</details>
+
+<Aside type="tip" title="Base Area First">
+Always write the base area down before multiplying by the height. If you cannot name the base, you cannot find the volume.
+</Aside>
+
+<SteveTip title="Cubic Units">
+Volume answers need cubic units: cm$^3$, m$^3$. Writing cm$^2$ means you stopped at the base area.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: A Bigger Cylinder
+
+Find the volume of a cylinder with radius $4$ cm and height $6$ cm. Give your answer to $1$ decimal place.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Find the volume of a cylinder with radius $4$ cm and height $6$ cm. Give your answer to $1$ decimal place.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. Base area: $\pi \times 4^2 = 16\pi$ cm$^2$.
+    2. $V = 16\pi \times 6 = 96\pi$ cm$^3$.
+    3. $96 \times 3.14 = 301.44 \approx \mathbf{301.4}$ cm$^3$.
+  </TabItem>
+</Tabs>
+
+### Q2: A Prism, the Same Rule
+
+A prism has a triangular cross-section of area $15$ cm$^2$ and a length of $2.5$ cm. Find its volume.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A prism has a triangular cross-section of area $15$ cm$^2$ and a length of $2.5$ cm. Find its volume.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. Volume is cross-section area times length.
+    2. $V = 15 \times 2.5 = \mathbf{37.5}$ cm$^3$.
+  </TabItem>
+</Tabs>
+
+### Q3: Radius or Diameter?
+
+A cylinder is described as having diameter $6$ cm and height $8$ cm. Find its volume.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A cylinder is described as having diameter $6$ cm and height $8$ cm. Find its volume.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. Halve the diameter: $r = 6 \div 2 = 3$ cm.
+    2. $V = \pi \times 3^2 \times 8 = 72\pi$ cm$^3$.
+    3. $72 \times 3.14 = 226.08 \approx \mathbf{226.2}$ cm$^3$.
+  </TabItem>
+</Tabs>

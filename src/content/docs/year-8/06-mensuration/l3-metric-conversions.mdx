@@ -1,0 +1,123 @@
+---
+title: "8.55 Metric conversions including area"
+description: "Convert metric lengths by tens, and avoid the area trap: cm² to m² is ×10 000, not ×100."
+---
+
+## 1. Length Conversions
+
+Metric lengths step by factors of $10$ (or $100$ and $1000$):
+
+* $10$ mm $= 1$ cm
+* $100$ cm $= 1$ m
+* $1000$ m $= 1$ km
+
+Going to a **smaller** unit, multiply. Going to a **larger** unit, divide. For example, $250$ cm $= 2.5$ m, and $4.2$ km $= 4200$ m.
+
+## 2. The Area Trap
+
+Area is length $\times$ length, so the conversion factor gets **squared**. There are $100$ cm in $1$ m, so:
+
+$$1\text{ m}^2 = 100\text{ cm} \times 100\text{ cm} = 10\,000\text{ cm}^2$$
+
+Converting $\text{cm}^2$ to $\text{m}^2$ uses $\times 10\,000$ or $\div 10\,000$ — **not** $\times 100$. A common slip is writing $2$ m$^2$ $= 200$ cm$^2$; the correct answer is $20\,000$ cm$^2$. Draw a $1$ m $\times 1$ m square and count the $100 \times 100$ grid of centimetre squares to see why.
+
+Volume squares the factor again: $1$ m$^3$ $= 1\,000\,000$ cm$^3$, since $100 \times 100 \times 100 = 1\,000\,000$.
+
+---
+
+## Worked Examples
+
+### Example 1: Converting an Area
+
+Convert $3.5$ m$^2$ to cm$^2$.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. There are $10\,000$ cm$^2$ in $1$ m$^2$, because $1$ m$^2$ $= 100$ cm $\times 100$ cm.
+2. Multiply by $10\,000$: $3.5 \times 10\,000 = 35\,000$.
+3. So $3.5$ m$^2$ $= 35\,000$ cm$^2$.
+</Steps>
+</details>
+
+### Example 2: A Length Chain
+
+Convert $250$ cm to metres, and $4.2$ km to metres.
+
+<details className="styled-details">
+<summary>View the step-by-step solution</summary>
+<Steps>
+1. Going from cm to m, divide by $100$: $250 \div 100 = 2.5$, so $250$ cm $= 2.5$ m.
+2. Going from km to m, multiply by $1000$: $4.2 \times 1000 = 4200$, so $4.2$ km $= 4200$ m.
+3. Check the direction: metres are smaller than kilometres, so the number of metres must be bigger.
+</Steps>
+</details>
+
+<Aside type="caution" title="Area Trap Autopsy">
+$2$ m$^2$ $= 200$ cm$^2$ $\times$ — wrong. It is $2 \times 10\,000 = 20\,000$ cm$^2$. If you used $\times 100$, you converted a length, not an area.
+</Aside>
+
+<SteveTip title="Square the Length Factor">
+Length $\times 100$ means area $\times 100^2 = 10\,000$, and volume $\times 100^3 = 1\,000\,000$.
+</SteveTip>
+
+---
+
+## Practice & Homework
+
+### Q1: Length Conversions
+
+Convert the following:
+a) $1200$ cm to metres.
+b) $9$ km to metres.
+c) $75$ cm to millimetres.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Convert the following:
+    a) $1200$ cm to metres.
+    b) $9$ km to metres.
+    c) $75$ cm to millimetres.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. a) $1200 \div 100 = 12$ m.
+    2. b) $9 \times 1000 = 9000$ m.
+    3. c) $75 \times 10 = 750$ mm.
+  </TabItem>
+</Tabs>
+
+### Q2: Area Conversions
+
+Convert the following:
+a) $1.2$ m$^2$ to cm$^2$.
+b) $5000$ cm$^2$ to m$^2$.
+c) $6000$ cm$^2$ to m$^2$.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    Convert the following:
+    a) $1.2$ m$^2$ to cm$^2$.
+    b) $5000$ cm$^2$ to m$^2$.
+    c) $6000$ cm$^2$ to m$^2$.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. a) $1.2 \times 10\,000 = 12\,000$ cm$^2$.
+    2. b) $5000 \div 10\,000 = 0.5$ m$^2$.
+    3. c) $6000 \div 10\,000 = 0.6$ m$^2$.
+  </TabItem>
+</Tabs>
+
+### Q3: Spot the Trap
+
+A student writes $4$ m$^2$ $= 400$ cm$^2$. Is this correct? Explain, and give the correct conversion.
+
+<Tabs>
+  <TabItem label="📝 Question">
+    A student writes $4$ m$^2$ $= 400$ cm$^2$. Is this correct? Explain, and give the correct conversion.
+  </TabItem>
+  <TabItem label="✅ Solution">
+    1. No — the student multiplied by $100$, the length factor.
+    2. Area uses $\times 10\,000$: $4 \times 10\,000 = 40\,000$.
+    3. So $4$ m$^2$ $= 40\,000$ cm$^2$.
+  </TabItem>
+</Tabs>
