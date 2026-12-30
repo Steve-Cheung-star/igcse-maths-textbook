@@ -43,6 +43,12 @@ const books = [
     position: sticky;
     top: var(--sl-nav-height, 3.5rem);
     z-index: 40;
+    /* Full-bleed: same left edge and width on every layout (splash has
+       no sidebar; lesson pages do). .main-frame indents by
+       --sl-content-inline-start on sidebar pages, so cancel that. */
+    width: 100vw;
+    box-sizing: border-box;
+    margin-inline-start: calc(-1 * var(--sl-content-inline-start, 0px));
     display: flex;
     align-items: center;
     gap: 0.4rem;
