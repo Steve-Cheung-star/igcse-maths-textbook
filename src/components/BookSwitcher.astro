@@ -47,11 +47,31 @@ const currentBook = books.find((b) => b.id === current);
   </div>
 </details>
 
+<script is:inline aria-hidden="true">
+  // Gate the switcher behind ?v=teacher (remembered via localStorage so
+  // it stays on across pages; ?v=student turns it back off).
+  (() => {
+    try {
+      const v = new URLSearchParams(location.search).get('v');
+      if (v === 'teacher') localStorage.setItem('book-switcher', 'on');
+      else if (v === 'student') localStorage.removeItem('book-switcher');
+      if (localStorage.getItem('book-switcher') === 'on') {
+        document.documentElement.dataset.bookSwitcher = 'on';
+      }
+    } catch {}
+  })();
+</script>
+
 <style>
   /* The dropdown must escape Starlight's .title-wrapper (overflow: clip
      was clipping the menu to nothing). The logo is short, so unclipping
      is safe here. */
   :global(.title-wrapper) { overflow: visible; }
+
+  /* Hidden by default — only shown when enabled via ?v=teacher
+     (remembered in localStorage). See the scripts below. */
+  .book-switcher { display: none; }
+  :global(html[data-book-switcher='on'] .book-switcher) { display: block; }
 
   .book-switcher {
     position: relative;
@@ -211,5 +231,18 @@ const currentBook = books.find((b) => b.id === current);
   });
 
   rememberAndPopulate();
-  document.addEventListener('astro:after-swap', rememberAndPopulate);
+  const applySwitcherGate = () => {
+    try {
+      const v = new URLSearchParams(location.search).get('v');
+      if (v === 'teacher') localStorage.setItem('book-switcher', 'on');
+      else if (v === 'student') localStorage.removeItem('book-switcher');
+      document.documentElement.dataset.bookSwitcher =
+        localStorage.getItem('book-switcher') === 'on' ? 'on' : 'off';
+    } catch {}
+  };
+  applySwitcherGate();
+  document.addEventListener('astro:after-swap', () => {
+    applySwitcherGate();
+    rememberAndPopulate();
+  });
 </script>
