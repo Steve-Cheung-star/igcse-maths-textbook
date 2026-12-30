@@ -32,7 +32,7 @@ const currentBook = books.find((b) => b.id === current);
     <p class="book-menu-title">Switch book</p>
     {books.map((b) => (
       <div class="book-row" data-book-id={b.id}>
-        <a class="book-main" href={b.first} role="menuitem" aria-current={b.id === current ? 'page' : undefined}>
+        <a class="book-main" href={b.first} role="menuitem" data-astro-reload aria-current={b.id === current ? 'page' : undefined}>
           <span class="book-dot" style={`background: ${b.color}`}></span>
           <span class="book-text">
             <span class="book-name">{b.label}</span>
@@ -40,10 +40,10 @@ const currentBook = books.find((b) => b.id === current);
           </span>
           {b.id === current && <span class="book-current">Current</span>}
         </a>
-        <a class="book-resume" href={b.first} data-resume-for={b.id} hidden>Resume →</a>
+        <a class="book-resume" href={b.first} data-resume-for={b.id} data-astro-reload hidden>Resume →</a>
       </div>
     ))}
-    <a class="book-home" href="/">All books home</a>
+    <a class="book-home" href="/" data-astro-reload>All books home</a>
   </div>
 </details>
 
@@ -194,10 +194,11 @@ const currentBook = books.find((b) => b.id === current);
     });
   };
 
-  // Close the dropdown on outside click / Escape.
+  // Close the dropdown on outside click / Escape / any menu link click.
   document.addEventListener('click', (e) => {
     document.querySelectorAll<HTMLDetailsElement>('details[data-book-switcher]').forEach((d) => {
       if (!d.contains(e.target as Node)) d.open = false;
+      else if ((e.target as HTMLElement).closest('a')) d.open = false;
     });
   });
   document.addEventListener('keydown', (e) => {
