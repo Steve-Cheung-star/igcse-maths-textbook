@@ -1,6 +1,7 @@
 ---
 import type { Props } from '@astrojs/starlight/props';
 import Default from '@astrojs/starlight/components/SiteTitle.astro';
+import BookSwitcher from './BookSwitcher.astro';
 
 // Check the current URL path to determine the section
 const isAASL = Astro.url.pathname.startsWith('/ib-aasl');
@@ -9,8 +10,11 @@ const isIGCSE = Astro.url.pathname.startsWith('/igcse');
 const isYear9 = Astro.url.pathname.startsWith('/year-9');
 const isYear8 = Astro.url.pathname.startsWith('/year-8');
 const isYear7 = Astro.url.pathname.startsWith('/year-7');
+
+const currentBook = isAASL ? 'ib-aasl' : isAISL ? 'ib-aisl' : isIGCSE ? 'igcse' : isYear9 ? 'year-9' : isYear8 ? 'year-8' : isYear7 ? 'year-7' : 'home';
 ---
 
+<div style="display: flex; align-items: center;">
 {isAASL ? (
   /* --- CUSTOM IB AA SL LOGO & LINK --- */
   <a href="/ib-aasl/" style="display: flex; align-items: center; text-decoration: none; font-weight: 700; font-size: 1.5rem; letter-spacing: -0.02em;">
@@ -61,3 +65,5 @@ const isYear7 = Astro.url.pathname.startsWith('/year-7');
     </span>
   </a>
 )}
+<BookSwitcher current={currentBook} />
+</div>

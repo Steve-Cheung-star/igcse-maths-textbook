@@ -1,0 +1,209 @@
+---
+/**
+ * BookSwitcher — persistent book navigation next to the site logo.
+ * Shows the current book; the dropdown lists all six books with a
+ * "Resume" link to the last page visited in each (localStorage,
+ * per-book). Replaces having to go home / rely on the single-book sidebar.
+ */
+interface Props {
+  current?: 'year-7' | 'year-8' | 'year-9' | 'igcse' | 'ib-aasl' | 'ib-aisl' | 'home';
+}
+const { current = 'home' } = Astro.props;
+
+const books = [
+  { id: 'year-7', label: 'Year 7', short: 'Year 7', href: '/year-7/', first: '/year-7/01-working-mathematically/l1-vocabulary-rituals/', count: '76 lessons', color: '#3b82f6' },
+  { id: 'year-8', label: 'Year 8', short: 'Year 8', href: '/year-8/', first: '/year-8/01a-fractions-decimals-percentages/l1-decimal-times-divide/', count: '76 lessons', color: '#a855f7' },
+  { id: 'year-9', label: 'Year 9', short: 'Year 9', href: '/year-9/', first: '/year-9/01-exponents-and-roots/l1-index-language/', count: '86 lessons', color: '#f59e0b' },
+  { id: 'igcse', label: 'IGCSE Mathematics (0607)', short: 'IGCSE', href: '/igcse/', first: '/igcse/01-number/01-types-of-numbers/', count: '72 lessons', color: '#a056eb' },
+  { id: 'ib-aasl', label: 'IB Mathematics AA SL', short: 'IB AA SL', href: '/ib-aasl/', first: '/ib-aasl/01-number-and-algebra/01-standard-form/', count: '52 lessons', color: '#1d4ed8' },
+  { id: 'ib-aisl', label: 'IB Applications & Interpretations SL', short: 'IB Apps SL', href: '/ib-aisl/', first: '/ib-aisl/01-number-and-algebra/01-standard-form/', count: '46 lessons', color: '#10b981' },
+];
+
+const currentBook = books.find((b) => b.id === current);
+---
+
+<details class="book-switcher" data-book-switcher>
+  <summary class="book-switcher-btn" aria-label="Switch book">
+    <span class="book-dot" style={`background: ${currentBook?.color ?? 'var(--sl-color-accent)'}`}></span>
+    <span class="book-switcher-label">{currentBook?.short ?? 'All books'}</span>
+    <svg class="book-caret" xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9" /></svg>
+  </summary>
+  <div class="book-menu" role="menu">
+    <p class="book-menu-title">Switch book</p>
+    {books.map((b) => (
+      <div class="book-row" data-book-id={b.id}>
+        <a class="book-main" href={b.first} role="menuitem" aria-current={b.id === current ? 'page' : undefined}>
+          <span class="book-dot" style={`background: ${b.color}`}></span>
+          <span class="book-text">
+            <span class="book-name">{b.label}</span>
+            <span class="book-count">{b.count}</span>
+          </span>
+          {b.id === current && <span class="book-current">Current</span>}
+        </a>
+        <a class="book-resume" href={b.first} data-resume-for={b.id} hidden>Resume →</a>
+      </div>
+    ))}
+    <a class="book-home" href="/">All books home</a>
+  </div>
+</details>
+
+<style>
+  .book-switcher {
+    position: relative;
+    margin-left: 0.75rem;
+  }
+  .book-switcher-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    cursor: pointer;
+    list-style: none;
+    padding: 0.4rem 0.65rem;
+    border-radius: 0.5rem;
+    border: 1px solid var(--sl-color-hairline);
+    background: var(--sl-color-bg-sidebar, var(--sl-color-bg));
+    color: var(--sl-color-text);
+    font-size: 0.85rem;
+    font-weight: 600;
+    user-select: none;
+  }
+  .book-switcher-btn::-webkit-details-marker,
+  .book-switcher-btn::marker { display: none; }
+  .book-switcher-btn:hover { border-color: var(--sl-color-accent); }
+  .book-dot {
+    width: 0.6rem; height: 0.6rem; border-radius: 50%;
+    flex-shrink: 0;
+  }
+  .book-caret { opacity: 0.7; transition: transform 0.15s ease; }
+  .book-switcher[open] .book-caret { transform: rotate(180deg); }
+  .book-menu {
+    position: absolute;
+    top: calc(100% + 0.5rem);
+    left: 0;
+    min-width: 19rem;
+    z-index: 60;
+    padding: 0.5rem;
+    border-radius: 0.75rem;
+    border: 1px solid var(--sl-color-hairline);
+    background: var(--sl-color-bg-sidebar, var(--sl-color-bg));
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+  }
+  .book-menu-title {
+    margin: 0.25rem 0.5rem 0.5rem;
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--sl-color-text-accent);
+    font-weight: 700;
+  }
+  .book-row {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.15rem 0.25rem;
+    border-radius: 0.5rem;
+  }
+  .book-row:hover { background: var(--sl-color-gray-6, rgba(127, 127, 127, 0.12)); }
+  .book-main {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    flex: 1;
+    min-width: 0;
+    padding: 0.45rem 0.5rem;
+    text-decoration: none;
+    color: inherit;
+    border-radius: 0.45rem;
+  }
+  .book-text { display: flex; flex-direction: column; min-width: 0; }
+  .book-name { font-size: 0.9rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .book-count { font-size: 0.72rem; color: var(--sl-color-gray-2); }
+  .book-current {
+    margin-left: auto;
+    font-size: 0.65rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--sl-color-text-accent);
+  }
+  .book-resume {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--sl-color-text-accent);
+    text-decoration: none;
+    white-space: nowrap;
+    padding: 0.35rem 0.5rem;
+    border-radius: 0.4rem;
+  }
+  .book-resume:hover { text-decoration: underline; }
+  .book-home {
+    display: block;
+    margin-top: 0.4rem;
+    padding: 0.5rem;
+    border-top: 1px solid var(--sl-color-hairline);
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--sl-color-gray-1);
+    text-decoration: none;
+  }
+  .book-home:hover { color: var(--sl-color-text-accent); }
+  @media (max-width: 50em) {
+    .book-switcher-label { display: none; }
+    .book-menu { min-width: 16rem; left: auto; right: 0; }
+  }
+</style>
+
+<script>
+  // Remember the last page visited per book, and surface it as a
+  // per-book "Resume" link in the switcher.
+  const BOOK_PREFIXES: Record<string, string> = {
+    'year-7': '/year-7/',
+    'year-8': '/year-8/',
+    'year-9': '/year-9/',
+    igcse: '/igcse/',
+    'ib-aasl': '/ib-aasl/',
+    'ib-aisl': '/ib-aisl/',
+  };
+
+  const bookForPath = (path: string) =>
+    Object.entries(BOOK_PREFIXES).find(([, prefix]) => path.startsWith(prefix))?.[0] ?? null;
+
+  const readLastVisited = (): Record<string, string> => {
+    try { return JSON.parse(localStorage.getItem('book-last-visited') || '{}'); } catch { return {}; }
+  };
+
+  const rememberAndPopulate = () => {
+    const path = location.pathname;
+    const book = bookForPath(path);
+    if (book) {
+      try {
+        const store = readLastVisited();
+        store[book] = path;
+        localStorage.setItem('book-last-visited', JSON.stringify(store));
+      } catch {}
+    }
+    const store = readLastVisited();
+    document.querySelectorAll<HTMLElement>('[data-resume-for]').forEach((el) => {
+      const last = store[el.dataset.resumeFor ?? ''];
+      if (last && last !== location.pathname) {
+        el.href = last;
+        el.hidden = false;
+      } else {
+        el.hidden = true;
+      }
+    });
+  };
+
+  // Close the dropdown on outside click / Escape.
+  document.addEventListener('click', (e) => {
+    document.querySelectorAll<HTMLDetailsElement>('details[data-book-switcher]').forEach((d) => {
+      if (!d.contains(e.target as Node)) d.open = false;
+    });
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') document.querySelectorAll<HTMLDetailsElement>('details[data-book-switcher]').forEach((d) => (d.open = false));
+  });
+
+  rememberAndPopulate();
+  document.addEventListener('astro:after-swap', rememberAndPopulate);
+</script>
