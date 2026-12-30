@@ -217,8 +217,43 @@ const isIGCSE = Astro.url.pathname.includes('/igcse/');
         }
       };
     }
+
+  // 3. Accordion: only the section containing the current page stays open.
+  // Starlight auto-opens every group containing the current page and its
+  // sessionStorage persister keeps groups open across visits, so the whole
+  // nav expanded. Override that here.
+  const applySidebarAccordion = () => {
+    const root = document.getElementById('sidebar-default-content');
+    if (!root) return;
+    const groups = [...root.querySelectorAll('details')];
+    if (!groups.length) return;
+    const current = root.querySelector('a[aria-current="page"]');
+    const keep = new Set();
+    if (current) {
+      let el = current.closest('details');
+      while (el) { keep.add(el); el = el.parentElement?.closest('details'); }
+    }
+    groups.forEach((d) => { if (!keep.has(d)) d.open = false; });
   };
 
+  // Opening a group closes its siblings at the same level (accordion),
+  // but never touches ancestors.
+  if (!window.__sidebarAccordionBound) {
+    window.__sidebarAccordionBound = true;
+    document.addEventListener('toggle', (event) => {
+      const target = event.target;
+      if (!(target instanceof HTMLDetailsElement) || !target.open) return;
+      if (!target.closest('#sidebar-default-content')) return;
+      const list = target.parentElement?.parentElement;
+      if (!list) return;
+      list.querySelectorAll(':scope > li > details').forEach((sibling) => {
+        if (sibling !== target && sibling.open) sibling.open = false;
+      });
+    }, true);
+  }
+
+  applySidebarAccordion();
+};
   // Run on initial load
   setupSidebar();
   
