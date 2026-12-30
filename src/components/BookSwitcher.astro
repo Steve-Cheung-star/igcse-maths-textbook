@@ -48,6 +48,11 @@ const currentBook = books.find((b) => b.id === current);
 </details>
 
 <style>
+  /* The dropdown must escape Starlight's .title-wrapper (overflow: clip
+     was clipping the menu to nothing). The logo is short, so unclipping
+     is safe here. */
+  :global(.title-wrapper) { overflow: visible; }
+
   .book-switcher {
     position: relative;
     margin-left: 0.75rem;
