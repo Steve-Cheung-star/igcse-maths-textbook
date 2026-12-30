@@ -50,7 +50,7 @@ export const filterSidebar = (currentSidebar: any[], url: URL, isTeacherMode: bo
     
     // Check for specific IB Syllabus
     if (isIBAASL) return folderName.includes('IB Mathematics AA SL');
-    if (isIBAISL) return folderName.includes('IB Mathematics AI SL');
+    if (isIBAISL) return folderName.includes('IB Mathematics Applications');
     
     // Default fallback
     return folderName.includes('IGCSE Mathematics');
