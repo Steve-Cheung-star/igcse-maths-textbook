@@ -6,11 +6,20 @@ import ProjectorLayout from './ProjectorLayout.astro';
 // Import the React components
 import ProjectorCalculator from './ProjectorCalculator.tsx';
 import Timer from './Timer.tsx'; // Ensure this matches your path!
+import BookBar from './BookBar.astro';
+
+const currentBook = Astro.url.pathname.startsWith('/ib-aasl') ? 'ib-aasl'
+  : Astro.url.pathname.startsWith('/ib-aisl') ? 'ib-aisl'
+  : Astro.url.pathname.startsWith('/igcse') ? 'igcse'
+  : Astro.url.pathname.startsWith('/year-9') ? 'year-9'
+  : Astro.url.pathname.startsWith('/year-8') ? 'year-8'
+  : Astro.url.pathname.startsWith('/year-7') ? 'year-7' : 'home';
 ---
 
 <Default {...Astro.props}>
   <slot name="header" slot="header" />
   <slot name="sidebar" slot="sidebar" />
+  <BookBar current={currentBook} />
   <slot />
 
   <ProjectorLayout />
