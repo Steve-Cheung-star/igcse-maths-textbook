@@ -43,7 +43,7 @@ const currentBook = books.find((b) => b.id === current);
         <a class="book-resume" href={b.first} data-resume-for={b.id} data-astro-reload hidden>Resume →</a>
       </div>
     ))}
-    <a class="book-home" href="/" data-astro-reload>All books home</a>
+    {current !== 'home' && <a class="book-home" href="/" data-astro-reload>All books home</a>}
   </div>
 </details>
 
